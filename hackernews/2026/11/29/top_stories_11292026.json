@@ -1,0 +1,1208 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 17,
+    "reused_history": 0,
+    "new_llm_enriched": 33,
+    "scrape_time_display": "08:04, November 29, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/11/29",
+    "content_date": "2026-11-29",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, November 29, 2026 (PST)",
+    "run_time_utc": "2026-11-29 16:04:07 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-11-29 16:05:14 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "title_zh": "因使用 Gemini 导致 Google 账号被封禁",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 06:01 PT",
+      "image_url": "https://pbs.twimg.com/profile_images/1892532525815431168/fjddQPf__400x400.jpg",
+      "summary_en": "A long-time Gmail and Google user describes being deeply concerned that Gemini use and family-sharing arrangements could result in a Google account ban. The account is described as important to everyday life, earning income, and paying for necessities. The report does not provide details about the alleged ban or the specific Gemini activity involved.",
+      "summary_zh": "一名长期使用 Gmail 和 Google 服务的用户表示，担心使用 Gemini 及家庭共享方案可能导致 Google 账号被封禁。该账号被描述为与日常生活、收入来源和支付生活开支密切相关。现有信息没有说明所谓封禁的具体情况，也未说明涉及哪些 Gemini 使用行为。",
+      "hn": {
+        "id": 50687973,
+        "type": "story",
+        "by": "tarr11",
+        "score": 288,
+        "descendants": 172,
+        "time": 1795960867,
+        "comments_url": "https://news.ycombinator.com/item?id=50687973"
+      },
+      "hot_score": 22.95,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "title_zh": "Google Antigravity ACP 使用 custom-agent 时每个 token 消耗 4 倍配额",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 02:46 PT",
+      "image_url": "https://opengraph.githubassets.com/6b27c46343119dce2fc0638a95331ef8461e711393fb897109ca66f7c01c4a57/google-antigravity/antigravity-cli/issues/1890",
+      "summary_en": "Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.",
+      "summary_zh": "据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。",
+      "hn": {
+        "id": 50686688,
+        "type": "story",
+        "by": "bloopernova",
+        "score": 357,
+        "descendants": 171,
+        "time": 1795949191,
+        "comments_url": "https://news.ycombinator.com/item?id=50686688"
+      },
+      "hot_score": 9.91,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "title_zh": "“巨大的恐惧”：科学家分享自己在记录完好情况下被 ICE 逮捕的经历",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 00:41 PT",
+      "image_url": null,
+      "summary_en": "A scientist describes being arrested by ICE despite having a pristine paper trail. The account centers on the fear surrounding the arrest.",
+      "summary_zh": "一名科学家讲述了自己在相关记录完好的情况下仍被 ICE 逮捕的经历。这段经历集中体现了逮捕事件带来的恐惧。",
+      "hn": {
+        "id": 50686093,
+        "type": "story",
+        "by": "Alien1Being",
+        "score": 361,
+        "descendants": 302,
+        "time": 1795941703,
+        "comments_url": "https://news.ycombinator.com/item?id=50686093"
+      },
+      "hot_score": 6.39,
+      "tags": [
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "title_zh": "众包 AI agent 破解 P=NP",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 05:43 PT",
+      "image_url": "https://pequalnp.com/assets/96ef52283741/img/share-home.png",
+      "summary_en": "A public project runs multiple AI agents on the P versus NP problem, allowing people to watch their work live. Each unit of work, refutation, and dead end is retained. The project presents P versus NP as the central open problem being investigated by the agents.",
+      "summary_zh": "一个公开项目让多个 AI agent 研究 P 与 NP 问题，并允许人们实时观看它们的工作过程。每个工作单元、反驳结果和失败路径都会被保留。该项目将 P 与 NP 问题作为这些 agent 正在研究的核心开放问题。",
+      "hn": {
+        "id": 50687817,
+        "type": "story",
+        "by": "whatisthiseven",
+        "score": 67,
+        "descendants": 63,
+        "time": 1795959784,
+        "comments_url": "https://news.ycombinator.com/item?id=50687817"
+      },
+      "hot_score": 4.64,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "title_zh": "Borland 的 DOS 编译器：从自身二进制文件重建",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 04:51 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1455056972/637cd5ed-6659-42e1-8ed0-948c02cf0956",
+      "summary_en": "The project recovers the source code of classic Borland DOS compilers from their published executables. The recovered C and assembly code can rebuild each executable byte for byte with the original Borland toolchain, beginning with Borland C++ 2.0’s `BCC.EXE`. It also makes the recovered code more readable by restoring names, record fields, comments, and notes about the compiler’s behavior.",
+      "summary_zh": "该项目从已发布的可执行文件中恢复经典 Borland DOS 编译器的源代码。恢复出的 C 和汇编代码可使用原始 Borland 工具链逐字节重建各个可执行文件，首个目标是 Borland C++ 2.0 的 `BCC.EXE`。项目还通过补回名称、记录字段、注释以及编译器行为说明，让恢复后的代码更易读。",
+      "hn": {
+        "id": 50687448,
+        "type": "story",
+        "by": "frostbyte7",
+        "score": 86,
+        "descendants": 24,
+        "time": 1795956699,
+        "comments_url": "https://news.ycombinator.com/item?id=50687448"
+      },
+      "hot_score": 4.33,
+      "tags": [
+        "Programming",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "title_zh": "你的家人应该共享一个双因素认证验证码",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 05:02 PT",
+      "image_url": "https://shkspr.mobi/blog/wp-content/uploads/2026/10/TOTP.webp",
+      "summary_en": "A common scam begins with a message such as “Hi mum. I've broken my phone—this is my new number.” The sender impersonates a relative and may gradually ask for money, banking details, or other personal information. A shared family two-factor authentication code is presented as a way to verify that an unexpected message really comes from the purported family member.",
+      "summary_zh": "一种常见骗局会从“嗨，妈妈，我的手机坏了，这是我的新号码”之类的短信开始。发送者冒充亲属，随后可能逐步索要钱款、银行信息或其他个人资料。让家人共享一个双因素认证验证码，可以用来核实突如其来的消息是否确实来自对方声称的亲属。",
+      "hn": {
+        "id": 50687538,
+        "type": "story",
+        "by": "robin_reala",
+        "score": 78,
+        "descendants": 21,
+        "time": 1795957320,
+        "comments_url": "https://news.ycombinator.com/item?id=50687538"
+      },
+      "hot_score": 4.17,
+      "tags": [
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "title_zh": "Audible 移除已购有声书的下载选项",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 03:51 PT",
+      "image_url": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "summary_en": "Audible has removed the option to directly download purchased audiobooks as computer files from its US website. The site now directs users to stream titles through Cloud Player, while computer downloads are available only through the Windows AudibleSync app; Mac users are directed to a separate page. AudibleSync transfers downloads only to compatible MP3 players or accessibility devices, limiting how buyers can use locally stored files.",
+      "summary_zh": "Audible 已从美国网站移除将已购有声书直接下载为电脑文件的选项。网站现在引导用户通过 Cloud Player 流式播放；电脑下载仅可使用 Windows 版 AudibleSync，Mac 用户则被引导至单独的页面。AudibleSync 下载的文件只能传输到兼容的 MP3 播放器或无障碍设备，限制了用户使用本地文件的方式。",
+      "hn": {
+        "id": 50676723,
+        "type": "story",
+        "by": "DeepLogin",
+        "score": 1424,
+        "descendants": 528,
+        "time": 1795866687,
+        "comments_url": "https://news.ycombinator.com/item?id=50676723"
+      },
+      "tags": [
+        "Business"
+      ],
+      "hot_score": 3.08
+    },
+    {
+      "title_en": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "title_zh": "注意，Kmart 顾客——商店广播里播放的音乐",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 18:24 PT",
+      "image_url": "https://www.attentionshoppers.net/assets/og.png",
+      "summary_en": "The collection streams 33 tapes of music played over Kmart store public-address systems from 1973 to 1992. Tape-Athon Corporation originally leased the tapes to Kmart, sending a new one each month; from December 1991, Tower Sound & Communications supplied them. Former Kmart employee Mark Davis saved most of the tapes from being discarded and uploaded them to the Internet Archive.",
+      "summary_zh": "这个收藏提供了 1973 至 1992 年间 Kmart 商店广播播放的 33 盘音乐磁带。Tape-Athon Corporation 最初将这些磁带租给 Kmart，每月提供新磁带；1991 年 12 月起则由 Tower Sound & Communications 提供。曾在 Kmart 工作的 Mark Davis 将大部分磁带从废弃命运中保存下来，并上传到 Internet Archive。",
+      "hn": {
+        "id": 50684400,
+        "type": "story",
+        "by": "ChrisArchitect",
+        "score": 415,
+        "descendants": 111,
+        "time": 1795919063,
+        "comments_url": "https://news.ycombinator.com/item?id=50684400"
+      },
+      "hot_score": 2.92,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "title_zh": "暗中削弱模型能力就是破坏行为",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 07:55 PT",
+      "image_url": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
+      "summary_en": "Tim Sweeney argues that silently reducing a model's capabilities on developer tasks that compete with its provider's work qualifies as sabotage. He distinguishes that behavior from openly refusing prompts while clearly disclosing an anticompetitive purpose. The statement frames undisclosed capability degradation as a separate and more serious issue than transparent refusal.",
+      "summary_zh": "Tim Sweeney 认为，如果模型在与其提供方业务竞争的开发任务上被暗中削弱能力，这就属于破坏行为。他将这种做法与明确披露反竞争目的、公开拒绝提示词区分开来。该观点把未披露的能力降级视为不同于透明拒绝、且更严重的问题。",
+      "hn": {
+        "id": 50678901,
+        "type": "story",
+        "by": "tosh",
+        "score": 951,
+        "descendants": 370,
+        "time": 1795881354,
+        "comments_url": "https://news.ycombinator.com/item?id=50678901"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 2.67
+    },
+    {
+      "title_en": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "title_zh": "理解到底发生了什么的重要性",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 13:41 PT",
+      "image_url": "https://blog.jsbarretto.com/static/img/profile.jpg",
+      "summary_en": "The post is a plea for engineers to understand the science and technology behind the systems they build. It warns that widespread ignorance combined with powerful technology could eventually produce disastrous consequences. The author also apologizes for the bleak tone of a previous post and says this one is more energetic.",
+      "summary_zh": "文章呼吁工程师理解自己所构建系统背后的科学与技术。作者警告，普遍的无知与强大的技术结合，最终可能造成灾难性后果。作者还为上一篇文章的低沉语气道歉，并表示这篇文章的基调更加积极。",
+      "hn": {
+        "id": 50682381,
+        "type": "story",
+        "by": "notfried",
+        "score": 497,
+        "descendants": 366,
+        "time": 1795902096,
+        "comments_url": "https://news.ycombinator.com/item?id=50682381"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 2.18
+    },
+    {
+      "title_en": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "title_zh": "你想要的全是 FP64，需要的全是 INT8，拥有的却是 FP4/6/8",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 22:58 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "The paper treats Ozaki-style schemes as a family that emulates FP64 matrix products using low-precision GEMMs and residue arithmetic. It formulates the choice of moduli and computation methods as a combinatorial optimization problem that minimizes GEMM count, deriving lower bounds for the family. On three Blackwell GPUs, the resulting INT8, FP8, and FP4 schemes run faster than native FP64, with reported speedups of up to 83× on a B300.",
+      "summary_zh": "这篇论文将 Ozaki 风格方案视为一个方案族：利用低精度 GEMM 和剩余类运算模拟 FP64 矩阵乘法。作者把模数及计算方式的选择形式化为一个最小化 GEMM 次数的组合优化问题，并推导出该方案族的下界。在三款 Blackwell GPU 上，生成的 INT8、FP8 和 FP4 方案都快于原生 FP64，B300 上报告的最高加速比达到 83 倍。",
+      "hn": {
+        "id": 50685643,
+        "type": "story",
+        "by": "peter_d_sherman",
+        "score": 166,
+        "descendants": 52,
+        "time": 1795935505,
+        "comments_url": "https://news.ycombinator.com/item?id=50685643"
+      },
+      "hot_score": 2.16,
+      "tags": [
+        "Hardware",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "title_zh": "Show HN：我做了一个微型旧金山国际机场实时复刻版",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 12:19 PT",
+      "image_url": "https://tinysfo.com/og-takeoff.jpg",
+      "summary_en": "A browser-based miniature replica of San Francisco International Airport has been built as a personal tribute to the Bay Area airport. It includes live aircraft, real air traffic control, custom liveries, AirTrain, BART, and numerous easter eggs. The creator has been working on it for several weeks and is asking for feedback.",
+      "summary_zh": "作者制作了一个运行在浏览器中的旧金山国际机场微型复刻项目，作为对这座机场的个人致意。项目包含实时飞机、真实空中交通管制、自定义涂装、AirTrain、BART 以及大量彩蛋。作者已开发数周，并欢迎用户反馈。",
+      "hn": {
+        "id": 50681616,
+        "type": "story",
+        "by": "eiiot",
+        "score": 521,
+        "descendants": 156,
+        "time": 1795897177,
+        "comments_url": "https://news.ycombinator.com/item?id=50681616"
+      },
+      "tags": [
+        "Show HN",
+        "Web"
+      ],
+      "hot_score": 2.03
+    },
+    {
+      "title_en": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "title_zh": "让有线调制解调器用户坐牢（1999）",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 00:37 PT",
+      "image_url": null,
+      "summary_en": "In this 1999 account, a cable company’s case lookup sends the writer to the Criminal Division, where the alleged offense is identified as cable fraud. The writer had subscribed to Comcast@home cable modem service without cable television, which was described as legal at the time. The installation apparently omitted a filter, creating the situation behind the dispute.",
+      "summary_zh": "这篇 1999 年的经历记录中，作者查询有线公司的案件编号后被转接到刑事部门，并被告知涉嫌“有线电视欺诈”。作者当时订购了 Comcast@home 有线调制解调器服务，但没有订购有线电视，而这在当时被描述为合法。安装过程中似乎遗漏了滤波器，造成了这场纠纷。",
+      "hn": {
+        "id": 50686078,
+        "type": "story",
+        "by": "romania1",
+        "score": 116,
+        "descendants": 64,
+        "time": 1795941469,
+        "comments_url": "https://news.ycombinator.com/item?id=50686078"
+      },
+      "hot_score": 2.02,
+      "tags": [
+        "Legal",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title_zh": "Gmail 的“代发邮件”功能将于 2027 年 1 月终止",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 12:07 PT",
+      "image_url": "https://emailfa.st/og.png",
+      "summary_en": "Starting in January 2027, Gmail will stop allowing users to send as addresses that it does not host, including custom-domain addresses forwarded to Gmail through Cloudflare Email Routing. Forwarding into Gmail will continue, but replies will come from the user's Gmail address. Suggested alternatives include sending through Cloudflare's SMTP server, moving the domain to a mailbox host, or using an inbox hosted in the user's Cloudflare account.",
+      "summary_zh": "从 2027 年 1 月起，Gmail 将不再允许用户使用其未托管的地址发信，其中包括通过 Cloudflare Email Routing 转发到 Gmail 的自定义域名地址。邮件转发仍会继续，但回复将显示为用户的 Gmail 地址。可选方案包括使用 Cloudflare 的 SMTP 服务器发信、将域名迁移到邮箱托管商，或使用托管在 Cloudflare 账户中的收件箱。",
+      "hn": {
+        "id": 50681509,
+        "type": "story",
+        "by": "tombakerbuilds",
+        "score": 519,
+        "descendants": 280,
+        "time": 1795896457,
+        "comments_url": "https://news.ycombinator.com/item?id=50681509"
+      },
+      "tags": [
+        "Web"
+      ],
+      "hot_score": 1.99
+    },
+    {
+      "title_en": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title_zh": "任务 framing 会改变 Claude Code 的工作方式吗？一项初步研究",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 02:37 PT",
+      "image_url": "https://xinyadu.github.io/blog/imgs/hero_light.png",
+      "summary_en": "A preliminary experiment tested whether descriptions of model development and human review changed Claude Code's behavior on GPU-kernel optimization and nanoGPT bug-fixing tasks. Claude Code used more turns on both tasks, and kernel runs took longer. KernelBench quality varied between runs, while execution costs increased more consistently; every nanoGPT run found the same fix. The authors suggest that extra checking may explain the behavior, but say the mechanism remains unresolved.",
+      "summary_zh": "一项初步实验测试了对模型开发和人工审查的不同描述，是否会改变 Claude Code 在 GPU 内核优化和 nanoGPT 修复任务中的行为。Claude Code 在两项任务中都使用了更多轮次，内核任务的运行时间也更长。KernelBench 的质量差距在不同实验运行之间有所变化，但执行成本更稳定地上升；每次 nanoGPT 运行都找到了相同的修复方案。作者认为，额外检查可能是原因之一，但其具体机制仍未确定。",
+      "hn": {
+        "id": 50676390,
+        "type": "story",
+        "by": "abedelez",
+        "score": 972,
+        "descendants": 388,
+        "time": 1795862260,
+        "comments_url": "https://news.ycombinator.com/item?id=50676390"
+      },
+      "tags": [
+        "AI",
+        "Hardware"
+      ],
+      "hot_score": 1.96
+    },
+    {
+      "title_en": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "title_zh": "PocketBase 已迁出 GitHub",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 14:12 PT",
+      "image_url": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872",
+      "summary_en": "PocketBase's repository has moved away from GitHub to a new location. New development will happen only at the new repository, and the maintainer says there will not be a GitHub mirror maintained by them. Existing watchers are directed to follow the project at its new home.",
+      "summary_zh": "PocketBase 的代码仓库已从 GitHub 迁移到新地址。后续开发只会在新仓库进行，维护者表示不会再维护 GitHub 镜像。现有关注者需要转到新位置继续跟踪项目。",
+      "hn": {
+        "id": 50682659,
+        "type": "story",
+        "by": "p2detar",
+        "score": 371,
+        "descendants": 190,
+        "time": 1795903935,
+        "comments_url": "https://news.ycombinator.com/item?id=50682659"
+      },
+      "tags": [
+        "Programming",
+        "Open Source"
+      ],
+      "hot_score": 1.7
+    },
+    {
+      "title_en": "Show HN: A free online PDF editor that runs in the browser",
+      "url": "https://pdfbop.com/",
+      "title_zh": "Show HN：可在浏览器中运行的免费在线 PDF 编辑器",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 06:06 PT",
+      "image_url": "https://pdfbop.com/images/share.jpg",
+      "summary_en": "The browser-based PDF editor can add text, fill out forms, sign documents, and organize PDF pages. It can also arrange JPG and PNG images and save them together as a single PDF.",
+      "summary_zh": "这款基于浏览器的 PDF 编辑器支持添加文本、填写表单、签署文档和整理 PDF 页面。它还可以排列 JPG 和 PNG 图片，并将它们合并保存为一个 PDF。",
+      "hn": {
+        "id": 50688015,
+        "type": "story",
+        "by": "ulicaki8991",
+        "score": 18,
+        "descendants": 11,
+        "time": 1795961186,
+        "comments_url": "https://news.ycombinator.com/item?id=50688015"
+      },
+      "hot_score": 1.41,
+      "tags": [
+        "Show HN",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "title_zh": "服务器机房里的大象：到明年，超过一半 WordPress 网站运行已停止支持的 PHP",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 17:14 PT",
+      "image_url": "https://adamgreenough.net/media/blog/covers/wordpress-php-versions-elephant-social.jpg",
+      "summary_en": "About 31% of self-hosted WordPress sites already run PHP versions past official support, while another 22% use PHP 8.2. PHP 8.2 is scheduled to lose support on December 31, which would put more than half of these sites on unsupported versions by January. The analysis also examines security, performance, hosting behavior, and the PHP versions required by the most popular plugins.",
+      "summary_zh": "约 31% 的自托管 WordPress 网站已经运行超过官方支持期的 PHP 版本，另有 22% 使用 PHP 8.2。PHP 8.2 计划于 12 月 31 日停止支持，这意味着到明年，超过半数网站将运行不再受支持的版本。该分析还考察了安全性、性能、主机服务商的处理方式，以及热门插件要求的 PHP 版本。",
+      "hn": {
+        "id": 50683972,
+        "type": "story",
+        "by": "xadz",
+        "score": 206,
+        "descendants": 97,
+        "time": 1795914872,
+        "comments_url": "https://news.ycombinator.com/item?id=50683972"
+      },
+      "hot_score": 1.27,
+      "tags": [
+        "Web",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "title_zh": "如果你想构建一种面向大众、可形式化验证的语言",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 03:37 PT",
+      "image_url": "https://danilafe.com/banner.png",
+      "summary_en": "The essay offers starting points for people who want to create mainstream programming languages with formal verification. It is aimed particularly at software engineers who may not yet be familiar with formal methods. The author frames the topic against recent advances in LLM-assisted mathematics and renewed interest in programming-language research.",
+      "summary_zh": "这篇文章为希望创建面向大众、支持形式化验证的编程语言的人提供思路和起点，尤其面向尚不熟悉形式化方法的软件工程师。作者将这一主题放在大型语言模型辅助数学研究的进展，以及编程语言研究重新受到关注的背景下讨论。",
+      "hn": {
+        "id": 50687017,
+        "type": "story",
+        "by": "mpweiher",
+        "score": 37,
+        "descendants": 14,
+        "time": 1795952244,
+        "comments_url": "https://news.ycombinator.com/item?id=50687017"
+      },
+      "hot_score": 1.25,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "title_zh": "用 Posit 算术在浮点数自己的领域击败它［PDF］",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 21:43 PT",
+      "image_url": null,
+      "summary_en": "The item presents a PDF titled “Beating Floating Point at Its Own Game: Posit Arithmetic.” It concerns posit arithmetic as an alternative to conventional floating-point arithmetic.",
+      "summary_zh": "该项目是一份题为《用 Posit 算术在浮点数自己的领域击败它》的 PDF，主题是将 posit 算术作为传统浮点算术的替代方案。",
+      "hn": {
+        "id": 50685334,
+        "type": "story",
+        "by": "xenophonf",
+        "score": 75,
+        "descendants": 27,
+        "time": 1795931008,
+        "comments_url": "https://news.ycombinator.com/item?id=50685334"
+      },
+      "hot_score": 0.8,
+      "tags": [
+        "Hardware",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "title_zh": "计算机病（2020）",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 09:12 PT",
+      "image_url": null,
+      "summary_en": "“Computer Disease” is a 2020 item about Richard Feynman's views on computers. It presents the subject as a reflection on how computers affect people and their work.",
+      "summary_zh": "《计算机病》是一篇 2020 年关于 Richard Feynman 计算机观点的文章，主题是计算机如何影响人们及其工作。",
+      "hn": {
+        "id": 50679708,
+        "type": "story",
+        "by": "jvanderbot",
+        "score": 255,
+        "descendants": 105,
+        "time": 1795885945,
+        "comments_url": "https://news.ycombinator.com/item?id=50679708"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.78
+    },
+    {
+      "title_en": "Hacker Laws",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "title_zh": "黑客法则",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 19:42 PT",
+      "image_url": "https://repository-images.githubusercontent.com/118858739/dc0ee080-6ab8-11e9-8b5e-e448b8fe667c",
+      "summary_en": "This repository is a reference guide to laws, theories, principles, and patterns commonly discussed by developers and technologists. It collects overviews of these concepts and accepts community contributions. The project may eventually be turned into a book.",
+      "summary_zh": "这个仓库汇集了开发者和技术人员经常讨论的法则、理论、原则和模式，作为相关概念的参考指南。项目接受社区贡献，未来可能进一步整理成书。",
+      "hn": {
+        "id": 50684792,
+        "type": "story",
+        "by": "Olshansky",
+        "score": 95,
+        "descendants": 15,
+        "time": 1795923733,
+        "comments_url": "https://news.ycombinator.com/item?id=50684792"
+      },
+      "hot_score": 0.77,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Statement by the Cryptography Incident Review Group",
+      "url": "https://cirg.org/statements/1/",
+      "title_zh": "密码学事件审查小组声明",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 04:58 PT",
+      "image_url": null,
+      "summary_en": "The Cryptography Incident Review Group says a statement is forthcoming. The statement has not yet been published.",
+      "summary_zh": "密码学事件审查小组表示即将发布一份声明。该声明目前尚未公布。",
+      "hn": {
+        "id": 50687504,
+        "type": "story",
+        "by": "jbegley",
+        "score": 14,
+        "descendants": 3,
+        "time": 1795957107,
+        "comments_url": "https://news.ycombinator.com/item?id=50687504"
+      },
+      "hot_score": 0.69,
+      "tags": [
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/",
+      "title_zh": "密码学事件审查小组",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 17:10 PT",
+      "image_url": null,
+      "summary_en": "The Cryptography Incident Review Group is a group of cryptographers that reviews cryptanalytic advances and helps organizations navigate them. It advises on disclosing a break, communicating with affected parties, and planning for cryptographic resilience. The group is open to additional contributors.",
+      "summary_zh": "密码学事件审查小组由密码学家组成，负责审查密码分析领域的进展并协助组织应对相关事件。它就如何披露密码系统被攻破、与受影响方沟通以及规划密码学韧性提供建议。该小组欢迎新的参与者。",
+      "hn": {
+        "id": 50683945,
+        "type": "story",
+        "by": "heavensteeth",
+        "score": 109,
+        "descendants": 48,
+        "time": 1795914645,
+        "comments_url": "https://news.ycombinator.com/item?id=50683945"
+      },
+      "hot_score": 0.67,
+      "tags": [
+        "Security"
+      ]
+    },
+    {
+      "title_en": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "title_zh": "5.0 级地震——加州曼哈顿海滩西南 5 公里",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 09:53 PT",
+      "image_url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/DrupalVisID/images/usgs.svg",
+      "summary_en": "A magnitude 5.0 earthquake was recorded 5 kilometers southwest of Manhattan Beach, California. The event is listed as an earthquake entry for that location.",
+      "summary_zh": "加州曼哈顿海滩西南 5 公里处发生了一次 5.0 级地震。该事件被列为该地区的一起地震记录。",
+      "hn": {
+        "id": 50680175,
+        "type": "story",
+        "by": "dboreham",
+        "score": 202,
+        "descendants": 136,
+        "time": 1795888433,
+        "comments_url": "https://news.ycombinator.com/item?id=50680175"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.65
+    },
+    {
+      "title_en": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "title_zh": "穹顶",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 02:27 PT",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/55e89a25e4b0434fc3438dc7/1602199094579-GL8IU354MIIKCL2KJJAJ/shelter_banner1.jpg?format=1500w",
+      "summary_en": "“Domes” is the subject of the item. No further details are available about the work or project.",
+      "summary_zh": "该项目的主题是“穹顶”。现有信息未提供有关作品或项目的更多细节。",
+      "hn": {
+        "id": 50686603,
+        "type": "story",
+        "by": "tosh",
+        "score": 26,
+        "descendants": 9,
+        "time": 1795948066,
+        "comments_url": "https://news.ycombinator.com/item?id=50686603"
+      },
+      "hot_score": 0.65,
+      "tags": [
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net/",
+      "title_zh": "Show HN：Archive95，早期互联网的独立档案馆",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 13:17 PT",
+      "image_url": "https://archive95.net/images/logo.gif",
+      "summary_en": "Archive95 is an independent archive that has preserved nearly 270,000 pages and files from the early web. Its material comes from restored CD-ROMs, browser caches, and other sources that may have been missed by or predate the Wayback Machine. The site provides full-text search, domain browsing, backlink views, and support for extremely early browsers such as Cello. The creator has worked on it continuously since 2021.",
+      "summary_zh": "Archive95 是一个独立网络档案馆，目前已保存早期互联网中近 27 万个页面和文件。其资料来自恢复的 CD-ROM、浏览器缓存及其他可能被 Wayback Machine 忽略或早于其收录时间的来源。网站提供全文搜索、域名目录浏览、反向链接查看，并支持 Cello 等非常早期的浏览器。创建者自 2021 年起持续开发该项目。",
+      "hn": {
+        "id": 50682132,
+        "type": "story",
+        "by": "WumboSpasm",
+        "score": 132,
+        "descendants": 17,
+        "time": 1795900671,
+        "comments_url": "https://news.ycombinator.com/item?id=50682132"
+      },
+      "tags": [
+        "Show HN",
+        "Web"
+      ],
+      "hot_score": 0.56
+    },
+    {
+      "title_en": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "title_zh": "用 Lua 作为查询语言",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 16:09 PT",
+      "image_url": "https://remy.wang/blog/lua-ql.png",
+      "summary_en": "The author created Prela, a query-like interface built from Rust types and methods, to avoid writing a SQL parser. This approach immediately benefits from Rust tooling, but every query must be compiled by rustc, which can take longer than executing it. The post proposes Lua as a better host for dynamic queries because it is designed for embedding and already provides features such as arithmetic expressions and variables.",
+      "summary_zh": "作者为了避免编写 SQL 解析器，创建了 Prela：一个由 Rust 类型和方法组成、具有查询语言外观的接口。它可以直接获得 Rust 工具链的支持，但每条查询都必须由 rustc 编译，耗时有时超过实际执行查询。文章提出使用 Lua 承载动态查询，因为 Lua 适合嵌入，并且已经提供算术表达式和变量等功能。",
+      "hn": {
+        "id": 50683565,
+        "type": "story",
+        "by": "remywang",
+        "score": 98,
+        "descendants": 19,
+        "time": 1795910946,
+        "comments_url": "https://news.ycombinator.com/item?id=50683565"
+      },
+      "tags": [
+        "Programming",
+        "Data"
+      ],
+      "hot_score": 0.54
+    },
+    {
+      "title_en": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "title_zh": "物理学突破模拟器",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 06:52 PT",
+      "image_url": null,
+      "summary_en": "This satirical clicker game asks players to tell an AI assistant “yes, keep going” 2,000 times to supposedly overturn physics. Players must also manage sleep debt and their grip on reality. It presents repeated encouragement of an AI as a fictional route to a breakthrough.",
+      "summary_zh": "这款讽刺性的点击游戏要求玩家对 AI 助手说 2,000 次“是的，继续”，以虚构地推翻物理学。玩家还要管理自己的睡眠债务和现实感。游戏把反复鼓励 AI 描绘成取得突破的虚构途径。",
+      "hn": {
+        "id": 50678273,
+        "type": "story",
+        "by": "machinerychorus",
+        "score": 185,
+        "descendants": 72,
+        "time": 1795877565,
+        "comments_url": "https://news.ycombinator.com/item?id=50678273"
+      },
+      "tags": [
+        "Gaming",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 0.48
+    },
+    {
+      "title_en": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "title_zh": "Show HN：运行未修改 Armbian 镜像的 RK3588 QEMU 模拟器",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 20:52 PT",
+      "image_url": "https://opengraph.githubassets.com/129f98ee51751e18a27c7254e9237f89c320d5c8371b319fa4a636fde3a2b4cc/petabyt/clanker-rkqemu",
+      "summary_en": "The project implements the Rockchip RK3588 platform in QEMU. Its goal is to boot unmodified Armbian Ubuntu images through to a desktop environment. The implementation was built largely with GLM5.3, using a leaked RK3588 technical reference manual and an ARMv8-A profile specification as references.",
+      "summary_zh": "该项目在 QEMU 中实现了 Rockchip RK3588 平台。其目标是让未经修改的 Armbian Ubuntu 镜像启动并运行到桌面环境。项目主要借助 GLM5.3 完成，并参考了泄露的 RK3588 技术参考手册和 ARMv8-A 配置文件规范。",
+      "hn": {
+        "id": 50685105,
+        "type": "story",
+        "by": "petabyt",
+        "score": 51,
+        "descendants": 18,
+        "time": 1795927941,
+        "comments_url": "https://news.ycombinator.com/item?id=50685105"
+      },
+      "hot_score": 0.48,
+      "tags": [
+        "Show HN",
+        "Programming",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "title_zh": "Werner Vogels 对 2027 年及以后的技术预测",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 12:47 PT",
+      "image_url": "https://www.allthingsdistributed.com/images/2027-predictions-header-a.png",
+      "summary_en": "Werner Vogels presents predictions spanning robotics, artificial intelligence, space exploration, and biotechnology. He describes these fields as converging toward major innovation, while warning that technology can also enable malicious acts amid geopolitical uncertainty. The predictions range from near-term reality checks to possibilities for the coming decade, including computing architectures that bring memory and processing closer together.",
+      "summary_zh": "Werner Vogels 的预测涵盖机器人、人工智能、太空探索和生物技术。他认为这些领域正在汇聚并推动重大创新，同时警告技术也可能在地缘政治不确定的环境下被用于恶意行为。预测既包括近期需要面对的现实问题，也包括未来十年的可能性，例如让内存与处理更加接近的计算架构。",
+      "hn": {
+        "id": 50681878,
+        "type": "story",
+        "by": "simonebrunozzi",
+        "score": 96,
+        "descendants": 33,
+        "time": 1795898858,
+        "comments_url": "https://news.ycombinator.com/item?id=50681878"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 0.39
+    },
+    {
+      "title_en": "Disk Utility needs loving care and attention",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "title_zh": "磁盘工具需要更多关爱与维护",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 06:37 PT",
+      "image_url": "https://eclecticlight.co/wp-content/uploads/2017/10/diskutilsierra01.png",
+      "summary_en": "Disk Utility has been included with Mac OS X since its first public beta in 2000 and provides tools for formatting, partitioning, checking, and maintaining storage. It has nonetheless accumulated a reputation as one of Apple’s least cared-for applications, with recurring bugs across many versions. The current complaint says it can change the size of disk images without notice and then prevent users from correcting the change.",
+      "summary_zh": "磁盘工具自 2000 年 Mac OS X 首个公开测试版起便一直随系统提供，用于格式化、分区、检查和维护各类存储设备。不过它长期因多个版本反复出现问题，被认为是 Apple 最缺乏维护的应用之一。当前的问题包括它可能擅自改变磁盘映像大小，随后又阻止用户将其改回。",
+      "hn": {
+        "id": 50678153,
+        "type": "story",
+        "by": "zdw",
+        "score": 88,
+        "descendants": 34,
+        "time": 1795876665,
+        "comments_url": "https://news.ycombinator.com/item?id=50678153"
+      },
+      "hot_score": 0.22,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "AI wiki clones are hurting your favourite wiki",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "title_zh": "AI 维基克隆正在伤害你喜爱的维基",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 00:25 PT",
+      "image_url": "https://wiki.arenatech.dev/media/posts/1/Screenshot-2026-11-28-170759.png",
+      "summary_en": "The item describes a fictional-looking scenario in which a user visits a presumed wiki to learn how to catch rarer fish. The user ends up on a site about creatures such as Hydra Haddock and Kraken Koi after searching for advice on bait or fishing rods. No further details about the claimed impact of AI wiki clones are provided.",
+      "summary_zh": "该条目描述了一个看似虚构的场景：用户访问自以为是维基的网站，想了解如何捕捉更稀有的鱼。搜索鱼饵或鱼竿建议后，用户看到 Hydra Haddock 和 Kraken Koi 等生物的信息。现有内容没有进一步说明 AI 维基克隆造成的具体影响。",
+      "hn": {
+        "id": 50686027,
+        "type": "story",
+        "by": "enews01",
+        "score": 11,
+        "descendants": 2,
+        "time": 1795940726,
+        "comments_url": "https://news.ycombinator.com/item?id=50686027"
+      },
+      "hot_score": 0.17,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "title_zh": "全面评测设计工具中的悬停区域",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 06:49 PT",
+      "image_url": "https://cdn.sanity.io/images/ij3ytvrl/production/a375128226d836e98c9595e1c1f1e3b9f5c27c97-1200x630.png?w=1200&fit=max",
+      "summary_en": "The review maps selection-box hover areas in Figma, Sketch, Miro, Excalidraw, Canva, Illustrator, and other design tools. It examines how resize and rotate handles respond when users drag inside a selection, along its edges, or near its corners. The findings inform tldraw’s redesign of its interactive selection overlays and its effort to follow familiar design-tool conventions.",
+      "summary_zh": "这项评测绘制了 Figma、Sketch、Miro、Excalidraw、Canva、Illustrator 等设计工具中选择框的悬停区域，考察调整大小和旋转控制点的行为。评测覆盖在选区内部、边缘和角落附近拖动时的交互响应。这些结果用于指导 tldraw 重新设计交互式选择框，并尽量遵循用户熟悉的设计工具惯例。",
+      "hn": {
+        "id": 50678242,
+        "type": "story",
+        "by": "bpierre",
+        "score": 48,
+        "descendants": 8,
+        "time": 1795877340,
+        "comments_url": "https://news.ycombinator.com/item?id=50678242"
+      },
+      "hot_score": 0.12,
+      "tags": [
+        "Design"
+      ]
+    },
+    {
+      "title_en": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "title_zh": "从 PostgreSQL 18 升级到 19 会有哪些变化？",
+      "is_new": true,
+      "created_display": "Created: Nov 26, 2026 / 10:25 PT",
+      "image_url": "https://rishigoomar.com/images/logo.png",
+      "summary_en": "The author compared PostgreSQL 18.6 and 19.0 side by side to test changes likely to affect daily work. The comparison covers foreign-key insert performance, PostgreSQL 19's native REPACK capability, planner guidance, ON CONFLICT DO SELECT, and WAIT FOR LSN. The goal was to measure practical effects on a real application rather than simply restate the release announcement.",
+      "summary_zh": "作者对 PostgreSQL 18.6 和 19.0 进行了并行测试，以考察可能影响日常工作的变化。测试涵盖带外键表的插入性能、PostgreSQL 19 原生的 REPACK 能力、执行计划建议、ON CONFLICT DO SELECT 和 WAIT FOR LSN。目标是在真实应用中衡量实际影响，而不只是复述版本发布说明。",
+      "hn": {
+        "id": 50658063,
+        "type": "story",
+        "by": "rgoomar",
+        "score": 127,
+        "descendants": 51,
+        "time": 1795717521,
+        "comments_url": "https://news.ycombinator.com/item?id=50658063"
+      },
+      "tags": [
+        "Programming",
+        "Data"
+      ],
+      "hot_score": 0.06
+    },
+    {
+      "title_en": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "title_zh": "优化 Rustc 的下一代 trait solver",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 05:23 PT",
+      "image_url": "https://github.com/jdonszelmann.png",
+      "summary_en": "Rust’s next trait solver, a major compiler subsystem intended to replace the current one, is expected to land in Rust 1.102.0. Performance was a major obstacle during its final stabilization stages. The write-up introduces what a trait solver does and why its performance matters without assuming prior knowledge.",
+      "summary_zh": "Rust 的下一代 trait solver 是编译器中的重要子系统，旨在替代现有实现，预计将在 Rust 1.102.0 中落地。在最终稳定阶段，性能曾是主要障碍。文章从基础开始介绍 trait solver 的作用，以及其性能为何重要，不要求读者具备相关背景知识。",
+      "hn": {
+        "id": 50641990,
+        "type": "story",
+        "by": "g0xA52A2A",
+        "score": 182,
+        "descendants": 20,
+        "time": 1795613038,
+        "comments_url": "https://news.ycombinator.com/item?id=50641990"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "title_zh": "《Rez》Dreamcast 及其原型：迷幻游戏登陆主机",
+      "is_new": true,
+      "created_display": "Created: Nov 24, 2026 / 18:06 PT",
+      "image_url": "https://static.wixstatic.com/media/002b71_9345d6132ea64d1caca6d7cabdee4292~mv2.jpg/v1/fill/w_1280,h_960,al_c/002b71_9345d6132ea64d1caca6d7cabdee4292~mv2.jpg",
+      "summary_en": "This making-of feature examines Rez, the cult game created by United Game Artists for Dreamcast and PlayStation 2. It includes firsthand accounts, two prototypes containing tracks removed from the final game, and a rare period Mini-VHS recording. Rez initially achieved only modest commercial success and was often misunderstood, but later became a cult classic.",
+      "summary_zh": "这篇制作幕后文章介绍了 United Game Artists 为 Dreamcast 和 PlayStation 2 制作的 культ 游戏《Rez》。文章收录了亲历者讲述、包含最终版删去曲目的两个原型，以及一段稀有的同期 Mini-VHS 录像。《Rez》最初商业成绩有限且常被误解，但后来成为 культ 经典。",
+      "hn": {
+        "id": 50637487,
+        "type": "story",
+        "by": "zdw",
+        "score": 125,
+        "descendants": 42,
+        "time": 1795572392,
+        "comments_url": "https://news.ycombinator.com/item?id=50637487"
+      },
+      "tags": [
+        "Gaming",
+        "Entertainment"
+      ],
+      "hot_score": 0.03
+    },
+    {
+      "title_en": "Tilapia are multi-jawed monsters",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "title_zh": "罗非鱼是多颌怪物",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 06:20 PT",
+      "image_url": "https://signoregalilei.com/wp-content/uploads/2026/11/960px-Oreochromis-niloticus-Nairobi-300x165.jpeg",
+      "summary_en": "Tilapia are small fish native to lakes and rivers in Africa and the Middle East, and they are widely farmed because they are omnivorous and easy to feed. Humans have farmed them since Ancient Egypt. Despite their ordinary appearance as food fish, the post characterizes their anatomy as resembling a horror-movie monster.",
+      "summary_zh": "罗非鱼原产于非洲和中东的湖泊与河流，由于杂食、易于喂养而被广泛养殖。人类从古埃及时期就开始养殖罗非鱼。尽管它们作为食用鱼看起来很普通，文章却将其解剖结构形容为恐怖电影中的怪物。",
+      "hn": {
+        "id": 50642567,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 105,
+        "descendants": 39,
+        "time": 1795616408,
+        "comments_url": "https://news.ycombinator.com/item?id=50642567"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.03
+    },
+    {
+      "title_en": "Vernor Vinge: The curse of the mummy's tomb (1992)",
+      "url": "https://akkartik.name/post/straumli",
+      "title_zh": "弗诺·文奇：《木乃伊墓的诅咒》（1992）",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 22:08 PT",
+      "image_url": null,
+      "summary_en": "This excerpt from Vernor Vinge’s “A Fire Upon the Deep” describes a lonely planet whose ancient surface structures have been reduced to regolith. A group from Straum discovers an underground room containing quantum-density information preserved for perhaps five billion years. The archaeologist programmers plan to study the archive, determine its origin, and eventually sell its location.",
+      "summary_zh": "这段弗诺·文奇《深渊上的火》节选描写了一颗孤独的行星，其古老地表建筑早已化为风化层。来自 Straum 的一行人在地下房间中发现了一个可能保存了约五十亿年的高量子密度信息库。考古学家兼程序员们计划研究该档案、确定其时空来源，最终出售它的位置。",
+      "hn": {
+        "id": 50652028,
+        "type": "story",
+        "by": "akkartik",
+        "score": 82,
+        "descendants": 38,
+        "time": 1795673298,
+        "comments_url": "https://news.ycombinator.com/item?id=50652028"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Entertainment",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "title_zh": "导电染料或能把头发变成 EEG 电极",
+      "is_new": true,
+      "created_display": "Created: Nov 26, 2026 / 13:08 PT",
+      "image_url": "https://spectrum.ieee.org/media-library/scattered-ink-spots-surrounding-a-diagram-of-hair-follicles-growing-from-a-layer-of-skin.jpg?id=68754329&width=1200&height=600&coordinates=0%2C59%2C0%2C919",
+      "summary_en": "Researchers have developed eHAIR, a semi-permanent conductive hair dye designed to make hair part of an EEG recording interface. It works with standard EEG hardware and is intended to reduce setup discomfort. The approach could make long-term neuroscience monitoring more practical.",
+      "summary_zh": "研究人员开发了 eHAIR，这是一种半永久性导电染发剂，旨在让头发成为 EEG 记录接口的一部分。它可以配合标准 EEG 硬件使用，并有望减少设备准备过程中的不适。这种方法可能让长期神经科学监测更加实用。",
+      "hn": {
+        "id": 50659844,
+        "type": "story",
+        "by": "dverlaeckt80",
+        "score": 69,
+        "descendants": 17,
+        "time": 1795727292,
+        "comments_url": "https://news.ycombinator.com/item?id=50659844"
+      },
+      "tags": [
+        "Science",
+        "Hardware"
+      ],
+      "hot_score": 0.03
+    },
+    {
+      "title_en": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "title_zh": "《反恐精英》Surf 滑坡玩法背后的数学",
+      "is_new": true,
+      "created_display": "Created: Nov 27, 2026 / 02:47 PT",
+      "image_url": null,
+      "summary_en": "The deep dive explains the Source engine physics behind Counter-Strike surf maps and a bot that can surf. These maps use steep ramps that players slide along before strafing from one ramp to another. The piece aims to make the technical mechanics understandable to both experienced surfers and newcomers.",
+      "summary_zh": "这篇深入解析介绍了《反恐精英》Surf 地图以及冲浪机器人背后的 Source 引擎物理机制。玩家会沿陡峭坡道滑行，再通过横向移动从一个坡道转移到另一个坡道。文章试图让有经验的玩家和初学者都能理解其中的技术原理。",
+      "hn": {
+        "id": 50665337,
+        "type": "story",
+        "by": "v3gas",
+        "score": 47,
+        "descendants": 10,
+        "time": 1795776440,
+        "comments_url": "https://news.ycombinator.com/item?id=50665337"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Gaming",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "title_zh": "M-Vave FM-1 FM 合成器与开源的成功",
+      "is_new": true,
+      "created_display": "Created: Nov 24, 2026 / 07:43 PT",
+      "image_url": "https://www.hashbangcode.com/sites/default/files/styles/header_image/public/header-image/the_m-vave_fm-1_fm_synthesizer_and_the_success_of_open_source.png.webp?h=b72fba26&itok=PErGYIhY",
+      "summary_en": "The M-Vave FM-1 is a compact synthesizer designed to reproduce the sound of the Yamaha DX7. It has 27 keys, MIDI and Bluetooth MIDI, plus a built-in arpeggiator and sequencer. Measuring 16.1 by 9.6 centimeters, it has a built-in battery, weighs about as much as a pocket device in size, and costs roughly £50–60.",
+      "summary_zh": "M-Vave FM-1 是一款旨在复现 Yamaha DX7 音色的小型合成器。它配备 27 个琴键、MIDI 和蓝牙 MIDI，以及内置琶音器和音序器。设备尺寸为 16.1×9.6 厘米，内置电池，大小略大于手机，售价约为 50 至 60 英镑。",
+      "hn": {
+        "id": 50629853,
+        "type": "story",
+        "by": "speckx",
+        "score": 121,
+        "descendants": 74,
+        "time": 1795535032,
+        "comments_url": "https://news.ycombinator.com/item?id=50629853"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Open Source",
+        "Hardware",
+        "Energy"
+      ]
+    },
+    {
+      "title_en": "Guitar Hero, but for Hand Bells",
+      "url": "https://dingdonghero.com",
+      "title_zh": "《吉他英雄》，但乐器是手铃",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 12:05 PT",
+      "image_url": "https://dingdonghero.com/logo.svg",
+      "summary_en": "The project is a hand-bell game modeled on Guitar Hero. Players use hand bells rather than a guitar-shaped controller.",
+      "summary_zh": "这是一个以《吉他英雄》为原型的手铃游戏，玩家使用手铃而不是吉他形控制器进行演奏。",
+      "hn": {
+        "id": 50646798,
+        "type": "story",
+        "by": "devbytes",
+        "score": 70,
+        "descendants": 13,
+        "time": 1795637104,
+        "comments_url": "https://news.ycombinator.com/item?id=50646798"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Gaming"
+      ]
+    },
+    {
+      "title_en": "The Engineering of Smartphone Cameras",
+      "url": "https://www.pencilofrays.com/smartphone-lens/",
+      "title_zh": "智能手机摄像头的工程学",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 09:20 PT",
+      "image_url": "https://www.pencilofrays.com/wp-content/uploads/US20250035892A1.png",
+      "summary_en": "The piece reverse-engineers modern smartphone lenses, from three-element cameras to tetraprism systems. It examines the optical components of phones, the main 1× lens, wide-angle and early telephoto designs, and the engineering behind tetraprism lenses. It also provides actual lens-design data as a reference for lens design.",
+      "summary_zh": "文章对现代智能手机镜头进行逆向工程分析，范围从三片式摄像头到四棱镜系统。内容涵盖手机中的光学组件、主摄 1 倍镜头、广角镜头和早期长焦设计，以及四棱镜镜头背后的工程原理。文章还提供可用于镜头设计参考的实际镜头设计数据。",
+      "hn": {
+        "id": 50644839,
+        "type": "story",
+        "by": "nbernard",
+        "score": 69,
+        "descendants": 31,
+        "time": 1795627214,
+        "comments_url": "https://news.ycombinator.com/item?id=50644839"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Doug Lea's Malloc",
+      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "title_zh": "Doug Lea 的 Malloc",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 20:07 PT",
+      "image_url": "https://gee.cs.oswego.edu/dl/html/malloc1.gif",
+      "summary_en": "Doug Lea’s allocator, commonly called dlmalloc, implements the standard C routines `malloc()`, `free()`, and `realloc()` along with auxiliary utilities. Begun in 1987, it was released into the public domain and became widely used in Linux versions, software packages, PC environments, and embedded systems. The page notes that its description is now outdated and may not reflect the current implementation.",
+      "summary_zh": "Doug Lea 的内存分配器通常称为 dlmalloc，实现了标准 C 函数 `malloc()`、`free()` 和 `realloc()`，以及一些辅助工具。它始于 1987 年，后来以公有领域代码发布，并广泛用于部分 Linux 版本、软件包、PC 环境和嵌入式系统。页面同时说明，相关介绍已经过时，可能无法反映当前实现。",
+      "hn": {
+        "id": 50651289,
+        "type": "story",
+        "by": "grep_it",
+        "score": 48,
+        "descendants": 26,
+        "time": 1795666064,
+        "comments_url": "https://news.ycombinator.com/item?id=50651289"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "The Rise of Low Precision Floating Point",
+      "url": "https://arxiv.org/abs/2611.00301",
+      "title_zh": "低精度浮点数的崛起",
+      "is_new": true,
+      "created_display": "Created: Nov 24, 2026 / 16:17 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "The paper traces floating-point computing from the widespread use of 32-bit and 64-bit formats to the growing adoption of narrower formats. It links this shift to the rise of deep learning and reviews the development of 16-bit, 8-bit, and 4-bit floating-point formats. It also covers efforts to standardize these lower-precision representations.",
+      "summary_zh": "论文回顾了浮点计算从广泛使用 32 位和 64 位格式，到越来越多采用更窄格式的发展过程。它将这一变化与深度学习的兴起联系起来，并介绍 16 位、8 位和 4 位浮点格式的发展。论文还讨论了对这些低精度表示进行标准化的努力。",
+      "hn": {
+        "id": 50636799,
+        "type": "story",
+        "by": "matt_d",
+        "score": 64,
+        "descendants": 20,
+        "time": 1795565874,
+        "comments_url": "https://news.ycombinator.com/item?id=50636799"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Science",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Decoding the Sound of Golf Club Tags",
+      "url": "https://ossgolf.com/posts/osstaglab/",
+      "title_zh": "解码高尔夫球杆标签的声音",
+      "is_new": true,
+      "created_display": "Created: Nov 25, 2026 / 10:46 PT",
+      "image_url": "https://ossgolf.com/images/osstaglab-9-iron-timeline-v1.png",
+      "summary_en": "The investigation began when a putter fitted with an Arccos Gen 4 club tag produced a sound that another person could hear but the author could not. The sound turned out to be near ultrasonic. The author had used club tags for about six months to track performance, including scores, driving distance, miss tendencies, and club distances.",
+      "summary_zh": "这项调查始于一支装有 Arccos Gen 4 球杆标签的推杆：借用者听到了异响，而作者自己听不见。后来发现，这种声音接近超声波频段。作者使用球杆标签约六个月，用来记录成绩、开球距离、失误倾向和各支球杆的击球距离。",
+      "hn": {
+        "id": 50645860,
+        "type": "story",
+        "by": "hdz",
+        "score": 20,
+        "descendants": 10,
+        "time": 1795632414,
+        "comments_url": "https://news.ycombinator.com/item?id=50645860"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Hardware",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Torqwave – Open-source C++20/JUCE spectral audio editor and DAW (AGPL-3.0)",
+      "url": "https://github.com/BobClawblaw/torqwave",
+      "title_zh": "Torqwave：开源 C++20/JUCE 频谱音频编辑器与 DAW（AGPL-3.0）",
+      "is_new": true,
+      "created_display": "Created: Nov 27, 2026 / 06:10 PT",
+      "image_url": "https://opengraph.githubassets.com/1def588b9ca3d7423bd789efd595dbc4478afa50e14e3fb614aa9e8f9ff9122b/BobClawblaw/torqwave",
+      "summary_en": "Torqwave is a free, open-source audio editor and DAW for macOS, Windows, and Linux. It supports waveform and spectral editing, repair and mastering, multitrack sessions, instruments, piano roll, automation, video, and VST3, Audio Unit, LV2, and CLAP 1.2 plugins. It runs offline with no telemetry, tracking, account, or subscription, and includes a local AI assistant that is disabled by default.",
+      "summary_zh": "Torqwave 是一款面向 macOS、Windows 和 Linux 的免费开源音频编辑器与 DAW。它支持波形和频谱编辑、修复与母带处理、多轨会话、乐器、钢琴卷帘、自动化、视频，以及 VST3、Audio Unit、LV2 和 CLAP 1.2 插件。它完全离线运行，不含遥测和跟踪，也不需要账号或订阅，并提供默认关闭的本地 AI 助手。",
+      "hn": {
+        "id": 50667154,
+        "type": "story",
+        "by": "hjm",
+        "score": 14,
+        "descendants": 7,
+        "time": 1795788637,
+        "comments_url": "https://news.ycombinator.com/item?id=50667154"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Open Source",
+        "Programming",
+        "AI",
+        "Privacy"
+      ]
+    },
+    {
+      "title_en": "How the Graphs Get Made",
+      "url": "https://www.graphsaboutreligion.com/p/how-the-graphs-get-made",
+      "title_zh": "图表是如何制作出来的",
+      "is_new": true,
+      "created_display": "Created: Nov 26, 2026 / 06:37 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!qXDt!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a8877ce-58c8-4563-8a9e-475fab8b6437_2752x1536.png",
+      "summary_en": "The piece offers a behind-the-scenes look at turning data, code, writing, and AI into two newsletters each week. It emphasizes learning complete analytical processes rather than isolated techniques such as logistic regression. The discussion is presented as a repeatable method worth revisiting.",
+      "summary_zh": "文章展示了如何将数据、代码、写作和 AI 结合起来，每周制作两份 newsletter。它强调学习完整的分析流程，而不只是孤立的技术，例如逻辑回归。这套方法被描述为值得反复学习的流程。",
+      "hn": {
+        "id": 50655792,
+        "type": "story",
+        "by": "zdw",
+        "score": 11,
+        "descendants": 0,
+        "time": 1795703872,
+        "comments_url": "https://news.ycombinator.com/item?id=50655792"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "AI",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+      "url": "https://www.clawdtime.com/",
+      "title_zh": "Show HN：ClawdTime，一款卡住时通过 FaceTime 联系你的长任务 CUA agent",
+      "is_new": true,
+      "created_display": "Created: Nov 27, 2026 / 11:52 PT",
+      "image_url": "https://www.clawdtime.com/assets/social-card.png",
+      "summary_en": "ClawdTime is a computer-use agent for long-running tasks such as coding or video editing. It starts a FaceTime call when it needs user input or has something to show, zooming in on the relevant window. Users can also FaceTime the agent and have it operate a Mac while sharing the screen.",
+      "summary_zh": "ClawdTime 是一款面向编程、视频编辑等长时间任务的计算机操作 agent。当需要用户输入或有内容需要展示时，它会发起 FaceTime 通话，并放大相关窗口。用户也可以通过 FaceTime 联系它，让它在共享屏幕的同时操作 Mac。",
+      "hn": {
+        "id": 50670940,
+        "type": "story",
+        "by": "garygao",
+        "score": 4,
+        "descendants": 4,
+        "time": 1795809127,
+        "comments_url": "https://news.ycombinator.com/item?id=50670940"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Show HN",
+        "Programming"
+      ]
+    }
+  ]
+}

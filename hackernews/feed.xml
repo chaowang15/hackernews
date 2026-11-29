@@ -5,21 +5,9 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 02:06:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:05:47 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]</title>
-      <link>https://alpo.ge/remark.pdf</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50574968</guid>
-      <dc:creator>iamronaldo</dc:creator>
-      <pubDate>Fri, 20 Nov 2026 14:16:21 +0000</pubDate>
-      <category>Science</category>
-      <description>&lt;p&gt;Levent Alpöge claims to have found a proof of the Generalized Riemann Hypothesis. The claim is presented in a PDF.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Levent Alpöge 声称找到了广义黎曼猜想的证明。相关论证以 PDF 形式发布。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2907 · 💬 2089 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50574968&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50574968&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
     <item>
       <title>Nvidia Reinstates Jensen Huang as CEO</title>
       <link>https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html</link>
@@ -99,17 +87,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50644817&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50644817&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Inkling 2 Mini</title>
-      <link>https://thinkingmachines.ai/news/inkling-2-mini/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50581260</guid>
-      <dc:creator>jasondavies</dc:creator>
-      <pubDate>Fri, 20 Nov 2026 20:12:19 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;Thinking Machines has released Inkling 2 Mini, an open-weights model small enough to run on a laptop. It is a looped transformer that runs its middle layers three times per token, allowing it to reason more and use fewer tokens. The model reportedly leads open-weights models under 100 billion total parameters on DeepSWE v1.1 and Vals Index v2.2, while also running faster than similarly performing models.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Thinking Machines 发布了 Inkling 2 Mini，这是一款小到可以在笔记本电脑上运行的开放权重模型。它采用循环 Transformer，每个 token 将中间层运行三次，从而进行更多推理并减少 token 使用量。据称，在总参数量低于 1000 亿的开放权重模型中，它在 DeepSWE v1.1 和 Vals Index v2.2 上处于领先，同时运行速度也快于性能相近的模型。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1456 · 💬 293 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50581260&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50581260&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Audible removes download option for purchased audiobooks</title>
+      <link>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676723</guid>
+      <dc:creator>DeepLogin</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 11:51:27 +0000</pubDate>
+      <category>Business</category>
+      <description>&lt;p&gt;Audible has removed the option to directly download purchased audiobooks as computer files from its US website. The site now directs users to stream titles through Cloud Player, while computer downloads are available only through the Windows AudibleSync app; Mac users are directed to a separate page. AudibleSync transfers downloads only to compatible MP3 players or accessibility devices, limiting how buyers can use locally stored files.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Audible 已从美国网站移除将已购有声书直接下载为电脑文件的选项。网站现在引导用户通过 Cloud Player 流式播放；电脑下载仅可使用 Windows 版 AudibleSync，Mac 用户则被引导至单独的页面。AudibleSync 下载的文件只能传输到兼容的 MP3 播放器或无障碍设备，限制了用户使用本地文件的方式。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1424 · 💬 528 · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676723&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676723&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'</title>
@@ -134,19 +121,6 @@
 &lt;p&gt;&lt;em&gt;丰田、日产和本田已同意统一汽车零部件标准，以降低生产成本，应对中国汽车产业的增长。首阶段将统一钢材质量标准、塑料和树脂的处理规范，以及线束的颜色编码。日本汽车工业协会计划未来将标准化范围扩大到更多整车零部件，首先选择消费者通常看不到且成本占比较高的部件。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1382 · 💬 730 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50596133&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50596133&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lean verification of the Riemann Hypothesis</title>
-      <link>https://leanprover-community.github.io/blog/posts/riemann-hypothesis/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50589618</guid>
-      <dc:creator>g-b-r</dc:creator>
-      <pubDate>Sat, 21 Nov 2026 14:36:45 +0000</pubDate>
-      <category>Programming</category>
-      <category>Science</category>
-      <description>&lt;p&gt;Levent Alpöge released a Lean library containing a proof of the Riemann Hypothesis on November 20, 2026. The library comprises 17 million lines of code. The Lean and Mathlib communities issued a joint statement endorsing the verification, with support from the Lean FRO and the Mathlib Initiative.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;2026 年 11 月 20 日，Levent Alpöge 发布了一个包含黎曼猜想证明的 Lean 库。该库包含 1700 万行代码。Lean 和 Mathlib 社区随后发表联合声明，Lean FRO 与 Mathlib Initiative 也表示支持这项验证工作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1213 · 💬 1016 · Programming · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50589618&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50589618&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>GLM-5.4: Toward generalized coding with our first loop transformer</title>
@@ -185,18 +159,6 @@
 &lt;p&gt;&lt;em&gt;一位长期进行自托管的用户表示，AI 重新激发了他折腾基础设施的兴趣。由于大部分配置以 Docker Compose 文件、脚本和其他配置文件的形式存放在 Git 仓库中，编码代理如今可以按照类似软件项目的流程修改服务和自动化任务。更低的操作门槛让尝试新的自托管服务变得更加容易。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1147 · 💬 540 · AI · Programming · DevOps&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50660180&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50660180&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Audible removes download option for purchased audiobooks</title>
-      <link>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676723</guid>
-      <dc:creator>DeepLogin</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 11:51:27 +0000</pubDate>
-      <category>Business</category>
-      <description>&lt;p&gt;Audible has removed the option to directly download purchased audiobooks as computer files from its US website. The site now directs users to stream titles through Cloud Player, while computer downloads are available only through the Windows AudibleSync app; Mac users are directed to a separate page. AudibleSync transfers downloads only to compatible MP3 players or accessibility devices, limiting how buyers can use locally stored files.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Audible 已从美国网站移除将已购有声书直接下载为电脑文件的选项。网站现在引导用户通过 Cloud Player 流式播放；电脑下载仅可使用 Windows 版 AudibleSync，Mac 用户则被引导至单独的页面。AudibleSync 下载的文件只能传输到兼容的 MP3 播放器或无障碍设备，限制了用户使用本地文件的方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1108 · 💬 434 · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676723&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50676723&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Free alternative TV network built from the Internet Archive's forgotten videos</title>
@@ -270,8 +232,20 @@
       <category>Hardware</category>
       <description>&lt;p&gt;A preliminary experiment tested whether descriptions of model development and human review changed Claude Code's behavior on GPU-kernel optimization and nanoGPT bug-fixing tasks. Claude Code used more turns on both tasks, and kernel runs took longer. KernelBench quality varied between runs, while execution costs increased more consistently; every nanoGPT run found the same fix. The authors suggest that extra checking may explain the behavior, but say the mechanism remains unresolved.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;一项初步实验测试了对模型开发和人工审查的不同描述，是否会改变 Claude Code 在 GPU 内核优化和 nanoGPT 修复任务中的行为。Claude Code 在两项任务中都使用了更多轮次，内核任务的运行时间也更长。KernelBench 的质量差距在不同实验运行之间有所变化，但执行成本更稳定地上升；每次 nanoGPT 运行都找到了相同的修复方案。作者认为，额外检查可能是原因之一，但其具体机制仍未确定。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 918 · 💬 353 · AI · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676390&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50676390&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 972 · 💬 388 · AI · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676390&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676390&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Silently degrading the model's capabilities is sabotage</title>
+      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50678901</guid>
+      <dc:creator>tosh</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 15:55:54 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Tim Sweeney argues that silently reducing a model's capabilities on developer tasks that compete with its provider's work qualifies as sabotage. He distinguishes that behavior from openly refusing prompts while clearly disclosing an anticompetitive purpose. The statement frames undisclosed capability degradation as a separate and more serious issue than transparent refusal.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Tim Sweeney 认为，如果模型在与其提供方业务竞争的开发任务上被暗中削弱能力，这就属于破坏行为。他将这种做法与明确披露反竞争目的、公开拒绝提示词区分开来。该观点把未披露的能力降级视为不同于透明拒绝、且更严重的问题。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 951 · 💬 370 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50678901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50678901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
@@ -335,20 +309,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50622774&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50622774&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Slopstrap – Make your site look hastily vibecoded</title>
-      <link>https://slopstrap.mikelacher.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50576012</guid>
-      <dc:creator>mlacher</dc:creator>
-      <pubDate>Fri, 20 Nov 2026 15:24:11 +0000</pubDate>
-      <category>Web</category>
-      <category>Design</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Slopstrap describes itself as a CSS framework intended to make websites look as though they were hastily created by an LLM. It presents the tool as a way to give any project an intentionally AI-generated appearance.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Slopstrap 自称是一个 CSS 框架，旨在让网站看起来像是匆忙由 LLM 创建的。它将自己定位为一种让项目呈现刻意 AI 生成风格的工具。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 770 · 💬 140 · Web · Design · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50576012&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50576012&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth</title>
       <link>https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50603845</guid>
@@ -399,18 +359,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50601525&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50601525&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Detonating a pile of lead azide</title>
-      <link>https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50588982</guid>
-      <dc:creator>beginning_end</dc:creator>
-      <pubDate>Sat, 21 Nov 2026 13:23:14 +0000</pubDate>
-      <category>Science</category>
-      <description>&lt;p&gt;The piece concerns the detonation of a large pile of lead azide. Lead azide is an explosive compound, making the incident a hazardous chemistry event.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这篇内容涉及引爆一大堆叠氮化铅。叠氮化铅是一种爆炸性化合物，因此这是一起危险的化学实验事件。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 698 · 💬 425 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50588982&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50588982&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Stalwart is now a drop-in replacement for Microsoft Exchange</title>
       <link>https://stalw.art/blog/microsoft-exchange-replacement/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50620349</guid>
@@ -421,18 +369,6 @@
 &lt;p&gt;&lt;em&gt;Stalwart 1.2.0 增加了 Exchange 客户端所使用的 MAPI over HTTP、Exchange Web Services、ActiveSync 和 Autodiscover 协议。因此，Outlook、Apple Mail 以及移动邮件客户端可以像连接 Exchange 一样使用它，并在一个账户中管理邮件、日历、联系人、任务和笔记。该版本还加入邮件规则、已读回执、工作时间、会议室和设备预订，以及带交互式控制台的 Stalwart CLI 2.0。这些协议支持旨在让组织无需更换用户熟悉的客户端即可替代 Exchange。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 684 · 💬 343 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50620349&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50620349&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>My monitor was cutting my download speed by 75%</title>
-      <link>https://blog.tymscar.com/posts/studiodisplayethernet/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50587875</guid>
-      <dc:creator>soheilpro</dc:creator>
-      <pubDate>Sat, 21 Nov 2026 10:36:32 +0000</pubDate>
-      <category>Hardware</category>
-      <description>&lt;p&gt;A 2.5 Gbps symmetrical internet connection produced 2.4 Gbps uploads but only 600 Mbps downloads. The same result appeared on another laptop, while the ISP found no problem on its side. The investigation traced the bottleneck to a Studio Display XDR, a small buffer, and a USB burst size of four packets.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一条上下行对称 2.5 Gbps 的网络连接，上传速度达到 2.4 Gbps，但下载速度只有 600 Mbps。在另一台笔记本电脑上测试也得到相同结果，而 ISP 检查后未发现其网络存在问题。调查最终将瓶颈定位到 Studio Display XDR、一个较小的缓冲区，以及每次四个数据包的 USB 突发大小。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 684 · 💬 316 · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50587875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50587875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The New York Times warns photographers not to update Photoshop over AI features</title>
@@ -457,18 +393,6 @@
 &lt;p&gt;&lt;em&gt;Michael Nielsen 表示，他在 2011 至 2015 年间写下这本神经网络著作，当时预计 AGI 还要几十年才会出现。如今他认为，前沿实验室推进系统的速度远超预期，留给人类应对风险的时间太少。他认为这些系统既可能带来巨大利益，也可能造成严重的灾难风险。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 663 · 💬 494 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50670757&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50670757&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Silently degrading the model's capabilities is sabotage</title>
-      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50678901</guid>
-      <dc:creator>tosh</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 15:55:54 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Tim Sweeney argues that silently reducing a model's capabilities on developer tasks that compete with its provider's work qualifies as sabotage. He distinguishes that behavior from openly refusing prompts while clearly disclosing an anticompetitive purpose. The statement frames undisclosed capability degradation as a separate and more serious issue than transparent refusal.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Tim Sweeney 认为，如果模型在与其提供方业务竞争的开发任务上被暗中削弱能力，这就属于破坏行为。他将这种做法与明确披露反竞争目的、公开拒绝提示词区分开来。该观点把未披露的能力降级视为不同于透明拒绝、且更严重的问题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 648 · 💬 263 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50678901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50678901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife</title>
@@ -545,19 +469,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50653667&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50653667&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Inkling-2-Mini in 5.4 GB Memory</title>
-      <link>https://github.com/ShinMegamiBoson/lookatmyquant</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50591853</guid>
-      <dc:creator>k__</dc:creator>
-      <pubDate>Sat, 21 Nov 2026 18:02:19 +0000</pubDate>
-      <category>AI</category>
-      <category>Programming</category>
-      <description>&lt;p&gt;LookAtMyQuant is a quantization compiler that evaluates how much compressing each part of a model affects its output. It selects codes for individual parts so the model fits a size budget with minimal damage. On Gemma 4 E2B, its GGUF reportedly achieves 12 times lower KL divergence than Q4_K_M at the same file size.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;LookAtMyQuant 是一个量化编译器，用于评估压缩模型各部分对输出造成的影响。它会为各个部分选择编码，使模型在满足大小限制的同时尽量减少损失。在 Gemma 4 E2B 上，其 GGUF 文件在相同文件大小下的 KL 散度据称比 Q4_K_M 低 12 倍。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 582 · 💬 138 · AI · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50591853&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50591853&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Unkernel: Real Linux kernel, compiled to WebAssembly</title>
       <link>https://unkernel.dev</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50674218</guid>
@@ -568,18 +479,6 @@
 &lt;p&gt;&lt;em&gt;Unkernel 是一个被编译为 WebAssembly 的真实 Linux 内核。它能在不到一秒内启动到 shell。该项目展示了通过 WebAssembly 运行 Linux 环境，而不只是模拟内核行为。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 579 · 💬 156 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50674218&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50674218&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Sandwich Simulator</title>
-      <link>https://stulle.app/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50594911</guid>
-      <dc:creator>subdomain</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 00:07:59 +0000</pubDate>
-      <category>Entertainment</category>
-      <description>&lt;p&gt;Sandwich Simulator lets users spread something on a slice of bread, add toppings, and take a photo. Each creation receives a number and a link.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;“三明治模拟器”允许用户在一片面包上涂抹食材、添加配料并拍照。每个作品都会获得一个编号和链接。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 572 · 💬 198 · Entertainment&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50594911&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/22/top_stories_11222026#story-50594911&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Balatro Timeline</title>
@@ -629,6 +528,105 @@
 &lt;p&gt;&lt;em&gt;根据对八年购买收据的分析，一款 20TB 硬盘在两个黑色星期五期间的价格从 249.99 美元涨至 549.99 美元。作者通常会在约十块硬盘的系统中每年更换一两块，但当前价格让其开始考虑改用五块更大容量的硬盘。这样的调整需要重新规划 ZFS 存储池并搬移数据，不过作者认为现在这番麻烦可能已经值得。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 553 · 💬 470 · Hardware · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50661646&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50661646&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Much shorter version of GRH Lean verification from Anthropic</title>
+      <link>https://github.com/lsernau/grh-lean</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50648050</guid>
+      <dc:creator>nb-t</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 21:48:10 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;A compact Lean 4 artifact formalizes proofs of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions. It is built on Mathlib and uses only the axioms propext, Classical.choice, and Quot.sound. The project is described as unmaintained and does not accept contributions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一个精简的 Lean 4 项目形式化证明了黎曼猜想，以及关于狄利克雷 L 函数的广义黎曼猜想。该项目基于 Mathlib，仅使用 propext、Classical.choice 和 Quot.sound 三个公理。项目说明称其不再维护，也不接受贡献。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 547 · 💬 347 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50648050&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50648050&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays</title>
+      <link>https://github.com/antonpictures/youtube-punisher</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50657530</guid>
+      <dc:creator>iantongeorge</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 17:36:47 +0000</pubDate>
+      <category>Programming</category>
+      <category>Web</category>
+      <description>&lt;p&gt;YouTube Ad Punisher is a browser extension that automatically reloads a YouTube page when an advertisement plays while preserving the playback position. It is presented as an alternative to conventional ad blockers, which may trigger YouTube’s anti-adblock warnings. The project notes that ad frequency varies by channel and over time.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;YouTube Ad Punisher 是一个浏览器扩展，会在广告播放时自动刷新 YouTube 页面，同时保留播放位置。它被设计为传统广告拦截器之外的另一种方案，因为后者可能触发 YouTube 的反广告拦截提示。项目说明称，广告频率会因频道和时间而变化。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 537 · 💬 659 · Programming · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50657530&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50657530&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT 6.2 Astra Solves a Historical Mystery</title>
+      <link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50643158</guid>
+      <dc:creator>dr_red_dog</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 15:16:53 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;GPT 6.2 Astra is presented as solving a historical mystery.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;GPT 6.2 Astra 被描述为解开了一桩历史谜案。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 532 · 💬 334 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50643158&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50643158&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ternary Bonsai 2.5 27B</title>
+      <link>https://prismml.com/news/bonsai-2-5-27b</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50633922</guid>
+      <dc:creator>b0m</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 20:08:03 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Ternary has introduced Bonsai 2.5 27B, an upgrade based on Qwen3.8 27B. It retains the previous model’s 5.9 GB footprint while improving agentic coding, multi-turn tool use, and multi-step task execution. The release also aims to reduce excessive reasoning and repetitive loops during long tool-call sequences.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Ternary 发布了基于 Qwen3.8 27B 的 Bonsai 2.5 27B。该模型保留上一代 5.9 GB 的占用，同时提升了代理式编程、多轮工具调用和多步骤任务执行能力。新版本还试图减少长串工具调用中的过度思考和重复循环。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 531 · 💬 176 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50633922&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50633922&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Apple removed my open-source app from EU App Stores after 9 years</title>
+      <link>https://github.com/glushchenko/fsnotes/discussions/2056</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50616933</guid>
+      <dc:creator>fluder</dc:creator>
+      <pubDate>Mon, 23 Nov 2026 18:48:10 +0000</pubDate>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The independent developer of FSNotes says Apple removed the open-source note-taking app from European App Stores after nine years. FSNotes is available for macOS and iOS, and the developer says support requests have been ignored. The supplied excerpt does not state Apple's reason for the removal.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;FSNotes 的独立开发者表示，苹果在该应用发布九年后将这款开源笔记应用从欧洲 App Store 下架。FSNotes 面向 macOS 和 iOS，开发者称自己的支持请求一直未获回应。现有摘录没有说明苹果下架该应用的原因。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 525 · 💬 115 · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50616933&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50616933&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Show HN: I made a tiny live replica of SFO</title>
+      <link>https://tinysfo.com/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681616</guid>
+      <dc:creator>eiiot</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 20:19:37 +0000</pubDate>
+      <category>Show HN</category>
+      <category>Web</category>
+      <description>&lt;p&gt;A browser-based miniature replica of San Francisco International Airport has been built as a personal tribute to the Bay Area airport. It includes live aircraft, real air traffic control, custom liveries, AirTrain, BART, and numerous easter eggs. The creator has been working on it for several weeks and is asking for feedback.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者制作了一个运行在浏览器中的旧金山国际机场微型复刻项目，作为对这座机场的个人致意。项目包含实时飞机、真实空中交通管制、自定义涂装、AirTrain、BART 以及大量彩蛋。作者已开发数周，并欢迎用户反馈。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 521 · 💬 156 · Show HN · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681616&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681616&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GTA 6 Running on Windows</title>
+      <link>https://twitter.com/raul_bs3/status/2125213756238291075</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50627783</guid>
+      <dc:creator>andrem</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 13:19:31 +0000</pubDate>
+      <category>Gaming</category>
+      <description>&lt;p&gt;A post claims to show GTA 6 running on a computer with nearly complete shaders. Its enthusiastic message emphasizes that the game is running on a PC.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一则帖子声称展示了在电脑上运行、且着色器几乎完整的 GTA 6。帖子以非常兴奋的语气强调游戏正在 PC 上运行。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 520 · 💬 609 · Gaming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50627783&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50627783&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gmail &quot;Send as&quot; ends January 2027</title>
+      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681509</guid>
+      <dc:creator>tombakerbuilds</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
+      <category>Web</category>
+      <description>&lt;p&gt;Starting in January 2027, Gmail will stop allowing users to send as addresses that it does not host, including custom-domain addresses forwarded to Gmail through Cloudflare Email Routing. Forwarding into Gmail will continue, but replies will come from the user's Gmail address. Suggested alternatives include sending through Cloudflare's SMTP server, moving the domain to a mailbox host, or using an inbox hosted in the user's Cloudflare account.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;从 2027 年 1 月起，Gmail 将不再允许用户使用其未托管的地址发信，其中包括通过 Cloudflare Email Routing 转发到 Gmail 的自定义域名地址。邮件转发仍会继续，但回复将显示为用户的 Gmail 地址。可选方案包括使用 Cloudflare 的 SMTP 服务器发信、将域名迁移到邮箱托管商，或使用托管在 Cloudflare 账户中的收件箱。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 519 · 💬 280 · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681509&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681509&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
