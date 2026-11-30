@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:05:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:07:38 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -95,7 +95,7 @@
       <category>Business</category>
       <description>&lt;p&gt;Audible has removed the option to directly download purchased audiobooks as computer files from its US website. The site now directs users to stream titles through Cloud Player, while computer downloads are available only through the Windows AudibleSync app; Mac users are directed to a separate page. AudibleSync transfers downloads only to compatible MP3 players or accessibility devices, limiting how buyers can use locally stored files.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Audible 已从美国网站移除将已购有声书直接下载为电脑文件的选项。网站现在引导用户通过 Cloud Player 流式播放；电脑下载仅可使用 Windows 版 AudibleSync，Mac 用户则被引导至单独的页面。AudibleSync 下载的文件只能传输到兼容的 MP3 播放器或无障碍设备，限制了用户使用本地文件的方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1424 · 💬 528 · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1469 · 💬 554 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676723&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676723&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -223,6 +223,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50624497&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50624497&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Silently degrading the model's capabilities is sabotage</title>
+      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50678901</guid>
+      <dc:creator>tosh</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 15:55:54 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Tim Sweeney argues that silently reducing a model's capabilities on developer tasks that compete with its provider's work qualifies as sabotage. He distinguishes that behavior from openly refusing prompts while clearly disclosing an anticompetitive purpose. The statement frames undisclosed capability degradation as a separate and more serious issue than transparent refusal.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Tim Sweeney 认为，如果模型在与其提供方业务竞争的开发任务上被暗中削弱能力，这就属于破坏行为。他将这种做法与明确披露反竞争目的、公开拒绝提示词区分开来。该观点把未披露的能力降级视为不同于透明拒绝、且更严重的问题。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1020 · 💬 400 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50678901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50678901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
       <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676390</guid>
@@ -232,20 +244,8 @@
       <category>Hardware</category>
       <description>&lt;p&gt;A preliminary experiment tested whether descriptions of model development and human review changed Claude Code's behavior on GPU-kernel optimization and nanoGPT bug-fixing tasks. Claude Code used more turns on both tasks, and kernel runs took longer. KernelBench quality varied between runs, while execution costs increased more consistently; every nanoGPT run found the same fix. The authors suggest that extra checking may explain the behavior, but say the mechanism remains unresolved.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;一项初步实验测试了对模型开发和人工审查的不同描述，是否会改变 Claude Code 在 GPU 内核优化和 nanoGPT 修复任务中的行为。Claude Code 在两项任务中都使用了更多轮次，内核任务的运行时间也更长。KernelBench 的质量差距在不同实验运行之间有所变化，但执行成本更稳定地上升；每次 nanoGPT 运行都找到了相同的修复方案。作者认为，额外检查可能是原因之一，但其具体机制仍未确定。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 972 · 💬 388 · AI · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 984 · 💬 391 · AI · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676390&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676390&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Silently degrading the model's capabilities is sabotage</title>
-      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50678901</guid>
-      <dc:creator>tosh</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 15:55:54 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Tim Sweeney argues that silently reducing a model's capabilities on developer tasks that compete with its provider's work qualifies as sabotage. He distinguishes that behavior from openly refusing prompts while clearly disclosing an anticompetitive purpose. The statement frames undisclosed capability degradation as a separate and more serious issue than transparent refusal.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Tim Sweeney 认为，如果模型在与其提供方业务竞争的开发任务上被暗中削弱能力，这就属于破坏行为。他将这种做法与明确披露反竞争目的、公开拒绝提示词区分开来。该观点把未披露的能力降级视为不同于透明拒绝、且更严重的问题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 951 · 💬 370 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50678901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50678901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
@@ -383,6 +383,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50647673&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50647673&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Why I can't sell you a €1 email inbox</title>
+      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50690685</guid>
+      <dc:creator>amaccuish</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 18:35:02 +0000</pubDate>
+      <category>Privacy</category>
+      <category>Business</category>
+      <description>&lt;p&gt;The author built fully European email inboxes for €1 per month for small publishers, with servers located in Europe. The service cannot be sold because the author says NIS2 would require registration in 25 EU countries. It was intended to let newsletter readers reply directly to publishers' own-domain addresses.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者为小型出版商搭建了每月 1 欧元、服务器位于欧洲的全欧洲邮箱服务。作者表示，由于 NIS2 要求在 25 个欧盟国家注册，因此无法将其销售。该服务原本旨在让新闻通讯读者直接回复出版商自有域名的地址。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 671 · 💬 322 · Privacy · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50690685&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50690685&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Michael Nielsen took down his book on neural nets</title>
       <link>https://neuralnetworksanddeeplearning.com/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50670757</guid>
@@ -431,6 +444,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50598555&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50598555&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
+      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
+      <dc:creator>bloopernova</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 603 · 💬 296 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50686688&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>XNU Linux: Full OS X GUI Userspace on Linux</title>
       <link>https://github.com/AFK-surf/xnulinux</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50607261</guid>
@@ -456,6 +482,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50672565&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50672565&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Show HN: I made a tiny live replica of SFO</title>
+      <link>https://tinysfo.com/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681616</guid>
+      <dc:creator>eiiot</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 20:19:37 +0000</pubDate>
+      <category>Show HN</category>
+      <category>Web</category>
+      <description>&lt;p&gt;A browser-based miniature replica of San Francisco International Airport has been built as a personal tribute to the Bay Area airport. It includes live aircraft, real air traffic control, custom liveries, AirTrain, BART, and numerous easter eggs. The creator has been working on it for several weeks and is asking for feedback.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者制作了一个运行在浏览器中的旧金山国际机场微型复刻项目，作为对这座机场的个人致意。项目包含实时飞机、真实空中交通管制、自定义涂装、AirTrain、BART 以及大量彩蛋。作者已开发数周，并欢迎用户反馈。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 589 · 💬 177 · Show HN · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681616&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681616&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Intel One Mono font (2023)</title>
       <link>https://github.com/intel/intel-one-mono</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50653667</guid>
@@ -479,6 +518,18 @@
 &lt;p&gt;&lt;em&gt;Unkernel 是一个被编译为 WebAssembly 的真实 Linux 内核。它能在不到一秒内启动到 shell。该项目展示了通过 WebAssembly 运行 Linux 环境，而不只是模拟内核行为。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 579 · 💬 156 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50674218&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50674218&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gmail &quot;Send as&quot; ends January 2027</title>
+      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681509</guid>
+      <dc:creator>tombakerbuilds</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
+      <category>Web</category>
+      <description>&lt;p&gt;Starting in January 2027, Gmail will stop allowing users to send as addresses that it does not host, including custom-domain addresses forwarded to Gmail through Cloudflare Email Routing. Forwarding into Gmail will continue, but replies will come from the user's Gmail address. Suggested alternatives include sending through Cloudflare's SMTP server, moving the domain to a mailbox host, or using an inbox hosted in the user's Cloudflare account.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;从 2027 年 1 月起，Gmail 将不再允许用户使用其未托管的地址发信，其中包括通过 Cloudflare Email Routing 转发到 Gmail 的自定义域名地址。邮件转发仍会继续，但回复将显示为用户的 Gmail 地址。可选方案包括使用 Cloudflare 的 SMTP 服务器发信、将域名迁移到邮箱托管商，或使用托管在 Cloudflare 账户中的收件箱。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 568 · 💬 307 · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681509&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681509&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Balatro Timeline</title>
@@ -515,6 +566,18 @@
 &lt;p&gt;&lt;em&gt;这篇文章批评了通过调查、eNPS、HR 汇报和表面化职场仪式来衡量公司文化的常见做法。作者认为，这些流程成本高昂，而且结果在公开展示前往往会被大幅加工。文章提出用 Slack 表情使用量除以员工人数平方根来衡量文化。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 558 · 💬 288 · Culture&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50659640&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50659640&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google account banned due to Gemini usage?</title>
+      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50687973</guid>
+      <dc:creator>tarr11</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 14:01:07 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;A long-time Gmail and Google user describes being deeply concerned that Gemini use and family-sharing arrangements could result in a Google account ban. The account is described as important to everyday life, earning income, and paying for necessities. The report does not provide details about the alleged ban or the specific Gemini activity involved.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名长期使用 Gmail 和 Google 服务的用户表示，担心使用 Gemini 及家庭共享方案可能导致 Google 账号被封禁。该账号被描述为与日常生活、收入来源和支付生活开支密切相关。现有信息没有说明所谓封禁的具体情况，也未说明涉及哪些 Gemini 使用行为。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 557 · 💬 363 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50687973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50687973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Hard Drive pricing has gotten bad</title>
@@ -556,77 +619,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50657530&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50657530&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GPT 6.2 Astra Solves a Historical Mystery</title>
-      <link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50643158</guid>
-      <dc:creator>dr_red_dog</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 15:16:53 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;GPT 6.2 Astra is presented as solving a historical mystery.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;GPT 6.2 Astra 被描述为解开了一桩历史谜案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 532 · 💬 334 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50643158&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50643158&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ternary Bonsai 2.5 27B</title>
-      <link>https://prismml.com/news/bonsai-2-5-27b</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50633922</guid>
-      <dc:creator>b0m</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 20:08:03 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Ternary has introduced Bonsai 2.5 27B, an upgrade based on Qwen3.8 27B. It retains the previous model’s 5.9 GB footprint while improving agentic coding, multi-turn tool use, and multi-step task execution. The release also aims to reduce excessive reasoning and repetitive loops during long tool-call sequences.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Ternary 发布了基于 Qwen3.8 27B 的 Bonsai 2.5 27B。该模型保留上一代 5.9 GB 的占用，同时提升了代理式编程、多轮工具调用和多步骤任务执行能力。新版本还试图减少长串工具调用中的过度思考和重复循环。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 531 · 💬 176 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50633922&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50633922&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Apple removed my open-source app from EU App Stores after 9 years</title>
-      <link>https://github.com/glushchenko/fsnotes/discussions/2056</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50616933</guid>
-      <dc:creator>fluder</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 18:48:10 +0000</pubDate>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The independent developer of FSNotes says Apple removed the open-source note-taking app from European App Stores after nine years. FSNotes is available for macOS and iOS, and the developer says support requests have been ignored. The supplied excerpt does not state Apple's reason for the removal.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;FSNotes 的独立开发者表示，苹果在该应用发布九年后将这款开源笔记应用从欧洲 App Store 下架。FSNotes 面向 macOS 和 iOS，开发者称自己的支持请求一直未获回应。现有摘录没有说明苹果下架该应用的原因。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 525 · 💬 115 · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50616933&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50616933&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Show HN: I made a tiny live replica of SFO</title>
-      <link>https://tinysfo.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681616</guid>
-      <dc:creator>eiiot</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 20:19:37 +0000</pubDate>
-      <category>Show HN</category>
-      <category>Web</category>
-      <description>&lt;p&gt;A browser-based miniature replica of San Francisco International Airport has been built as a personal tribute to the Bay Area airport. It includes live aircraft, real air traffic control, custom liveries, AirTrain, BART, and numerous easter eggs. The creator has been working on it for several weeks and is asking for feedback.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者制作了一个运行在浏览器中的旧金山国际机场微型复刻项目，作为对这座机场的个人致意。项目包含实时飞机、真实空中交通管制、自定义涂装、AirTrain、BART 以及大量彩蛋。作者已开发数周，并欢迎用户反馈。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 521 · 💬 156 · Show HN · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681616&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681616&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GTA 6 Running on Windows</title>
-      <link>https://twitter.com/raul_bs3/status/2125213756238291075</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50627783</guid>
-      <dc:creator>andrem</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 13:19:31 +0000</pubDate>
-      <category>Gaming</category>
-      <description>&lt;p&gt;A post claims to show GTA 6 running on a computer with nearly complete shaders. Its enthusiastic message emphasizes that the game is running on a PC.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一则帖子声称展示了在电脑上运行、且着色器几乎完整的 GTA 6。帖子以非常兴奋的语气强调游戏正在 PC 上运行。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 520 · 💬 609 · Gaming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50627783&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50627783&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gmail &quot;Send as&quot; ends January 2027</title>
-      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681509</guid>
-      <dc:creator>tombakerbuilds</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 20:07:37 +0000</pubDate>
-      <category>Web</category>
-      <description>&lt;p&gt;Starting in January 2027, Gmail will stop allowing users to send as addresses that it does not host, including custom-domain addresses forwarded to Gmail through Cloudflare Email Routing. Forwarding into Gmail will continue, but replies will come from the user's Gmail address. Suggested alternatives include sending through Cloudflare's SMTP server, moving the domain to a mailbox host, or using an inbox hosted in the user's Cloudflare account.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;从 2027 年 1 月起，Gmail 将不再允许用户使用其未托管的地址发信，其中包括通过 Cloudflare Email Routing 转发到 Gmail 的自定义域名地址。邮件转发仍会继续，但回复将显示为用户的 Gmail 地址。可选方案包括使用 Cloudflare 的 SMTP 服务器发信、将域名迁移到邮箱托管商，或使用托管在 Cloudflare 账户中的收件箱。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 519 · 💬 280 · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681509&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681509&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>The importance of understanding what is going on</title>
+      <link>https://blog.jsbarretto.com/post/understanding</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50682381</guid>
+      <dc:creator>notfried</dc:creator>
+      <pubDate>Sat, 28 Nov 2026 21:41:36 +0000</pubDate>
+      <category>Science</category>
+      <description>&lt;p&gt;The post is a plea for engineers to understand the science and technology behind the systems they build. It warns that widespread ignorance combined with powerful technology could eventually produce disastrous consequences. The author also apologizes for the bleak tone of a previous post and says this one is more energetic.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章呼吁工程师理解自己所构建系统背后的科学与技术。作者警告，普遍的无知与强大的技术结合，最终可能造成灾难性后果。作者还为上一篇文章的低沉语气道歉，并表示这篇文章的基调更加积极。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 533 · 💬 403 · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50682381&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50682381&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
