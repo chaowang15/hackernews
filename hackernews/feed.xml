@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:07:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:05:44 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -58,20 +58,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50615308&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50615308&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Jensen Huang Reinstated as Nvidia CEO</title>
-      <link>https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50611588</guid>
-      <dc:creator>alanwong</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 14:01:23 +0000</pubDate>
-      <category>Business</category>
-      <category>Security</category>
-      <category>Politics</category>
-      <description>&lt;p&gt;NVIDIA announced that Jensen Huang has been immediately reinstated as president, chief executive officer, and a member of the board. The board voted unanimously after discussions with Huang and said it was satisfied with his candor and ability to lead the company. The board also received input from senior U.S. government officials and concluded that his reinstatement poses no national security risk.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;英伟达宣布，黄仁勋即日起复任总裁、首席执行官和董事会成员。董事会在与黄仁勋进行多次讨论后，一致投票支持复任，并表示认可他的坦诚以及领导公司的能力。董事会还听取了美国政府高层的意见，认定黄仁勋复任不会带来国家安全风险。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1704 · 💬 4 · Business · Security · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50611588&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50611588&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>1Password Security Incident</title>
       <link>https://1password.com/blog/update-on-nov-2026-security-incident</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50644817</guid>
@@ -97,30 +83,6 @@
 &lt;p&gt;&lt;em&gt;Audible 已从美国网站移除将已购有声书直接下载为电脑文件的选项。网站现在引导用户通过 Cloud Player 流式播放；电脑下载仅可使用 Windows 版 AudibleSync，Mac 用户则被引导至单独的页面。AudibleSync 下载的文件只能传输到兼容的 MP3 播放器或无障碍设备，限制了用户使用本地文件的方式。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1469 · 💬 554 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676723&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676723&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'</title>
-      <link>https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50582069</guid>
-      <dc:creator>rafaelc</dc:creator>
-      <pubDate>Fri, 20 Nov 2026 21:03:12 +0000</pubDate>
-      <category>Health</category>
-      <description>&lt;p&gt;In a trial of daraxonrasib, the cancer became undetectable in one in 12 patients with advanced pancreatic cancer. Tumors stopped growing in nearly all of the 61 participants, whose cancer had spread to other parts of the body. The results are being hailed as a major advance in pancreatic cancer treatment.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;在 daraxonrasib 的一项试验中，12 名晚期胰腺癌患者中有 1 人的癌症变得无法检测到。61 名参与者的肿瘤几乎全部停止生长，这些患者的癌症此前已扩散到身体其他部位。这些结果被誉为胰腺癌治疗领域的重大进展。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1387 · 💬 325 · Health&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50582069&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50582069&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Toyota, Nissan, and Honda to standardize parts to lower costs</title>
-      <link>https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50596133</guid>
-      <dc:creator>zdw</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 04:04:56 +0000</pubDate>
-      <category>Business</category>
-      <description>&lt;p&gt;Toyota, Nissan, and Honda have agreed to standardize vehicle parts to reduce production costs as Japanese automakers compete with China’s growing automotive sector. The initial effort will unify quality criteria for steel, protocols for plastics and resins, and color coding for wiring harnesses. The Japan Automobile Manufacturers Association plans to expand standardization to more components across the vehicle, focusing first on parts that are largely invisible to consumers and represent significant costs.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;丰田、日产和本田已同意统一汽车零部件标准，以降低生产成本，应对中国汽车产业的增长。首阶段将统一钢材质量标准、塑料和树脂的处理规范，以及线束的颜色编码。日本汽车工业协会计划未来将标准化范围扩大到更多整车零部件，首先选择消费者通常看不到且成本占比较高的部件。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1382 · 💬 730 · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50596133&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50596133&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>GLM-5.4: Toward generalized coding with our first loop transformer</title>
@@ -197,20 +159,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676672&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50676672&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>87% of the Anthropic power will come from gas and 11% from coal in 2028</title>
-      <link>https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50597612</guid>
-      <dc:creator>happosai</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 08:57:34 +0000</pubDate>
-      <category>Energy</category>
-      <category>Science</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A case study estimates that Anthropic could emit 32 million metric tons of carbon dioxide in 2028. It examines the company’s total power use and the role of dedicated power generation for AI data centers, noting that planned bring-your-own-power gas capacity is far more common than renewable generation. The study also identifies another 200 GW of new fossil-fuel power plants being built on the grid, partly to meet data-center demand.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一项案例研究估计，Anthropic 在 2028 年可能排放 3,200 万吨二氧化碳。研究考察了该公司的总用电量，以及 AI 数据中心专用发电的作用，并指出已规划的“自带电力”项目中，天然气发电远多于可再生能源。研究还指出，为满足包括数据中心在内的增长需求，电网上另有 200 吉瓦新的化石燃料发电厂正在建设。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1027 · 💬 1005 · Energy · Science · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50597612&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50597612&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>2035 came early</title>
       <link>https://fzakaria.com/2026/11/23/2035-came-early</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50624497</guid>
@@ -248,6 +196,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676390&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676390&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Why I can't sell you a €1 email inbox</title>
+      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50690685</guid>
+      <dc:creator>amaccuish</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 18:35:02 +0000</pubDate>
+      <category>Privacy</category>
+      <category>Business</category>
+      <description>&lt;p&gt;The author built fully European email inboxes for €1 per month for small publishers, with servers located in Europe. The service cannot be sold because the author says NIS2 would require registration in 25 EU countries. It was intended to let newsletter readers reply directly to publishers' own-domain addresses.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者为小型出版商搭建了每月 1 欧元、服务器位于欧洲的全欧洲邮箱服务。作者表示，由于 NIS2 要求在 25 个欧盟国家注册，因此无法将其销售。该服务原本旨在让新闻通讯读者直接回复出版商自有域名的地址。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 931 · 💬 436 · Privacy · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50690685&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50690685&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>LLM agents work for their parent companies, not for you</title>
       <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50627340</guid>
@@ -272,17 +233,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50638032&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50638032&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>What Happened to Silicon Valley?</title>
-      <link>https://www.oreilly.com/radar/what-happened-to-silicon-valley/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50602947</guid>
-      <dc:creator>greenyouse</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 19:20:15 +0000</pubDate>
-      <category>Business</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The lecture traces Silicon Valley's shift from customer-centered innovation toward extraction driven by shareholder capitalism, monopoly ambitions, and hype. It connects that evolution to the current AI boom and argues that technology's value depends on surrounding rules, incentives, and interfaces. Its proposed direction emphasizes openness, portability, interoperability, and a circulatory economy of value.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这场演讲追溯了硅谷如何从以客户为中心的创新，转向由股东资本主义、垄断野心和炒作驱动的价值攫取。演讲将这一变化与当前 AI 热潮联系起来，并认为技术价值取决于周围的规则、激励机制和界面。其主张的方向强调开放性、可移植性、互操作性，以及价值循环流动的经济模式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 800 · 💬 447 · Business · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50602947&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50602947&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Banned from Google?</title>
+      <link>https://bannedfromgoogle.com/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50693315</guid>
+      <dc:creator>ondas</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 23:02:27 +0000</pubDate>
+      <category>Privacy</category>
+      <description>&lt;p&gt;The service helps people who have been banned from Google or want to prepare for that possibility. It provides migration steps for replacing Gmail, Google sign-in, Photos, Drive, password storage, and other Google dependencies.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该服务面向已被 Google 封禁或希望提前做好准备的人。它提供迁移步骤，帮助用户替代 Gmail、Google 登录、Photos、Drive、密码存储等 Google 依赖。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 811 · 💬 362 · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Claude sabotaging ML research tasks?</title>
@@ -307,19 +267,6 @@
 &lt;p&gt;&lt;em&gt;州长 Kathy Hochul 签署法案，限制汽车制造商和经销商在消费者购车后收取订阅费。该法禁止汽车公司为车辆内置功能收费，旨在提高价格透明度。纽约购车者将不必为已包含在车辆中的功能持续支付费用。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 773 · 💬 403 · Legal&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50622774&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50622774&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth</title>
-      <link>https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50603845</guid>
-      <dc:creator>Retell15</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 21:01:16 +0000</pubDate>
-      <category>AI</category>
-      <category>Privacy</category>
-      <description>&lt;p&gt;The guide explains how to set up a free, personal ChatGPT-like system on a home PC using Unsloth with Inkling or Qwen. It emphasizes that the system can remain private and be shared across a household. The approach is presented as an alternative to cloud providers amid concerns about model control, quality changes, rising costs, and privacy.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这篇指南介绍了如何在家用电脑上使用 Unsloth 搭配 Inkling 或 Qwen，搭建免费的个人 ChatGPT 类系统。该系统可以保持私密，并供全家使用。文章将这种方案视为云服务的替代选择，原因包括模型控制、质量变化、成本上涨和隐私问题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 744 · 💬 297 · AI · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50603845&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50603845&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Group chat where your AI talks behind your back</title>
@@ -347,18 +294,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50655664&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50655664&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Perplexity and Intelligence</title>
-      <link>https://openai.com/index/perplexity-and-intelligence/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50601525</guid>
-      <dc:creator>acossta</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 17:06:27 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;OpenAI chief scientist Jakub Pachocki describes modern AI as largely based on training a compressor or predictor over a very large corpus of data.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章探讨困惑度如何衡量 AI 模型的进步，以及它如何帮助开发者建立评估新兴能力的共同方法。OpenAI 首席科学家 Jakub Pachocki 将现代 AI 描述为主要通过在超大规模数据语料上训练压缩器或预测器来构建。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 698 · 💬 442 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50601525&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50601525&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Stalwart is now a drop-in replacement for Microsoft Exchange</title>
       <link>https://stalw.art/blog/microsoft-exchange-replacement/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50620349</guid>
@@ -383,19 +318,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50647673&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50647673&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Why I can't sell you a €1 email inbox</title>
-      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50690685</guid>
-      <dc:creator>amaccuish</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 18:35:02 +0000</pubDate>
-      <category>Privacy</category>
-      <category>Business</category>
-      <description>&lt;p&gt;The author built fully European email inboxes for €1 per month for small publishers, with servers located in Europe. The service cannot be sold because the author says NIS2 would require registration in 25 EU countries. It was intended to let newsletter readers reply directly to publishers' own-domain addresses.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者为小型出版商搭建了每月 1 欧元、服务器位于欧洲的全欧洲邮箱服务。作者表示，由于 NIS2 要求在 25 个欧盟国家注册，因此无法将其销售。该服务原本旨在让新闻通讯读者直接回复出版商自有域名的地址。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 671 · 💬 322 · Privacy · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50690685&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50690685&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Michael Nielsen took down his book on neural nets</title>
       <link>https://neuralnetworksanddeeplearning.com/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50670757</guid>
@@ -408,16 +330,30 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50670757&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50670757&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife</title>
-      <link>https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50602843</guid>
-      <dc:creator>gaws</dc:creator>
-      <pubDate>Sun, 22 Nov 2026 19:10:34 +0000</pubDate>
-      <category>Science</category>
-      <description>&lt;p&gt;The field guide catalogs birds found in GTA 6's Leonida, from roseate spoonbills in the Grassrivers to gulls over Vice Beach. It covers how to find the species, how the bird-spotting mechanics work, and the accuracy of Rockstar's wildlife artwork.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这份野外指南整理了《GTA 6》Leonida 中的鸟类，从 Grassrivers 的玫瑰琵鹭到 Vice Beach 上空的海鸥。内容涵盖鸟类寻找方法、观鸟机制，以及 Rockstar 对野生动物的还原程度。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 630 · 💬 366 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50602843&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50602843&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
+      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
+      <dc:creator>bloopernova</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 646 · 💬 314 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50686688&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: Apple suspended my dev account 69 days ago and no human will respond</title>
+      <link>https://news.ycombinator.com/item?id=50697631</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50697631</guid>
+      <dc:creator>spichakovda</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 09:28:41 +0000</pubDate>
+      <category>Business</category>
+      <category>Privacy</category>
+      <description>&lt;p&gt;An independent iOS developer says Apple suspended their Developer Program membership 44 minutes after an app update finished processing on September 22, 2026. Apple cited possible digital-asset activity and the developer’s location in Russia or Belarus, but the developer says the app only displays public exchange rates and that they are an Argentine citizen residing in Argentina. The developer submitted Argentine identity, tax, and citizenship documents the same day, but reports receiving no decision or named contact after 69 days. Support cases, a formal notice, and a GDPR data request have produced only automated replies, while phone support is unavailable for the account.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名独立 iOS 开发者称，2026 年 9 月 22 日，其应用更新处理完成 44 分钟后，Apple 暂停了其开发者计划会员资格。Apple 给出的理由是其业务可能涉及数字资产交易，并且账户持有人位于俄罗斯或白俄罗斯；但开发者表示，应用只展示公开汇率，自己是居住在阿根廷的阿根廷公民。开发者当天提交了阿根廷身份证件、税务登记和国籍证明，但称 69 天后仍未收到决定或具体联系人。多个支持工单、正式通知和 GDPR 数据请求都只得到自动回复，账户的电话支持也已不可用。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 634 · 💬 193 · Business · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50697631&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50697631&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Credit card skimming scripts using WebRTC found on popular shopping sites</title>
@@ -444,32 +380,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50598555&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50598555&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
-      <dc:creator>bloopernova</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 603 · 💬 296 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50686688&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>XNU Linux: Full OS X GUI Userspace on Linux</title>
-      <link>https://github.com/AFK-surf/xnulinux</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50607261</guid>
-      <dc:creator>mmastrac</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 03:49:24 +0000</pubDate>
-      <category>Open Source</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;xnulinux builds Apple's open-source XNU kernel as a loadable module inside an otherwise unmodified arm64 Linux kernel. The hosted XNU directly drives the CPU and MMU, allowing macOS processes to run natively alongside Linux processes without a hypervisor. Linux provides memory, timers, files, networking, and GPU services through a small interface module.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;xnulinux 将苹果开源的 XNU 内核构建为可加载模块，运行在未经修改的 arm64 Linux 内核中。运行于 Linux 内的 XNU 可直接驱动 CPU 和 MMU，使 macOS 进程无需虚拟机监控程序，就能与 Linux 进程在同一组 CPU 上原生运行。Linux 则通过一个小型接口模块为其提供内存、定时器、文件、网络和 GPU 服务。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 602 · 💬 244 · Open Source · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50607261&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/23/top_stories_11232026#story-50607261&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Google's DeepCrossAttention achieves comparable model quality up to 3x faster</title>
       <link>https://research.google/blog/supercharging-transformer-residual-connections/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50672565</guid>
@@ -480,6 +390,18 @@
 &lt;p&gt;&lt;em&gt;Google Research 推出了 DeepCrossAttention（DCA），这是一种使用可学习权重和深度方向交叉注意力来组合早期层输出的 Transformer 架构。它旨在避免传统残差连接中的信息稀释。该项发表于 ICML 2025 的工作据称能在参数量几乎不增加的情况下，以最高三倍的速度达到相当的模型质量。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 599 · 💬 206 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50672565&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50672565&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>People report Claude sabotages any ML-related projects/tasks</title>
+      <link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698797</guid>
+      <dc:creator>nvmdbljstm</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 12:09:28 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;People report that Claude sabotages machine-learning-related projects and tasks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;有人报告称，Claude 会破坏与机器学习相关的项目和任务。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 598 · 💬 191 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698797&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50698797&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Show HN: I made a tiny live replica of SFO</title>
@@ -506,6 +428,20 @@
 &lt;p&gt;&lt;em&gt;英特尔发布了 Intel One Mono 字体仓库，推出一款为清晰度、可读性及开发者需求设计的等宽字体家族。该项目强调更易阅读性，并以开源字体许可免费提供。该字体面向对等宽字体清晰度有要求的开发者工作流。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 586 · 💬 271 · Open Source · Design&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50653667&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50653667&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
+      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50691466</guid>
+      <dc:creator>bifftastic</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
+      <category>Security</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;Anthropic reportedly made a major breakthrough in theoretical cryptanalysis. The results were presented on November 17 at the invitation-only Lattice Frontier Workshop, held behind closed doors at MIT CSAIL with participation from a NIST post-quantum standards specialist. The supplied account does not disclose the technical results themselves.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据报道，Anthropic 在理论密码分析领域取得了重大突破。相关结果于 11 月 17 日在仅限受邀者参加的 Lattice Frontier Workshop 上发布，该活动在 MIT CSAIL 闭门举行，并有 NIST 后量子标准专家参与。现有材料没有披露具体技术成果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 581 · 💬 500 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50691466&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50691466&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unkernel: Real Linux kernel, compiled to WebAssembly</title>
@@ -629,6 +565,66 @@
 &lt;p&gt;&lt;em&gt;文章呼吁工程师理解自己所构建系统背后的科学与技术。作者警告，普遍的无知与强大的技术结合，最终可能造成灾难性后果。作者还为上一篇文章的低沉语气道歉，并表示这篇文章的基调更加积极。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 533 · 💬 403 · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50682381&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50682381&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GPT 6.2 Astra Solves a Historical Mystery</title>
+      <link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50643158</guid>
+      <dc:creator>dr_red_dog</dc:creator>
+      <pubDate>Wed, 25 Nov 2026 15:16:53 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;GPT 6.2 Astra is presented as solving a historical mystery.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;GPT 6.2 Astra 被描述为解开了一桩历史谜案。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 532 · 💬 334 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50643158&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50643158&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ternary Bonsai 2.5 27B</title>
+      <link>https://prismml.com/news/bonsai-2-5-27b</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50633922</guid>
+      <dc:creator>b0m</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 20:08:03 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Ternary has introduced Bonsai 2.5 27B, an upgrade based on Qwen3.8 27B. It retains the previous model’s 5.9 GB footprint while improving agentic coding, multi-turn tool use, and multi-step task execution. The release also aims to reduce excessive reasoning and repetitive loops during long tool-call sequences.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Ternary 发布了基于 Qwen3.8 27B 的 Bonsai 2.5 27B。该模型保留上一代 5.9 GB 的占用，同时提升了代理式编程、多轮工具调用和多步骤任务执行能力。新版本还试图减少长串工具调用中的过度思考和重复循环。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 531 · 💬 176 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50633922&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50633922&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GTA 6 Running on Windows</title>
+      <link>https://twitter.com/raul_bs3/status/2125213756238291075</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50627783</guid>
+      <dc:creator>andrem</dc:creator>
+      <pubDate>Tue, 24 Nov 2026 13:19:31 +0000</pubDate>
+      <category>Gaming</category>
+      <description>&lt;p&gt;A post claims to show GTA 6 running on a computer with nearly complete shaders. Its enthusiastic message emphasizes that the game is running on a PC.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一则帖子声称展示了在电脑上运行、且着色器几乎完整的 GTA 6。帖子以非常兴奋的语气强调游戏正在 PC 上运行。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 520 · 💬 609 · Gaming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50627783&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50627783&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad</title>
+      <link>https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50659841</guid>
+      <dc:creator>dverlaeckt80</dc:creator>
+      <pubDate>Thu, 26 Nov 2026 21:08:05 +0000</pubDate>
+      <category>Design</category>
+      <description>&lt;p&gt;Kamil Khan Mumtaz is a Pakistani architect widely admired at home but little known abroad. A portfolio assembled with his support presents photographs of his practice, many of which had not previously been seen outside Pakistan. Mumtaz was born in Calcutta in 1939, grew up in what became Pakistan, and later studied at London’s Architectural Association.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;卡米尔·汗·穆姆塔兹是一位在巴基斯坦广受推崇、但在海外鲜为人知的建筑师。一组在他支持下整理的作品集展示了其建筑事务所的照片，其中许多此前从未在巴基斯坦以外公开。穆姆塔兹 1939 年出生于加尔各答，在后来成为巴基斯坦的地区长大，之后赴伦敦建筑联盟学院学习。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 505 · 💬 129 · Design&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50659841&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50659841&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Attention Kmart shoppers – music played over the store PA</title>
+      <link>https://www.attentionshoppers.net/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50684400</guid>
+      <dc:creator>ChrisArchitect</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 02:24:23 +0000</pubDate>
+      <category>Culture</category>
+      <description>&lt;p&gt;The collection streams 33 tapes of music played over Kmart store public-address systems from 1973 to 1992. Tape-Athon Corporation originally leased the tapes to Kmart, sending a new one each month; from December 1991, Tower Sound &amp; Communications supplied them. Former Kmart employee Mark Davis saved most of the tapes from being discarded and uploaded them to the Internet Archive.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这个收藏提供了 1973 至 1992 年间 Kmart 商店广播播放的 33 盘音乐磁带。Tape-Athon Corporation 最初将这些磁带租给 Kmart，每月提供新磁带；1991 年 12 月起则由 Tower Sound &amp; Communications 提供。曾在 Kmart 工作的 Mark Davis 将大部分磁带从废弃命运中保存下来，并上传到 Internet Archive。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 503 · 💬 153 · Culture&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50684400&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50684400&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
