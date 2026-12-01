@@ -1,0 +1,1217 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 23,
+    "reused_history": 0,
+    "new_llm_enriched": 27,
+    "scrape_time_display": "08:04, December 01, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/01",
+    "content_date": "2026-12-01",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 01, 2026 (PST)",
+    "run_time_utc": "2026-12-01 16:04:16 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-01 16:06:06 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
+      "title_zh": "Advent of Code 2026",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 05:47 PT",
+      "image_url": null,
+      "summary_en": "Advent of Code 2026 is the 2026 edition of the programming puzzle event.",
+      "summary_zh": "Advent of Code 2026 是这一编程谜题活动的 2026 年度版本。",
+      "hn": {
+        "id": 50714945,
+        "type": "story",
+        "by": "meffmadd",
+        "score": 384,
+        "descendants": 176,
+        "time": 1796132877,
+        "comments_url": "https://news.ycombinator.com/item?id=50714945"
+      },
+      "hot_score": 27.7,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "title_zh": "伪造的 Meta Ads Manager 应用通过 App Store 审核；其中两个登上苹果广告位榜首",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 05:36 PT",
+      "image_url": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp",
+      "summary_en": "Attackers submitted apps that appeared to be harmless tools, then remotely switched them into fake Meta Ads Manager apps after review. On November 30, 2026, one such app appeared as the first paid result for “ads manager,” ahead of Meta’s real apps; a different fake app occupied the slot the next day. The report says 19 apps passed review in 12 days, and two bought Apple Ads placements above the genuine app. The case exposes the limits of one-time app review when an app can behave differently for reviewers and users.",
+      "summary_zh": "攻击者先提交看似无害的工具应用，审核通过后再通过远程开关将其变成伪造的 Meta Ads Manager。2026 年 11 月 30 日，其中一个应用成为“ads manager”搜索的首个付费结果，排在 Meta 官方应用之前；第二天又有另一款假应用占据该广告位。报告称，12 天内共有 19 款应用通过审核，其中两款购买了排在正版应用之上的 Apple Ads 广告位。这起事件暴露了一次性应用审核的局限：应用可以在审核者和普通用户面前表现不同。",
+      "hn": {
+        "id": 50714812,
+        "type": "story",
+        "by": "itshusseinsaleh",
+        "score": 187,
+        "descendants": 79,
+        "time": 1796132175,
+        "comments_url": "https://news.ycombinator.com/item?id=50714812"
+      },
+      "hot_score": 12.42,
+      "tags": [
+        "Security",
+        "Privacy"
+      ]
+    },
+    {
+      "title_en": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "title_zh": "Hetzner 推理 API",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 00:51 PT",
+      "image_url": "https://www.hetzner.com/_resources/themes/hetzner/images/logo/hetzner-logo.svg?m=1796044173",
+      "summary_en": "Hetzner’s inference API provides access to open AI models such as GLM, Kolibri, and BGE M3 through an OpenAI-compatible interface. The service is hosted in Hetzner’s EU data centers and uses transparent per-token pricing. It says it does not store chat histories or generated output, and does not use them for training. The infrastructure is described as GDPR-compliant and ISO 27001-certified.",
+      "summary_zh": "Hetzner 的推理 API 通过兼容 OpenAI 的接口提供 GLM、Kolibri 和 BGE M3 等开放 AI 模型。该服务托管在 Hetzner 位于欧盟的数据中心，并按 token 提供透明定价。服务方表示不会存储聊天记录或生成内容，也不会将其用于训练。其基础设施符合 GDPR，并通过 ISO 27001 认证。",
+      "hn": {
+        "id": 50712416,
+        "type": "story",
+        "by": "PaoloBarbolini",
+        "score": 411,
+        "descendants": 139,
+        "time": 1796115107,
+        "comments_url": "https://news.ycombinator.com/item?id=50712416"
+      },
+      "hot_score": 7.49,
+      "tags": [
+        "AI",
+        "Privacy",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "title_zh": "Squashfs：修复大量 AI 问题和 AI 风格问题",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 04:13 PT",
+      "image_url": null,
+      "summary_en": "A proposed Squashfs patch series aims to fix numerous issues described as AI-related and AI-style issues. The submission is identified as version 3 of a 23-patch series.",
+      "summary_zh": "一组针对 Squashfs 的补丁旨在修复大量被称为 AI 相关问题和 AI 风格问题的问题。这次提交是由 23 个补丁组成的 v3 版本。",
+      "hn": {
+        "id": 50713966,
+        "type": "story",
+        "by": "gpi",
+        "score": 179,
+        "descendants": 132,
+        "time": 1796127180,
+        "comments_url": "https://news.ycombinator.com/item?id=50713966"
+      },
+      "hot_score": 7.33,
+      "tags": [
+        "Programming",
+        "Open Source",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "title_zh": "Micromorts：用可视化方式展示日常活动中的死亡概率",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 06:13 PT",
+      "image_url": "https://hugo0.com/micromorts/og.jpg?v=ea1c735b51",
+      "summary_en": "Micromorts is a visualization of the risk of death associated with flights, jobs, sports, surgery, and other activities. Each micromort represents a one-in-a-million chance of dying, and the figures are sourced with open data. For scale, driving 1,000 kilometers in Britain carries about one micromort, as does roughly seven hours of life for an average 30-year-old American.",
+      "summary_zh": "Micromorts 用可视化方式呈现乘坐飞机、工作、运动和手术等活动所对应的死亡风险。一个 micromort 代表百万分之一的死亡概率，所有数字都有来源，数据也公开开放。作为尺度参考，在英国驾驶 1000 公里约对应一个 micromort；一名普通的 30 岁美国人生活约 7 小时也大致对应这一风险。",
+      "hn": {
+        "id": 50715275,
+        "type": "story",
+        "by": "montenegrohugo",
+        "score": 84,
+        "descendants": 37,
+        "time": 1796134439,
+        "comments_url": "https://news.ycombinator.com/item?id=50715275"
+      },
+      "hot_score": 7.27,
+      "tags": [
+        "Health"
+      ]
+    },
+    {
+      "title_en": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "title_zh": "鲍勃的公司",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 00:46 PT",
+      "image_url": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png",
+      "summary_en": "Bob built a small software company for car enthusiasts and mechanics after selling a product he created in 1999. The company grew to employ 16 engineers, but its revenue per employee had declined while the business slowly failed. After spending nine months experimenting with Claude and Codex, Bob decided to fire all but three of his best engineers. The decision followed his conclusion that AI could put him back in control of the company’s operations.",
+      "summary_zh": "鲍勃在 1999 年出售自己制作的产品后，创办了一家面向汽车爱好者和维修技师的小型软件公司。公司一度雇用了 16 名工程师，但人均收入表现下滑，业务也逐渐陷入困境。在用 Claude 和 Codex 进行了 9 个月的各种尝试后，鲍勃决定解雇除三名最优秀工程师之外的所有员工。这一决定源于他认为 AI 能让自己重新掌控公司的运营。",
+      "hn": {
+        "id": 50712373,
+        "type": "story",
+        "by": "BerislavLopac",
+        "score": 368,
+        "descendants": 208,
+        "time": 1796114794,
+        "comments_url": "https://news.ycombinator.com/item?id=50712373"
+      },
+      "hot_score": 6.6,
+      "tags": [
+        "AI",
+        "Business"
+      ]
+    },
+    {
+      "title_en": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "title_zh": "目标不起作用，应当依靠自己的价值观",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 03:00 PT",
+      "image_url": "https://adam.ci/images/train/og.jpg",
+      "summary_en": "It argues that goals themselves are not inherently bad: they can give life meaning, broaden horizons, and feel rewarding when achieved. The central problem is that merely setting a goal does not cause it to be reached.",
+      "summary_zh": "这篇文章探讨了设定目标与真正实现目标之间的差距。文章认为，目标本身并非坏事：它们可以赋予生活意义、拓宽视野，并在达成时带来满足感。核心问题在于，仅仅设定目标并不会让目标自动实现。",
+      "hn": {
+        "id": 50713342,
+        "type": "story",
+        "by": "adamci",
+        "score": 193,
+        "descendants": 73,
+        "time": 1796122809,
+        "comments_url": "https://news.ycombinator.com/item?id=50713342"
+      },
+      "hot_score": 5.64,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "title_zh": "Show HN：一款用于润色编程代理生成文本的图形界面",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 03:29 PT",
+      "image_url": "https://draftmux.raine.dev/img/social.png",
+      "summary_en": "Draftmux is an editor for iterating on messages written with a coding agent. Users can send a pull-request description, issue, or Slack update from Claude Code or Pi to Draftmux, polish it beside a live preview, and return it to the agent. It runs on Apple silicon Macs, macOS 11 or later, Linux, and Windows. On macOS, the command-line tool must be installed separately for Pi and Claude Code integration.",
+      "summary_zh": "Draftmux 是一款用于反复修改编程代理生成文本的编辑器。用户可以把 Claude Code 或 Pi 生成的 PR 描述、Issue 或 Slack 更新交给 Draftmux，在实时预览旁润色后再交还给代理。它支持 Apple silicon Mac、macOS 11 及更高版本、Linux 和 Windows。在 macOS 上，Pi 和 Claude Code 的集成还需要另外安装命令行工具。",
+      "hn": {
+        "id": 50713581,
+        "type": "story",
+        "by": "rane",
+        "score": 128,
+        "descendants": 47,
+        "time": 1796124590,
+        "comments_url": "https://news.ycombinator.com/item?id=50713581"
+      },
+      "hot_score": 4.25,
+      "tags": [
+        "Show HN",
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "title_zh": "对 Anthropic 格密码学研究结果的初步评估（CIRG）",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 14:55 PT",
+      "image_url": null,
+      "summary_en": "The Cryptography Incident Review Group issued a statement on Anthropic’s mathematical findings concerning lattice cryptography. The work covers structured module lattices, which underpin several NIST post-quantum cryptography standards, and unstructured lattices, which support less efficient systems that may offer fewer attack avenues. CIRG welcomed responsible disclosure of such research by frontier AI labs.",
+      "summary_zh": "密码学事件评审组发布声明，评估 Anthropic 关于格密码学的数学研究结果。研究涉及结构化的模格（多个 NIST 后量子密码标准以此为基础）以及非结构化格；后者支持效率较低、但可能具有更少攻击途径的密码系统。CIRG 对前沿 AI 实验室以负责任方式披露此类研究表示欢迎。",
+      "hn": {
+        "id": 50707834,
+        "type": "story",
+        "by": "nwcs",
+        "score": 748,
+        "descendants": 397,
+        "time": 1796079332,
+        "comments_url": "https://news.ycombinator.com/item?id=50707834"
+      },
+      "tags": [
+        "Security",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 3.67
+    },
+    {
+      "title_en": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "title_zh": "百思买将把 4K UHD 光盘重新摆回门店货架",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 14:58 PT",
+      "image_url": "https://cdn.mediaplaynews.com/wp-content/uploads/2025/11/best-buy-storefront.jpg",
+      "summary_en": "Best Buy has begun selling 4K Ultra HD Blu-rays again, three years after removing movie discs from its store shelves. The move began with Christopher Nolan’s The Odyssey, but CEO Jason Bonfig confirmed during the company’s November 24 earnings call that it was not a one-off. The decision was attributed to growing collector interest in physical media.",
+      "summary_zh": "在将电影光盘撤下门店货架三年后，百思买重新开始销售 4K Ultra HD 蓝光光盘。此举最初从克里斯托弗·诺兰的《奥德赛》开始，但 CEO Jason Bonfig 在 11 月 24 日的财报电话会上确认，这并非一次性行动。公司将这一决定归因于收藏者对实体媒体日益增长的兴趣。",
+      "hn": {
+        "id": 50707866,
+        "type": "story",
+        "by": "kartik147",
+        "score": 588,
+        "descendants": 436,
+        "time": 1796079506,
+        "comments_url": "https://news.ycombinator.com/item?id=50707866"
+      },
+      "hot_score": 2.89,
+      "tags": [
+        "Entertainment",
+        "Business"
+      ]
+    },
+    {
+      "title_en": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "title_zh": "CrowdGPT：协作训练的 AI",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 11:48 PT",
+      "image_url": "https://raw.githubusercontent.com/Vxtzq/CrowdGPT/328458e0d5b6025718e6c040fee7dad66accda20/docs/logo-white.svg",
+      "summary_en": "CrowdGPT is building an open, datacenterless AI system that runs on people’s computers. The community-driven project aims to train one shared model using contributed computing resources rather than dedicated new data centers. It describes the model as improving as more people run the app.",
+      "summary_zh": "CrowdGPT 正在构建一个运行于用户电脑上的开放、无数据中心 AI 系统。这个社区驱动的项目希望利用参与者提供的计算资源训练一个共享模型，而不是建设新的专用数据中心。项目称，运行应用的用户越多，模型就会不断改进。",
+      "hn": {
+        "id": 50705136,
+        "type": "story",
+        "by": "Vxtzq",
+        "score": 549,
+        "descendants": 208,
+        "time": 1796068081,
+        "comments_url": "https://news.ycombinator.com/item?id=50705136"
+      },
+      "tags": [
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 2.05
+    },
+    {
+      "title_en": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "title_zh": "Nvdriver：面向 Nvidia GPU 的纯净室开源 Rust Linux 内核驱动",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 04:24 PT",
+      "image_url": "https://opengraph.githubassets.com/f652fef24c8d645fe3a5b64bd99e5468078a19bce9e8c599db5f4fe6e2b91ef3/QuixiAI/nvdriver",
+      "summary_en": "Nvdriver is a clean-room, open-source, no_std Rust kernel driver intended as a drop-in replacement for Nvidia’s proprietary Linux driver. It is designed to work with unmodified Nvidia userspace software such as CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, and NVENC/NVDEC. The project also claims support for features including PCIe and BAR1 peer-to-peer transfers, GPUDirect RDMA, unlocked NVENC sessions, and GPU architectures from Maxwell through Rubin. On Tesla V100 cards, it additionally exposes higher HBM2 memory clocks and dynamic P0 boost.",
+      "summary_zh": "Nvdriver 是一个采用纯净室实现、以 no_std Rust 编写的开源内核驱动，目标是替代 Nvidia 的专有 Linux 驱动。它旨在兼容未经修改的 Nvidia 用户态软件，包括 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 以及 NVENC/NVDEC。项目还声称支持 PCIe 和 BAR1 点对点传输、GPUDirect RDMA、解锁的 NVENC 会话，以及从 Maxwell 到 Rubin 的 GPU 架构。在 Tesla V100 上，它还提供更高的 HBM2 内存频率和动态 P0 加速。",
+      "hn": {
+        "id": 50698903,
+        "type": "story",
+        "by": "rreyes1979",
+        "score": 909,
+        "descendants": 451,
+        "time": 1796041487,
+        "comments_url": "https://news.ycombinator.com/item?id=50698903"
+      },
+      "tags": [
+        "Open Source",
+        "Programming",
+        "Hardware"
+      ],
+      "hot_score": 2.03
+    },
+    {
+      "title_en": "Philip Emanuel Weidmann has died",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "title_zh": "Philip Emanuel Weidmann 去世",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 11:15 PT",
+      "image_url": null,
+      "summary_en": "Philip Emanuel Weidmann, identified in the title as the developer of Heretic, has died.",
+      "summary_zh": "标题所指的 Heretic 开发者 Philip Emanuel Weidmann 已去世。",
+      "hn": {
+        "id": 50704546,
+        "type": "story",
+        "by": "theanonymousone",
+        "score": 554,
+        "descendants": 242,
+        "time": 1796066122,
+        "comments_url": "https://news.ycombinator.com/item?id=50704546"
+      },
+      "hot_score": 1.98,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "title_zh": "Cloudflare Clairic System One 提取模型现已开放权重",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 19:08 PT",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png",
+      "summary_en": "Cloudflare has released open weights for two Clairic extraction models. Clairic is graduating from preview, while Clairic-flash is joining the Workers AI model lineup. The release is part of Cloudflare’s effort to build frontier AI models for customers and the open-source community.",
+      "summary_zh": "Cloudflare 已为两个 Clairic 提取模型开放权重。Clairic 正式结束预览阶段，Clairic-flash 则加入 Workers AI 的模型阵容。这次发布是 Cloudflare 为客户和开源社区构建前沿 AI 模型的一部分。",
+      "hn": {
+        "id": 50710269,
+        "type": "story",
+        "by": "reddmachine",
+        "score": 246,
+        "descendants": 49,
+        "time": 1796094538,
+        "comments_url": "https://news.ycombinator.com/item?id=50710269"
+      },
+      "hot_score": 1.88,
+      "tags": [
+        "AI",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "title_zh": "谜题降临日历：25 道逻辑谜题",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 16:01 PT",
+      "image_url": "https://adventofpuzzles.io/images/og-preview.jpg",
+      "summary_en": "Advent of Puzzles is a free browser-based calendar of 25 interactive logic puzzles. A new puzzle mechanic appears each day from December 1 through 25, and no coding is required.",
+      "summary_zh": "《谜题降临日历》是一套可在浏览器中免费游玩的 25 道互动逻辑谜题。12 月 1 日至 25 日每天会出现一种新的谜题机制，无需编程。",
+      "hn": {
+        "id": 50708657,
+        "type": "story",
+        "by": "ruslan5t",
+        "score": 325,
+        "descendants": 75,
+        "time": 1796083271,
+        "comments_url": "https://news.ycombinator.com/item?id=50708657"
+      },
+      "tags": [
+        "Entertainment",
+        "Web"
+      ],
+      "hot_score": 1.77
+    },
+    {
+      "title_en": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "title_zh": "袋底洞",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 03:48 PT",
+      "image_url": "https://www.bagginsend.net/wp-content/uploads/2022/09/BagginsEndLogo.png",
+      "summary_en": "Baggins End is the subject identified by the title.",
+      "summary_zh": "《袋底洞》是该条目的主题。",
+      "hn": {
+        "id": 50713737,
+        "type": "story",
+        "by": "tosh",
+        "score": 49,
+        "descendants": 17,
+        "time": 1796125689,
+        "comments_url": "https://news.ycombinator.com/item?id=50713737"
+      },
+      "hot_score": 1.75,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "title_zh": "红发与一种使人对麻醉产生抵抗力的突变有关",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 16:50 PT",
+      "image_url": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/cf98ccb8-af6b-4b49-93da-6adb4458756a/patient-dental-care-1734712771",
+      "summary_en": "People with naturally red hair may be more sensitive to pain and may require more anesthetic. The supplied medical explanation attributes these differences to genetic factors and notes that anesthesia affects individuals differently.",
+      "summary_zh": "天生红发的人可能对疼痛更敏感，也可能需要更多麻醉剂。现有医学解释将这些差异归因于遗传因素，并指出麻醉对不同个体的影响各不相同。",
+      "hn": {
+        "id": 50709211,
+        "type": "story",
+        "by": "illidan1000",
+        "score": 263,
+        "descendants": 155,
+        "time": 1796086251,
+        "comments_url": "https://news.ycombinator.com/item?id=50709211"
+      },
+      "tags": [
+        "Health"
+      ],
+      "hot_score": 1.56
+    },
+    {
+      "title_en": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "title_zh": "Anthropic 的密码分析成果：论文标题泄露",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 07:41 PT",
+      "image_url": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&name=large",
+      "summary_en": "The leaked paper title is “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.”",
+      "summary_zh": "泄露的论文标题为《关于二次幂分圆环上小秩整数格与模格的拟多项式量子算法》。",
+      "hn": {
+        "id": 50701252,
+        "type": "story",
+        "by": "aklein",
+        "score": 554,
+        "descendants": 763,
+        "time": 1796053296,
+        "comments_url": "https://news.ycombinator.com/item?id=50701252"
+      },
+      "tags": [
+        "Security",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 1.53
+    },
+    {
+      "title_en": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "title_zh": "发表论文不再是一种信号",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 13:27 PT",
+      "image_url": null,
+      "summary_en": "The piece argues that writing a paper is no longer a meaningful signal.",
+      "summary_zh": "这篇文章认为，发表论文不再是一个有意义的信号。",
+      "hn": {
+        "id": 50706635,
+        "type": "story",
+        "by": "zdw",
+        "score": 346,
+        "descendants": 270,
+        "time": 1796074033,
+        "comments_url": "https://news.ycombinator.com/item?id=50706635"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 1.48
+    },
+    {
+      "title_en": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title_zh": "积分格与模格的银河系准多项式量子算法",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 15:00 PT",
+      "image_url": "https://opengraph.githubassets.com/6df4bbd1eb902beddce9b914de116dcda3fd7910ecbe8ec6022e7667cda03880/anthropics/formal-math",
+      "summary_en": "This PDF presents work on quasi-polynomial quantum algorithms for integral and module lattices. The available description identifies it as part of Anthropic’s formal-math materials, but provides no further technical details.",
+      "summary_zh": "这份 PDF 展示了针对整数格和模格的准多项式量子算法研究。现有信息表明它属于 Anthropic 的 formal-math 材料，但未提供更多技术细节。",
+      "hn": {
+        "id": 50707904,
+        "type": "story",
+        "by": "Skrillor",
+        "score": 297,
+        "descendants": 155,
+        "time": 1796079642,
+        "comments_url": "https://news.ycombinator.com/item?id=50707904"
+      },
+      "tags": [
+        "Science",
+        "AI"
+      ],
+      "hot_score": 1.47
+    },
+    {
+      "title_en": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "title_zh": "Usb2shell：插入 USB 即可在 Linux 上获得 root 权限",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 13:26 PT",
+      "image_url": "https://usb2shell.com/assets/img/drivesec-logo.png",
+      "summary_en": "Usb2shell describes a malicious USB device that can make the Linux kernel execute an attacker-chosen command as root, without login, mounting, or user interaction. It presents this as a physical analogue to remote “2shell” vulnerabilities in widely deployed software. The risk is especially relevant to systems with publicly accessible USB ports, including kiosks, EV chargers, point-of-sale terminals, and industrial HMIs.",
+      "summary_zh": "Usb2shell 描述了一种恶意 USB 设备：它能让 Linux 内核以 root 身份执行攻击者指定的命令，无需登录、挂载设备或用户点击。该项目将其称为广泛部署软件中远程“2shell”漏洞的物理版本。带有公众可接触 USB 接口的系统尤其面临风险，包括信息亭、电动车充电器、销售终端和工业人机界面。",
+      "hn": {
+        "id": 50706614,
+        "type": "story",
+        "by": "matanyall",
+        "score": 335,
+        "descendants": 148,
+        "time": 1796073964,
+        "comments_url": "https://news.ycombinator.com/item?id=50706614"
+      },
+      "tags": [
+        "Security",
+        "Energy"
+      ],
+      "hot_score": 1.43
+    },
+    {
+      "title_en": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title_zh": "我们必须放缓前沿发展，第二部分",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 05:35 PT",
+      "image_url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2/opengraph-image?31ae5ca1f2759cab",
+      "summary_en": "The post is titled “We Must Pace the Frontier, Part 2.” The available material contains only a link reference and does not establish the post’s arguments or conclusions.",
+      "summary_zh": "这篇文章的标题是《我们必须放缓前沿发展，第二部分》。现有材料仅包含一个链接引用，无法确定文章的论点或结论。",
+      "hn": {
+        "id": 50699609,
+        "type": "story",
+        "by": "denysvitali",
+        "score": 539,
+        "descendants": 1107,
+        "time": 1796045752,
+        "comments_url": "https://news.ycombinator.com/item?id=50699609"
+      },
+      "tags": [
+        "Politics"
+      ],
+      "hot_score": 1.29
+    },
+    {
+      "title_en": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "title_zh": "一块 RTX 5090 的晶体管数量超过 1972 年全世界的总量",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 10:28 PT",
+      "image_url": null,
+      "summary_en": "The project compares cumulative transistor counts with those in flagship personal devices. The available description provides no further details about the RTX 5090 comparison.",
+      "summary_zh": "这个项目比较历年累计晶体管数量与旗舰个人设备中的晶体管数量。现有信息未提供 RTX 5090 这一比较的更多细节。",
+      "hn": {
+        "id": 50703799,
+        "type": "story",
+        "by": "piyh",
+        "score": 382,
+        "descendants": 153,
+        "time": 1796063295,
+        "comments_url": "https://news.ycombinator.com/item?id=50703799"
+      },
+      "tags": [
+        "Hardware"
+      ],
+      "hot_score": 1.28
+    },
+    {
+      "title_en": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "title_zh": "后量子密码学仍然安全",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 17:34 PT",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJXW0E4RW71HTFT8ACHWK7.01M8QJXWCS3RQB5EK0Y3PXPZKR.png",
+      "summary_en": "Anthropic published four mathematical papers on the lattice problems underlying post-quantum algorithms such as ML-DSA and ML-KEM, along with Lean formalizations. The work suggests new strategies for studying these problems, but the attacks require quantum computers that do not exist and runtimes longer than the age of the galaxy. The research is theoretical and does not affect the security of deployed cryptosystems. Cloudflare says 73% of human traffic it handled was post-quantum encrypted as of the post’s publication.",
+      "summary_zh": "Anthropic 发布了四篇关于格问题的数学论文及其 Lean 形式化证明；格问题是 ML-DSA 和 ML-KEM 等后量子算法的基础。研究提出了研究这些问题的新策略，但相关攻击需要目前不存在的量子计算机，运行时间也超过银河系的寿命。这项研究属于理论研究，不影响已部署密码系统的安全性。Cloudflare 表示，在该文章发布时，其承载的人类流量中有 73% 已使用后量子加密。",
+      "hn": {
+        "id": 50709585,
+        "type": "story",
+        "by": "soheilpro",
+        "score": 196,
+        "descendants": 35,
+        "time": 1796088871,
+        "comments_url": "https://news.ycombinator.com/item?id=50709585"
+      },
+      "hot_score": 1.25,
+      "tags": [
+        "Security",
+        "AI",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "title_zh": "智能体运行框架视觉指南",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 08:45 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!O6ao!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4ed0d90-d517-4254-9ca3-56c1434d6cd7_2048x1512.png",
+      "summary_en": "The guide compares four agent environments—Pi, OpenCode, Hermes, and OpenClaw—around the same underlying model. The available discussion argues that the surrounding harness can substantially shape an agent’s behavior and personality, and recommends pinning framework versions for reproducibility.",
+      "summary_zh": "这份指南比较了围绕同一底层模型构建的四种智能体环境：Pi、OpenCode、Hermes 和 OpenClaw。现有讨论认为，外围运行框架会显著影响智能体的行为和个性，并建议固定框架版本以提高可复现性。",
+      "hn": {
+        "id": 50702171,
+        "type": "story",
+        "by": "mariuz",
+        "score": 407,
+        "descendants": 66,
+        "time": 1796057117,
+        "comments_url": "https://news.ycombinator.com/item?id=50702171"
+      },
+      "tags": [
+        "AI",
+        "Programming"
+      ],
+      "hot_score": 1.21
+    },
+    {
+      "title_en": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "title_zh": "以每秒 1.7 个 token 运行同态加密的 Llama 3.1 8B",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 14:27 PT",
+      "image_url": "https://bel.belfortlabs.com/preview.png",
+      "summary_en": "Bel-0 is a research preview of a chat assistant that computes on encrypted data. It is designed to answer questions while the user’s question remains encrypted, but the preview warns users not to submit real sensitive data.",
+      "summary_zh": "Bel-0 是一款可在加密数据上执行计算的聊天助手研究预览版。它旨在让用户的问题保持加密状态并生成回答，但预览版提醒用户不要提交真实敏感数据。",
+      "hn": {
+        "id": 50707490,
+        "type": "story",
+        "by": "solyin",
+        "score": 240,
+        "descendants": 93,
+        "time": 1796077639,
+        "comments_url": "https://news.ycombinator.com/item?id=50707490"
+      },
+      "tags": [
+        "AI",
+        "Security"
+      ],
+      "hot_score": 1.12
+    },
+    {
+      "title_en": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "title_zh": "人类必须继续掌控未来",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 10:49 PT",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "summary_en": "OpenAI proposes a starting point for shared AI safety standards as AI systems become more capable. Its stated principle is that AI should maximize human empowerment while placing limits on superintelligence relative to people. The proposal frames human control as both a reason to develop AI and a reason to constrain it.",
+      "summary_zh": "随着 AI 系统能力增强，OpenAI 提出制定共享 AI 安全标准的起点。其原则是，AI 应最大化对人的赋能，同时限制超级智能相对于人类的能力。该提议将人类保持控制视为发展 AI 的理由，也视为限制 AI 能力的理由。",
+      "hn": {
+        "id": 50704063,
+        "type": "story",
+        "by": "j4mie",
+        "score": 297,
+        "descendants": 447,
+        "time": 1796064546,
+        "comments_url": "https://news.ycombinator.com/item?id=50704063"
+      },
+      "tags": [
+        "AI",
+        "Politics"
+      ],
+      "hot_score": 1.02
+    },
+    {
+      "title_en": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "title_zh": "DoorDash 在不损失准确率的情况下将 LLM 搜索成本降低 98%",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 10:11 PT",
+      "image_url": null,
+      "summary_en": "DoorDash reports reducing the cost of its LLM-powered search by 98% without losing accuracy.",
+      "summary_zh": "DoorDash 称，在不降低准确率的情况下，将其基于 LLM 的搜索成本降低了 98%。",
+      "hn": {
+        "id": 50703563,
+        "type": "story",
+        "by": "ersinesen",
+        "score": 255,
+        "descendants": 198,
+        "time": 1796062305,
+        "comments_url": "https://news.ycombinator.com/item?id=50703563"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 0.84
+    },
+    {
+      "title_en": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "title_zh": "为什么键盘和电话的数字顺序不同？（2020）",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 16:27 PT",
+      "image_url": null,
+      "summary_en": "The piece examines why the numeric layouts on keyboards and telephones differ.",
+      "summary_zh": "这篇文章探讨键盘和电话上的数字键布局为何不同。",
+      "hn": {
+        "id": 50708988,
+        "type": "story",
+        "by": "Skyfall106",
+        "score": 135,
+        "descendants": 50,
+        "time": 1796084871,
+        "comments_url": "https://news.ycombinator.com/item?id=50708988"
+      },
+      "tags": [
+        "Design"
+      ],
+      "hot_score": 0.76
+    },
+    {
+      "title_en": "A man who keeps over 20% of the Internet running",
+      "url": "https://review.firstround.com/dane-knecht-cloudflare/",
+      "title_zh": "一位让互联网逾 20% 保持运行的人",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 07:14 PT",
+      "image_url": "https://review.firstround.com/content/images/2026/11/FRC_Cloudflare-Sharing-Card_1200x630--1--2.png",
+      "summary_en": "Dane Knecht joined Cloudflare as its first product manager 15 years ago and is now the company’s CTO. Cloudflare CEO Matthew Prince says Knecht is probably the person he has tried to fire most often. The profile presents the same intensity as both a source of conflict and the reason Knecht is considered indispensable.",
+      "summary_zh": "Dane Knecht 15 年前作为 Cloudflare 的首位产品经理加入公司，如今已担任 CTO。Cloudflare CEO Matthew Prince 说，Knecht 可能是他试图解雇次数最多的人。文章将这种强烈的工作风格同时描述为冲突来源，以及 Knecht 被视为不可或缺的原因。",
+      "hn": {
+        "id": 50716031,
+        "type": "story",
+        "by": "meetpateltech",
+        "score": 6,
+        "descendants": 0,
+        "time": 1796138088,
+        "comments_url": "https://news.ycombinator.com/item?id=50716031"
+      },
+      "hot_score": 0.76,
+      "tags": [
+        "Business"
+      ]
+    },
+    {
+      "title_en": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "title_zh": "Netflix 用 GlowNet 将低保真媒体转换为制作级 HDR",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 10:56 PT",
+      "image_url": null,
+      "summary_en": "Netflix describes GlowNet, a system for converting low-fidelity media into production-grade HDR.",
+      "summary_zh": "Netflix 介绍了 GlowNet，这是一套将低保真媒体转换为制作级 HDR 的系统。",
+      "hn": {
+        "id": 50704184,
+        "type": "story",
+        "by": "mfrw",
+        "score": 216,
+        "descendants": 163,
+        "time": 1796064997,
+        "comments_url": "https://news.ycombinator.com/item?id=50704184"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.75
+    },
+    {
+      "title_en": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "title_zh": "Show HN：Device，一款免费的开源 Mac、Windows 和 Linux DAW",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 11:18 PT",
+      "image_url": "https://devicedaw.github.io/assets/social-preview.png",
+      "summary_en": "Device is a free music studio for Mac, Windows, and Linux, with tools for recording, writing, arranging, and mixing songs. It includes 44 instruments and effects, supports user plugins, and has no subscription or paid upgrades. The early-stage software also offers piano-roll editing with quantization, transposition, and humanization.",
+      "summary_zh": "Device 是一款适用于 Mac、Windows 和 Linux 的免费音乐工作站，可用于录音、创作、编曲和混音。它内置 44 种乐器与效果器，支持用户插件，不设订阅或付费升级。开发早期版本还提供钢琴卷帘编辑、量化、移调和人性化处理功能。",
+      "hn": {
+        "id": 50704595,
+        "type": "story",
+        "by": "devicedaw",
+        "score": 184,
+        "descendants": 88,
+        "time": 1796066294,
+        "comments_url": "https://news.ycombinator.com/item?id=50704595"
+      },
+      "tags": [
+        "Show HN",
+        "Open Source"
+      ],
+      "hot_score": 0.66
+    },
+    {
+      "title_en": "ItaliaCiv",
+      "url": "https://italiaciv.it/",
+      "title_zh": "ItaliaCiv",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 14:18 PT",
+      "image_url": "https://italiaciv.it/og-image.png",
+      "summary_en": "ItaliaCiv presents Italy as a data-driven 4X strategy map. It covers 7,896 municipalities, offers 39 map lenses including local housing prices, and is described as free and open.",
+      "summary_zh": "ItaliaCiv 将意大利呈现为一张由数据驱动的 4X 策略地图。它覆盖 7,896 个市镇，提供 39 种地图视图，包括分区域房价，并且免费开放。",
+      "hn": {
+        "id": 50707363,
+        "type": "story",
+        "by": "simonebrunozzi",
+        "score": 132,
+        "descendants": 28,
+        "time": 1796077128,
+        "comments_url": "https://news.ycombinator.com/item?id=50707363"
+      },
+      "tags": [
+        "Data",
+        "Open Source"
+      ],
+      "hot_score": 0.61
+    },
+    {
+      "title_en": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "title_zh": "美国公共部门网络防御人员可在 GovCloud 中使用 Mythos 查找漏洞",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 07:52 PT",
+      "image_url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+      "summary_en": "Verified U.S. public-sector security teams can use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud. Mythos is Anthropic’s most advanced cybersecurity model, and GovCloud is its first available region there. Approved customers can also use Mythos with workloads subject to ITAR.",
+      "summary_zh": "经过验证的美国公共部门安全团队现在可通过 AWS GovCloud 中的 Amazon Bedrock 使用 Claude Mythos 5.2、Opus 5.5 和 Sonnet 5.5 进行网络防御。Mythos 是 Anthropic 最先进的网络安全模型，而 GovCloud 是它首次提供服务的区域。获批客户还可将 Mythos 用于受 ITAR 约束的工作负载。",
+      "hn": {
+        "id": 50701430,
+        "type": "story",
+        "by": "lumpa",
+        "score": 164,
+        "descendants": 71,
+        "time": 1796053925,
+        "comments_url": "https://news.ycombinator.com/item?id=50701430"
+      },
+      "tags": [
+        "Security",
+        "AI"
+      ],
+      "hot_score": 0.46
+    },
+    {
+      "title_en": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "title_zh": "AlexNot：纯符号式 ARC-AGI-1/2 求解器",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 04:41 PT",
+      "image_url": null,
+      "summary_en": "AlexNot is presented as a pure-symbolic solver for ARC-AGI-1 and ARC-AGI-2 tasks.",
+      "summary_zh": "AlexNot 被介绍为一个用于 ARC-AGI-1 和 ARC-AGI-2 任务的纯符号式求解器。",
+      "hn": {
+        "id": 50699057,
+        "type": "story",
+        "by": "Eamarvac",
+        "score": 201,
+        "descendants": 28,
+        "time": 1796042517,
+        "comments_url": "https://news.ycombinator.com/item?id=50699057"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 0.45
+    },
+    {
+      "title_en": "RIP, Kovacs",
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
+      "title_zh": "安息吧，Kovacs",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 23:10 PT",
+      "image_url": null,
+      "summary_en": "After serving aphyr.com for 20 years, Kovacs—a Debian virtual machine on Linode—is being shut down. It hosted the author’s mail server, web server, and various small tools and projects. The shutdown accompanies a retrospective on the author’s long experience running Linux machines and self-hosted services.",
+      "summary_zh": "运行 aphyr.com 长达 20 年的 Kovacs——一台位于 Linode 上的 Debian 虚拟机——即将关闭。它承载了作者的邮件服务器、Web 服务器以及各种小工具和项目。关闭服务器的同时，作者也回顾了自己长期运行 Linux 机器和自托管服务的经历。",
+      "hn": {
+        "id": 50711706,
+        "type": "story",
+        "by": "robin_reala",
+        "score": 29,
+        "descendants": 10,
+        "time": 1796109021,
+        "comments_url": "https://news.ycombinator.com/item?id=50711706"
+      },
+      "hot_score": 0.38,
+      "tags": [
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "title_zh": "小心处理 WebP 图片中的敏感信息遮挡",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 21:03 PT",
+      "image_url": "https://octet-stream.net/assets/serious/webp/TW_left_censored.png",
+      "summary_en": "Redacting sensitive information from a lossy image format can allow the original pixels to bleed into the redacted area through compression. JPEG offers a relatively simple rule because the influence is contained within 8-by-8-pixel blocks, but WebP does not provide the same convenient boundary. A narrow cover placed over text may therefore fail to fully conceal it after WebP compression. The warning applies to anyone using WebP images to hide sensitive content.",
+      "summary_zh": "在有损图像格式中遮挡敏感信息时，压缩过程可能让原始像素渗入被遮挡区域。JPEG 相对容易处理，因为影响最多局限在 8×8 像素块内；但 WebP 没有同样方便的边界。因而，覆盖文字的窄色块在 WebP 压缩后可能无法完全隐藏原内容。任何使用 WebP 图片遮挡敏感信息的人都需要注意这一点。",
+      "hn": {
+        "id": 50710993,
+        "type": "story",
+        "by": "thombles",
+        "score": 31,
+        "descendants": 0,
+        "time": 1796101412,
+        "comments_url": "https://news.ycombinator.com/item?id=50710993"
+      },
+      "hot_score": 0.29,
+      "tags": [
+        "Privacy",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "End of Tidelift Support for Ransack",
+      "url": "https://github.com/activerecord-hackery/ransack/issues/1816",
+      "title_zh": "Ransack 的 Tidelift 支持终止",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 03:27 PT",
+      "image_url": "https://opengraph.githubassets.com/bccb257bb95072c48d18032a65465d1502db2e6e6de981a7a28589bce961acd5/activerecord-hackery/ransack",
+      "summary_en": "Tidelift support for the Ransack Ruby gem is ending. Ransack adds URL-based search parameters for filtering and sorting without requiring front-end JavaScript, and the project has reached 123,988,888 downloads. The announcement notes that many companies may be using the community-maintained software without paying for it.",
+      "summary_zh": "Ransack Ruby gem 的 Tidelift 支持即将终止。Ransack 通过 URL 中的搜索参数实现筛选和排序，无需编写前端 JavaScript，目前下载量已达到 123,988,888 次。公告指出，许多公司可能正在免费使用这一由社区维护的软件。",
+      "hn": {
+        "id": 50713556,
+        "type": "story",
+        "by": "sfc32",
+        "score": 5,
+        "descendants": 0,
+        "time": 1796124470,
+        "comments_url": "https://news.ycombinator.com/item?id=50713556"
+      },
+      "hot_score": 0.13,
+      "tags": [
+        "Open Source",
+        "Business",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+      "url": "https://github.com/Th0rgal/satmux",
+      "title_zh": "Satmux：通过 BBR TCP 多路复用让飞行中 Wi‑Fi 提速 3.6 倍",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 01:50 PT",
+      "image_url": "https://opengraph.githubassets.com/5c6d592aae2cc63a71a34281bd783fbd9d76d9a781476e120ed9c3e34342b6cb/Th0rgal/satmux",
+      "summary_en": "Satmux is a zero-dependency Python 3 TCP multiplexer and 1-RTT HTTP/TLS relay designed for high-latency geostationary inflight Wi-Fi. It combines warm BBR TCP multiplexing, 1-RTT Ground-TLS, and zlib. The system targets services including Inmarsat GX, Viasat, Panasonic, and SITA, and was measured over an Inmarsat GX Ka-band connection with roughly 620 ms round-trip latency.",
+      "summary_zh": "Satmux 是一个无外部依赖的 Python 3 TCP 多路复用器和 1-RTT HTTP/TLS 中继，专为高延迟的地球同步轨道飞行 Wi‑Fi 设计。它结合了预热式 BBR TCP 多路复用、1-RTT Ground-TLS 和 zlib。该系统面向 Inmarsat GX、Viasat、Panasonic 和 SITA 等服务，并在往返延迟约 620 毫秒的 Inmarsat GX Ka 波段连接上进行了测试。",
+      "hn": {
+        "id": 50686422,
+        "type": "story",
+        "by": "joshcsimmons",
+        "score": 147,
+        "descendants": 27,
+        "time": 1795945816,
+        "comments_url": "https://news.ycombinator.com/item?id=50686422"
+      },
+      "hot_score": 0.1,
+      "tags": [
+        "Programming",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Nuclear magnetic resonance on a single atom with a local probe",
+      "url": "https://www.nature.com/articles/s41467-026-78801-5",
+      "title_zh": "用局部探针对单个原子进行核磁共振",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 04:41 PT",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-78801-5/MediaObjects/41467_2026_78801_Fig1_HTML.png",
+      "summary_en": "Researchers used electron-nuclear double resonance with a scanning tunnelling microscope to resolve nuclear-spin transitions in a single atom on a surface. They studied a single isotope of titanium-47, whose nuclear spin is I = 5/2, in a regime of weak electron-nuclear hybridization. Measurements and numerical analysis revealed the system’s hyperfine and quadrupole couplings. The work demonstrates atomic-scale access to nuclear magnetic resonance using a local probe.",
+      "summary_zh": "研究人员利用扫描隧道显微镜结合电子—核双共振，解析了表面单个原子的核自旋跃迁。他们研究的是一个钛-47 同位素原子，其核自旋为 I = 5/2，并处于电子—核弱杂化状态。测量和数值分析揭示了该系统中的超精细耦合与四极耦合。这项工作展示了利用局部探针对原子尺度核磁共振进行探测的能力。",
+      "hn": {
+        "id": 50699056,
+        "type": "story",
+        "by": "Cilan798",
+        "score": 46,
+        "descendants": 3,
+        "time": 1796042516,
+        "comments_url": "https://news.ycombinator.com/item?id=50699056"
+      },
+      "hot_score": 0.1,
+      "tags": [
+        "Science",
+        "Energy"
+      ]
+    },
+    {
+      "title_en": "iOS on iPod Nano",
+      "url": "https://github.com/nfzerox/iOSOniPodNano",
+      "title_zh": "在 iPod nano 上运行 iOS",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 06:54 PT",
+      "image_url": "https://opengraph.githubassets.com/8c9dfe879e4cb5ea8795f929e84180ed6ad285f4bb48a2df5a5b87dfd8c53202/nfzerox/iOSOniPodNano",
+      "summary_en": "This project brings iPhone OS 1 through iOS 10 to the seventh-generation iPod nano, a 31-gram device. It supports features including GPU acceleration, multitouch, storage, audio, microphone, accelerometer, and USB. The project invites contributions and setup sharing.",
+      "summary_zh": "这个项目将 iPhone OS 1 至 iOS 10 移植到重 31 克的第七代 iPod nano 上。它支持 GPU 加速、多点触控、存储、音频、麦克风、加速度计和 USB 等功能。项目欢迎贡献代码并分享使用配置。",
+      "hn": {
+        "id": 50678290,
+        "type": "story",
+        "by": "msephton",
+        "score": 206,
+        "descendants": 72,
+        "time": 1795877664,
+        "comments_url": "https://news.ycombinator.com/item?id=50678290"
+      },
+      "tags": [
+        "Hardware"
+      ],
+      "hot_score": 0.09
+    },
+    {
+      "title_en": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+      "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+      "title_zh": "吃了太多鸡而胖到飞不起来的“胖大婶”鹰终于重获自由",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 10:17 PT",
+      "image_url": null,
+      "summary_en": "A hawk known as “Big Fat Lady” became too heavy to fly after eating too many chickens, but has now flown free again.",
+      "summary_zh": "一只名为“胖大婶”的鹰因吃了太多鸡而胖到无法飞行，如今已经重新飞向自由。",
+      "hn": {
+        "id": 50680403,
+        "type": "story",
+        "by": "randycupertino",
+        "score": 100,
+        "descendants": 33,
+        "time": 1795889836,
+        "comments_url": "https://news.ycombinator.com/item?id=50680403"
+      },
+      "hot_score": 0.05,
+      "tags": [
+        "Entertainment"
+      ]
+    },
+    {
+      "title_en": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+      "url": "https://fat16.asciitweezers.com/",
+      "title_zh": "Show HN：理解 FAT16——交互式文件系统讲解",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 08:00 PT",
+      "image_url": "https://fat16.asciitweezers.com/og.png",
+      "summary_en": "This explorable explanation teaches the FAT16 filesystem through text and interactive components. Users can modify structures, read files, inspect underlying bytes, and play a minigame that involves manually defragmenting a disk.",
+      "summary_zh": "这个可探索式教程通过文字和互动组件讲解 FAT16 文件系统。用户可以修改结构、读取文件、查看底层字节，并通过一个手动整理磁盘碎片的小游戏进行练习。",
+      "hn": {
+        "id": 50678938,
+        "type": "story",
+        "by": "giant_fern",
+        "score": 102,
+        "descendants": 16,
+        "time": 1795881601,
+        "comments_url": "https://news.ycombinator.com/item?id=50678938"
+      },
+      "tags": [
+        "Show HN",
+        "Education"
+      ],
+      "hot_score": 0.04
+    },
+    {
+      "title_en": "The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives",
+      "url": "https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/",
+      "title_zh": "肯尼亚人日常生活中被付费佩戴的摄像头帽",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 16:03 PT",
+      "image_url": "https://cdn.tuko.co.ke/images/1200x675/bee5e79eea0209f3.jpeg?v=1",
+      "summary_en": "People in Nairobi are reportedly being paid to wear camera-equipped caps while going about their daily activities. The recordings are said to be intended for AI training. The practice has prompted questions about privacy, consent, and how the collected data will be used.",
+      "summary_zh": "据报道，内罗毕有人获付费佩戴带摄像头的帽子，在日常活动中进行拍摄。据称，这些录像将用于 AI 训练。这种做法引发了人们对隐私、同意以及所收集数据用途的疑问。",
+      "hn": {
+        "id": 50683523,
+        "type": "story",
+        "by": "gnabgib",
+        "score": 85,
+        "descendants": 68,
+        "time": 1795910596,
+        "comments_url": "https://news.ycombinator.com/item?id=50683523"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Privacy",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Chez Scheme from a Clojurian Perspective",
+      "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
+      "title_zh": "从 Clojurian 视角看 Chez Scheme",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 20:30 PT",
+      "image_url": "https://get-aksh.com/aksh.png",
+      "summary_en": "The author reviews a year of using Chez Scheme while developing a rich-text editor. With prior Clojure experience but concerns about startup time, the author chose Chez Scheme and Common Lisp while learning about continuations and hygienic macros. The transition involved adjusting to Scheme’s extensive use of lists and parentheses.",
+      "summary_zh": "作者回顾了开发富文本编辑器期间使用 Chez Scheme 一年的经历。由于熟悉 Clojure 但担心启动时间，作者在学习 continuation 和卫生宏时选择了 Chez Scheme 与 Common Lisp。适应过程包括习惯 Scheme 大量使用列表和括号。",
+      "hn": {
+        "id": 50685007,
+        "type": "story",
+        "by": "pushpankar",
+        "score": 60,
+        "descendants": 42,
+        "time": 1795926622,
+        "comments_url": "https://news.ycombinator.com/item?id=50685007"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming",
+        "Startups"
+      ]
+    },
+    {
+      "title_en": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "title_zh": "代理指令文件的指数级增长",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 06:10 PT",
+      "image_url": "https://homes.cs.washington.edu/~reshabh/ReshabhDP.png",
+      "summary_en": "The number of AGENTS.md files on GitHub grew roughly 70-fold in 15 months, reflecting the spread of instruction files for coding agents. The author contrasts these agents with earlier coding assistants: agents such as Claude Code and Codex can edit files, run commands, and test changes autonomously. The growth has outpaced guarantees that coding agents will actually follow the rules written in those files. This creates a gap between documenting agent instructions and enforcing them.",
+      "summary_zh": "GitHub 上的 AGENTS.md 文件数量在 15 个月内增长了约 70 倍，反映出面向编程代理的指令文件正在普及。作者将这类代理与早期编程助手作对比：Claude Code 和 Codex 等代理可以自主编辑文件、运行命令并测试修改。与此同时，文件数量的增长并没有带来编程代理一定遵守其中规则的保证。这造成了记录代理指令与真正执行这些指令之间的落差。",
+      "hn": {
+        "id": 50688056,
+        "type": "story",
+        "by": "reshabh",
+        "score": 53,
+        "descendants": 32,
+        "time": 1795961450,
+        "comments_url": "https://news.ycombinator.com/item?id=50688056"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "AI",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Reading unreadable tapes: A universal reader for mini QIC cartridges",
+      "url": "https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader",
+      "title_zh": "读取无法读取的磁带：迷你 QIC 磁带盒的通用读取器",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 18:47 PT",
+      "image_url": "https://dmitrybrant.com/images/PXL_20261128_192758679.jpg",
+      "summary_en": "The project develops methods for recovering data from mini QIC tape cartridges. It grew out of an attempt to read DC2000 cartridges, among the earliest versions of the mini quarter-inch format. The author already had compatible tape drives and control software, but the recovery task became a broader effort toward a universal reader.",
+      "summary_zh": "这个项目致力于研究从迷你 QIC 磁带盒中恢复数据的方法。它源于一次读取 DC2000 磁带盒的尝试；DC2000 属于这种迷你四分之一英寸磁带格式的早期版本。作者原本已经拥有兼容的磁带驱动器和控制软件，但这项恢复工作逐渐发展成构建通用读取器的更大尝试。",
+      "hn": {
+        "id": 50684523,
+        "type": "story",
+        "by": "zdw",
+        "score": 54,
+        "descendants": 6,
+        "time": 1795920425,
+        "comments_url": "https://news.ycombinator.com/item?id=50684523"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "title_zh": "使用 Perfetto、SQL 和 AI 代理查找并修复 Android 内存泄漏",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 08:07 PT",
+      "image_url": "https://perfetto.dev/blog/media/hunting-android-memory-leaks/cover.png",
+      "summary_en": "The report presents a workflow for finding Android memory leaks with interactive dominator flamegraphs, large-scale BigTrace queries, and AI coding agents. A single unregistered callback can retain a destroyed Fragment, its view hierarchy, and tens of megabytes of decoded bitmap buffers. Repeated leaks can cause aggressive garbage-collection pauses, background process kills by lmkd, or an OutOfMemoryError. AI agents can trace a retained heap object to the faulty Kotlin line and write a regression test.",
+      "summary_zh": "这篇文章介绍了一套查找 Android 内存泄漏的流程，结合交互式支配者火焰图、大规模 BigTrace 查询和 AI 编程代理。一个未注销的回调就可能 удерж留已销毁的 Fragment、其视图层级以及数十 MB 的解码位图缓冲区。类似泄漏反复发生时，可能导致频繁的垃圾回收暂停、lmkd 终止后台进程，甚至触发 OutOfMemoryError。AI 代理可以将仍被堆引用的对象追溯到出错的 Kotlin 代码行，并编写回归测试。",
+      "hn": {
+        "id": 50701614,
+        "type": "story",
+        "by": "lalitmaganti",
+        "score": 10,
+        "descendants": 1,
+        "time": 1796054832,
+        "comments_url": "https://news.ycombinator.com/item?id=50701614"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming",
+        "AI",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "title_zh": "罗尔德·达尔对神经外科的贡献：Wade-Dahl-Till 分流器",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 12:26 PT",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/us_flag.svg",
+      "summary_en": "The available publication record shows that it was received and accepted in September 2010 and issued in 2011.",
+      "summary_zh": "这篇文章介绍罗尔德·达尔通过 Wade-Dahl-Till 分流器对神经外科作出的贡献。现有出版记录显示，文章于 2010 年 9 月收到并接受，并于 2011 年刊出。",
+      "hn": {
+        "id": 50681678,
+        "type": "story",
+        "by": "thunderbong",
+        "score": 46,
+        "descendants": 5,
+        "time": 1795897606,
+        "comments_url": "https://news.ycombinator.com/item?id=50681678"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Health",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Adhesive coatings in naval archaeology: Materials from Roman Republican wreck",
+      "url": "https://www.frontiersin.org/journals/materials/articles/10.3389/fmats.2026.1758862/full",
+      "title_zh": "海军考古中的黏合涂层：罗马共和国时期沉船上的材料",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 05:23 PT",
+      "image_url": "https://www.frontiersin.org/api/ipx/w=1200&f=png&v=14/https://www.frontiersin.org/files/Articles/1758862/fmats-13-1758862-HTML-r1/image_m/fmats-13-1758862-g001.jpg",
+      "summary_en": "The study examines adhesive coatings used in naval archaeology, focusing on materials from a Roman Republican wreck. It places these materials in the broader context of waterproofing and protecting a vessel’s hull from water.",
+      "summary_zh": "这项研究考察海军考古中的黏合涂层，重点关注一艘罗马共和国时期沉船上的材料。研究将这些材料置于船舶防水和保护船体免受水侵蚀的背景下。",
+      "hn": {
+        "id": 50687678,
+        "type": "story",
+        "by": "bookofjoe",
+        "score": 24,
+        "descendants": 0,
+        "time": 1795958599,
+        "comments_url": "https://news.ycombinator.com/item?id=50687678"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Science"
+      ]
+    }
+  ]
+}

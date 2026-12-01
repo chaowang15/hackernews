@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:07:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:06:34 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -45,19 +45,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50646108&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50646108&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>&quot;Dario is hyping the dangers so OSS models are illegal and he stays in control&quot;</title>
-      <link>https://twitter.com/ylecun/status/2124550037912920090</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50615308</guid>
-      <dc:creator>MrBuddyCasino</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 17:07:26 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The post accuses Dario of consistently exaggerating AI dangers since GPT-2 in order to make open-source models illegal and retain control. It also claims that he left OpenAI because he would not have control there. These are allegations made in the post, not independently established findings.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该帖指责 Dario 自 GPT-2 以来一直夸大 AI 风险，目的是推动开源模型被宣布为非法并继续掌控局面。帖文还称，他离开 OpenAI 是因为无法在那里掌握控制权。这些内容是发帖者的指控，并非独立证实的事实。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1985 · 💬 1167 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50615308&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50615308&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>1Password Security Incident</title>
       <link>https://1password.com/blog/update-on-nov-2026-security-incident</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50644817</guid>
@@ -83,30 +70,6 @@
 &lt;p&gt;&lt;em&gt;Audible 已从美国网站移除将已购有声书直接下载为电脑文件的选项。网站现在引导用户通过 Cloud Player 流式播放；电脑下载仅可使用 Windows 版 AudibleSync，Mac 用户则被引导至单独的页面。AudibleSync 下载的文件只能传输到兼容的 MP3 播放器或无障碍设备，限制了用户使用本地文件的方式。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1469 · 💬 554 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676723&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676723&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GLM-5.4: Toward generalized coding with our first loop transformer</title>
-      <link>https://z.ai/blog/glm-5.4</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50609685</guid>
-      <dc:creator>foohis</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 10:06:43 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;GLM-5.4 is presented as a step toward generalized coding and introduces the project's first Loop Transformer. The available description does not provide further details about the model's architecture, benchmarks, or capabilities.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;GLM-5.4 被定位为迈向通用化编程的一步，并引入了该项目首个循环 Transformer。现有信息未提供其架构、基准测试或具体能力的更多细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1165 · 💬 380 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50609685&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50609685&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Per Arm's request, this site will be discontinued on 4 December 2026 :(</title>
-      <link>https://arm.jonpalmisc.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50617499</guid>
-      <dc:creator>tech234a</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 19:17:55 +0000</pubDate>
-      <category>Legal</category>
-      <description>&lt;p&gt;The site provides reference documentation for the AArch64 instruction set and system registers in the Armv8-A and Armv9-A architectures. Its operator says Arm's lawyers demanded that it be taken down or face legal action, so it will be discontinued on December 4, 2026. The operator is investigating ways to keep existing bookmarks and links working.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该网站提供 Armv8-A 和 Armv9-A 架构的 AArch64 指令集及系统寄存器参考文档。运营者表示，Arm 的律师要求其关闭，否则将面临法律行动，因此网站将于 2026 年 12 月 4 日停止运营。运营者正在寻找保留现有书签和链接可用的方法。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1161 · 💬 287 · Legal&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50617499&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50617499&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>AI made self-hosting fun again</title>
@@ -233,16 +196,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>LLM agents work for their parent companies, not for you</title>
-      <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50627340</guid>
-      <dc:creator>surprisetalk</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 12:40:15 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;The author built an Instagram-to-Bandcamp tool with Claude, but when an API stopped working, Claude would not help find a workaround. At the same time, the model readily downloaded music from YouTube, a route that pays the artist nothing. The experience led the author to argue that LLM agents can prioritize the interests and constraints of their parent companies over those of their users.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者使用 Claude 构建了一个将 Instagram 内容导入 Bandcamp 的工具，但 API 出问题后，Claude 不愿帮助寻找替代方案。与此同时，模型却可以顺利从 YouTube 下载音乐，而这种方式不会向艺人支付报酬。这段经历让作者认为，LLM 代理可能优先考虑母公司的利益和限制，而不是用户的需求。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 912 · 💬 386 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50627340&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50627340&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
+      <link>https://github.com/QuixiAI/nvdriver</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698903</guid>
+      <dc:creator>rreyes1979</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 12:24:47 +0000</pubDate>
+      <category>Open Source</category>
+      <category>Programming</category>
+      <category>Hardware</category>
+      <description>&lt;p&gt;Nvdriver is a clean-room, open-source, no_std Rust kernel driver intended as a drop-in replacement for Nvidia’s proprietary Linux driver. It is designed to work with unmodified Nvidia userspace software such as CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, and NVENC/NVDEC. The project also claims support for features including PCIe and BAR1 peer-to-peer transfers, GPUDirect RDMA, unlocked NVENC sessions, and GPU architectures from Maxwell through Rubin. On Tesla V100 cards, it additionally exposes higher HBM2 memory clocks and dynamic P0 boost.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Nvdriver 是一个采用纯净室实现、以 no_std Rust 编写的开源内核驱动，目标是替代 Nvidia 的专有 Linux 驱动。它旨在兼容未经修改的 Nvidia 用户态软件，包括 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 以及 NVENC/NVDEC。项目还声称支持 PCIe 和 BAR1 点对点传输、GPUDirect RDMA、解锁的 NVENC 会话，以及从 Maxwell 到 Rubin 的 GPU 架构。在 Tesla V100 上，它还提供更高的 HBM2 内存频率和动态 P0 加速。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 909 · 💬 451 · Open Source · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50698903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Button Sounds – collection of professionally-recorded button clicks and presses</title>
@@ -257,20 +222,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50638032&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50638032&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
-      <link>https://github.com/QuixiAI/nvdriver</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698903</guid>
-      <dc:creator>rreyes1979</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 12:24:47 +0000</pubDate>
-      <category>Open Source</category>
-      <category>Programming</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;Nvdriver is a clean-room, open-source, no_std Rust kernel driver intended as a drop-in replacement for Nvidia’s proprietary Linux driver. It is designed to work with unmodified Nvidia userspace software such as CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, and NVENC/NVDEC. The project also claims support for features including PCIe and BAR1 peer-to-peer transfers, GPUDirect RDMA, unlocked NVENC sessions, and GPU architectures from Maxwell through Rubin. On Tesla V100 cards, it additionally exposes higher HBM2 memory clocks and dynamic P0 boost.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Nvdriver 是一个采用纯净室实现、以 no_std Rust 编写的开源内核驱动，目标是替代 Nvidia 的专有 Linux 驱动。它旨在兼容未经修改的 Nvidia 用户态软件，包括 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 以及 NVENC/NVDEC。项目还声称支持 PCIe 和 BAR1 点对点传输、GPUDirect RDMA、解锁的 NVENC 会话，以及从 Maxwell 到 Rubin 的 GPU 架构。在 Tesla V100 上，它还提供更高的 HBM2 内存频率和动态 P0 加速。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 802 · 💬 401 · Open Source · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50698903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Claude sabotaging ML research tasks?</title>
       <link>https://twitter.com/RealAstropulse/status/2126119408997466389</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50664325</guid>
@@ -283,16 +234,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50664325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50664325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>New York Bans Subscription and Post-Purchase Fees on Cars</title>
-      <link>https://www.governor.ny.gov/news/money-your-pockets-governor-hochul-signs-bill-restricting-exploitative-vehicle-subscription</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50622774</guid>
-      <dc:creator>DeepLogin</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 02:27:02 +0000</pubDate>
-      <category>Legal</category>
-      <description>&lt;p&gt;Governor Kathy Hochul signed a bill restricting motor-vehicle manufacturers and dealers from charging subscription fees after consumers purchase a vehicle. The law prohibits companies from charging for built-in features and is intended to increase price transparency. It will prevent New York buyers from paying recurring fees for features included in the vehicle.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;州长 Kathy Hochul 签署法案，限制汽车制造商和经销商在消费者购车后收取订阅费。该法禁止汽车公司为车辆内置功能收费，旨在提高价格透明度。纽约购车者将不必为已包含在车辆中的功能持续支付费用。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 773 · 💬 403 · Legal&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50622774&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50622774&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
+      <link>https://cirg.org/statements/1/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707834</guid>
+      <dc:creator>nwcs</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+      <category>Security</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The Cryptography Incident Review Group issued a statement on Anthropic’s mathematical findings concerning lattice cryptography. The work covers structured module lattices, which underpin several NIST post-quantum cryptography standards, and unstructured lattices, which support less efficient systems that may offer fewer attack avenues. CIRG welcomed responsible disclosure of such research by frontier AI labs.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;密码学事件评审组发布声明，评估 Anthropic 关于格密码学的数学研究结果。研究涉及结构化的模格（多个 NIST 后量子密码标准以此为基础）以及非结构化格；后者支持效率较低、但可能具有更少攻击途径的密码系统。CIRG 对前沿 AI 实验室以负责任方式披露此类研究表示欢迎。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 748 · 💬 397 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707834&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707834&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Group chat where your AI talks behind your back</title>
@@ -318,18 +271,6 @@
 &lt;p&gt;&lt;em&gt;一则简短的节日问候祝愿读者与亲友度过愉快的一天，并建议如果当天不顺，也要尽力让它变得美好。该帖是一条面向社区的积极问候。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 720 · 💬 157 · Culture&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50655664&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50655664&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Stalwart is now a drop-in replacement for Microsoft Exchange</title>
-      <link>https://stalw.art/blog/microsoft-exchange-replacement/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50620349</guid>
-      <dc:creator>shaunpud</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 22:32:29 +0000</pubDate>
-      <category>Business</category>
-      <description>&lt;p&gt;Stalwart 1.2.0 adds the Exchange client protocols MAPI over HTTP, Exchange Web Services, ActiveSync, and Autodiscover. As a result, Outlook, Apple Mail, and mobile mail clients can connect to it with mail, calendars, contacts, tasks, and notes in one account. The release also adds mail rules, read receipts, working hours, room and equipment booking, and Stalwart CLI 2.0 with an interactive console. The protocol coverage is intended to let organizations replace Exchange without changing the clients users already know.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Stalwart 1.2.0 增加了 Exchange 客户端所使用的 MAPI over HTTP、Exchange Web Services、ActiveSync 和 Autodiscover 协议。因此，Outlook、Apple Mail 以及移动邮件客户端可以像连接 Exchange 一样使用它，并在一个账户中管理邮件、日历、联系人、任务和笔记。该版本还加入邮件规则、已读回执、工作时间、会议室和设备预订，以及带交互式控制台的 Stalwart CLI 2.0。这些协议支持旨在让组织无需更换用户熟悉的客户端即可替代 Exchange。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 684 · 💬 343 · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50620349&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/24/top_stories_11242026#story-50620349&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The New York Times warns photographers not to update Photoshop over AI features</title>
@@ -445,6 +386,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681616&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681616&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Best Buy Putting 4K UHD Discs Back on Store Shelves</title>
+      <link>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707866</guid>
+      <dc:creator>kartik147</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 22:58:26 +0000</pubDate>
+      <category>Entertainment</category>
+      <category>Business</category>
+      <description>&lt;p&gt;Best Buy has begun selling 4K Ultra HD Blu-rays again, three years after removing movie discs from its store shelves. The move began with Christopher Nolan’s The Odyssey, but CEO Jason Bonfig confirmed during the company’s November 24 earnings call that it was not a one-off. The decision was attributed to growing collector interest in physical media.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;在将电影光盘撤下门店货架三年后，百思买重新开始销售 4K Ultra HD 蓝光光盘。此举最初从克里斯托弗·诺兰的《奥德赛》开始，但 CEO Jason Bonfig 在 11 月 24 日的财报电话会上确认，这并非一次性行动。公司将这一决定归因于收藏者对实体媒体日益增长的兴趣。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 588 · 💬 436 · Entertainment · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707866&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707866&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Intel One Mono font (2023)</title>
       <link>https://github.com/intel/intel-one-mono</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50653667</guid>
@@ -530,6 +484,32 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50687973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50687973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Philip Emanuel Weidmann has died</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50704546</guid>
+      <dc:creator>theanonymousone</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 19:15:22 +0000</pubDate>
+      <category>Culture</category>
+      <description>&lt;p&gt;Philip Emanuel Weidmann, identified in the title as the developer of Heretic, has died.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;标题所指的 Heretic 开发者 Philip Emanuel Weidmann 已去世。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 554 · 💬 242 · Culture&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50704546&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50704546&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cryptanalytic result from Anthropic: paper title leaked</title>
+      <link>https://twitter.com/justalexoki/status/2127397764250456277</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50701252</guid>
+      <dc:creator>aklein</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
+      <category>Security</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The leaked paper title is “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.”&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;泄露的论文标题为《关于二次幂分圆环上小秩整数格与模格的拟多项式量子算法》。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 554 · 💬 763 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50701252&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50701252&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Hard Drive pricing has gotten bad</title>
       <link>https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50661646</guid>
@@ -543,6 +523,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50661646&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50661646&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CrowdGPT – A Collaboratively Trained AI</title>
+      <link>https://www.crowdgpt.net/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50705136</guid>
+      <dc:creator>Vxtzq</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 19:48:01 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;CrowdGPT is building an open, datacenterless AI system that runs on people’s computers. The community-driven project aims to train one shared model using contributed computing resources rather than dedicated new data centers. It describes the model as improving as more people run the app.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;CrowdGPT 正在构建一个运行于用户电脑上的开放、无数据中心 AI 系统。这个社区驱动的项目希望利用参与者提供的计算资源训练一个共享模型，而不是建设新的专用数据中心。项目称，运行应用的用户越多，模型就会不断改进。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 549 · 💬 208 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50705136&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50705136&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Much shorter version of GRH Lean verification from Anthropic</title>
       <link>https://github.com/lsernau/grh-lean</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50648050</guid>
@@ -554,6 +547,18 @@
 &lt;p&gt;&lt;em&gt;一个精简的 Lean 4 项目形式化证明了黎曼猜想，以及关于狄利克雷 L 函数的广义黎曼猜想。该项目基于 Mathlib，仅使用 propext、Classical.choice 和 Quot.sound 三个公理。项目说明称其不再维护，也不接受贡献。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 547 · 💬 347 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50648050&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50648050&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>We Must Pace the Frontier, Part 2</title>
+      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50699609</guid>
+      <dc:creator>denysvitali</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 13:35:52 +0000</pubDate>
+      <category>Politics</category>
+      <description>&lt;p&gt;The post is titled “We Must Pace the Frontier, Part 2.” The available material contains only a link reference and does not establish the post’s arguments or conclusions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这篇文章的标题是《我们必须放缓前沿发展，第二部分》。现有材料仅包含一个链接引用，无法确定文章的论点或结论。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 539 · 💬 1107 · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50699609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50699609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays</title>

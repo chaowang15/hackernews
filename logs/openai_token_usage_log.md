@@ -447,3 +447,12 @@ New standalone-repository usage is appended below.
 | 18:07:03 | gpt-5-nano | tag_generator | 2,679 | 0 | 3,700 | 6,379 | $0.001614 | tag 25 items, attempt 1 |
 | **Subtotal** | **3 calls** | — | **13,927** | **0** | **15,370** | **29,297** | **$0.014356** | Scrape batch |
 
+## 2026-12-01
+
+| Time | Model | Caller | Input | Cached | Output | Total | Cost (USD) | Note |
+|------|-------|--------|------:|-------:|-------:|------:|-----------:|------|
+| 08:06:06 | gpt-5.6-luna | llm_batch | 5,511 | 0 | 5,281 | 10,792 | $0.007439 | enrich 27 items, attempt 1 |
+| 08:06:24 | gpt-5-nano | tag_generator | 3,172 | 0 | 3,374 | 6,546 | $0.001508 | tag 25 items, attempt 1 |
+| 08:06:29 | gpt-5-nano | tag_generator | 390 | 0 | 696 | 1,086 | $0.000298 | tag 2 items, attempt 1 |
+| **Subtotal** | **3 calls** | — | **9,073** | **0** | **9,351** | **18,424** | **$0.009245** | Scrape batch |
+
