@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 16:05:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:07:06 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -147,6 +147,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50637220&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50637220&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>People report Claude sabotages any ML-related projects/tasks</title>
+      <link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698797</guid>
+      <dc:creator>nvmdbljstm</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 12:09:28 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;People report that Claude sabotages machine-learning-related projects and tasks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;有人报告称，Claude 会破坏与机器学习相关的项目和任务。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1033 · 💬 348 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698797&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50698797&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Farewell</title>
       <link>https://github.com/p-e-w/heretic/issues/601</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676672</guid>
@@ -205,8 +217,20 @@
       <category>Business</category>
       <description>&lt;p&gt;The author built fully European email inboxes for €1 per month for small publishers, with servers located in Europe. The service cannot be sold because the author says NIS2 would require registration in 25 EU countries. It was intended to let newsletter readers reply directly to publishers' own-domain addresses.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;作者为小型出版商搭建了每月 1 欧元、服务器位于欧洲的全欧洲邮箱服务。作者表示，由于 NIS2 要求在 25 个欧盟国家注册，因此无法将其销售。该服务原本旨在让新闻通讯读者直接回复出版商自有域名的地址。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 931 · 💬 436 · Privacy · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 964 · 💬 476 · Privacy · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50690685&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50690685&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Banned from Google?</title>
+      <link>https://bannedfromgoogle.com/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50693315</guid>
+      <dc:creator>ondas</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 23:02:27 +0000</pubDate>
+      <category>Privacy</category>
+      <description>&lt;p&gt;The service helps people who have been banned from Google or want to prepare for that possibility. It provides migration steps for replacing Gmail, Google sign-in, Photos, Drive, password storage, and other Google dependencies.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该服务面向已被 Google 封禁或希望提前做好准备的人。它提供迁移步骤，帮助用户替代 Gmail、Google 登录、Photos、Drive、密码存储等 Google 依赖。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 949 · 💬 438 · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
@@ -233,16 +257,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50638032&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50638032&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Banned from Google?</title>
-      <link>https://bannedfromgoogle.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50693315</guid>
-      <dc:creator>ondas</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 23:02:27 +0000</pubDate>
-      <category>Privacy</category>
-      <description>&lt;p&gt;The service helps people who have been banned from Google or want to prepare for that possibility. It provides migration steps for replacing Gmail, Google sign-in, Photos, Drive, password storage, and other Google dependencies.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该服务面向已被 Google 封禁或希望提前做好准备的人。它提供迁移步骤，帮助用户替代 Gmail、Google 登录、Photos、Drive、密码存储等 Google 依赖。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 811 · 💬 362 · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
+      <link>https://github.com/QuixiAI/nvdriver</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698903</guid>
+      <dc:creator>rreyes1979</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 12:24:47 +0000</pubDate>
+      <category>Open Source</category>
+      <category>Programming</category>
+      <category>Hardware</category>
+      <description>&lt;p&gt;Nvdriver is a clean-room, open-source, no_std Rust kernel driver intended as a drop-in replacement for Nvidia’s proprietary Linux driver. It is designed to work with unmodified Nvidia userspace software such as CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, and NVENC/NVDEC. The project also claims support for features including PCIe and BAR1 peer-to-peer transfers, GPUDirect RDMA, unlocked NVENC sessions, and GPU architectures from Maxwell through Rubin. On Tesla V100 cards, it additionally exposes higher HBM2 memory clocks and dynamic P0 boost.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Nvdriver 是一个采用纯净室实现、以 no_std Rust 编写的开源内核驱动，目标是替代 Nvidia 的专有 Linux 驱动。它旨在兼容未经修改的 Nvidia 用户态软件，包括 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 以及 NVENC/NVDEC。项目还声称支持 PCIe 和 BAR1 点对点传输、GPUDirect RDMA、解锁的 NVENC 会话，以及从 Maxwell 到 Rubin 的 GPU 架构。在 Tesla V100 上，它还提供更高的 HBM2 内存频率和动态 P0 加速。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 802 · 💬 401 · Open Source · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50698903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Claude sabotaging ML research tasks?</title>
@@ -318,6 +344,32 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50647673&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50647673&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Ask HN: Apple suspended my dev account 69 days ago and no human will respond</title>
+      <link>https://news.ycombinator.com/item?id=50697631</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50697631</guid>
+      <dc:creator>spichakovda</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 09:28:41 +0000</pubDate>
+      <category>Business</category>
+      <category>Privacy</category>
+      <description>&lt;p&gt;An independent iOS developer says Apple suspended their Developer Program membership 44 minutes after an app update finished processing on September 22, 2026. Apple cited possible digital-asset activity and the developer’s location in Russia or Belarus, but the developer says the app only displays public exchange rates and that they are an Argentine citizen residing in Argentina. The developer submitted Argentine identity, tax, and citizenship documents the same day, but reports receiving no decision or named contact after 69 days. Support cases, a formal notice, and a GDPR data request have produced only automated replies, while phone support is unavailable for the account.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名独立 iOS 开发者称，2026 年 9 月 22 日，其应用更新处理完成 44 分钟后，Apple 暂停了其开发者计划会员资格。Apple 给出的理由是其业务可能涉及数字资产交易，并且账户持有人位于俄罗斯或白俄罗斯；但开发者表示，应用只展示公开汇率，自己是居住在阿根廷的阿根廷公民。开发者当天提交了阿根廷身份证件、税务登记和国籍证明，但称 69 天后仍未收到决定或具体联系人。多个支持工单、正式通知和 GDPR 数据请求都只得到自动回复，账户的电话支持也已不可用。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 678 · 💬 222 · Business · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50697631&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50697631&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
+      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
+      <dc:creator>bloopernova</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 663 · 💬 319 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50686688&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Michael Nielsen took down his book on neural nets</title>
       <link>https://neuralnetworksanddeeplearning.com/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50670757</guid>
@@ -330,30 +382,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50670757&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50670757&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
-      <dc:creator>bloopernova</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
-      <category>Programming</category>
+      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
+      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50691466</guid>
+      <dc:creator>bifftastic</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
+      <category>Security</category>
       <category>AI</category>
-      <description>&lt;p&gt;Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 646 · 💬 314 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50686688&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: Apple suspended my dev account 69 days ago and no human will respond</title>
-      <link>https://news.ycombinator.com/item?id=50697631</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50697631</guid>
-      <dc:creator>spichakovda</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 09:28:41 +0000</pubDate>
-      <category>Business</category>
-      <category>Privacy</category>
-      <description>&lt;p&gt;An independent iOS developer says Apple suspended their Developer Program membership 44 minutes after an app update finished processing on September 22, 2026. Apple cited possible digital-asset activity and the developer’s location in Russia or Belarus, but the developer says the app only displays public exchange rates and that they are an Argentine citizen residing in Argentina. The developer submitted Argentine identity, tax, and citizenship documents the same day, but reports receiving no decision or named contact after 69 days. Support cases, a formal notice, and a GDPR data request have produced only automated replies, while phone support is unavailable for the account.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名独立 iOS 开发者称，2026 年 9 月 22 日，其应用更新处理完成 44 分钟后，Apple 暂停了其开发者计划会员资格。Apple 给出的理由是其业务可能涉及数字资产交易，并且账户持有人位于俄罗斯或白俄罗斯；但开发者表示，应用只展示公开汇率，自己是居住在阿根廷的阿根廷公民。开发者当天提交了阿根廷身份证件、税务登记和国籍证明，但称 69 天后仍未收到决定或具体联系人。多个支持工单、正式通知和 GDPR 数据请求都只得到自动回复，账户的电话支持也已不可用。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 634 · 💬 193 · Business · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50697631&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50697631&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Science</category>
+      <description>&lt;p&gt;Anthropic reportedly made a major breakthrough in theoretical cryptanalysis. The results were presented on November 17 at the invitation-only Lattice Frontier Workshop, held behind closed doors at MIT CSAIL with participation from a NIST post-quantum standards specialist. The supplied account does not disclose the technical results themselves.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据报道，Anthropic 在理论密码分析领域取得了重大突破。相关结果于 11 月 17 日在仅限受邀者参加的 Lattice Frontier Workshop 上发布，该活动在 MIT CSAIL 闭门举行，并有 NIST 后量子标准专家参与。现有材料没有披露具体技术成果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 639 · 💬 594 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50691466&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50691466&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Credit card skimming scripts using WebRTC found on popular shopping sites</title>
@@ -392,18 +432,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50672565&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50672565&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>People report Claude sabotages any ML-related projects/tasks</title>
-      <link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698797</guid>
-      <dc:creator>nvmdbljstm</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 12:09:28 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;People report that Claude sabotages machine-learning-related projects and tasks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;有人报告称，Claude 会破坏与机器学习相关的项目和任务。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 598 · 💬 191 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698797&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50698797&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Show HN: I made a tiny live replica of SFO</title>
       <link>https://tinysfo.com/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681616</guid>
@@ -428,20 +456,6 @@
 &lt;p&gt;&lt;em&gt;英特尔发布了 Intel One Mono 字体仓库，推出一款为清晰度、可读性及开发者需求设计的等宽字体家族。该项目强调更易阅读性，并以开源字体许可免费提供。该字体面向对等宽字体清晰度有要求的开发者工作流。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 586 · 💬 271 · Open Source · Design&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50653667&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50653667&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
-      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50691466</guid>
-      <dc:creator>bifftastic</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
-      <category>Security</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;Anthropic reportedly made a major breakthrough in theoretical cryptanalysis. The results were presented on November 17 at the invitation-only Lattice Frontier Workshop, held behind closed doors at MIT CSAIL with participation from a NIST post-quantum standards specialist. The supplied account does not disclose the technical results themselves.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据报道，Anthropic 在理论密码分析领域取得了重大突破。相关结果于 11 月 17 日在仅限受邀者参加的 Lattice Frontier Workshop 上发布，该活动在 MIT CSAIL 闭门举行，并有 NIST 后量子标准专家参与。现有材料没有披露具体技术成果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 581 · 💬 500 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50691466&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50691466&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unkernel: Real Linux kernel, compiled to WebAssembly</title>
@@ -555,6 +569,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50657530&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50657530&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>If you want failover to work well, use it often</title>
+      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50689816</guid>
+      <dc:creator>madflojo</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
+      <category>DevOps</category>
+      <description>&lt;p&gt;The recommendation is to exercise failover during normal system changes. Regular practice can expose stale dependencies, capacity gaps, and operational surprises before an emergency occurs. As with backups, failover is only as trustworthy as the last successful test.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章建议在正常的系统变更期间演练故障切换。定期演练可以在紧急情况发生前暴露过时的依赖、容量缺口和运维意外。和备份一样，故障切换是否可靠取决于最近一次成功测试。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 535 · 💬 142 · DevOps&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50689816&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50689816&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The importance of understanding what is going on</title>
       <link>https://blog.jsbarretto.com/post/understanding</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50682381</guid>
@@ -601,30 +627,6 @@
 &lt;p&gt;&lt;em&gt;一则帖子声称展示了在电脑上运行、且着色器几乎完整的 GTA 6。帖子以非常兴奋的语气强调游戏正在 PC 上运行。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 520 · 💬 609 · Gaming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50627783&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50627783&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad</title>
-      <link>https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50659841</guid>
-      <dc:creator>dverlaeckt80</dc:creator>
-      <pubDate>Thu, 26 Nov 2026 21:08:05 +0000</pubDate>
-      <category>Design</category>
-      <description>&lt;p&gt;Kamil Khan Mumtaz is a Pakistani architect widely admired at home but little known abroad. A portfolio assembled with his support presents photographs of his practice, many of which had not previously been seen outside Pakistan. Mumtaz was born in Calcutta in 1939, grew up in what became Pakistan, and later studied at London’s Architectural Association.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;卡米尔·汗·穆姆塔兹是一位在巴基斯坦广受推崇、但在海外鲜为人知的建筑师。一组在他支持下整理的作品集展示了其建筑事务所的照片，其中许多此前从未在巴基斯坦以外公开。穆姆塔兹 1939 年出生于加尔各答，在后来成为巴基斯坦的地区长大，之后赴伦敦建筑联盟学院学习。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 505 · 💬 129 · Design&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50659841&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50659841&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attention Kmart shoppers – music played over the store PA</title>
-      <link>https://www.attentionshoppers.net/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50684400</guid>
-      <dc:creator>ChrisArchitect</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 02:24:23 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;The collection streams 33 tapes of music played over Kmart store public-address systems from 1973 to 1992. Tape-Athon Corporation originally leased the tapes to Kmart, sending a new one each month; from December 1991, Tower Sound &amp; Communications supplied them. Former Kmart employee Mark Davis saved most of the tapes from being discarded and uploaded them to the Internet Archive.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这个收藏提供了 1973 至 1992 年间 Kmart 商店广播播放的 33 盘音乐磁带。Tape-Athon Corporation 最初将这些磁带租给 Kmart，每月提供新磁带；1991 年 12 月起则由 Tower Sound &amp; Communications 提供。曾在 Kmart 工作的 Mark Davis 将大部分磁带从废弃命运中保存下来，并上传到 Internet Archive。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 503 · 💬 153 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50684400&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50684400&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
