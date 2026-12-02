@@ -1,0 +1,1208 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 29,
+    "reused_history": 0,
+    "new_llm_enriched": 21,
+    "scrape_time_display": "08:04, December 02, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/02",
+    "content_date": "2026-12-02",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 02, 2026 (PST)",
+    "run_time_utc": "2026-12-02 16:04:04 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-02 16:05:07 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "title_zh": "对“AI”的异议",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 06:34 PT",
+      "image_url": "https://eugenrochko.com/opengraph-image.jpeg?opengraph-image.07v9rr12zowjj.jpeg",
+      "summary_en": "The document presents a personal set of objections to using and consuming what its author calls “AI,” with the main target being large language models. The author uses quotation marks around “AI” because they view it as a marketing term used by AI companies. They identify themselves as a computer scientist with a philosophy minor, a former Mastodon leader, and a photographer with experience in several creative fields.",
+      "summary_zh": "这份文档列出了作者对使用和消费所谓“AI”的个人异议，主要针对大语言模型。作者之所以给“AI”加引号，是因为认为这是 AI 公司用来营销产品的术语。作者介绍自己拥有计算机科学学士学位和哲学辅修背景，曾负责 Mastodon 多年，也是一名涉猎多种创作领域的摄影师。",
+      "hn": {
+        "id": 50729515,
+        "type": "story",
+        "by": "speckx",
+        "score": 278,
+        "descendants": 354,
+        "time": 1796222079,
+        "comments_url": "https://news.ycombinator.com/item?id=50729515"
+      },
+      "hot_score": 28.93,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Don't Trust People Who Talk Like This",
+      "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "title_zh": "别相信这样说话的人",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 04:37 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!XpbK!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c709231-b6c6-428f-a67c-1b6b34e25962_1282x1062.png",
+      "summary_en": "The text argues that wisdom begins with calling things by their proper names. It characterizes Mr. Ellison’s statements as resembling a formula for winning “Meeting Bullshit Bingo.” It invokes the contradictory slogans “War is peace,” “Freedom is slavery,” and “Ignorance is strength” as examples.",
+      "summary_zh": "文章认为，智慧始于准确地称呼事物。文中把 Ellison 先生的言论形容为一套赢得“会议废话宾果”的秘诀。文章还引用“战争即和平”“自由即奴役”“无知即力量”这些相互矛盾的口号作为例子。",
+      "hn": {
+        "id": 50728302,
+        "type": "story",
+        "by": "baud147258",
+        "score": 467,
+        "descendants": 198,
+        "time": 1796215043,
+        "comments_url": "https://news.ycombinator.com/item?id=50728302"
+      },
+      "hot_score": 21.93,
+      "tags": [
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "title_zh": "沃伦·巴菲特去世",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 15:04 PT",
+      "image_url": "https://image.cnbcfm.com/api/v1/image/104864179-20150331-0014-1180.jpg?v=1784647282&w=1920&h=1080",
+      "summary_en": "Warren Buffett has died.",
+      "summary_zh": "沃伦·巴菲特去世。",
+      "hn": {
+        "id": 50722317,
+        "type": "story",
+        "by": "United857",
+        "score": 2006,
+        "descendants": 777,
+        "time": 1796166252,
+        "comments_url": "https://news.ycombinator.com/item?id=50722317"
+      },
+      "tags": [
+        "Business"
+      ],
+      "hot_score": 9.99
+    },
+    {
+      "title_en": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "title_zh": "GameMaker 采用 Godot 的 AI 政策，试图建立一致性",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 06:48 PT",
+      "image_url": "https://gamemaker.io/_next/image?url=https%3A%2F%2Fassets.gamemaker.io%2Fcontent%2FGM_Blog_46c611bc42.png&w=3840&q=75",
+      "summary_en": "GameMaker is setting guidelines for the use of generative AI and LLM tools as more of its source code becomes available to the wider community. The policy requires human involvement in architecture, planning, bug fixes, and approval, with humans remaining responsible for contributions. GameMaker also says it will not force AI-assisted workflows on users or replace editors with chatbots.",
+      "summary_zh": "随着更多源代码向社区开放，GameMaker 正在制定生成式 AI 和大语言模型工具的使用规范。该政策要求人类参与架构设计、规划、修复缺陷和审批，并由人类对代码贡献负责。GameMaker 还表示，不会强制用户采用 AI 辅助工作流，也不会用聊天机器人取代编辑器。",
+      "hn": {
+        "id": 50729675,
+        "type": "story",
+        "by": "ivorius",
+        "score": 84,
+        "descendants": 50,
+        "time": 1796222885,
+        "comments_url": "https://news.ycombinator.com/item?id=50729675"
+      },
+      "hot_score": 9.76,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "title_zh": "“苦涩教训”吞噬了你的 AI 工厂",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 03:52 PT",
+      "image_url": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+      "summary_en": "The author argues that each new AI model can make the workflow built around the previous model obsolete, while users often continue relying on those workflows for months. They list AI code completion, prompt engineering, harness engineering, spec-driven development, loop engineering, software factories, and dark factories as examples they consider superseded. Their explanation invokes the “bitter lesson”: larger, smarter models tend to outperform additional domain knowledge, harnesses, or workflows layered above them.",
+      "summary_zh": "作者认为，每个新的 AI 模型都可能让围绕上一代模型建立的工作流失去价值，而用户往往仍会继续使用这些工作流数月。文章列举了 AI 代码补全、提示词工程、harness 工程、规范驱动开发、循环工程、软件工厂和暗工厂等例子，并认为它们都已被取代。作者借助“苦涩教训”解释这一现象：更大、更聪明的模型往往会胜过叠加在其上的领域知识、harness 或工作流。",
+      "hn": {
+        "id": 50727922,
+        "type": "story",
+        "by": "adtovkat",
+        "score": 225,
+        "descendants": 203,
+        "time": 1796212333,
+        "comments_url": "https://news.ycombinator.com/item?id=50727922"
+      },
+      "hot_score": 8.36,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "title_zh": "CellGemma：帮助加速新型癌症疗法发现的模型",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 00:41 PT",
+      "image_url": "https://lh3.googleusercontent.com/dQ9tFQfbpIo-FZLbCcBjJ7xllFjnY5JFTTBGJTEO1nJMIN0jR23KxCndD5f81bqZw3SY7BWN1XqlclC_tisaqrWFueleAYS8XtrGdDAOQsf2CFX0=w1200-h630-n-nu-rw",
+      "summary_en": "Google DeepMind’s CellGemma is an open biological foundation model designed to predict how human cells respond to different treatments. It is built on the Gemma 4 E4B architecture. Its small footprint allows biological researchers to run large-scale virtual screens quickly and affordably on a single modern workstation GPU.",
+      "summary_zh": "Google DeepMind 的 CellGemma 是一个开放的生物学基础模型，用于预测人体细胞对不同治疗方法的反应。该模型基于 Gemma 4 E4B 架构构建。由于体积较小，生物学研究人员可以在一块现代工作站 GPU 上快速、低成本地运行大规模虚拟筛选。",
+      "hn": {
+        "id": 50726701,
+        "type": "story",
+        "by": "estebandalelr",
+        "score": 430,
+        "descendants": 90,
+        "time": 1796200883,
+        "comments_url": "https://news.ycombinator.com/item?id=50726701"
+      },
+      "hot_score": 7.61,
+      "tags": [
+        "AI",
+        "Science",
+        "Health",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
+      "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+      "title_zh": "经济学家发现，收走学生手机每年可增加一至两周学习时间",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 05:30 PT",
+      "image_url": null,
+      "summary_en": "An economist finds that locking up students’ phones adds one to two weeks of learning over a year. The finding concerns strict school phone bans and their effect on students’ available learning time.",
+      "summary_zh": "一位经济学家发现，收存学生手机每年可增加一至两周的学习时间。该发现涉及严格的校园手机禁令及其对学生可用学习时间的影响。",
+      "hn": {
+        "id": 50728799,
+        "type": "story",
+        "by": "geox",
+        "score": 91,
+        "descendants": 40,
+        "time": 1796218234,
+        "comments_url": "https://news.ycombinator.com/item?id=50728799"
+      },
+      "hot_score": 5.83,
+      "tags": [
+        "Education"
+      ]
+    },
+    {
+      "title_en": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title_zh": "Amazon Ergo：快速且具成本效益的开放权重模型",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 09:52 PT",
+      "image_url": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "summary_en": "Amazon has released Ergo, describing it as a fast, cost-effective open-weights model. The model is available through Amazon's Hugging Face repositories.",
+      "summary_zh": "亚马逊发布了 Ergo，将其定位为快速且具成本效益的开放权重模型。该模型已通过亚马逊在 Hugging Face 上的仓库提供。",
+      "hn": {
+        "id": 50718402,
+        "type": "story",
+        "by": "mtw14",
+        "score": 1678,
+        "descendants": 657,
+        "time": 1796147550,
+        "comments_url": "https://news.ycombinator.com/item?id=50718402"
+      },
+      "tags": [
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 5.41
+    },
+    {
+      "title_en": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title_zh": "NSA 建议立即转向后量子密码学",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 07:52 PT",
+      "image_url": null,
+      "summary_en": "The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.",
+      "summary_zh": "美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。",
+      "hn": {
+        "id": 50730738,
+        "type": "story",
+        "by": "intunderflow",
+        "score": 12,
+        "descendants": 0,
+        "time": 1796226747,
+        "comments_url": "https://news.ycombinator.com/item?id=50730738"
+      },
+      "hot_score": 2.64,
+      "tags": [
+        "Security",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "title_zh": "代码驱动的 AI 插图比图像模型生成的图片更实用",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 17:56 PT",
+      "image_url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "summary_en": "Recent frontier language models have become better at visual reasoning and creative design, making them capable of producing useful or aesthetically impressive 2D images and 3D models through text output. Because code defines these illustrations, users or models can edit them further without the artifacts often caused by repeatedly prompting an image model. Gemini 4 Neon is cited as an example of a model attracting attention for its 2D design abilities.",
+      "summary_zh": "近期的前沿语言模型在视觉推理和创意设计方面有所提升，已经能够通过文本输出生成实用甚至具有美感的二维图像和三维模型。由于这些插图由代码定义，用户或模型可以继续编辑，而不会出现反复提示图像模型时常见的失真。Gemini 4 Neon 被列为因二维设计能力而受到关注的例子。",
+      "hn": {
+        "id": 50724017,
+        "type": "story",
+        "by": "gmays",
+        "score": 370,
+        "descendants": 177,
+        "time": 1796176571,
+        "comments_url": "https://news.ycombinator.com/item?id=50724017"
+      },
+      "hot_score": 2.47,
+      "tags": [
+        "AI",
+        "Design"
+      ]
+    },
+    {
+      "title_en": "TinyGo 0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "title_zh": "TinyGo 0.45.0",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 19:49 PT",
+      "image_url": "https://opengraph.githubassets.com/a0b5879a41070b805bac32a82e0e4fd63adcb48ec32ccfd03a76b51f0d76617f/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "summary_en": "TinyGo 0.45.0 is described as the project’s biggest release so far, with more than 560 commits since version 0.44.0. It now requires Go 1.26 or newer and substantially expands the reflect package, including runtime type construction, function calls, and channel support. The release also adds faster compilation, improved escape analysis, runtime changes, and initial support for the ESP32-P4.",
+      "summary_zh": "TinyGo 0.45.0 被称为该项目迄今规模最大的版本，自 0.44.0 以来主仓库新增了 560 多次提交。该版本现在要求 Go 1.26 或更高版本，并大幅完善 reflect 包，支持运行时构造类型、调用函数以及使用通道。版本还带来了更快的编译速度、更好的逃逸分析、运行时改进，以及对 ESP32-P4 的初步支持。",
+      "hn": {
+        "id": 50724771,
+        "type": "story",
+        "by": "iaaan",
+        "score": 269,
+        "descendants": 37,
+        "time": 1796183399,
+        "comments_url": "https://news.ycombinator.com/item?id=50724771"
+      },
+      "hot_score": 2.24,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Michael Caine has died",
+      "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "title_zh": "迈克尔·凯恩去世",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 09:09 PT",
+      "image_url": null,
+      "summary_en": "Michael Caine has died.",
+      "summary_zh": "迈克尔·凯恩去世。",
+      "hn": {
+        "id": 50717648,
+        "type": "story",
+        "by": "toomuchtodo",
+        "score": 723,
+        "descendants": 185,
+        "time": 1796144952,
+        "comments_url": "https://news.ycombinator.com/item?id=50717648"
+      },
+      "tags": [
+        "Entertainment"
+      ],
+      "hot_score": 2.21
+    },
+    {
+      "title_en": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "title_zh": "OpenMono：开源等宽字体",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 18:50 PT",
+      "image_url": "https://openmono.com/og/en.png?v=3ad14120",
+      "summary_en": "OpenMono is a free, open-source monospaced font family with 90 styles across nine weights and five widths. It includes 55 code ligatures, along with OpenMono Nerd for terminals and OpenMono Kinky. The font was created for OpenCode and is based on Iosevka.",
+      "summary_zh": "OpenMono 是一套免费开源的等宽字体，包含 9 种字重、5 种宽度下的 90 种样式。它提供 55 个代码连字，以及面向终端的 OpenMono Nerd 和 OpenMono Kinky。该字体为 OpenCode 制作，基于 Iosevka 构建。",
+      "hn": {
+        "id": 50724381,
+        "type": "story",
+        "by": "hn-aarvin",
+        "score": 294,
+        "descendants": 90,
+        "time": 1796179806,
+        "comments_url": "https://news.ycombinator.com/item?id=50724381"
+      },
+      "hot_score": 2.17,
+      "tags": [
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "title_zh": "Ty 1.0：快速的 Python 类型检查器和语言服务器",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 08:55 PT",
+      "image_url": "https://astral.sh/static/OpenGraph/ty.png",
+      "summary_en": "Astral has released Ty 1.0, marking the Python type checker and language server as stable and ready for production use. Written in Rust, Ty is designed as a fast alternative to tools including mypy, Pyright, and Pyrefly.",
+      "summary_zh": "Astral 发布 Ty 1.0，标志着这款 Python 类型检查器和语言服务器已稳定，可用于生产环境。Ty 使用 Rust 编写，定位是 mypy、Pyright 和 Pyrefly 等工具的高性能替代品。",
+      "hn": {
+        "id": 50717444,
+        "type": "story",
+        "by": "burntsushi",
+        "score": 665,
+        "descendants": 150,
+        "time": 1796144120,
+        "comments_url": "https://news.ycombinator.com/item?id=50717444"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 2.0
+    },
+    {
+      "title_en": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "title_zh": "加密末日",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 07:37 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!tXrc!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffeacda57-ab01-45a1-ac7b-ef05db0a9884_840x600.jpeg",
+      "summary_en": "“Cryptopocalypse” examines a subject related to cryptography and a chaotic rollout.",
+      "summary_zh": "《加密末日》讨论了与密码学相关的主题以及一次混乱的发布过程。",
+      "hn": {
+        "id": 50716305,
+        "type": "story",
+        "by": "_delirium",
+        "score": 714,
+        "descendants": 387,
+        "time": 1796139469,
+        "comments_url": "https://news.ycombinator.com/item?id=50716305"
+      },
+      "tags": [
+        "Security"
+      ],
+      "hot_score": 1.96
+    },
+    {
+      "title_en": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "title_zh": "请停止对漏洞进行恐惧、不确定性和怀疑式炒作",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 16:52 PT",
+      "image_url": "https://shubs.io/content/images/2026/05/cropped-headshot-1.jpg",
+      "summary_en": "The author argues that AI can find obscure and complex vulnerabilities, but that impractical findings are increasingly being promoted as major media events. The author says such coverage is causing fatigue among defenders and calls for greater restraint in reporting vulnerabilities.",
+      "summary_zh": "作者认为，AI 确实能发现隐蔽而复杂的漏洞，但一些实际上难以大规模利用的发现正越来越多地被包装成重大媒体事件。作者表示，这类报道正在让防御人员感到疲惫，并呼吁在漏洞报道中保持更大克制。",
+      "hn": {
+        "id": 50723511,
+        "type": "story",
+        "by": "infosecau",
+        "score": 311,
+        "descendants": 238,
+        "time": 1796172741,
+        "comments_url": "https://news.ycombinator.com/item?id=50723511"
+      },
+      "tags": [
+        "Security",
+        "AI"
+      ],
+      "hot_score": 1.85
+    },
+    {
+      "title_en": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "title_zh": "仓库由新的官方 Heretic 社区维护",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 18:30 PT",
+      "image_url": "https://opengraph.githubassets.com/53c2801eda62e933e9864efead3da8e405c291989eecb5d45997afb0c87bef17/Vinay-Umrethe/heretic",
+      "summary_en": "Heretic is a training-free tool for modifying language-model behavior rather than merely running models. It aims to remove censorship, suppress low-quality output, and reduce sycophancy using mathematical techniques based on contrasting example prompts and matching scorers. The project says these modifications can be performed on a gaming PC without expensive model training.",
+      "summary_zh": "Heretic 是一款无需训练即可修改语言模型行为的工具，而不只是运行模型。它利用基于对比示例提示词和匹配评分器的数学技术，试图移除审查、抑制低质量输出并减少迎合行为。项目称，这些修改无需昂贵的模型训练，在游戏电脑上即可完成。",
+      "hn": {
+        "id": 50724245,
+        "type": "story",
+        "by": "jacquesm",
+        "score": 199,
+        "descendants": 27,
+        "time": 1796178649,
+        "comments_url": "https://news.ycombinator.com/item?id=50724245"
+      },
+      "hot_score": 1.41,
+      "tags": [
+        "AI",
+        "Open Source",
+        "Gaming"
+      ]
+    },
+    {
+      "title_en": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "title_zh": "在玩家帮助下发现与炎症性肠病相关的细菌",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 12:39 PT",
+      "image_url": "https://today.ucsd.edu/teaser_uploads/_social/iStock-Gorodenkoff-videogames-teaser-1200x628.png",
+      "summary_en": "Researchers identified bacteria linked to inflammatory bowel disease with help from gamers. The effort involved a game-based citizen-science project connected with Borderlands.",
+      "summary_zh": "研究人员在玩家的帮助下发现了与炎症性肠病相关的细菌。这项工作涉及一个与《无主之地》相关的游戏化公民科学项目。",
+      "hn": {
+        "id": 50720734,
+        "type": "story",
+        "by": "gmays",
+        "score": 339,
+        "descendants": 114,
+        "time": 1796157585,
+        "comments_url": "https://news.ycombinator.com/item?id=50720734"
+      },
+      "tags": [
+        "Science",
+        "Health"
+      ],
+      "hot_score": 1.36
+    },
+    {
+      "title_en": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "title_zh": "ATProto 的私有数据协议现已进入测试阶段",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 11:07 PT",
+      "image_url": "https://atproto.com/-/blog/the-spaces-public-beta-is-now-live/opengraph-image.png?fb7dad7b61209b4b",
+      "summary_en": "A private-data protocol for AT Protocol has entered beta. It expands AT Protocol beyond public social spaces to support private activities such as sharing photos with family, organizing local groups, and maintaining personal collections.",
+      "summary_zh": "AT Protocol 的私有数据协议已进入测试阶段。它将 AT Protocol 从公共社交空间扩展到私密活动，例如与家人分享照片、组织本地群组和维护个人收藏。",
+      "hn": {
+        "id": 50719485,
+        "type": "story",
+        "by": "pfraze",
+        "score": 380,
+        "descendants": 155,
+        "time": 1796152057,
+        "comments_url": "https://news.ycombinator.com/item?id=50719485"
+      },
+      "tags": [
+        "Privacy"
+      ],
+      "hot_score": 1.35
+    },
+    {
+      "title_en": "With the New Apple Watch, Everyone Will Record All of the Time",
+      "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
+      "title_zh": "有了新款 Apple Watch，所有人都将被全程录音",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 06:23 PT",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/01-1.jpg",
+      "summary_en": "Tests of Apple Watch’s new AI features found that passing remarks and conversations could be captured, transcribed, processed, and stored through Siri Recap. In one case, the Watch recorded and summarized a conversation with a barista without the other person knowing, and it also summarized conversations among nearby people who were not speaking to the wearer. These features raise privacy concerns because conversations may be retained for later review without the participants’ awareness.",
+      "summary_zh": "对 Apple Watch 新 AI 功能的测试发现，随口说的话和谈话可能会通过 Siri Recap 被捕捉、转录、处理并保存。一次测试中，手表在咖啡师不知情的情况下录下并总结了与他的谈话，还总结了附近其他人之间、并非对着佩戴者说的对话。这些功能引发了隐私担忧，因为谈话可能在参与者不知情的情况下被保存，以便日后查看。",
+      "hn": {
+        "id": 50729390,
+        "type": "story",
+        "by": "jonbaer",
+        "score": 15,
+        "descendants": 2,
+        "time": 1796221407,
+        "comments_url": "https://news.ycombinator.com/item?id=50729390"
+      },
+      "hot_score": 1.33,
+      "tags": [
+        "Privacy",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "title_zh": "找出 ISP 路由器的凭据",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 16:08 PT",
+      "image_url": "https://xetera.dev/_astro/xetera_mj_2.Cn_Gf-2X.jpeg",
+      "summary_en": "An open-source desktop app can extract a PPPoE username and password from an ISP-provided router when the ISP does not provide them. The app does this by impersonating the ISP.",
+      "summary_zh": "当 ISP 不提供 PPPoE 用户名和密码时，一款开源桌面应用可以从 ISP 提供的路由器中提取这些凭据。该应用通过伪装成 ISP 来完成提取。",
+      "hn": {
+        "id": 50723105,
+        "type": "story",
+        "by": "8organicbits",
+        "score": 240,
+        "descendants": 94,
+        "time": 1796170109,
+        "comments_url": "https://news.ycombinator.com/item?id=50723105"
+      },
+      "tags": [
+        "Security",
+        "Open Source"
+      ],
+      "hot_score": 1.32
+    },
+    {
+      "title_en": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "title_zh": "Claude 5 分钟提示缓存对比 GPT 30 分钟缓存：暂停的成本",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 08:27 PT",
+      "image_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "summary_en": "An analysis of 30 days of coding-agent traffic found that expired prompt caches caused 23.1% of total Claude bills to be spent on rebuilding caches, compared with 9.3% for GPT models. For pauses of five to 30 minutes, Claude lost 15.2% of its bill to cache rebuilding, while GPT lost 0.8%. An eight-minute pause in a 210,000-token Claude Opus 5.5 session could raise the cache cost from $0.04 to $1.05.",
+      "summary_zh": "对 30 天编码代理流量的分析发现，提示缓存过期后重建缓存占 Claude 总账单的 23.1%，而 GPT 模型为 9.3%。在 5 到 30 分钟的暂停中，Claude 有 15.2% 的账单用于重建缓存，GPT 则为 0.8%。在一个包含 21 万 token 的 Claude Opus 5.5 会话中，暂停 8 分钟可能使缓存成本从 0.04 美元升至 1.05 美元。",
+      "hn": {
+        "id": 50717029,
+        "type": "story",
+        "by": "danvdb",
+        "score": 439,
+        "descendants": 197,
+        "time": 1796142479,
+        "comments_url": "https://news.ycombinator.com/item?id=50717029"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 1.28
+    },
+    {
+      "title_en": "Fortnite is now available on Linux",
+      "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+      "title_zh": "《堡垒之夜》现已登陆 Linux",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 06:41 PT",
+      "image_url": "https://cms-assets.unrealengine.com/ADJUngP4LRSSXxtIH9SDJz/resize=width:1200/cmx52ypz8igke08ojw1bybeoe",
+      "summary_en": "The Windows version of Fortnite is now available on Linux through the Proton compatibility layer. The release is currently in beta and is connected to the launch of EAC Linux v2.",
+      "summary_zh": "《堡垒之夜》的 Windows 版本现可通过 Proton 兼容层在 Linux 上运行。该版本目前处于测试阶段，并与 EAC Linux v2 的发布相关。",
+      "hn": {
+        "id": 50729602,
+        "type": "story",
+        "by": "Jotalea",
+        "score": 11,
+        "descendants": 13,
+        "time": 1796222505,
+        "comments_url": "https://news.ycombinator.com/item?id=50729602"
+      },
+      "hot_score": 1.11,
+      "tags": [
+        "Gaming"
+      ]
+    },
+    {
+      "title_en": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "title_zh": "目标不起作用，应当依靠自己的价值观",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 03:00 PT",
+      "image_url": "https://adam.ci/images/train/og.jpg",
+      "summary_en": "It argues that goals themselves are not inherently bad: they can give life meaning, broaden horizons, and feel rewarding when achieved. The central problem is that merely setting a goal does not cause it to be reached.",
+      "summary_zh": "这篇文章探讨了设定目标与真正实现目标之间的差距。文章认为，目标本身并非坏事：它们可以赋予生活意义、拓宽视野，并在达成时带来满足感。核心问题在于，仅仅设定目标并不会让目标自动实现。",
+      "hn": {
+        "id": 50713342,
+        "type": "story",
+        "by": "adamci",
+        "score": 522,
+        "descendants": 196,
+        "time": 1796122809,
+        "comments_url": "https://news.ycombinator.com/item?id=50713342"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 1.07
+    },
+    {
+      "title_en": "Show HN: Code like a Viking (Hávamál programming language)",
+      "url": "https://joisig.com/code-like-a-viking",
+      "title_zh": "Show HN：像维京人一样编程（《高言》编程语言）",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 02:27 PT",
+      "image_url": "https://joisig.com/bimg/34A740B2-1D90-489E-9F92-F19F209174F5/Screenshot 2026-12-02 at 09.40.58.png",
+      "summary_en": "Hávamál programming language is a puzzle language in which programs must resemble Hávamál, follow its specific metre, and use alliteration. It is designed for fun, Advent of Code-style programming puzzles. The goal is to make programs work, turn them into poems, and make them beautiful.",
+      "summary_zh": "Hávamál 编程语言是一种谜题语言，要求程序看起来像《高言》，遵循特定韵律并使用头韵。它专为类似 Advent of Code 的趣味编程谜题设计。目标是让程序既能运行，又成为诗歌，并且足够优美。",
+      "hn": {
+        "id": 50727375,
+        "type": "story",
+        "by": "joisig",
+        "score": 42,
+        "descendants": 13,
+        "time": 1796207265,
+        "comments_url": "https://news.ycombinator.com/item?id=50727375"
+      },
+      "hot_score": 1.06,
+      "tags": [
+        "Show HN",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "The Moat Is Sinking",
+      "url": "https://sharamp.com/personal/moat/",
+      "title_zh": "护城河正在下沉",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 14:15 PT",
+      "image_url": null,
+      "summary_en": "The author argues that developers' experiments with AI agents and orchestration techniques can help companies such as Anthropic improve their models, weakening the advantage of independent workflows. The piece compares this dynamic with the disruption brought by hyperscalers such as AWS.",
+      "summary_zh": "作者认为，开发者对 AI 代理和编排技术的实验可能帮助 Anthropic 等公司改进模型，从而削弱独立工作流的优势。文章将这种动态与 AWS 等云服务商带来的颠覆进行比较。",
+      "hn": {
+        "id": 50721809,
+        "type": "story",
+        "by": "BrokenMirror",
+        "score": 226,
+        "descendants": 249,
+        "time": 1796163336,
+        "comments_url": "https://news.ycombinator.com/item?id=50721809"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 1.04
+    },
+    {
+      "title_en": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "title_zh": "Micromorts：用可视化方式展示日常活动中的死亡概率",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 06:13 PT",
+      "image_url": "https://hugo0.com/micromorts/og.jpg?v=ea1c735b51",
+      "summary_en": "Micromorts is a visualization of the risk of death associated with flights, jobs, sports, surgery, and other activities. Each micromort represents a one-in-a-million chance of dying, and the figures are sourced with open data. For scale, driving 1,000 kilometers in Britain carries about one micromort, as does roughly seven hours of life for an average 30-year-old American.",
+      "summary_zh": "Micromorts 用可视化方式呈现乘坐飞机、工作、运动和手术等活动所对应的死亡风险。一个 micromort 代表百万分之一的死亡概率，所有数字都有来源，数据也公开开放。作为尺度参考，在英国驾驶 1000 公里约对应一个 micromort；一名普通的 30 岁美国人生活约 7 小时也大致对应这一风险。",
+      "hn": {
+        "id": 50715275,
+        "type": "story",
+        "by": "montenegrohugo",
+        "score": 406,
+        "descendants": 206,
+        "time": 1796134439,
+        "comments_url": "https://news.ycombinator.com/item?id=50715275"
+      },
+      "tags": [
+        "Health"
+      ],
+      "hot_score": 1.02
+    },
+    {
+      "title_en": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "title_zh": "CellGemma：预测细胞反应以加速癌症研究",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 09:06 PT",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "summary_en": "Google DeepMind's CellGemma is an open model that predicts how human cells respond to candidate treatments. In collaboration with academic partners, researchers used it to identify drugs that made previously resistant tumor cells more sensitive to CAR T immunotherapy. The finding was verified in laboratory experiments.",
+      "summary_zh": "Google DeepMind 的 CellGemma 是一款预测人类细胞如何响应候选治疗的开放模型。研究人员与学术合作伙伴利用它找到了能让此前耐药的肿瘤细胞对 CAR-T 免疫疗法更敏感的药物。该发现已在实验室实验中得到验证。",
+      "hn": {
+        "id": 50717614,
+        "type": "story",
+        "by": "carlesonielfa",
+        "score": 290,
+        "descendants": 75,
+        "time": 1796144787,
+        "comments_url": "https://news.ycombinator.com/item?id=50717614"
+      },
+      "tags": [
+        "AI",
+        "Science",
+        "Health"
+      ],
+      "hot_score": 0.88
+    },
+    {
+      "title_en": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "title_zh": "Michael Levin 的“柏拉图空间假说”试图解释涌现行为",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 10:05 PT",
+      "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
+      "summary_en": "Michael Levin's “Platonic Space Hypothesis” aims to explain emergent behavior. The hypothesis is presented in a related philosophical paper and associated research material.",
+      "summary_zh": "Michael Levin 提出的“柏拉图空间假说”旨在解释涌现行为。该假说见于一篇相关哲学论文及配套研究材料。",
+      "hn": {
+        "id": 50718594,
+        "type": "story",
+        "by": "ivell",
+        "score": 245,
+        "descendants": 189,
+        "time": 1796148355,
+        "comments_url": "https://news.ycombinator.com/item?id=50718594"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.8
+    },
+    {
+      "title_en": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "title_zh": "故事的成本，以及取消付费墙后它的变化",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 13:14 PT",
+      "image_url": "https://www.sltrib.com/resizer/v2/https%3A%2F%2Flocal.sltrib.com%2Fimages%2Fsltrib_facebook_card.png?auth=8c19d19b6c3a725ea01dbc663d3c68e70d03c8c79dd902aaec67758ce1f5ad75&width=1200",
+      "summary_en": "The Salt Lake Tribune's 2026 annual report examines the newspaper's finances and major directives. It also presents the work of Tribune staff during election night.",
+      "summary_zh": "《盐湖论坛报》2026 年年度报告审视了该报的财务状况和主要方针，也展示了论坛报员工在选举之夜的工作。",
+      "hn": {
+        "id": 50721097,
+        "type": "story",
+        "by": "danso",
+        "score": 155,
+        "descendants": 64,
+        "time": 1796159661,
+        "comments_url": "https://news.ycombinator.com/item?id=50721097"
+      },
+      "tags": [
+        "Business",
+        "Politics"
+      ],
+      "hot_score": 0.65
+    },
+    {
+      "title_en": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "title_zh": "Caveling-2-Mini：对 Inkling-2-Mini 进行后训练和微调",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 13:20 PT",
+      "image_url": "https://caveman.so/news/introducing-caveling-2-mini/og.png",
+      "summary_en": "Caveling-2-Mini is a post-trained version of Inkling-2-Mini designed to reason with fewer tokens. Across nine text benchmarks and a 1-million-token long-context benchmark, it reportedly retained 100.5% of the base model's accuracy while using 43.1% fewer reasoning tokens. The model has open weights under Apache-2.0.",
+      "summary_zh": "Caveling-2-Mini 是经过后训练的 Inkling-2-Mini，目标是在使用更少推理 token 的情况下完成推理。在 9 项文本基准和一项 100 万 token 长上下文基准中，它据称保留了基础模型 100.5% 的准确率，同时减少 43.1% 的推理 token。该模型以 Apache-2.0 许可证开放权重。",
+      "hn": {
+        "id": 50721160,
+        "type": "story",
+        "by": "cobychapple",
+        "score": 147,
+        "descendants": 18,
+        "time": 1796160001,
+        "comments_url": "https://news.ycombinator.com/item?id=50721160"
+      },
+      "tags": [
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 0.62
+    },
+    {
+      "title_en": "C++ needs to catch up",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "title_zh": "C++ 需要迎头赶上",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 00:18 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!LwKe!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F508dd6ee-e24b-4c88-942f-ec10f9c7deec_1280x720.jpeg",
+      "summary_en": "The piece argues that memory safety alone will not provide the missing infrastructure for C++. It also examines the difficulties of using C++ in web backends.",
+      "summary_zh": "文章认为，仅靠内存安全并不能补齐 C++ 缺失的基础设施。文章还讨论了在 Web 后端使用 C++ 所面临的困难。",
+      "hn": {
+        "id": 50712143,
+        "type": "story",
+        "by": "simonask",
+        "score": 345,
+        "descendants": 389,
+        "time": 1796113080,
+        "comments_url": "https://news.ycombinator.com/item?id=50712143"
+      },
+      "tags": [
+        "Programming",
+        "DevOps"
+      ],
+      "hot_score": 0.61
+    },
+    {
+      "title_en": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "title_zh": "非自然数学",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 13:00 PT",
+      "image_url": "https://www.lrb.co.uk/storage/social_image/lrb_assets/icons/lrb-blog-social.jpg",
+      "summary_en": "The piece introduces the Riemann Hypothesis through G.H. Hardy's famous joke about having proved it before a dangerous sea crossing. The hypothesis, first formulated by Bernhard Riemann in 1859, concerns the distribution of prime numbers through properties of the Riemann zeta function.",
+      "summary_zh": "文章通过 G.H. Hardy 在一次危险海上航行前开玩笑声称证明了黎曼猜想的故事，引出了这一数学问题。黎曼猜想由 Bernhard Riemann 于 1859 年首次提出，通过黎曼 ζ 函数的性质研究素数的分布。",
+      "hn": {
+        "id": 50720969,
+        "type": "story",
+        "by": "themgt",
+        "score": 133,
+        "descendants": 62,
+        "time": 1796158851,
+        "comments_url": "https://news.ycombinator.com/item?id=50720969"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.55
+    },
+    {
+      "title_en": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "title_zh": "Squashfs：修复大量 AI 问题和 AI 风格问题",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 04:13 PT",
+      "image_url": null,
+      "summary_en": "A proposed Squashfs patch series aims to fix numerous issues described as AI-related and AI-style issues. The submission is identified as version 3 of a 23-patch series.",
+      "summary_zh": "一组针对 Squashfs 的补丁旨在修复大量被称为 AI 相关问题和 AI 风格问题的问题。这次提交是由 23 个补丁组成的 v3 版本。",
+      "hn": {
+        "id": 50713966,
+        "type": "story",
+        "by": "gpi",
+        "score": 228,
+        "descendants": 190,
+        "time": 1796127180,
+        "comments_url": "https://news.ycombinator.com/item?id=50713966"
+      },
+      "tags": [
+        "Programming",
+        "Open Source",
+        "AI"
+      ],
+      "hot_score": 0.5
+    },
+    {
+      "title_en": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "title_zh": "Microcontrôland：由 7 个 ESP32 微控制器模拟的虚构国家",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 13:47 PT",
+      "image_url": "https://branbriere.github.io/microcontroland/apercu.png",
+      "summary_en": "Microcontrôland is a fictional European country simulated by seven small computers and 120 electronic “brains.” Its citizens vote, elect a president, sometimes revolt, and respond daily to real-world market movements. Every evening at 8 p.m., the machine writes the country’s newspaper.",
+      "summary_zh": "Microcontrôland 是一个位于欧洲的虚构国家，由 7 台微型计算机和 120 个电子“头脑”模拟。它的居民会投票、选举总统、偶尔起义，并每天对现实世界的市场变化作出反应。机器每天晚上 8 点会自行撰写这个国家的报纸。",
+      "hn": {
+        "id": 50721509,
+        "type": "story",
+        "by": "dverlaeckt80",
+        "score": 112,
+        "descendants": 24,
+        "time": 1796161667,
+        "comments_url": "https://news.ycombinator.com/item?id=50721509"
+      },
+      "hot_score": 0.49,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "title_zh": "Advent of Code 2026",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 03:52 PT",
+      "image_url": null,
+      "summary_en": "Advent of Code 2026 is the 2026 edition of the programming puzzle event.",
+      "summary_zh": "Advent of Code 2026 是这一编程谜题活动的 2026 年度赛事。",
+      "hn": {
+        "id": 50698717,
+        "type": "story",
+        "by": "saisundar",
+        "score": 639,
+        "descendants": 639,
+        "time": 1796039570,
+        "comments_url": "https://news.ycombinator.com/item?id=50698717"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.48
+    },
+    {
+      "title_en": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "title_zh": "Z2RAM 宣称以远高于传统 SRAM 的密度实现其速度",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 12:30 PT",
+      "image_url": "https://spectrum.ieee.org/media-library/startup-claims-sram-memory-speeds-at-5x-the-density.jpg?id=68654814&width=1200&height=600&coordinates=0%2C245%2C0%2C588",
+      "summary_en": "Nagare Labs says its Z2RAM memory technology can provide SRAM-like speeds at much greater density. The startup believes the technology is suited to data centers and robotics, and says it stacks memory beyond traditional SRAM to reduce AI latency.",
+      "summary_zh": "Nagare Labs 表示，其 Z2RAM 内存技术能以远高于传统 SRAM 的密度提供类似 SRAM 的速度。该初创公司认为这项技术适用于数据中心和机器人，并称其通过堆叠超越传统 SRAM 的内存来降低 AI 延迟。",
+      "hn": {
+        "id": 50720630,
+        "type": "story",
+        "by": "hasheddan",
+        "score": 121,
+        "descendants": 44,
+        "time": 1796157045,
+        "comments_url": "https://news.ycombinator.com/item?id=50720630"
+      },
+      "tags": [
+        "Hardware",
+        "Startups",
+        "AI"
+      ],
+      "hot_score": 0.48
+    },
+    {
+      "title_en": "The heart of Starmind: Nvidia announces new computing platform for SpaceX AI",
+      "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+      "title_zh": "Starmind 的核心：英伟达为 SpaceX AI 宣布新计算平台",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 06:17 PT",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/BFhutcJCHfriKAj7f9RgEF-2558-80.jpg",
+      "summary_en": "NVIDIA has unveiled a new orbital-computing platform that will be integrated into SpaceX’s Starmind satellites. The platform could also be used in other spacecraft designed for AI workloads. NVIDIA says its collaboration with SpaceX is intended to combine spacecraft engineering with accelerated computing for large-scale space-based computing.",
+      "summary_zh": "英伟达公布了一种新的轨道计算平台，将集成到 SpaceX 的 Starmind 卫星中。该平台未来也可能用于其他面向 AI 工作负载的航天器。英伟达表示，与 SpaceX 的合作旨在结合航天器工程和加速计算，为大规模太空计算奠定基础。",
+      "hn": {
+        "id": 50729310,
+        "type": "story",
+        "by": "gvieri",
+        "score": 6,
+        "descendants": 10,
+        "time": 1796221032,
+        "comments_url": "https://news.ycombinator.com/item?id=50729310"
+      },
+      "hot_score": 0.45,
+      "tags": [
+        "AI",
+        "Space"
+      ]
+    },
+    {
+      "title_en": "Making cement in seconds just needs a big microwave oven",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "title_zh": "用一台大型微波炉，几秒钟就能制成水泥",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 07:42 PT",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1298550205-1152x648.jpg",
+      "summary_en": "Conventional cement production grinds limestone and clay, then heats the mixture to about 1,450°C in a fossil-fuel-fired rotary kiln for hours to produce clinker. A recent Nature paper proposes a different process led by Paulo Monteiro of the University of California, Berkeley. Instead of baking the ingredients for hours, the method would melt them with microwaves in seconds and could also recycle material from crushed concrete.",
+      "summary_zh": "传统水泥生产会将石灰石和黏土磨成粉末，再在燃烧化石燃料的回转窑中以约 1450°C 加热数小时，制成熟料。加州大学伯克利分校环境工程师 Paulo Monteiro 领导的团队在一篇最新《自然》论文中提出了不同方法。该方法不再长时间烘烤原料，而是用微波在几秒内将其熔化，并且还可以回收磨碎混凝土中的材料。",
+      "hn": {
+        "id": 50730563,
+        "type": "story",
+        "by": "fanf2",
+        "score": 3,
+        "descendants": 0,
+        "time": 1796226128,
+        "comments_url": "https://news.ycombinator.com/item?id=50730563"
+      },
+      "hot_score": 0.42,
+      "tags": [
+        "Science",
+        "Energy",
+        "Education"
+      ]
+    },
+    {
+      "title_en": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "title_zh": "导致航班停飞的 FAA 系统故障原因已确定，L3Harris 称",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 18:45 PT",
+      "image_url": "https://bloximages.newyork1.vip.townnews.com/local3news.com/content/tncms/assets/v3/editorial/1/94/194bc6e5-67cd-57e0-9cf9-ee66f381e067/6b0e2ec1e4278.preview.jpg?crop=1068%2C561%2C0%2C79",
+      "summary_en": "L3Harris says the cause of the FAA systems failure that grounded flights has been identified.",
+      "summary_zh": "L3Harris 表示，导致航班停飞的 FAA 系统故障原因已经确定。",
+      "hn": {
+        "id": 50710127,
+        "type": "story",
+        "by": "firesteelrain",
+        "score": 221,
+        "descendants": 209,
+        "time": 1796093129,
+        "comments_url": "https://news.ycombinator.com/item?id=50710127"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.3
+    },
+    {
+      "title_en": "Navigating Stanisław Lem: Books, English Translations, and Reading Order",
+      "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
+      "title_zh": "阅读斯坦尼斯瓦夫·莱姆：作品、英文译本与阅读顺序",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 00:49 PT",
+      "image_url": "https://pankajpipada.com/images/icon-192x192.png",
+      "summary_en": "This reader’s guide catalogs Stanisław Lem’s books translated into English and major untranslated Polish works, covering release years, themes, reading order, translations, and publishers. The author presents it as both an appreciation of Lem’s range and a practical starting point for readers navigating his catalog. Lem’s writing is described as combining dark humor, satire, and speculative premises to examine self-deception, institutional absurdity, and the limits of certainty.",
+      "summary_zh": "这份读者指南整理了斯坦尼斯瓦夫·莱姆的英文译作和主要未翻译波兰语作品，涵盖出版年份、主题、阅读顺序、译本和出版商。作者将其视为对莱姆创作广度的致敬，也是一份帮助读者了解其作品目录的实用指南。莱姆的写作被描述为融合黑色幽默、讽刺和 speculative 设定，用来审视人类的自欺、制度荒诞以及确定性的边界。",
+      "hn": {
+        "id": 50726740,
+        "type": "story",
+        "by": "ppipada",
+        "score": 17,
+        "descendants": 2,
+        "time": 1796201370,
+        "comments_url": "https://news.ycombinator.com/item?id=50726740"
+      },
+      "hot_score": 0.29,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Baggins End",
+      "url": "https://www.bagginsend.net/",
+      "title_zh": "袋底洞",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 03:48 PT",
+      "image_url": "https://www.bagginsend.net/wp-content/uploads/2022/09/BagginsEndLogo.png",
+      "summary_en": "Baggins End is the subject identified by the title.",
+      "summary_zh": "《袋底洞》是该条目的主题。",
+      "hn": {
+        "id": 50713737,
+        "type": "story",
+        "by": "tosh",
+        "score": 109,
+        "descendants": 43,
+        "time": 1796125689,
+        "comments_url": "https://news.ycombinator.com/item?id=50713737"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 0.23
+    },
+    {
+      "title_en": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "title_zh": "Amazon S3 现支持读取进行中的分段上传中的部分内容",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 20:25 PT",
+      "image_url": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/homepage/interactive-cards/hero/reinvent-2026-reserved-seating-open.eaa8db6e0dbacc663af0d170ee58ccac0f62871c.png",
+      "summary_en": "Amazon S3 now makes each part of a multipart upload readable as soon as it arrives, before the complete object is uploaded. The new GetPart API can read a full part or a byte range, while a new PartUploaded event notifies applications that processing can begin. This allows uploads and downstream work such as transcoding, analytics, and transcription to run in parallel.",
+      "summary_zh": "Amazon S3 现在允许在分段上传的某一部分到达后、完整对象上传完成前读取该部分。新的 GetPart API 可读取完整分段或其中的字节范围，新的 PartUploaded 事件则会通知应用开始处理。这使上传与转码、分析和转录等后续任务能够并行进行。",
+      "hn": {
+        "id": 50695740,
+        "type": "story",
+        "by": "dabinat",
+        "score": 250,
+        "descendants": 67,
+        "time": 1796012725,
+        "comments_url": "https://news.ycombinator.com/item?id=50695740"
+      },
+      "tags": [
+        "DevOps",
+        "Data"
+      ],
+      "hot_score": 0.15
+    },
+    {
+      "title_en": "Writing a primitive Forth in JavaScript (2024)",
+      "url": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+      "title_zh": "用 JavaScript 编写一个原始 Forth（2024）",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 13:47 PT",
+      "image_url": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript//images/0.png",
+      "summary_en": "The piece describes writing a primitive implementation of the Forth programming language in JavaScript.",
+      "summary_zh": "文章介绍了如何用 JavaScript 编写一个原始的 Forth 编程语言实现。",
+      "hn": {
+        "id": 50721507,
+        "type": "story",
+        "by": "dverlaeckt80",
+        "score": 35,
+        "descendants": 17,
+        "time": 1796161658,
+        "comments_url": "https://news.ycombinator.com/item?id=50721507"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.15
+    },
+    {
+      "title_en": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "title_zh": "使用 LinHT 通过无线电传输 TCP/IP",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 04:59 PT",
+      "image_url": "https://m17project.org/wp-content/uploads/2026/11/fart-mokra-yagi.jpg",
+      "summary_en": "A group experimenting with LinHT handheld radios began by asking whether they could play Doom or Quake over a radio link. Six days later, two laptops were exchanging packets across a 162-kilometer link using the devices and their SX1255 transceivers.",
+      "summary_zh": "一群人用 LinHT 手持电台进行实验，起初只是想知道能否通过无线电链路玩《毁灭战士》或《雷神之锤》。六天后，两台笔记本电脑已借助这些设备及其 SX1255 收发器，在 162 公里链路上交换数据包。",
+      "hn": {
+        "id": 50687515,
+        "type": "story",
+        "by": "otto-mate",
+        "score": 199,
+        "descendants": 31,
+        "time": 1795957156,
+        "comments_url": "https://news.ycombinator.com/item?id=50687515"
+      },
+      "tags": [
+        "Hardware"
+      ],
+      "hot_score": 0.08
+    },
+    {
+      "title_en": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "title_zh": "Show HN：通过理解部件学习日语汉字",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 09:34 PT",
+      "image_url": "https://p.migdal.pl/kanly/og.png",
+      "summary_en": "Kanly is an adaptive tool for learning Japanese kanji by showing how characters are composed of smaller parts. It requires no account, stores progress in the browser, and can also be installed on a phone as a progressive web app. The project includes an interactive version, downloadable code, and a separate option for e-ink displays.",
+      "summary_zh": "Kanly 是一款自适应日语汉字学习工具，通过展示汉字由哪些部件组成来帮助学习。它无需账户，学习进度保存在浏览器中，也可以作为渐进式 Web 应用安装到手机上。项目提供交互式版本、可下载的代码，以及面向电子墨水屏的独立版本。",
+      "hn": {
+        "id": 50690132,
+        "type": "story",
+        "by": "stared",
+        "score": 153,
+        "descendants": 63,
+        "time": 1795973699,
+        "comments_url": "https://news.ycombinator.com/item?id=50690132"
+      },
+      "hot_score": 0.07,
+      "tags": [
+        "Show HN",
+        "Education",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Show HN: Gully Cricket",
+      "url": "https://varun.ca/gully-cricket/",
+      "title_zh": "Show HN：Gully Cricket",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 14:49 PT",
+      "image_url": "https://varun.ca/gully-cricket/og.png",
+      "summary_en": "Gully Cricket is a street-cricket game set between houses or in a park. Players chase a target over five overs while having three wickets and aim to hit the ball into the gaps.",
+      "summary_zh": "Gully Cricket 是一款以房屋之间或公园为场景的街头板球游戏。玩家有 5 个回合和 3 个出局机会，需要追赶目标分并把球击入空当。",
+      "hn": {
+        "id": 50693207,
+        "type": "story",
+        "by": "winkerVSbecks",
+        "score": 121,
+        "descendants": 33,
+        "time": 1795992549,
+        "comments_url": "https://news.ycombinator.com/item?id=50693207"
+      },
+      "hot_score": 0.06,
+      "tags": [
+        "Show HN",
+        "Gaming"
+      ]
+    },
+    {
+      "title_en": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "title_zh": "罗尔德·达尔对神经外科的贡献：Wade-Dahl-Till 分流器",
+      "is_new": true,
+      "created_display": "Created: Nov 28, 2026 / 12:26 PT",
+      "image_url": "https://cdn.ncbi.nlm.nih.gov/pmc/pd-medc-pmc-cloudpmc-viewer/production/9b1d9d87/var/data/static/img/us_flag.svg",
+      "summary_en": "The available publication record shows that it was received and accepted in September 2010 and issued in 2011.",
+      "summary_zh": "这篇文章介绍罗尔德·达尔通过 Wade-Dahl-Till 分流器对神经外科作出的贡献。现有出版记录显示，文章于 2010 年 9 月收到并接受，并于 2011 年刊出。",
+      "hn": {
+        "id": 50681678,
+        "type": "story",
+        "by": "thunderbong",
+        "score": 173,
+        "descendants": 50,
+        "time": 1795897606,
+        "comments_url": "https://news.ycombinator.com/item?id=50681678"
+      },
+      "tags": [
+        "Health",
+        "Science"
+      ],
+      "hot_score": 0.05
+    },
+    {
+      "title_en": "Paprika Powers This Village in Serbia",
+      "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+      "title_zh": "辣椒让塞尔维亚这个村庄运转起来",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 09:26 PT",
+      "image_url": null,
+      "summary_en": "Paprika powers a village in Serbia. The story centers on the role of paprika in that Serbian village.",
+      "summary_zh": "辣椒让塞尔维亚的一个村庄运转起来。故事聚焦于辣椒在这个塞尔维亚村庄中的作用。",
+      "hn": {
+        "id": 50690049,
+        "type": "story",
+        "by": "mooreds",
+        "score": 104,
+        "descendants": 48,
+        "time": 1795973188,
+        "comments_url": "https://news.ycombinator.com/item?id=50690049"
+      },
+      "hot_score": 0.05,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "title_zh": "你刚买下一幅价值 4.5 亿美元的达·芬奇画作，然后呢？（2017）",
+      "is_new": true,
+      "created_display": "Created: Nov 29, 2026 / 16:21 PT",
+      "image_url": null,
+      "summary_en": "The piece asks what happens after someone buys a Leonardo da Vinci painting for $450 million.",
+      "summary_zh": "这篇内容提出的问题是：买下一幅价值 4.5 亿美元的达·芬奇画作之后，接下来该怎么办。",
+      "hn": {
+        "id": 50694060,
+        "type": "story",
+        "by": "NaOH",
+        "score": 99,
+        "descendants": 67,
+        "time": 1795998065,
+        "comments_url": "https://news.ycombinator.com/item?id=50694060"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 0.05
+    }
+  ]
+}
