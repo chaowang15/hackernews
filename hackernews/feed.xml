@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 16:06:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 02:06:56 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -98,6 +98,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50606192&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50606192&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Warren Buffett has died</title>
+      <link>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50722317</guid>
+      <dc:creator>United857</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 23:04:12 +0000</pubDate>
+      <category>Business</category>
+      <description>&lt;p&gt;Warren Buffett has died.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;沃伦·巴菲特去世。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1064 · 💬 409 · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50722317&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50722317&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The matrix multiplication exponent is nine fourths [pdf]</title>
       <link>https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50637220</guid>
@@ -158,6 +170,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50678901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50678901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
+      <link>https://www.aboutamazon.com/amazon-ergo</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50718402</guid>
+      <dc:creator>mtw14</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;Amazon has released Ergo, describing it as a fast, cost-effective open-weights model. The model is available through Amazon's Hugging Face repositories.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;亚马逊发布了 Ergo，将其定位为快速且具成本效益的开放权重模型。该模型已通过亚马逊在 Hugging Face 上的仓库提供。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 988 · 💬 416 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50718402&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50718402&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
       <link>https://xinyadu.github.io/blog/claude-code-sabotage.html</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676390</guid>
@@ -206,7 +231,7 @@
       <category>Hardware</category>
       <description>&lt;p&gt;Nvdriver is a clean-room, open-source, no_std Rust kernel driver intended as a drop-in replacement for Nvidia’s proprietary Linux driver. It is designed to work with unmodified Nvidia userspace software such as CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, and NVENC/NVDEC. The project also claims support for features including PCIe and BAR1 peer-to-peer transfers, GPUDirect RDMA, unlocked NVENC sessions, and GPU architectures from Maxwell through Rubin. On Tesla V100 cards, it additionally exposes higher HBM2 memory clocks and dynamic P0 boost.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Nvdriver 是一个采用纯净室实现、以 no_std Rust 编写的开源内核驱动，目标是替代 Nvidia 的专有 Linux 驱动。它旨在兼容未经修改的 Nvidia 用户态软件，包括 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 以及 NVENC/NVDEC。项目还声称支持 PCIe 和 BAR1 点对点传输、GPUDirect RDMA、解锁的 NVENC 会话，以及从 Maxwell 到 Rubin 的 GPU 架构。在 Tesla V100 上，它还提供更高的 HBM2 内存频率和动态 P0 加速。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 909 · 💬 451 · Open Source · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 925 · 💬 460 · Open Source · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50698903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -222,6 +247,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50638032&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50638032&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
+      <link>https://cirg.org/statements/1/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707834</guid>
+      <dc:creator>nwcs</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
+      <category>Security</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The Cryptography Incident Review Group issued a statement on Anthropic’s mathematical findings concerning lattice cryptography. The work covers structured module lattices, which underpin several NIST post-quantum cryptography standards, and unstructured lattices, which support less efficient systems that may offer fewer attack avenues. CIRG welcomed responsible disclosure of such research by frontier AI labs.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;密码学事件评审组发布声明，评估 Anthropic 关于格密码学的数学研究结果。研究涉及结构化的模格（多个 NIST 后量子密码标准以此为基础）以及非结构化格；后者支持效率较低、但可能具有更少攻击途径的密码系统。CIRG 对前沿 AI 实验室以负责任方式披露此类研究表示欢迎。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 801 · 💬 435 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707834&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707834&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Claude sabotaging ML research tasks?</title>
       <link>https://twitter.com/RealAstropulse/status/2126119408997466389</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50664325</guid>
@@ -234,18 +273,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50664325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50664325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
-      <link>https://cirg.org/statements/1/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707834</guid>
-      <dc:creator>nwcs</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
-      <category>Security</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The Cryptography Incident Review Group issued a statement on Anthropic’s mathematical findings concerning lattice cryptography. The work covers structured module lattices, which underpin several NIST post-quantum cryptography standards, and unstructured lattices, which support less efficient systems that may offer fewer attack avenues. CIRG welcomed responsible disclosure of such research by frontier AI labs.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;密码学事件评审组发布声明，评估 Anthropic 关于格密码学的数学研究结果。研究涉及结构化的模格（多个 NIST 后量子密码标准以此为基础）以及非结构化格；后者支持效率较低、但可能具有更少攻击途径的密码系统。CIRG 对前沿 AI 实验室以负责任方式披露此类研究表示欢迎。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 748 · 💬 397 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707834&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707834&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Advent of Code 2026</title>
+      <link>https://adventofcode.com/2026</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50714945</guid>
+      <dc:creator>meffmadd</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Advent of Code 2026 is the 2026 edition of the programming puzzle event.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Advent of Code 2026 是这一编程谜题活动的 2026 年度版本。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 744 · 💬 4 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50714945&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50714945&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Group chat where your AI talks behind your back</title>
@@ -271,6 +308,19 @@
 &lt;p&gt;&lt;em&gt;一则简短的节日问候祝愿读者与亲友度过愉快的一天，并建议如果当天不顺，也要尽力让它变得美好。该帖是一条面向社区的积极问候。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 720 · 💬 157 · Culture&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50655664&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50655664&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Best Buy putting 4k UHD discs back on store shelves</title>
+      <link>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707866</guid>
+      <dc:creator>kartik147</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 22:58:26 +0000</pubDate>
+      <category>Entertainment</category>
+      <category>Business</category>
+      <description>&lt;p&gt;Best Buy has begun selling 4K Ultra HD Blu-rays again, three years after removing movie discs from its store shelves. The move began with Christopher Nolan’s The Odyssey, but CEO Jason Bonfig confirmed during the company’s November 24 earnings call that it was not a one-off. The decision was attributed to growing collector interest in physical media.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;在将电影光盘撤下门店货架三年后，百思买重新开始销售 4K Ultra HD 蓝光光盘。此举最初从克里斯托弗·诺兰的《奥德赛》开始，但 CEO Jason Bonfig 在 11 月 24 日的财报电话会上确认，这并非一次性行动。公司将这一决定归因于收藏者对实体媒体日益增长的兴趣。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 686 · 💬 563 · Entertainment · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707866&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707866&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The New York Times warns photographers not to update Photoshop over AI features</title>
@@ -386,17 +436,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681616&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681616&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Best Buy Putting 4K UHD Discs Back on Store Shelves</title>
-      <link>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707866</guid>
-      <dc:creator>kartik147</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 22:58:26 +0000</pubDate>
-      <category>Entertainment</category>
-      <category>Business</category>
-      <description>&lt;p&gt;Best Buy has begun selling 4K Ultra HD Blu-rays again, three years after removing movie discs from its store shelves. The move began with Christopher Nolan’s The Odyssey, but CEO Jason Bonfig confirmed during the company’s November 24 earnings call that it was not a one-off. The decision was attributed to growing collector interest in physical media.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;在将电影光盘撤下门店货架三年后，百思买重新开始销售 4K Ultra HD 蓝光光盘。此举最初从克里斯托弗·诺兰的《奥德赛》开始，但 CEO Jason Bonfig 在 11 月 24 日的财报电话会上确认，这并非一次性行动。公司将这一决定归因于收藏者对实体媒体日益增长的兴趣。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 588 · 💬 436 · Entertainment · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707866&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707866&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>CrowdGPT – A Collaboratively Trained AI</title>
+      <link>https://www.crowdgpt.net/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50705136</guid>
+      <dc:creator>Vxtzq</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 19:48:01 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;CrowdGPT is building an open, datacenterless AI system that runs on people’s computers. The community-driven project aims to train one shared model using contributed computing resources rather than dedicated new data centers. It describes the model as improving as more people run the app.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;CrowdGPT 正在构建一个运行于用户电脑上的开放、无数据中心 AI 系统。这个社区驱动的项目希望利用参与者提供的计算资源训练一个共享模型，而不是建设新的专用数据中心。项目称，运行应用的用户越多，模型就会不断改进。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 587 · 💬 238 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50705136&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50705136&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Intel One Mono font (2023)</title>
@@ -410,6 +460,18 @@
 &lt;p&gt;&lt;em&gt;英特尔发布了 Intel One Mono 字体仓库，推出一款为清晰度、可读性及开发者需求设计的等宽字体家族。该项目强调更易阅读性，并以开源字体许可免费提供。该字体面向对等宽字体清晰度有要求的开发者工作流。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 586 · 💬 271 · Open Source · Design&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50653667&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50653667&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Philip Emanuel Weidmann has died</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50704546</guid>
+      <dc:creator>theanonymousone</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 19:15:22 +0000</pubDate>
+      <category>Culture</category>
+      <description>&lt;p&gt;Philip Emanuel Weidmann, identified in the title as the developer of Heretic, has died.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;标题所指的 Heretic 开发者 Philip Emanuel Weidmann 已去世。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 579 · 💬 254 · Culture&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50704546&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50704546&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unkernel: Real Linux kernel, compiled to WebAssembly</title>
@@ -434,6 +496,18 @@
 &lt;p&gt;&lt;em&gt;从 2027 年 1 月起，Gmail 将不再允许用户使用其未托管的地址发信，其中包括通过 Cloudflare Email Routing 转发到 Gmail 的自定义域名地址。邮件转发仍会继续，但回复将显示为用户的 Gmail 地址。可选方案包括使用 Cloudflare 的 SMTP 服务器发信、将域名迁移到邮箱托管商，或使用托管在 Cloudflare 账户中的收件箱。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 568 · 💬 307 · Web&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681509&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681509&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Michael Caine has died</title>
+      <link>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50717648</guid>
+      <dc:creator>toomuchtodo</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 17:09:12 +0000</pubDate>
+      <category>Entertainment</category>
+      <description>&lt;p&gt;Michael Caine has died.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;迈克尔·凯恩去世。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 563 · 💬 161 · Entertainment&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50717648&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50717648&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Balatro Timeline</title>
@@ -484,20 +558,8 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50687973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50687973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Philip Emanuel Weidmann has died</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50704546</guid>
-      <dc:creator>theanonymousone</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 19:15:22 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;Philip Emanuel Weidmann, identified in the title as the developer of Heretic, has died.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;标题所指的 Heretic 开发者 Philip Emanuel Weidmann 已去世。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 554 · 💬 242 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50704546&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50704546&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Cryptanalytic result from Anthropic: paper title leaked</title>
-      <link>https://twitter.com/justalexoki/status/2127397764250456277</link>
+      <link>https://scottaaronson.blog/?p=10405</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50701252</guid>
       <dc:creator>aklein</dc:creator>
       <pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
@@ -506,7 +568,7 @@
       <category>Science</category>
       <description>&lt;p&gt;The leaked paper title is “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.”&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;泄露的论文标题为《关于二次幂分圆环上小秩整数格与模格的拟多项式量子算法》。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 554 · 💬 763 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 556 · 💬 772 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50701252&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50701252&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -521,19 +583,6 @@
 &lt;p&gt;&lt;em&gt;根据对八年购买收据的分析，一款 20TB 硬盘在两个黑色星期五期间的价格从 249.99 美元涨至 549.99 美元。作者通常会在约十块硬盘的系统中每年更换一两块，但当前价格让其开始考虑改用五块更大容量的硬盘。这样的调整需要重新规划 ZFS 存储池并搬移数据，不过作者认为现在这番麻烦可能已经值得。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 553 · 💬 470 · Hardware · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50661646&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50661646&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CrowdGPT – A Collaboratively Trained AI</title>
-      <link>https://www.crowdgpt.net/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50705136</guid>
-      <dc:creator>Vxtzq</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 19:48:01 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;CrowdGPT is building an open, datacenterless AI system that runs on people’s computers. The community-driven project aims to train one shared model using contributed computing resources rather than dedicated new data centers. It describes the model as improving as more people run the app.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;CrowdGPT 正在构建一个运行于用户电脑上的开放、无数据中心 AI 系统。这个社区驱动的项目希望利用参与者提供的计算资源训练一个共享模型，而不是建设新的专用数据中心。项目称，运行应用的用户越多，模型就会不断改进。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 549 · 💬 208 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50705136&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50705136&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Much shorter version of GRH Lean verification from Anthropic</title>
@@ -557,7 +606,7 @@
       <category>Politics</category>
       <description>&lt;p&gt;The post is titled “We Must Pace the Frontier, Part 2.” The available material contains only a link reference and does not establish the post’s arguments or conclusions.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;这篇文章的标题是《我们必须放缓前沿发展，第二部分》。现有材料仅包含一个链接引用，无法确定文章的论点或结论。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 539 · 💬 1107 · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 546 · 💬 1173 · Politics&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50699609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50699609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -584,54 +633,6 @@
 &lt;p&gt;&lt;em&gt;文章建议在正常的系统变更期间演练故障切换。定期演练可以在紧急情况发生前暴露过时的依赖、容量缺口和运维意外。和备份一样，故障切换是否可靠取决于最近一次成功测试。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 535 · 💬 142 · DevOps&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50689816&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50689816&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The importance of understanding what is going on</title>
-      <link>https://blog.jsbarretto.com/post/understanding</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50682381</guid>
-      <dc:creator>notfried</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 21:41:36 +0000</pubDate>
-      <category>Science</category>
-      <description>&lt;p&gt;The post is a plea for engineers to understand the science and technology behind the systems they build. It warns that widespread ignorance combined with powerful technology could eventually produce disastrous consequences. The author also apologizes for the bleak tone of a previous post and says this one is more energetic.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章呼吁工程师理解自己所构建系统背后的科学与技术。作者警告，普遍的无知与强大的技术结合，最终可能造成灾难性后果。作者还为上一篇文章的低沉语气道歉，并表示这篇文章的基调更加积极。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 533 · 💬 403 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50682381&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50682381&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GPT 6.2 Astra Solves a Historical Mystery</title>
-      <link>https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50643158</guid>
-      <dc:creator>dr_red_dog</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 15:16:53 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;GPT 6.2 Astra is presented as solving a historical mystery.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;GPT 6.2 Astra 被描述为解开了一桩历史谜案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 532 · 💬 334 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50643158&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50643158&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ternary Bonsai 2.5 27B</title>
-      <link>https://prismml.com/news/bonsai-2-5-27b</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50633922</guid>
-      <dc:creator>b0m</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 20:08:03 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Ternary has introduced Bonsai 2.5 27B, an upgrade based on Qwen3.8 27B. It retains the previous model’s 5.9 GB footprint while improving agentic coding, multi-turn tool use, and multi-step task execution. The release also aims to reduce excessive reasoning and repetitive loops during long tool-call sequences.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Ternary 发布了基于 Qwen3.8 27B 的 Bonsai 2.5 27B。该模型保留上一代 5.9 GB 的占用，同时提升了代理式编程、多轮工具调用和多步骤任务执行能力。新版本还试图减少长串工具调用中的过度思考和重复循环。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 531 · 💬 176 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50633922&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/25/top_stories_11252026#story-50633922&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GTA 6 Running on Windows</title>
-      <link>https://twitter.com/raul_bs3/status/2125213756238291075</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50627783</guid>
-      <dc:creator>andrem</dc:creator>
-      <pubDate>Tue, 24 Nov 2026 13:19:31 +0000</pubDate>
-      <category>Gaming</category>
-      <description>&lt;p&gt;A post claims to show GTA 6 running on a computer with nearly complete shaders. Its enthusiastic message emphasizes that the game is running on a PC.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一则帖子声称展示了在电脑上运行、且着色器几乎完整的 GTA 6。帖子以非常兴奋的语气强调游戏正在 PC 上运行。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 520 · 💬 609 · Gaming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50627783&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50627783&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
