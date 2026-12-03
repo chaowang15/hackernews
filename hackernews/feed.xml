@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 16:05:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:07:04 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -29,7 +29,7 @@
       <category>Business</category>
       <description>&lt;p&gt;Warren Buffett has died.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;沃伦·巴菲特去世。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2006 · 💬 777 · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2071 · 💬 849 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50722317&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50722317&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -43,6 +43,19 @@
 &lt;p&gt;&lt;em&gt;这篇文章感叹当前正在发生的重大进展，其规模非同寻常。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1989 · 💬 1816 · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50646108&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50646108&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
+      <link>https://www.aboutamazon.com/amazon-ergo</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50718402</guid>
+      <dc:creator>mtw14</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;Amazon has released Ergo, describing it as a fast, cost-effective open-weights model. The model is available through Amazon's Hugging Face repositories.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;亚马逊发布了 Ergo，将其定位为快速且具成本效益的开放权重模型。该模型已通过亚马逊在 Hugging Face 上的仓库提供。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1781 · 💬 691 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50718402&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50718402&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>1Password Security Incident</title>
@@ -60,17 +73,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50644817&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50644817&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
-      <link>https://www.aboutamazon.com/amazon-ergo</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50718402</guid>
-      <dc:creator>mtw14</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;Amazon has released Ergo, describing it as a fast, cost-effective open-weights model. The model is available through Amazon's Hugging Face repositories.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;亚马逊发布了 Ergo，将其定位为快速且具成本效益的开放权重模型。该模型已通过亚马逊在 Hugging Face 上的仓库提供。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1678 · 💬 657 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50718402&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50718402&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>NSA advises immediate transition to post-quantum cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50730738</guid>
+      <dc:creator>intunderflow</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 15:52:27 +0000</pubDate>
+      <category>Security</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1623 · 💬 872 · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730738&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50730738&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Audible removes download option for purchased audiobooks</title>
@@ -199,6 +212,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50698903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Don't Trust People Who Talk Like This</title>
+      <link>https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50728302</guid>
+      <dc:creator>baud147258</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 12:37:23 +0000</pubDate>
+      <category>Politics</category>
+      <description>&lt;p&gt;The text argues that wisdom begins with calling things by their proper names. It characterizes Mr. Ellison’s statements as resembling a formula for winning “Meeting Bullshit Bingo.” It invokes the contradictory slogans “War is peace,” “Freedom is slavery,” and “Ignorance is strength” as examples.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章认为，智慧始于准确地称呼事物。文中把 Ellison 先生的言论形容为一套赢得“会议废话宾果”的秘诀。文章还引用“战争即和平”“自由即奴役”“无知即力量”这些相互矛盾的口号作为例子。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 913 · 💬 410 · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50728302&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50728302&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Button Sounds – collection of professionally-recorded button clicks and presses</title>
       <link>https://buttons.joshwcomeau.com/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50638032</guid>
@@ -237,6 +262,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50664325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50664325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Cryptopocalypse</title>
+      <link>https://www.argmin.net/p/cryptopocalypse</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50716305</guid>
+      <dc:creator>_delirium</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 15:37:49 +0000</pubDate>
+      <category>Security</category>
+      <description>&lt;p&gt;“Cryptopocalypse” examines a subject related to cryptography and a chaotic rollout.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;《加密末日》讨论了与密码学相关的主题以及一次混乱的发布过程。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 754 · 💬 428 · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50716305&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50716305&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Advent of Code 2026</title>
       <link>https://adventofcode.com/2026</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50714945</guid>
@@ -247,6 +284,18 @@
 &lt;p&gt;&lt;em&gt;Advent of Code 2026 是这一编程谜题活动的 2026 年度版本。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 744 · 💬 4 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50714945&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50714945&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Michael Caine has died</title>
+      <link>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50717648</guid>
+      <dc:creator>toomuchtodo</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 17:09:12 +0000</pubDate>
+      <category>Entertainment</category>
+      <description>&lt;p&gt;Michael Caine has died.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;迈克尔·凯恩去世。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 742 · 💬 192 · Entertainment&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50717648&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50717648&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Group chat where your AI talks behind your back</title>
@@ -262,18 +311,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50663595&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50663595&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Michael Caine has died</title>
-      <link>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50717648</guid>
-      <dc:creator>toomuchtodo</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 17:09:12 +0000</pubDate>
-      <category>Entertainment</category>
-      <description>&lt;p&gt;Michael Caine has died.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;迈克尔·凯恩去世。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 723 · 💬 185 · Entertainment&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50717648&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50717648&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Tell HN: Happy Thanksgiving</title>
       <link>https://news.ycombinator.com/item?id=50655664</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50655664</guid>
@@ -286,16 +323,28 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50655664&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50655664&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Cryptopocalypse</title>
-      <link>https://www.argmin.net/p/cryptopocalypse</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50716305</guid>
-      <dc:creator>_delirium</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 15:37:49 +0000</pubDate>
-      <category>Security</category>
-      <description>&lt;p&gt;“Cryptopocalypse” examines a subject related to cryptography and a chaotic rollout.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;《加密末日》讨论了与密码学相关的主题以及一次混乱的发布过程。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 714 · 💬 387 · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50716305&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50716305&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Advent of Code 2026</title>
+      <link>https://adventofcode.com/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698717</guid>
+      <dc:creator>saisundar</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 11:52:50 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Advent of Code 2026 is the 2026 edition of the programming puzzle event.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Advent of Code 2026 是这一编程谜题活动的 2026 年度赛事。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 718 · 💬 656 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698717&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50698717&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ty 1.0: Fast Python type checker and language server</title>
+      <link>https://astral.sh/blog/ty-1.0</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50717444</guid>
+      <dc:creator>burntsushi</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 16:55:20 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Astral has released Ty 1.0, marking the Python type checker and language server as stable and ready for production use. Written in Rust, Ty is designed as a fast alternative to tools including mypy, Pyright, and Pyrefly.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Astral 发布 Ty 1.0，标志着这款 Python 类型检查器和语言服务器已稳定，可用于生产环境。Ty 使用 Rust 编写，定位是 mypy、Pyright 和 Pyrefly 等工具的高性能替代品。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 709 · 💬 159 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50717444&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50717444&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Best Buy putting 4k UHD discs back on store shelves</title>
@@ -336,18 +385,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50697631&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50697631&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Ty 1.0: Fast Python type checker and language server</title>
-      <link>https://astral.sh/blog/ty-1.0</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50717444</guid>
-      <dc:creator>burntsushi</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 16:55:20 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Astral has released Ty 1.0, marking the Python type checker and language server as stable and ready for production use. Written in Rust, Ty is designed as a fast alternative to tools including mypy, Pyright, and Pyrefly.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Astral 发布 Ty 1.0，标志着这款 Python 类型检查器和语言服务器已稳定，可用于生产环境。Ty 使用 Rust 编写，定位是 mypy、Pyright 和 Pyrefly 等工具的高性能替代品。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 665 · 💬 150 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50717444&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50717444&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
       <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
@@ -371,18 +408,6 @@
 &lt;p&gt;&lt;em&gt;Michael Nielsen 表示，他在 2011 至 2015 年间写下这本神经网络著作，当时预计 AGI 还要几十年才会出现。如今他认为，前沿实验室推进系统的速度远超预期，留给人类应对风险的时间太少。他认为这些系统既可能带来巨大利益，也可能造成严重的灾难风险。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 663 · 💬 494 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50670757&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50670757&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Advent of Code 2026</title>
-      <link>https://adventofcode.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698717</guid>
-      <dc:creator>saisundar</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 11:52:50 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Advent of Code 2026 is the 2026 edition of the programming puzzle event.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Advent of Code 2026 是这一编程谜题活动的 2026 年度赛事。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 639 · 💬 639 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698717&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50698717&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
@@ -498,6 +523,34 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50681509&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50681509&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
+      <link>https://deepmind.google/models/gemma/cellgemma/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50726701</guid>
+      <dc:creator>estebandalelr</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 08:41:23 +0000</pubDate>
+      <category>AI</category>
+      <category>Science</category>
+      <category>Health</category>
+      <category>Hardware</category>
+      <description>&lt;p&gt;Google DeepMind’s CellGemma is an open biological foundation model designed to predict how human cells respond to different treatments. It is built on the Gemma 4 E4B architecture. Its small footprint allows biological researchers to run large-scale virtual screens quickly and affordably on a single modern workstation GPU.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Google DeepMind 的 CellGemma 是一个开放的生物学基础模型，用于预测人体细胞对不同治疗方法的反应。该模型基于 Gemma 4 E4B 架构构建。由于体积较小，生物学研究人员可以在一块现代工作站 GPU 上快速、低成本地运行大规模虚拟筛选。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 566 · 💬 112 · AI · Science · Health · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50726701&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50726701&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
+      <dc:creator>jvdheyden</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
+      <category>Security</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The NSA has issued an advisory recommending an immediate transition to post-quantum cryptography. The author reads between the lines as suggesting that 256-bit elliptic curves may be broken or substantially weaker than previously believed. The advisory’s implications remain difficult to interpret without knowing the NSA’s existing recommendations.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 563 · 💬 170 · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50734452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The Balatro Timeline</title>
       <link>https://localthunk.com/blog/balatro-timeline-3aarh</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50657346</guid>
@@ -584,57 +637,6 @@
 &lt;p&gt;&lt;em&gt;一个精简的 Lean 4 项目形式化证明了黎曼猜想，以及关于狄利克雷 L 函数的广义黎曼猜想。该项目基于 Mathlib，仅使用 propext、Classical.choice 和 Quot.sound 三个公理。项目说明称其不再维护，也不接受贡献。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 547 · 💬 347 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50648050&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50648050&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>We Must Pace the Frontier, Part 2</title>
-      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50699609</guid>
-      <dc:creator>denysvitali</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 13:35:52 +0000</pubDate>
-      <category>Politics</category>
-      <description>&lt;p&gt;The post is titled “We Must Pace the Frontier, Part 2.” The available material contains only a link reference and does not establish the post’s arguments or conclusions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这篇文章的标题是《我们必须放缓前沿发展，第二部分》。现有材料仅包含一个链接引用，无法确定文章的论点或结论。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 546 · 💬 1173 · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50699609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50699609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays</title>
-      <link>https://github.com/antonpictures/youtube-punisher</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50657530</guid>
-      <dc:creator>iantongeorge</dc:creator>
-      <pubDate>Thu, 26 Nov 2026 17:36:47 +0000</pubDate>
-      <category>Programming</category>
-      <category>Web</category>
-      <description>&lt;p&gt;YouTube Ad Punisher is a browser extension that automatically reloads a YouTube page when an advertisement plays while preserving the playback position. It is presented as an alternative to conventional ad blockers, which may trigger YouTube’s anti-adblock warnings. The project notes that ad frequency varies by channel and over time.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;YouTube Ad Punisher 是一个浏览器扩展，会在广告播放时自动刷新 YouTube 页面，同时保留播放位置。它被设计为传统广告拦截器之外的另一种方案，因为后者可能触发 YouTube 的反广告拦截提示。项目说明称，广告频率会因频道和时间而变化。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 537 · 💬 659 · Programming · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50657530&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50657530&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>If you want failover to work well, use it often</title>
-      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50689816</guid>
-      <dc:creator>madflojo</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 17:02:54 +0000</pubDate>
-      <category>DevOps</category>
-      <description>&lt;p&gt;The recommendation is to exercise failover during normal system changes. Regular practice can expose stale dependencies, capacity gaps, and operational surprises before an emergency occurs. As with backups, failover is only as trustworthy as the last successful test.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章建议在正常的系统变更期间演练故障切换。定期演练可以在紧急情况发生前暴露过时的依赖、容量缺口和运维意外。和备份一样，故障切换是否可靠取决于最近一次成功测试。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 535 · 💬 142 · DevOps&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50689816&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50689816&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Hetzner Inference API</title>
-      <link>https://www.hetzner.com/ai/inference-api/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50712416</guid>
-      <dc:creator>PaoloBarbolini</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 08:51:47 +0000</pubDate>
-      <category>AI</category>
-      <category>Privacy</category>
-      <category>DevOps</category>
-      <description>&lt;p&gt;Hetzner’s inference API provides access to open AI models such as GLM, Kolibri, and BGE M3 through an OpenAI-compatible interface. The service is hosted in Hetzner’s EU data centers and uses transparent per-token pricing. It says it does not store chat histories or generated output, and does not use them for training. The infrastructure is described as GDPR-compliant and ISO 27001-certified.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Hetzner 的推理 API 通过兼容 OpenAI 的接口提供 GLM、Kolibri 和 BGE M3 等开放 AI 模型。该服务托管在 Hetzner 位于欧盟的数据中心，并按 token 提供透明定价。服务方表示不会存储聊天记录或生成内容，也不会将其用于训练。其基础设施符合 GDPR，并通过 ISO 27001 认证。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 534 · 💬 174 · AI · Privacy · DevOps&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50712416&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50712416&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
