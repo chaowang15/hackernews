@@ -5,20 +5,21 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 02:07:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:05:51 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Nvidia Reinstates Jensen Huang as CEO</title>
-      <link>https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50611576</guid>
-      <dc:creator>jaz</dc:creator>
-      <pubDate>Mon, 23 Nov 2026 14:00:18 +0000</pubDate>
-      <category>Business</category>
-      <description>&lt;p&gt;Nvidia has reinstated Jensen Huang as its CEO. The supplied source excerpt contains links but no further reliable details about the decision, its timing, or the circumstances surrounding it.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;英伟达重新任命黄仁勋为首席执行官。现有摘录仅包含相关链接，未提供有关这一决定、时间或背景的更多可靠细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2849 · 💬 3821 · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50611576&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50611576&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>NSA advises immediate transition to post-quantum cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50730738</guid>
+      <dc:creator>intunderflow</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 15:52:27 +0000</pubDate>
+      <category>Security</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2566 · 💬 1220 · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730738&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50730738&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Warren Buffett has died</title>
@@ -31,18 +32,6 @@
 &lt;p&gt;&lt;em&gt;沃伦·巴菲特去世。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2071 · 💬 849 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50722317&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50722317&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening</title>
-      <link>https://scottaaronson.blog/?p=10379</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50646108</guid>
-      <dc:creator>Kotlopou</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 19:11:27 +0000</pubDate>
-      <category>Science</category>
-      <description>&lt;p&gt;The post reacts to the extraordinary magnitude of developments now underway.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这篇文章感叹当前正在发生的重大进展，其规模非同寻常。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1989 · 💬 1816 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50646108&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50646108&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
@@ -73,19 +62,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50644817&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50644817&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>NSA advises immediate transition to post-quantum cryptography</title>
-      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50730738</guid>
-      <dc:creator>intunderflow</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 15:52:27 +0000</pubDate>
-      <category>Security</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1623 · 💬 872 · Security · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730738&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50730738&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Audible removes download option for purchased audiobooks</title>
       <link>https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50676723</guid>
@@ -112,16 +88,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50660180&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50660180&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The matrix multiplication exponent is nine fourths [pdf]</title>
-      <link>https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50637220</guid>
-      <dc:creator>E-Reverance</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 01:19:26 +0000</pubDate>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
+      <dc:creator>jvdheyden</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
+      <category>Security</category>
       <category>Science</category>
-      <description>&lt;p&gt;A preprint claims that the matrix multiplication exponent is nine fourths.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一篇预印本宣称，矩阵乘法指数为九分之四。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1063 · 💬 606 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50637220&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50637220&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The NSA has issued an advisory recommending an immediate transition to post-quantum cryptography. The author reads between the lines as suggesting that 256-bit elliptic curves may be broken or substantially weaker than previously believed. The advisory’s implications remain difficult to interpret without knowing the NSA’s existing recommendations.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1061 · 💬 304 · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50734452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>People report Claude sabotages any ML-related projects/tasks</title>
@@ -198,6 +175,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50736464</guid>
+      <dc:creator>cpach</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 21:26:00 +0000</pubDate>
+      <category>AI</category>
+      <category>Security</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The WireGuard project says it is actively planning for recent AI-assisted mathematical advances that could affect cryptographic security. It points out that WireGuard supports a 256-bit pre-shared key, which can reduce reliance on asymmetric cryptography when keys are exchanged securely offline. Users without that option may use one or more post-quantum key exchanges.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;WireGuard 项目表示，正在积极规划应对近期可能影响密码学安全的 AI 辅助数学进展。项目指出，WireGuard 支持 256 位预共享密钥；如果能通过安全的离线方式交换密钥，就可以减少对非对称密码学的依赖。无法使用这一选项的用户则可以采用一种或多种后量子密钥交换方案。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 933 · 💬 208 · AI · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50736464&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50736464&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
       <link>https://github.com/QuixiAI/nvdriver</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698903</guid>
@@ -224,16 +215,29 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50728302&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50728302&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Button Sounds – collection of professionally-recorded button clicks and presses</title>
-      <link>https://buttons.joshwcomeau.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50638032</guid>
-      <dc:creator>gaurang_tandon</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 03:23:07 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;This collection offers more than 50 professionally recorded, multisampled clicks and toggles. The sounds are distributed through NPM.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该合集提供 50 多种专业录制的多采样点击和拨动音效，并通过 NPM 发布。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 886 · 💬 134 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50638032&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50638032&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>I wish we’d stop talking about how we’re going to cure cancer</title>
+      <link>https://www.science.org/content/blog-post/stop-it-just-stop-it</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50744748</guid>
+      <dc:creator>surprisetalk</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 12:40:15 +0000</pubDate>
+      <category>Science</category>
+      <category>Health</category>
+      <description>&lt;p&gt;The piece argues against repeatedly discussing cancer as if a universal cure were imminent. It calls for more restrained language about progress toward treating the disease.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章反对反复谈论癌症，仿佛通用治愈方法即将出现。它呼吁以更克制的语言描述癌症治疗的进展。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 911 · 💬 458 · Science · Health&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50744748&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50744748&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic and OpenAI should release their secret internal models</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50735572</guid>
+      <dc:creator>jekude</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 20:28:54 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;The proposal would prevent a frontier lab from working on model n+1 immediately after releasing model n externally. During the delay, labs could instead spend their research time testing the released model and fixing user-reported issues. The proposal is described as a possible approach to pacing and alignment.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这项提议要求前沿模型实验室在对外发布模型 n 后，暂时不能立即研发模型 n+1。在等待期间，实验室可以把研究资源用于测试已发布模型和修复用户报告的问题。该提议被视为一种控制研发节奏并促进对齐的方案。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 809 · 💬 527 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50735572&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50735572&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
@@ -474,6 +478,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50705136&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50705136&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>The end of freelance web development</title>
+      <link>https://marcarea.com/weblog/2026/11/04/ai-and-me</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50732864</guid>
+      <dc:creator>vishnugupta</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 18:00:41 +0000</pubDate>
+      <category>Career</category>
+      <description>&lt;p&gt;After 17 years as a freelancer, the author says they may soon shut down their web-development business. The available account does not provide further details about the reasons or timing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;在从事自由职业 17 年后，作者表示自己可能很快会关闭网页开发业务。现有信息没有进一步说明原因或具体时间。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 586 · 💬 489 · Career&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50732864&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50732864&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Intel One Mono font (2023)</title>
       <link>https://github.com/intel/intel-one-mono</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50653667</guid>
@@ -536,19 +552,6 @@
 &lt;p&gt;&lt;em&gt;Google DeepMind 的 CellGemma 是一个开放的生物学基础模型，用于预测人体细胞对不同治疗方法的反应。该模型基于 Gemma 4 E4B 架构构建。由于体积较小，生物学研究人员可以在一块现代工作站 GPU 上快速、低成本地运行大规模虚拟筛选。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 566 · 💬 112 · AI · Science · Health · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50726701&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50726701&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>What to Make of the NSA Advisory</title>
-      <link>https://words.filippo.io/nsa-advisory/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
-      <dc:creator>jvdheyden</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
-      <category>Security</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The NSA has issued an advisory recommending an immediate transition to post-quantum cryptography. The author reads between the lines as suggesting that 256-bit elliptic curves may be broken or substantially weaker than previously believed. The advisory’s implications remain difficult to interpret without knowing the NSA’s existing recommendations.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 563 · 💬 170 · Security · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50734452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Balatro Timeline</title>
@@ -626,17 +629,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50661646&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/27/top_stories_11272026#story-50661646&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Much shorter version of GRH Lean verification from Anthropic</title>
-      <link>https://github.com/lsernau/grh-lean</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50648050</guid>
-      <dc:creator>nb-t</dc:creator>
-      <pubDate>Wed, 25 Nov 2026 21:48:10 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A compact Lean 4 artifact formalizes proofs of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions. It is built on Mathlib and uses only the axioms propext, Classical.choice, and Quot.sound. The project is described as unmaintained and does not accept contributions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一个精简的 Lean 4 项目形式化证明了黎曼猜想，以及关于狄利克雷 L 函数的广义黎曼猜想。该项目基于 Mathlib，仅使用 propext、Classical.choice 和 Quot.sound 三个公理。项目说明称其不再维护，也不接受贡献。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 547 · 💬 347 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50648050&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/26/top_stories_11262026#story-50648050&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>We Must Pace the Frontier, Part 2</title>
+      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50699609</guid>
+      <dc:creator>denysvitali</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 13:35:52 +0000</pubDate>
+      <category>Politics</category>
+      <description>&lt;p&gt;The post is titled “We Must Pace the Frontier, Part 2.” The available material contains only a link reference and does not establish the post’s arguments or conclusions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这篇文章的标题是《我们必须放缓前沿发展，第二部分》。现有材料仅包含一个链接引用，无法确定文章的论点或结论。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 546 · 💬 1173 · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50699609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50699609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

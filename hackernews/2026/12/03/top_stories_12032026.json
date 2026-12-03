@@ -1,0 +1,1218 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 18,
+    "reused_history": 0,
+    "new_llm_enriched": 32,
+    "scrape_time_display": "08:04, December 03, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/03",
+    "content_date": "2026-12-03",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 03, 2026 (PST)",
+    "run_time_utc": "2026-12-03 16:04:09 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-03 16:05:23 UTC"
+  },
+  "items": [
+    {
+      "title_en": "I wish we’d stop talking about how we’re going to cure cancer",
+      "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+      "title_zh": "我希望我们别再谈论“将如何治愈癌症”了",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 04:40 PT",
+      "image_url": null,
+      "summary_en": "The piece argues against repeatedly discussing cancer as if a universal cure were imminent. It calls for more restrained language about progress toward treating the disease.",
+      "summary_zh": "文章反对反复谈论癌症，仿佛通用治愈方法即将出现。它呼吁以更克制的语言描述癌症治疗的进展。",
+      "hn": {
+        "id": 50744748,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 911,
+        "descendants": 458,
+        "time": 1796301615,
+        "comments_url": "https://news.ycombinator.com/item?id=50744748"
+      },
+      "hot_score": 43.45,
+      "tags": [
+        "Science",
+        "Health"
+      ]
+    },
+    {
+      "title_en": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title_zh": "Cloudflare 将于 2027 年全面采用后量子密码",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 04:26 PT",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+      "summary_en": "Cloudflare has moved its deadline for becoming fully post-quantum from 2029 to 2027. The company says AI-accelerated research has made the transition more urgent, after nearly a decade of work on post-quantum encryption, including experiments, customer deployments, and standards development. Cloudflare has already made post-quantum encryption available to all customers for free.",
+      "summary_zh": "Cloudflare 将全面采用后量子密码的期限从 2029 年提前至 2027 年。公司表示，人工智能加速的研究使这一转型更加紧迫；此前它已在后量子加密领域投入近十年，开展实验、部署客户功能并参与标准制定。Cloudflare 已向所有客户免费提供后量子加密。",
+      "hn": {
+        "id": 50744609,
+        "type": "story",
+        "by": "jupenur",
+        "score": 385,
+        "descendants": 195,
+        "time": 1796300798,
+        "comments_url": "https://news.ycombinator.com/item?id=50744609"
+      },
+      "hot_score": 17.03,
+      "tags": [
+        "Security",
+        "AI",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "title_zh": "拜耳的“喂养蜜蜂”活动曾被用来对抗蜜蜂保护措施",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 06:43 PT",
+      "image_url": "https://storage.ghost.io/c/29/e8/29e80d64-2cf5-435f-9e09-e2a1fb93997f/content/images/2026/11/feedabee_zoomed_out_55.png",
+      "summary_en": "Documents show that public-relations firms created Bayer’s multimillion-dollar “bee care” campaign to ease public concern about declining pollinator numbers. Consultants said the program helped “combat anti-Ag laws” in several U.S. states and described evidence linking neonicotinoid pesticides to falling bee numbers as “junk science.” The campaign was part of efforts that helped delay pesticide regulation in the United States.",
+      "summary_zh": "文件显示，公关公司为拜耳策划了价值数百万美元的“蜜蜂关怀”活动，以缓解公众对传粉者数量下降的担忧。顾问称，该项目帮助在美国多个州“对抗反农业法案”，并将有关新烟碱类农药导致蜜蜂数量下降的证据称为“伪科学”。这场活动参与了帮助拖延美国农药监管的行动。",
+      "hn": {
+        "id": 50746447,
+        "type": "story",
+        "by": "randycupertino",
+        "score": 144,
+        "descendants": 48,
+        "time": 1796308986,
+        "comments_url": "https://news.ycombinator.com/item?id=50746447"
+      },
+      "hot_score": 16.04,
+      "tags": [
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Workers' share of economic pie has slid to less than 50%",
+      "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+      "title_zh": "劳动者在经济蛋糕中的份额已降至 50% 以下",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:25 PT",
+      "image_url": null,
+      "summary_en": "The report says workers’ share of the economic pie has fallen below 50%. It describes a decline in the portion of economic output attributed to workers.",
+      "summary_zh": "报道称，劳动者在经济总量中的份额已经降至 50% 以下。文章描述了归属于劳动者的经济产出比例正在下降。",
+      "hn": {
+        "id": 50745275,
+        "type": "story",
+        "by": "ceejayoz",
+        "score": 217,
+        "descendants": 177,
+        "time": 1796304318,
+        "comments_url": "https://news.ycombinator.com/item?id=50745275"
+      },
+      "hot_score": 13.49,
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "title_en": "1 in 3 Americans skip medical care in recent months due to cost, per Gallup poll",
+      "url": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+      "title_zh": "盖洛普民调：近几个月三分之一美国人因费用跳过医疗服务",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 06:52 PT",
+      "image_url": null,
+      "summary_en": "A Gallup poll found that one in three Americans skipped medical care in recent months because of the cost. The finding points to cost as a barrier preventing many people from obtaining care.",
+      "summary_zh": "盖洛普民调显示，近几个月有三分之一美国人因费用而跳过医疗服务。这一结果表明，医疗成本阻碍了许多人获得治疗。",
+      "hn": {
+        "id": 50746592,
+        "type": "story",
+        "by": "randycupertino",
+        "score": 83,
+        "descendants": 68,
+        "time": 1796309533,
+        "comments_url": "https://news.ycombinator.com/item?id=50746592"
+      },
+      "hot_score": 9.99,
+      "tags": [
+        "Health"
+      ]
+    },
+    {
+      "title_en": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title_zh": "NSA 建议立即转向后量子密码学",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 07:52 PT",
+      "image_url": null,
+      "summary_en": "The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.",
+      "summary_zh": "美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。",
+      "hn": {
+        "id": 50730738,
+        "type": "story",
+        "by": "intunderflow",
+        "score": 2566,
+        "descendants": 1220,
+        "time": 1796226747,
+        "comments_url": "https://news.ycombinator.com/item?id=50730738"
+      },
+      "tags": [
+        "Security",
+        "Science"
+      ],
+      "hot_score": 7.17
+    },
+    {
+      "title_en": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "title_zh": "AI 杀伤链剖析",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 00:18 PT",
+      "image_url": "https://ai-killchain.airwars.org/images/small-og-image.png",
+      "summary_en": "The project examines how militaries are using flawed technologies to automate decisions involving life and death. It describes military AI as overlapping machine-learning systems that increasingly replace tasks once performed by humans, while human oversight and accountability decline. The presentation uses a fictional, simplified account of an AI-enabled attack.",
+      "summary_zh": "该项目考察军队如何利用存在缺陷的技术，自动化涉及生死的决策。它将军事人工智能描述为一组相互重叠的机器学习系统，这些系统正越来越多地取代原本由人完成的任务，同时人类监督和问责不断减少。项目通过一个虚构且简化的 AI 攻击案例来呈现这一过程。",
+      "hn": {
+        "id": 50742477,
+        "type": "story",
+        "by": "tastyface",
+        "score": 399,
+        "descendants": 299,
+        "time": 1796285918,
+        "comments_url": "https://news.ycombinator.com/item?id=50742477"
+      },
+      "hot_score": 6.57,
+      "tags": [
+        "AI",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "All Software Sucks",
+      "url": "https://harmful.cat-v.org/software/",
+      "title_zh": "所有软件都糟透了",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:16 PT",
+      "image_url": null,
+      "summary_en": "The piece presents the argument that software broadly suffers from serious flaws. It offers a sweeping critique of the state of software rather than describing a specific product.",
+      "summary_zh": "文章提出这样一个观点：软件整体上都存在严重缺陷。它是对软件现状的广泛批评，而非针对某个具体产品。",
+      "hn": {
+        "id": 50745164,
+        "type": "story",
+        "by": "archargelod",
+        "score": 95,
+        "descendants": 86,
+        "time": 1796303816,
+        "comments_url": "https://news.ycombinator.com/item?id=50745164"
+      },
+      "hot_score": 5.57,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "title_zh": "将人类思想传入 Qwen",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:20 PT",
+      "image_url": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
+      "summary_en": "Researchers trained a small adapter to map implanted-electrode brain recordings into Qwen2.5-7B. The recordings came from a person silently saying sentences, and Qwen was prompted without words or hints from those sentences. In 21 of 100 test recordings, the model produced the sentence word for word; the method requires implanted electrodes and a willing speaker.",
+      "summary_zh": "研究人员训练了一个小型适配器，将植入式电极采集的脑部记录映射到 Qwen2.5-7B。记录来自一名在脑中默念句子的人，而研究人员没有向 Qwen 提供这些句子的文字或提示。在 100 次测试中，模型有 21 次逐字写出了对应句子；该方法需要植入式电极和自愿参与者。",
+      "hn": {
+        "id": 50745210,
+        "type": "story",
+        "by": "pioborgelt",
+        "score": 74,
+        "descendants": 28,
+        "time": 1796304042,
+        "comments_url": "https://news.ycombinator.com/item?id=50745210"
+      },
+      "hot_score": 4.43,
+      "tags": [
+        "AI",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "title_zh": "后量子 WireGuard、WireGuard v2、持续中的 AI 发现等",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 13:26 PT",
+      "image_url": null,
+      "summary_en": "The WireGuard project says it is actively planning for recent AI-assisted mathematical advances that could affect cryptographic security. It points out that WireGuard supports a 256-bit pre-shared key, which can reduce reliance on asymmetric cryptography when keys are exchanged securely offline. Users without that option may use one or more post-quantum key exchanges.",
+      "summary_zh": "WireGuard 项目表示，正在积极规划应对近期可能影响密码学安全的 AI 辅助数学进展。项目指出，WireGuard 支持 256 位预共享密钥；如果能通过安全的离线方式交换密钥，就可以减少对非对称密码学的依赖。无法使用这一选项的用户则可以采用一种或多种后量子密钥交换方案。",
+      "hn": {
+        "id": 50736464,
+        "type": "story",
+        "by": "cpach",
+        "score": 933,
+        "descendants": 208,
+        "time": 1796246760,
+        "comments_url": "https://news.ycombinator.com/item?id=50736464"
+      },
+      "tags": [
+        "AI",
+        "Security",
+        "Science"
+      ],
+      "hot_score": 4.0
+    },
+    {
+      "title_en": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "title_zh": "如何理解 NSA 的安全通告",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 11:24 PT",
+      "image_url": "https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&fit=max",
+      "summary_en": "The NSA has issued an advisory recommending an immediate transition to post-quantum cryptography. The author reads between the lines as suggesting that 256-bit elliptic curves may be broken or substantially weaker than previously believed. The advisory’s implications remain difficult to interpret without knowing the NSA’s existing recommendations.",
+      "summary_zh": "NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。",
+      "hn": {
+        "id": 50734452,
+        "type": "story",
+        "by": "jvdheyden",
+        "score": 1061,
+        "descendants": 304,
+        "time": 1796239481,
+        "comments_url": "https://news.ycombinator.com/item?id=50734452"
+      },
+      "tags": [
+        "Security",
+        "Science"
+      ],
+      "hot_score": 3.85
+    },
+    {
+      "title_en": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "title_zh": "关于过渡到后量子密码的联合声明",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 19:58 PT",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
+      "summary_en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly support the U.S. government’s call for faster adoption of NIST’s post-quantum cryptography standards. The companies say they are working to help organizations and governments implement the change across the internet. They urge migration to the standardized algorithms as soon as possible.",
+      "summary_zh": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文联合支持美国政府加快采用 NIST 后量子密码标准的呼吁。这些公司表示，正协助组织和政府在整个互联网中实施这项变革。它们敦促各方尽快迁移到已标准化的算法。",
+      "hn": {
+        "id": 50740554,
+        "type": "story",
+        "by": "thomasm6m6",
+        "score": 436,
+        "descendants": 399,
+        "time": 1796270280,
+        "comments_url": "https://news.ycombinator.com/item?id=50740554"
+      },
+      "hot_score": 3.7,
+      "tags": [
+        "Security",
+        "AI",
+        "Science",
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title_zh": "Anthropic 和 OpenAI 应公开发布内部秘密模型",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 12:28 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+      "summary_en": "The proposal would prevent a frontier lab from working on model n+1 immediately after releasing model n externally. During the delay, labs could instead spend their research time testing the released model and fixing user-reported issues. The proposal is described as a possible approach to pacing and alignment.",
+      "summary_zh": "这项提议要求前沿模型实验室在对外发布模型 n 后，暂时不能立即研发模型 n+1。在等待期间，实验室可以把研究资源用于测试已发布模型和修复用户报告的问题。该提议被视为一种控制研发节奏并促进对齐的方案。",
+      "hn": {
+        "id": 50735572,
+        "type": "story",
+        "by": "jekude",
+        "score": 809,
+        "descendants": 527,
+        "time": 1796243334,
+        "comments_url": "https://news.ycombinator.com/item?id=50735572"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 3.2
+    },
+    {
+      "title_en": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+      "url": "https://github.com/hyscaler/HyScribe",
+      "title_zh": "Show HN：HyScribe——用 Rust 编写的 WordPress 即插即用替代品",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 04:28 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1471229692/1f41ea1e-c58c-4135-91e7-2023e31d9909",
+      "summary_en": "HyScribe is presented as a drop-in replacement for WordPress written in Rust. The project provides installation documentation, technical documentation, a latest release, and porting help.",
+      "summary_zh": "HyScribe 被定位为一个用 Rust 编写的 WordPress 即插即用替代品。项目提供安装文档、技术文档、最新版本以及迁移帮助。",
+      "hn": {
+        "id": 50744619,
+        "type": "story",
+        "by": "Sid_Lmao",
+        "score": 72,
+        "descendants": 55,
+        "time": 1796300880,
+        "comments_url": "https://news.ycombinator.com/item?id=50744619"
+      },
+      "hot_score": 3.17,
+      "tags": [
+        "Show HN",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "title_zh": "Show HN：misa77——解压速度最高比 zstd 快三倍，压缩比也更高",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 00:07 PT",
+      "image_url": "https://opengraph.githubassets.com/65f54515055d80be22ed90b7e77676419caf37d4fbaab1962c2fe6551bb7dcb0/welcome-to-the-sunny-side/misa77",
+      "summary_en": "misa77 is an LZ-based compression library designed for write-once, read-many workloads. It prioritizes decompression throughput and claims faster decompression than LZ4 and zstd while achieving better compression ratios. The stated tradeoff is slower compression.",
+      "summary_zh": "misa77 是一个面向“一次写入、多次读取”场景的 LZ 压缩库。它优先追求解压吞吐量，并声称解压速度比 LZ4 和 zstd 更快，同时具备更高的压缩比。相应的取舍是压缩速度较慢。",
+      "hn": {
+        "id": 50742379,
+        "type": "story",
+        "by": "nonadhocproblem",
+        "score": 158,
+        "descendants": 50,
+        "time": 1796285271,
+        "comments_url": "https://news.ycombinator.com/item?id=50742379"
+      },
+      "hot_score": 2.51,
+      "tags": [
+        "Show HN",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Adobe nukes lifetime Acrobat Pro 2020 licenses",
+      "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+      "title_zh": "Adobe 停用 Acrobat Pro 2020 的永久许可证",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 07:40 PT",
+      "image_url": "https://uploads-us-west-2.insided.com/adobedme-en/attachment/302a6295-016b-4b77-bf04-2613fd15db5c.png",
+      "summary_en": "Users report that perpetual Acrobat licenses stopped opening the application and began requesting serial-number activation. At least one user said that entering the serial number retrieved from their Adobe account still failed to activate the software. The reports concern licenses described as perpetual rather than subscriptions.",
+      "summary_zh": "用户报告称，Acrobat 的永久许可证突然无法打开应用，并开始要求通过序列号激活。至少一名用户表示，即使输入从 Adobe 账户中找回的序列号，激活仍然失败。这些报告涉及被描述为永久许可证的版本，而非订阅。",
+      "hn": {
+        "id": 50747415,
+        "type": "story",
+        "by": "JamesHist",
+        "score": 13,
+        "descendants": 1,
+        "time": 1796312423,
+        "comments_url": "https://news.ycombinator.com/item?id=50747415"
+      },
+      "hot_score": 2.45,
+      "tags": [
+        "Legal"
+      ]
+    },
+    {
+      "title_en": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "title_zh": "智能体运行框架需要 eBPF",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 19:55 PT",
+      "image_url": "https://ut-infraai.github.io/assets/images/infraai-ldos-logo.png",
+      "summary_en": "The project introduces ext, an extensible and self-improving agent harness inspired by eBPF. Agents write policies governing their own execution, and a verifier checks that each policy satisfies specified rules before loading it. The approach targets the security and maintenance challenges of agent harnesses, which encompass sandboxing, permissions, tool integrations, and execution loops.",
+      "summary_zh": "该项目介绍了受 eBPF 启发的可扩展、自我改进型智能体运行框架 ext。智能体为自身执行过程编写策略，验证器会在加载前检查每项策略是否满足规定规则。该方法针对智能体运行框架的安全与维护难题，这些框架涉及沙箱、权限、工具集成和执行循环等多个部分。",
+      "hn": {
+        "id": 50740535,
+        "type": "story",
+        "by": "ronyw7",
+        "score": 229,
+        "descendants": 60,
+        "time": 1796270154,
+        "comments_url": "https://news.ycombinator.com/item?id=50740535"
+      },
+      "hot_score": 1.93,
+      "tags": [
+        "Security",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Mozilla is accelerating its post-quantum transition after NSA advisory",
+      "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+      "title_zh": "NSA 发布建议后，Mozilla 加快后量子密码迁移",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 07:04 PT",
+      "image_url": "https://blog.mozilla.org/wp-content/blogs.dir/278/files/2026/12/Clouds_1920x1080-1080x720.jpeg",
+      "summary_en": "Mozilla is accelerating its post-quantum deployment timeline after the NSA advised an “immediate transition” in response to recent discoveries affecting the security of some current cryptographic systems. Mozilla says it is taking interim measures to protect users while preparing the transition in Firefox. The company also outlines actions website operators will need to take.",
+      "summary_zh": "在美国国家安全局因近期影响部分现用密码系统安全的新发现而建议“立即转型”后，Mozilla 加快了后量子密码的部署时间表。Mozilla 表示，正在为 Firefox 准备迁移的同时采取临时措施保护用户。公司也说明了网站运营者需要采取的行动。",
+      "hn": {
+        "id": 50746797,
+        "type": "story",
+        "by": "acossta",
+        "score": 15,
+        "descendants": 4,
+        "time": 1796310259,
+        "comments_url": "https://news.ycombinator.com/item?id=50746797"
+      },
+      "hot_score": 1.92,
+      "tags": [
+        "Security",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "title_zh": "自由职业网页开发的终结",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 10:00 PT",
+      "image_url": "https://marcarea.com/static/img/logo.56ad7eefc474.svg",
+      "summary_en": "After 17 years as a freelancer, the author says they may soon shut down their web-development business. The available account does not provide further details about the reasons or timing.",
+      "summary_zh": "在从事自由职业 17 年后，作者表示自己可能很快会关闭网页开发业务。现有信息没有进一步说明原因或具体时间。",
+      "hn": {
+        "id": 50732864,
+        "type": "story",
+        "by": "vishnugupta",
+        "score": 586,
+        "descendants": 489,
+        "time": 1796234441,
+        "comments_url": "https://news.ycombinator.com/item?id=50732864"
+      },
+      "tags": [
+        "Career"
+      ],
+      "hot_score": 1.91
+    },
+    {
+      "title_en": "What formal verification is in reality",
+      "url": "https://formalverification.fail/",
+      "title_zh": "现实中的形式化验证是什么样的",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:43 PT",
+      "image_url": "https://formalverification.fail/_next/static/immutable/media/share-cover.0-nrdddq4o76f.png",
+      "summary_en": "The project collects examples of bugs that escaped formal proofs, errors in the proofs themselves, and the original reports explaining what went wrong. It also advertises a bug bounty involving a system described as having an always-on automated market maker.",
+      "summary_zh": "该项目收集了未被形式化证明发现的漏洞、证明本身的错误，以及解释问题原因的原始报告。它还为一个被描述为包含持续运行自动做市商的系统发起漏洞悬赏。",
+      "hn": {
+        "id": 50745550,
+        "type": "story",
+        "by": "encyclopedism",
+        "score": 27,
+        "descendants": 11,
+        "time": 1796305438,
+        "comments_url": "https://news.ycombinator.com/item?id=50745550"
+      },
+      "hot_score": 1.84,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "url": "https://data.yappman.com/shelf-price-index/",
+      "title_zh": "免费每周英国在线超市货架价格指数（CC BY 4.0 CSV）",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 02:23 PT",
+      "image_url": "https://data.yappman.com/assets/og.png",
+      "summary_en": "The index tracks weekly posted online shelf prices at Tesco, Sainsbury’s, Asda, and Aldi. For the latest published week, 2026-W47, the index stood at 99.6, down 0.01% from the previous week and 0.41% over four weeks. The data is released under the CC BY 4.0 license.",
+      "summary_zh": "该指数跟踪 Tesco、Sainsbury’s、Asda 和 Aldi 每周公布的在线货架价格。最新发布的第 47 周（2026-W47）指数为 99.6，较前一周下降 0.01%，四周累计下降 0.41%。数据以 CC BY 4.0 许可证发布。",
+      "hn": {
+        "id": 50743564,
+        "type": "story",
+        "by": "yappman",
+        "score": 71,
+        "descendants": 54,
+        "time": 1796293395,
+        "comments_url": "https://news.ycombinator.com/item?id=50743564"
+      },
+      "hot_score": 1.77,
+      "tags": [
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "title_zh": "非官方 GTA 6 PC 移植版开发者据称因利用 Claude AI 漏洞被捕",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 06:56 PT",
+      "image_url": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/11/05/jason-lucia-trunk-gta-6.jpg",
+      "summary_en": "The developer behind an unofficial GTA 6 PC port was allegedly arrested after exploiting a vulnerability in Claude AI. The exploit reportedly provided virtually unlimited tokens, and the developer is said to face a claim for more than $600,000 in damages. Developers have been attempting to bring the game to PC using leaked Xbox files and AI coding tools.",
+      "summary_zh": "非官方 GTA 6 PC 移植版背后的开发者据称在利用 Claude AI 的一个漏洞后被捕。据报道，该漏洞几乎提供了无限的令牌使用量，而这名开发者据称面临超过 60 万美元的损害索赔。开发者们一直在利用泄露的 Xbox 游戏文件和 AI 编程工具，尝试将该游戏带到 PC 平台。",
+      "hn": {
+        "id": 50746648,
+        "type": "story",
+        "by": "variety8675",
+        "score": 14,
+        "descendants": 5,
+        "time": 1796309770,
+        "comments_url": "https://news.ycombinator.com/item?id=50746648"
+      },
+      "hot_score": 1.64,
+      "tags": [
+        "Security",
+        "Gaming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "title_zh": "英伟达与 SpaceX 合作，将数据中心送入太空",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 07:41 PT",
+      "image_url": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "summary_en": "At Nvidia’s GTC DC 2026 conference, executives discussed the company’s AI technologies across data centers, edge systems, and other environments. The discussion included a push to place data centers in outer space and a partnership between Nvidia and SpaceX to launch them. Nvidia CEO Jensen Huang was also in Washington for congressional hearings concerning the company’s China-related GPU and security issues.",
+      "summary_zh": "在英伟达 GTC DC 2026 大会上，管理层讨论了公司 AI 技术在数据中心、边缘系统及其他环境中的应用。议题包括将数据中心部署到外太空的计划，以及英伟达与 SpaceX 合作发射这些数据中心的安排。英伟达 CEO 黄仁勋同时在华盛顿出席国会听证会，涉及公司 GPU 对华出口和安全等问题。",
+      "hn": {
+        "id": 50730556,
+        "type": "story",
+        "by": "jonbaer",
+        "score": 535,
+        "descendants": 1528,
+        "time": 1796226111,
+        "comments_url": "https://news.ycombinator.com/item?id=50730556"
+      },
+      "tags": [
+        "AI",
+        "Space",
+        "Security",
+        "Hardware",
+        "Business"
+      ],
+      "hot_score": 1.48
+    },
+    {
+      "title_en": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "title_zh": "经过一年折腾，我的工厂终于运行顺畅",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 13:52 PT",
+      "image_url": "https://pbs.twimg.com/profile_images/1978335584331632640/ypKkHeVF_400x400.jpg",
+      "summary_en": "The author says they have worked on software factories every day since launching Gas Town on January 1. They are now on their sixth factory after discarding the previous five and say the work has consumed more than half a trillion tokens. Even after that effort, many problems remain unresolved.",
+      "summary_zh": "作者表示，自 1 月 1 日推出 Gas Town 以来，自己每天都在开发软件工厂。目前已经做到第六个工厂，前五个都已被放弃，累计消耗的 token 超过 500 万亿。即使投入了这些工作，仍有许多问题尚未解决。",
+      "hn": {
+        "id": 50736864,
+        "type": "story",
+        "by": "flimp",
+        "score": 283,
+        "descendants": 359,
+        "time": 1796248363,
+        "comments_url": "https://news.ycombinator.com/item?id=50736864"
+      },
+      "tags": [
+        "DevOps"
+      ],
+      "hot_score": 1.26
+    },
+    {
+      "title_en": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "title_zh": "Show HN：Nixorium——用于学校实验室的 NixOS 集群管理工具",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 06:15 PT",
+      "image_url": "https://opengraph.githubassets.com/d998a1157b4b37398119c35eb63a2cd17adb7f72542e61090b876137e69237ae/giovantenne/nixorium",
+      "summary_en": "Nixorium manages a room of Linux PCs from a single controller running NixOS. The controller stores descriptions of the computers, accounts, software, and student desktop, then installs and updates every machine over the local network. Student PCs can operate without their own internet access, boot from local disks, run applications locally, and return to a clean desktop at each boot.",
+      "summary_zh": "Nixorium 通过一台运行 NixOS 的控制器统一管理一间实验室中的 Linux 电脑。控制器保存计算机、账户、软件和学生桌面的描述，并通过局域网安装和更新所有机器。学生电脑无需独立联网即可工作，从本地磁盘启动、在本机运行应用，并在每次启动时恢复为干净的桌面环境。",
+      "hn": {
+        "id": 50746009,
+        "type": "story",
+        "by": "zener79",
+        "score": 13,
+        "descendants": 11,
+        "time": 1796307312,
+        "comments_url": "https://news.ycombinator.com/item?id=50746009"
+      },
+      "hot_score": 1.07,
+      "tags": [
+        "Show HN",
+        "Open Source",
+        "Education"
+      ]
+    },
+    {
+      "title_en": "Why the NSA Wants You to Hurry",
+      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "title_zh": "NSA 为何催促你加快行动",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 17:07 PT",
+      "image_url": "https://unmitigatedrisk.com/images/ryan-hurst.jpg",
+      "summary_en": "The NSA is urging operators and vendors of national security systems to accelerate their migration to post-quantum cryptography. The advisory is especially relevant to systems that must remain in service for decades, while the risks to widely used public-key schemes remain tied to unresolved mathematical assumptions. The discussion argues that organizations outside the national-security sector should also pay attention to the transition timeline.",
+      "summary_zh": "美国国家安全局正敦促国家安全系统的运营方和供应商加快迁移到后量子密码。对于必须运行数十年的系统而言，这份建议尤其重要；而广泛使用的公钥方案所面临的风险，仍与尚未解决的数学假设有关。文章认为，国家安全领域之外的组织也应关注这一迁移时间表。",
+      "hn": {
+        "id": 50739205,
+        "type": "story",
+        "by": "hasheddan",
+        "score": 168,
+        "descendants": 91,
+        "time": 1796260062,
+        "comments_url": "https://news.ycombinator.com/item?id=50739205"
+      },
+      "hot_score": 1.02,
+      "tags": [
+        "Security",
+        "Politics",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Laravel Go",
+      "url": "https://github.com/laravel/go",
+      "title_zh": "Laravel Go",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 10:16 PT",
+      "image_url": "https://opengraph.githubassets.com/028e83ebf58e1c35bffa8edb8e29129cca496d79a8869ed2925a9e6a6f3b2bae/laravel/go",
+      "summary_en": "Laravel Go is presented as a full-stack web framework for ambitious applications. It aims to provide a productive development experience and handle foundational parts of modern web development. The project describes itself as accessible and powerful, with tools for large and robust applications.",
+      "summary_zh": "Laravel Go 被定位为面向大型应用的全栈 Web 框架。它旨在提供高效的开发体验，并处理现代 Web 开发中的基础功能。项目将其描述为易用且强大，适合构建大型、稳健的应用。",
+      "hn": {
+        "id": 50733083,
+        "type": "story",
+        "by": "adrianthedev",
+        "score": 287,
+        "descendants": 206,
+        "time": 1796235371,
+        "comments_url": "https://news.ycombinator.com/item?id=50733083"
+      },
+      "tags": [
+        "Programming",
+        "Open Source"
+      ],
+      "hot_score": 0.95
+    },
+    {
+      "title_en": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "title_zh": "Zig 改进浮点数解析器与格式化器",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 10:42 PT",
+      "image_url": "https://codeberg.org/ziglang/zig/pulls/37793/summary-card",
+      "summary_en": "A Zig change implements floating-point algorithms described in research by Russ Cox. The implementation includes a separate development history and more detailed measurements in an associated repository. The change targets the Zig language and toolchain.",
+      "summary_zh": "一项 Zig 改动实现了 Russ Cox 研究中描述的浮点数算法。相关仓库记录了实现过程，并提供了更详细的测量结果。这项改动面向 Zig 语言及其工具链。",
+      "hn": {
+        "id": 50733624,
+        "type": "story",
+        "by": "Retro_Dev",
+        "score": 268,
+        "descendants": 63,
+        "time": 1796236941,
+        "comments_url": "https://news.ycombinator.com/item?id=50733624"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.92
+    },
+    {
+      "title_en": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "title_zh": "“苦涩教训”吞噬了你的 AI 工厂",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 03:52 PT",
+      "image_url": "https://zmievsa.org/static/social-card.png?v=a51d6c5a9c0070f0",
+      "summary_en": "The author argues that each new AI model can make the workflow built around the previous model obsolete, while users often continue relying on those workflows for months. They list AI code completion, prompt engineering, harness engineering, spec-driven development, loop engineering, software factories, and dark factories as examples they consider superseded. Their explanation invokes the “bitter lesson”: larger, smarter models tend to outperform additional domain knowledge, harnesses, or workflows layered above them.",
+      "summary_zh": "作者认为，每个新的 AI 模型都可能让围绕上一代模型建立的工作流失去价值，而用户往往仍会继续使用这些工作流数月。文章列举了 AI 代码补全、提示词工程、harness 工程、规范驱动开发、循环工程、软件工厂和暗工厂等例子，并认为它们都已被取代。作者借助“苦涩教训”解释这一现象：更大、更聪明的模型往往会胜过叠加在其上的领域知识、harness 或工作流。",
+      "hn": {
+        "id": 50727922,
+        "type": "story",
+        "by": "adtovkat",
+        "score": 397,
+        "descendants": 288,
+        "time": 1796212333,
+        "comments_url": "https://news.ycombinator.com/item?id=50727922"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 0.86
+    },
+    {
+      "title_en": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "title_zh": "Amber Eye：接近顶尖水平的《杀戮尖塔》引擎",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 10:38 PT",
+      "image_url": null,
+      "summary_en": "Amber Eye is an engine that plays Ironclad A20H runs in Slay the Spire. In a sample of 100 games, it won 90 and achieved a 19-game streak. Trained from scratch with AlphaZero-style methods on a desktop computer for about a month, it played roughly 13.8 million games while learning from their outcomes.",
+      "summary_zh": "Amber Eye 是一个运行《杀戮尖塔》铁甲战士 A20H 牌局的引擎。在 100 场样本对局中，它赢下了 90 场，并取得 19 连胜。该引擎使用类似 AlphaZero 的方法从零开始训练，在桌面电脑上训练约一个月，期间进行了约 1380 万场对局并从结果中学习。",
+      "hn": {
+        "id": 50733552,
+        "type": "story",
+        "by": "gcmeplz",
+        "score": 245,
+        "descendants": 109,
+        "time": 1796236715,
+        "comments_url": "https://news.ycombinator.com/item?id=50733552"
+      },
+      "tags": [
+        "AI",
+        "Gaming"
+      ],
+      "hot_score": 0.83
+    },
+    {
+      "title_en": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "title_zh": "疑似为朝鲜“笔记本农场”提供场所的卑诗省住宅遭加拿大皇家骑警突袭",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 08:35 PT",
+      "image_url": null,
+      "summary_en": "Canadian authorities raided a home in British Columbia suspected of hosting a North Korean “laptop farm.” The title identifies the raid and the alleged purpose of the residence, but provides no further details about arrests, evidence, or the outcome.",
+      "summary_zh": "加拿大当局突袭了卑诗省一处被怀疑用于运营朝鲜“笔记本农场”的住宅。现有信息仅说明了突袭及该住宅涉嫌承担的用途，没有提供逮捕、证据或行动结果的更多细节。",
+      "hn": {
+        "id": 50731512,
+        "type": "story",
+        "by": "cf100clunk",
+        "score": 235,
+        "descendants": 220,
+        "time": 1796229322,
+        "comments_url": "https://news.ycombinator.com/item?id=50731512"
+      },
+      "tags": [
+        "Security",
+        "Politics"
+      ],
+      "hot_score": 0.69
+    },
+    {
+      "title_en": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "title_zh": "Show HN：支持音轨分离和 NAM 音箱建模的开源吉他练习工作室",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 12:40 PT",
+      "image_url": "https://guitarist.tools/screenshots/songs-dark.webp",
+      "summary_en": "Guitarist.tools is a free, open-source guitar practice studio with local song stem extraction, a smart metronome, tab authoring, and Neural Amp Modeling rigs. It can separate vocals, drums, bass, and guitar parts locally on a user’s machine. Players can mute guitar tracks, slow down solos, loop sections, and follow a track’s changing tempo.",
+      "summary_zh": "Guitarist.tools 是一个免费开源的吉他练习工作室，支持本地歌曲音轨分离、智能节拍器、制谱和 Neural Amp Modeling 音箱建模。它可以在用户电脑本地分离人声、鼓、贝斯和吉他声部。用户还可以静音吉他、放慢独奏、循环片段，并跟随歌曲不断变化的速度练习。",
+      "hn": {
+        "id": 50735795,
+        "type": "story",
+        "by": "mgechev",
+        "score": 166,
+        "descendants": 51,
+        "time": 1796244038,
+        "comments_url": "https://news.ycombinator.com/item?id=50735795"
+      },
+      "tags": [
+        "Show HN",
+        "Open Source"
+      ],
+      "hot_score": 0.66
+    },
+    {
+      "title_en": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "title_zh": "AI 采用是一个组织设计问题",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 10:22 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!9y-S!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5227!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d861d1e-d7d0-4e73-aafa-2cb0278034ca_1456x816.png",
+      "summary_en": "The piece argues that familiar organizational strategies can make AI rollouts smoother even when the technology is unprecedented. The available description does not provide further details about the strategies or recommendations.",
+      "summary_zh": "文章认为，即使 AI 技术前所未有，熟悉的组织管理策略仍能让部署过程更加顺利。现有信息没有提供这些策略或具体建议的更多细节。",
+      "hn": {
+        "id": 50733215,
+        "type": "story",
+        "by": "kevinmannix",
+        "score": 179,
+        "descendants": 161,
+        "time": 1796235752,
+        "comments_url": "https://news.ycombinator.com/item?id=50733215"
+      },
+      "tags": [
+        "AI",
+        "Business"
+      ],
+      "hot_score": 0.6
+    },
+    {
+      "title_en": "Mamdani: You can't just park anywhere you want because you want a slice",
+      "url": "https://nyc.streetsblog.org/2026/12/02/wednesdays-headlines-you-cannot-double-park-to-get-pizza-edition",
+      "title_zh": "Mamdani：不能因为想吃一片披萨就随便停车",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 07:59 PT",
+      "image_url": "https://nyc.streetsblog.org/wp-content/uploads/sites/9/2026/12/mamdani-at-podium-at-botanical-garden-and-flynn.jpg",
+      "summary_en": "Mayor Mamdani says drivers cannot park wherever they want simply to buy a slice of pizza. The remark appears among other local transportation and street-related news.",
+      "summary_zh": "市长 Mamdani 表示，司机不能仅仅因为想买一片披萨，就把车随便停在任何地方。这番话出现在其他地方交通和街道相关新闻之中。",
+      "hn": {
+        "id": 50747759,
+        "type": "story",
+        "by": "firasd",
+        "score": 3,
+        "descendants": 0,
+        "time": 1796313592,
+        "comments_url": "https://news.ycombinator.com/item?id=50747759"
+      },
+      "hot_score": 0.53,
+      "tags": [
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "title_zh": "密歇根左转：减少左转事故的巧妙道路设计",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 10:52 PT",
+      "image_url": "https://www.jalopnik.com/img/gallery/the-michigan-left-is-a-clever-highway-fix-for-cutting-left-turn-crashes/l-intro-1795716020.jpg",
+      "summary_en": "The Michigan Left replaces direct left turns across a divided highway with a right turn, a merge toward the median, and a U-turn-like crossing under traffic control. The design can be confusing to visitors, but studies cited in the source show substantial reductions in crashes and fatalities, along with improved traffic flow. Drivers ultimately continue in the desired direction after making the indirect maneuver.",
+      "summary_zh": "“密歇根左转”将分隔式公路上的直接左转改为先右转、并入靠近中央隔离带的车道，再在交通控制下完成类似掉头的横穿。这个设计可能让游客感到困惑，但文中引用的研究显示，它能大幅减少交通事故和死亡，并改善车流。驾驶者完成这套间接路线后，仍可继续驶向原本的方向。",
+      "hn": {
+        "id": 50719276,
+        "type": "story",
+        "by": "NaOH",
+        "score": 269,
+        "descendants": 320,
+        "time": 1796151147,
+        "comments_url": "https://news.ycombinator.com/item?id=50719276"
+      },
+      "tags": [
+        "Design"
+      ],
+      "hot_score": 0.26
+    },
+    {
+      "title_en": "Navigating Stanisław Lem",
+      "url": "https://pankajpipada.com/posts/2026-11-30-stanislaw-lem-works/",
+      "title_zh": "阅读斯坦尼斯瓦夫·莱姆：作品、英文译本与阅读顺序",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 00:49 PT",
+      "image_url": "https://pankajpipada.com/images/icon-192x192.png",
+      "summary_en": "This reader’s guide catalogs Stanisław Lem’s books translated into English and major untranslated Polish works, covering release years, themes, reading order, translations, and publishers. The author presents it as both an appreciation of Lem’s range and a practical starting point for readers navigating his catalog. Lem’s writing is described as combining dark humor, satire, and speculative premises to examine self-deception, institutional absurdity, and the limits of certainty.",
+      "summary_zh": "这份读者指南整理了斯坦尼斯瓦夫·莱姆的英文译作和主要未翻译波兰语作品，涵盖出版年份、主题、阅读顺序、译本和出版商。作者将其视为对莱姆创作广度的致敬，也是一份帮助读者了解其作品目录的实用指南。莱姆的写作被描述为融合黑色幽默、讽刺和 speculative 设定，用来审视人类的自欺、制度荒诞以及确定性的边界。",
+      "hn": {
+        "id": 50726740,
+        "type": "story",
+        "by": "ppipada",
+        "score": 117,
+        "descendants": 44,
+        "time": 1796201370,
+        "comments_url": "https://news.ycombinator.com/item?id=50726740"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 0.21
+    },
+    {
+      "title_en": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "title_zh": "Ask HN：谁在招聘？（2026 年 12 月）",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 08:01 PT",
+      "image_url": null,
+      "summary_en": "The December 2026 hiring thread invites companies that are actively filling positions to post job openings. Employers must identify the location and whether work is remote or onsite, while recruiting firms and job boards are excluded.",
+      "summary_zh": "2026 年 12 月招聘主题帖邀请正在积极招人的公司发布职位。雇主需要注明工作地点以及远程或现场办公情况，招聘机构和招聘网站不得发帖。",
+      "hn": {
+        "id": 50716606,
+        "type": "story",
+        "by": "whoishiring",
+        "score": 221,
+        "descendants": 232,
+        "time": 1796140900,
+        "comments_url": "https://news.ycombinator.com/item?id=50716606"
+      },
+      "tags": [
+        "Career"
+      ],
+      "hot_score": 0.19
+    },
+    {
+      "title_en": "The E-ink Computing Challenge",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "title_zh": "电子墨水计算挑战",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 12:30 PT",
+      "image_url": "https://riddle.press/content/images/size/w1200/2026/11/Brief-Writeup-of-E-ink-Computing-Challenge-1.jpg",
+      "summary_en": "The piece frames the modern laptop as a constant companion through school, job applications, and office work, where much of daily activity occurs in documents, web searches, chat, Slack, and browser tabs. It presents the e-ink computing challenge as part of a broader effort to resist this attention-heavy relationship with screens. The available excerpt does not describe the proposed hardware or software solution.",
+      "summary_zh": "文章将现代笔记本电脑描述为贯穿学习、求职和办公室工作的长期伴侣，人们的大量日常活动都发生在文档、网页搜索、聊天、Slack 和浏览器标签页中。它把电子墨水计算挑战置于一场减少这种高注意力屏幕关系的更大尝试之中。现有节选没有说明具体的硬件或软件方案。",
+      "hn": {
+        "id": 50705804,
+        "type": "story",
+        "by": "wilabroard",
+        "score": 238,
+        "descendants": 125,
+        "time": 1796070618,
+        "comments_url": "https://news.ycombinator.com/item?id=50705804"
+      },
+      "tags": [
+        "Science",
+        "Hardware",
+        "Web"
+      ],
+      "hot_score": 0.11
+    },
+    {
+      "title_en": "HTML esoterica – en-GB vs. en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "title_zh": "HTML 奇趣：en-GB 与 en_GB",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 23:17 PT",
+      "image_url": "https://www.htmhell.dev/images/og/advent26_1.png?s=171224",
+      "summary_en": "This collection documents bad HTML practices copied from real websites. It focuses on the historical mystery surrounding the differing forms “en-GB” and “en_GB.”",
+      "summary_zh": "该合集记录了从真实网站中整理出的 HTML 不良实践。内容聚焦于“en-GB”和“en_GB”这两种写法背后的历史谜团。",
+      "hn": {
+        "id": 50711763,
+        "type": "story",
+        "by": "edent",
+        "score": 119,
+        "descendants": 34,
+        "time": 1796109462,
+        "comments_url": "https://news.ycombinator.com/item?id=50711763"
+      },
+      "hot_score": 0.08,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Dfdu: Fast disk usage browser for the terminal and desktop",
+      "url": "https://github.com/jordond/dfdu",
+      "title_zh": "Dfdu：面向终端和桌面的快速磁盘空间浏览器",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 07:08 PT",
+      "image_url": "https://opengraph.githubassets.com/a1f17fbd7934275a26e87ab6800900d208232fc6ec46a11866b78ba2f571195c/jordond/dfdu",
+      "summary_en": "Dfdu is a disk-usage browser for the terminal and desktop that lets users browse, sort, and delete files. It includes a treemap, cleanup recommendations, and lists of items that may be safe to remove, including caches, build output, emulators, and containers. Installation options cover release binaries, Cargo, Nix, an install script, and desktop downloads for Linux and Windows.",
+      "summary_zh": "Dfdu 是一款面向终端和桌面的磁盘空间浏览器，支持浏览、排序和删除文件。它提供树状图、清理建议，并列出可能可以安全删除的缓存、构建输出、模拟器和容器等内容。安装方式包括发行版二进制文件、Cargo、Nix、安装脚本，以及适用于 Linux 和 Windows 的桌面版本。",
+      "hn": {
+        "id": 50715922,
+        "type": "story",
+        "by": "b--l",
+        "score": 93,
+        "descendants": 34,
+        "time": 1796137688,
+        "comments_url": "https://news.ycombinator.com/item?id=50715922"
+      },
+      "hot_score": 0.08,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Show HN: Simulating a 1975 dungeon board game to fix its class balance",
+      "url": "https://github.com/someben/dungeon-bang",
+      "title_zh": "Show HN：模拟 1975 年的地牢桌游以修正职业平衡",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 13:42 PT",
+      "image_url": "https://opengraph.githubassets.com/733dfb9a1405cfcf42f2310bce46c0b10d8c95ecafaf7c1f9a149c571a9519d0/someben/dungeon-bang",
+      "summary_en": "This project uses a Monte Carlo simulator to examine class balance, strategies, and house rules in the Dungeon! board game. Its proposed house rules make all four classes win at roughly equal rates. The results are based on 24,000 simulated four-player games, with one hero of each class.",
+      "summary_zh": "该项目使用蒙特卡洛模拟器研究《Dungeon!》桌游中的职业平衡、策略和自定义规则。项目提出的规则使四个职业的获胜率大致相当。结果来自 24,000 场四人模拟游戏，每场各有一名不同职业的英雄。",
+      "hn": {
+        "id": 50706875,
+        "type": "story",
+        "by": "someben",
+        "score": 69,
+        "descendants": 16,
+        "time": 1796074946,
+        "comments_url": "https://news.ycombinator.com/item?id=50706875"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Show HN",
+        "Gaming"
+      ]
+    },
+    {
+      "title_en": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "title_zh": "Show HN：ArchLang——将平面图作为代码编译为 SVG、DXF 和 PDF",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 13:08 PT",
+      "image_url": "https://playground.archlang.uk/brand/archlang-og.png",
+      "summary_en": "ArchLang is a small language that compiles code into professional SVG floor plans directly in the browser. Its live playground provides a CodeMirror 6 editor with syntax highlighting and inline linting, and compilation runs client-side. The project also includes commands for validating a plan against an intent and scoring it against a brief.",
+      "summary_zh": "ArchLang 是一种小型语言，可在浏览器中将代码编译为专业的 SVG 平面图。它的在线 playground 提供带语法高亮和行内检查的 CodeMirror 6 编辑器，编译在客户端完成。项目还提供命令，用于根据设计意图验证平面图，并依据需求说明进行评分。",
+      "hn": {
+        "id": 50706368,
+        "type": "story",
+        "by": "chanmeng",
+        "score": 54,
+        "descendants": 17,
+        "time": 1796072894,
+        "comments_url": "https://news.ycombinator.com/item?id=50706368"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Show HN",
+        "Open Source",
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Optimizing Decision Models by Asking Side Questions",
+      "url": "https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html",
+      "title_zh": "通过询问侧面问题优化决策模型",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 08:16 PT",
+      "image_url": "https://www.cmpnd.ai/images/side-questions-benchmarks.png",
+      "summary_en": "SideQuestions is a DSPy optimizer for decision models that identifies additional questions likely to improve decisions. These models return typed answers as probabilities, cache shared state across many questions, and are designed to be fast and inexpensive. Unlike large language models, they do not reason or explore a search space from multiple angles.",
+      "summary_zh": "SideQuestions 是一个用于决策模型的 DSPy 优化器，能够找出可能改善决策的额外问题。这类模型以概率形式返回带类型的答案，并在多个问题之间缓存共享状态，目标是实现快速、低成本的推断。与大型语言模型不同，它们不会进行推理，也不会从多个角度探索搜索空间。",
+      "hn": {
+        "id": 50716882,
+        "type": "story",
+        "by": "dbreunig",
+        "score": 39,
+        "descendants": 4,
+        "time": 1796141802,
+        "comments_url": "https://news.ycombinator.com/item?id=50716882"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Magical tales have a longer history than previously suspected: research (2016)",
+      "url": "https://www.smithsonianmag.com/smart-news/fairy-tales-could-be-older-ever-imagined-180957882/",
+      "title_zh": "魔法故事的历史比此前认为的更久远：研究（2016）",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 12:05 PT",
+      "image_url": "https://th-thumbnailer.cdn-si-edu.com/ruyz1SN2hkR92qY7OHvCsYDY3-I=/fit-in/1600x0/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/d6/08/d6086a09-ff21-4e30-a517-554445750729/42-17142792.jpg",
+      "summary_en": "A study suggests that some classic fairy tales originated far earlier than previously believed. Researchers argue that stories resembling “Rumpelstiltskin” and “Jack and the Beanstalk” may be 4,000 to 5,000 years old, rather than dating only to the 1500s. This challenges the idea that collectors such as the Brothers Grimm recorded tales only a few centuries old.",
+      "summary_zh": "一项研究表明，一些经典童话的起源可能远早于此前的认识。研究人员认为，类似《侏儒怪》和《杰克与魔豆》的故事可能已有 4,000 至 5,000 年历史，而不只是起源于 16 世纪。这一结论挑战了“格林兄弟等故事收集者记录的传说只有几百年历史”的看法。",
+      "hn": {
+        "id": 50705436,
+        "type": "story",
+        "by": "cybermango",
+        "score": 36,
+        "descendants": 36,
+        "time": 1796069159,
+        "comments_url": "https://news.ycombinator.com/item?id=50705436"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Taxing Animal Burps",
+      "url": "https://opinion.inquirer.net/178735/taxing-animal-burps",
+      "title_zh": "对动物打嗝征税",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 10:34 PT",
+      "image_url": null,
+      "summary_en": "The piece proposes or examines taxation related to burps from animals. Its title frames animal emissions as a possible subject of taxation.",
+      "summary_zh": "文章提出或探讨与动物打嗝有关的征税问题。标题将动物排放视为可能的征税对象。",
+      "hn": {
+        "id": 50733469,
+        "type": "story",
+        "by": "1970-01-01",
+        "score": 6,
+        "descendants": 0,
+        "time": 1796236498,
+        "comments_url": "https://news.ycombinator.com/item?id=50733469"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Tiny UV light chip could help shrink quantum computers",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+      "title_zh": "微型紫外光芯片或将帮助缩小量子计算机",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 10:01 PT",
+      "image_url": "https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp",
+      "summary_en": "Harvard-led researchers developed a microscopic device that converts red light into ultraviolet light and produces 120 times more UV than comparable previous approaches. The device is intended to address the difficulty of generating sufficiently powerful UV light sources on a chip, where UV loses power rapidly in optical waveguides. Such sources could enable smaller quantum computers, precise atomic clocks, and compact environmental sensors.",
+      "summary_zh": "由哈佛牵头的研究人员开发了一种微型设备，可将红光转换为紫外光，其紫外光产出是以往类似方案的 120 倍。该设备旨在解决芯片上生成足够强紫外光源的难题，因为紫外光在光波导中会迅速损失功率。这类光源未来或可用于更小型的量子计算机、高精度原子钟和紧凑型环境传感器。",
+      "hn": {
+        "id": 50703394,
+        "type": "story",
+        "by": "gmays",
+        "score": 34,
+        "descendants": 12,
+        "time": 1796061680,
+        "comments_url": "https://news.ycombinator.com/item?id=50703394"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Hardware",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Memory Safety for Skeptics – Queue",
+      "url": "https://queue.acm.org/doi/10.1145/3773095",
+      "title_zh": "怀疑者眼中的内存安全",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 07:47 PT",
+      "image_url": null,
+      "summary_en": "It presents memory-safety issues as a subject requiring critical scrutiny rather than assuming that proposed solutions are universally effective.",
+      "summary_zh": "文章从怀疑者的角度审视内存安全问题。它强调应对内存安全及其解决方案进行批判性检视，而不是假定某种方案在所有情况下都有效。",
+      "hn": {
+        "id": 50701357,
+        "type": "story",
+        "by": "rbanffy",
+        "score": 32,
+        "descendants": 22,
+        "time": 1796053649,
+        "comments_url": "https://news.ycombinator.com/item?id=50701357"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Creating Logic Using Waves: Photonic Gates [video]",
+      "url": "https://www.youtube.com/watch?v=ln0zZcQXv38",
+      "title_zh": "用波创造逻辑：光子逻辑门（视频）",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 07:40 PT",
+      "image_url": null,
+      "summary_en": "The video presents the creation of logic using waves and photonic gates. It focuses on using optical phenomena to implement logical operations.",
+      "summary_zh": "该视频介绍如何利用波和光子逻辑门构建逻辑。内容聚焦于使用光学现象实现逻辑运算。",
+      "hn": {
+        "id": 50701229,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 31,
+        "descendants": 2,
+        "time": 1796053208,
+        "comments_url": "https://news.ycombinator.com/item?id=50701229"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
+      "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
+      "title_zh": "Sift：我一直试图编写的 Lisp 格式化工具（附 lint 和 LSP）",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 13:22 PT",
+      "image_url": "https://jointhefreeworld.org/og/lisps/sift-the-lisp-formatter-i-kept-trying-to-write.png",
+      "summary_en": "Sift combines an idempotent formatter, a rule-based linter, and a language server for Scheme, Racket, Emacs Lisp, and Common Lisp. It offers more than 95 lint rules, extensive configuration, a WASM browser build, and integration with REPL workflows. The project grew out of several failed attempts to build such a tool.",
+      "summary_zh": "Sift 将幂等格式化器、基于规则的 linter 和语言服务器结合起来，支持 Scheme、Racket、Emacs Lisp 和 Common Lisp。它提供 95 条以上的 lint 规则、丰富的配置选项、WASM 浏览器版本，并能融入 REPL 工作流。该项目源于作者多次尝试编写这类工具但未成功的经历。",
+      "hn": {
+        "id": 50736409,
+        "type": "story",
+        "by": "jjba23",
+        "score": 3,
+        "descendants": 2,
+        "time": 1796246538,
+        "comments_url": "https://news.ycombinator.com/item?id=50736409"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Bickering Buildings: A Dialogue Between the Churches of Athens in 1854",
+      "url": "https://publicdomainreview.org/essay/bickering-buildings/",
+      "title_zh": "争吵的建筑：1854 年雅典教堂之间的对话",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 22:04 PT",
+      "image_url": "https://pdr-assets.b-cdn.net/essays/bickering-buildings/athens-churches-thumb.jpg",
+      "summary_en": "The essay examines an anonymous 1854 newspaper piece that staged an argument between Athens’s churches. Historian Nikos Magouliotis interprets the personified dispute as expressing anxieties about Greek architectural identity, foreign influence, and the new nation’s relationship with its past.",
+      "summary_zh": "这篇文章考察了一篇 1854 年匿名刊登的报纸文章，其中雅典的教堂被拟人化为彼此争吵。历史学家尼科斯·马古利奥蒂斯认为，这场拟人化的争论表达了人们对希腊建筑身份、外国影响，以及这个新国家与自身历史关系的焦虑。",
+      "hn": {
+        "id": 50711310,
+        "type": "story",
+        "by": "diodorus",
+        "score": 4,
+        "descendants": 0,
+        "time": 1796105065,
+        "comments_url": "https://news.ycombinator.com/item?id=50711310"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Culture"
+      ]
+    }
+  ]
+}
