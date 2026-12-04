@@ -1,0 +1,1213 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 29,
+    "reused_history": 0,
+    "new_llm_enriched": 21,
+    "scrape_time_display": "08:04, December 04, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/04",
+    "content_date": "2026-12-04",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 04, 2026 (PST)",
+    "run_time_utc": "2026-12-04 16:04:03 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-04 16:04:49 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "title_zh": "Google 将我送进催收：GCP 20 分钟 AI 警报延迟 10 小时，账单达 7.6 万美元",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 05:35 PT",
+      "image_url": null,
+      "summary_en": "A Google Cloud user says a 20-minute AI usage alert arrived 10 hours late, after a bill had reached $76,000. The incident reportedly led to the user being sent to collections.",
+      "summary_zh": "一名 Google Cloud 用户称，原本设置为 20 分钟触发的 AI 用量警报晚了 10 小时才到达，此时账单已达到 7.6 万美元。据称，这起事件最终导致该用户被转交催收。",
+      "hn": {
+        "id": 50760520,
+        "type": "story",
+        "by": "sheep1165",
+        "score": 277,
+        "descendants": 122,
+        "time": 1796391338,
+        "comments_url": "https://news.ycombinator.com/item?id=50760520"
+      },
+      "hot_score": 18.51,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "title_zh": "美国最富有的 0.01% 持有的财富份额创历史新高",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 06:37 PT",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2siuzncztvvgr47k7e7esvim/bafkreifqcyimfysr6wuctobxgy7onyeoii5adsyhy2f556yeoogsnb6u7y",
+      "summary_en": "About 26,000 Americans in the richest 0.01% now hold their largest share of U.S. wealth in recorded history.",
+      "summary_zh": "如今约 2.6 万名属于最富有 0.01% 的美国人，持有的美国财富份额达到历史最高水平。",
+      "hn": {
+        "id": 50761388,
+        "type": "story",
+        "by": "afavour",
+        "score": 147,
+        "descendants": 65,
+        "time": 1796395043,
+        "comments_url": "https://news.ycombinator.com/item?id=50761388"
+      },
+      "hot_score": 15.65,
+      "tags": [
+        "Finance"
+      ]
+    },
+    {
+      "title_en": "Why Aren't We Working Less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "title_zh": "我们为什么没有少工作？",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 05:21 PT",
+      "image_url": null,
+      "summary_en": "The data story compares U.S. productivity and working hours from 1870 to 2026. It reports that productivity rose substantially over roughly fifty years while working hours changed little, and examines where the resulting gains went. The comparison uses BLS and FRED measures of output per hour and real median weekly pay, indexed to 1979.",
+      "summary_zh": "这份数据故事比较了 1870 年至 2026 年间美国的生产率和工作时长。它指出，生产率在约 50 年间大幅上升，而工作时长变化不大，并考察由此产生的收益流向。比较采用 BLS 和 FRED 的每小时产出与实际收入中位数数据，并以 1979 年为指数基准。",
+      "hn": {
+        "id": 50760374,
+        "type": "story",
+        "by": "tdermendjiev",
+        "score": 216,
+        "descendants": 306,
+        "time": 1796390518,
+        "comments_url": "https://news.ycombinator.com/item?id=50760374"
+      },
+      "hot_score": 13.19,
+      "tags": [
+        "Data"
+      ]
+    },
+    {
+      "title_en": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "title_zh": "美国银行正将社会安全号码分享给 Reddit、X 等广告巨头",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 04:37 PT",
+      "image_url": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
+      "summary_en": "Melurna found forms at eight U.S. banks or credit unions sending hashed data, including Social Security numbers, to X or Reddit before applicants submitted the forms. The data was captured as users typed information into bank-account applications, meaning submission was not required. Hashed email addresses could potentially be matched with identifiers held by those platforms.",
+      "summary_zh": "Melurna 发现，8 家美国银行或信用合作社的表单会在申请人提交之前，将包括社会安全号码在内的哈希数据发送给 X 或 Reddit。用户在填写银行账户申请时，数据就会被捕获，因此无需点击提交。经过哈希处理的电子邮件地址仍可能与这些平台持有的身份标识进行匹配。",
+      "hn": {
+        "id": 50759957,
+        "type": "story",
+        "by": "DeepLogin",
+        "score": 226,
+        "descendants": 76,
+        "time": 1796387872,
+        "comments_url": "https://news.ycombinator.com/item?id=50759957"
+      },
+      "hot_score": 10.64,
+      "tags": [
+        "Privacy",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "title_zh": "Qwen4-35B-A3B",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 18:12 PT",
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "summary_en": "Qwen4-35B-A3B is presented as a model release in the Qwen series. No further model specifications or evaluation results are provided here.",
+      "summary_zh": "Qwen4-35B-A3B 是 Qwen 系列中的一个模型版本。现有信息未提供更多模型规格或评测结果。",
+      "hn": {
+        "id": 50755448,
+        "type": "story",
+        "by": "Philpax",
+        "score": 868,
+        "descendants": 212,
+        "time": 1796350332,
+        "comments_url": "https://news.ycombinator.com/item?id=50755448"
+      },
+      "hot_score": 5.98,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "title_zh": "OpenAI 营收目标落空的担忧引发科技股抛售",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 05:52 PT",
+      "image_url": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9955550e9518dbf538117ed78e3bea",
+      "summary_en": "OpenAI is reportedly missing its internal revenue targets, increasing pressure on the ChatGPT maker ahead of a potential IPO. Sales have struggled to grow since September, and the company is behind its targets for the final three months of the year. The reported weakness is attributed largely to the lackluster debut of GPT-6.2 and has contributed to a sell-off in technology stocks.",
+      "summary_zh": "据报道，OpenAI 未能达到内部营收目标，在可能进行 IPO 之前承受了更大压力。这家 ChatGPT 开发商自 9 月以来销售增长乏力，未能完成年末最后三个月的目标。据报道，问题主要归因于 GPT-6.2 上市表现不佳，并促成了科技股抛售。",
+      "hn": {
+        "id": 50760716,
+        "type": "story",
+        "by": "jcolot",
+        "score": 79,
+        "descendants": 49,
+        "time": 1796392324,
+        "comments_url": "https://news.ycombinator.com/item?id=50760716"
+      },
+      "hot_score": 5.86,
+      "tags": [
+        "Business",
+        "AI",
+        "Finance"
+      ]
+    },
+    {
+      "title_en": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "title_zh": "Got PQC？",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 03:50 PT",
+      "image_url": null,
+      "summary_en": "This tool checks whether a TLS endpoint negotiates post-quantum key exchange. It also provides guidance for enabling post-quantum cryptography and TLS termination with HAProxy.",
+      "summary_zh": "该工具用于检查 TLS 端点是否协商了后量子密钥交换。它还提供使用 HAProxy 启用后量子密码学和 TLS 终止的指南。",
+      "hn": {
+        "id": 50759568,
+        "type": "story",
+        "by": "owenthejumper",
+        "score": 145,
+        "descendants": 83,
+        "time": 1796385020,
+        "comments_url": "https://news.ycombinator.com/item?id=50759568"
+      },
+      "hot_score": 5.33,
+      "tags": [
+        "Security",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "title_zh": "我差点找到了 eMudhra 的 d=4 私钥",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 01:15 PT",
+      "image_url": "https://blog.hboeck.de/uploads/dice-numbers.serendipityThumb.jpg",
+      "summary_en": "The post is titled “How I almost found the eMudhra d=4 Private Key.” Its author is Hanno Böck, who identifies himself as a journalist and states that his blog content is generally licensed under CC0.",
+      "summary_zh": "这篇文章的标题是《我差点找到了 eMudhra 的 d=4 私钥》。作者 Hanno Böck 自称是一名记者，并表示其博客内容通常采用 CC0 许可。",
+      "hn": {
+        "id": 50758376,
+        "type": "story",
+        "by": "hannob",
+        "score": 261,
+        "descendants": 46,
+        "time": 1796375731,
+        "comments_url": "https://news.ycombinator.com/item?id=50758376"
+      },
+      "hot_score": 5.16,
+      "tags": [
+        "Security"
+      ]
+    },
+    {
+      "title_en": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "title_zh": "我辞去大科技公司工作，用 AI 构建产品：末日派和炒作派都错了",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 16:55 PT",
+      "image_url": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+      "summary_en": "A product design engineer with more than 23 years of experience left a secure big-tech job to test how much useful software one person could build with AI. He spent five months working more than 100 hours per week, producing over 300,000 lines of code and launching DrawSolve, an engineering calculator that turns sketches into calculations. He says the experience led to conclusions that differed from both AI doomer and hype narratives.",
+      "summary_zh": "一名拥有 23 年以上经验的产品设计工程师辞去大科技公司的稳定工作，尝试验证一个人借助 AI 能构建多少有用的软件。他连续五个月每周工作超过 100 小时，写下 30 多万行代码，并推出了 DrawSolve——一款可将草图转化为计算结果的工程计算器。他表示，这段经历得出的结论与 AI 末日论和炒作论都不相同。",
+      "hn": {
+        "id": 50754860,
+        "type": "story",
+        "by": "James_Stryker_D",
+        "score": 757,
+        "descendants": 379,
+        "time": 1796345748,
+        "comments_url": "https://news.ycombinator.com/item?id=50754860"
+      },
+      "tags": [
+        "AI",
+        "Career",
+        "Startups"
+      ],
+      "hot_score": 4.54
+    },
+    {
+      "title_en": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "title_zh": "生成式 AI 之后的智力债务",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 23:24 PT",
+      "image_url": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+      "summary_en": "The essay asks who bears the cost when people and institutions stop cultivating genuine expertise. It uses Ward Cunningham’s 1992 analogy between shipping first-time code and going into technical debt as a starting point for considering the consequences of outsourcing intellectual work.",
+      "summary_zh": "文章追问，当个人和机构不再培养真正的专业能力时，代价将由谁承担。它以 Ward Cunningham 在 1992 年将首次交付代码比作陷入“技术债务”的类比为起点，思考将智力工作外包出去的后果。",
+      "hn": {
+        "id": 50757517,
+        "type": "story",
+        "by": "theanonymousone",
+        "score": 306,
+        "descendants": 255,
+        "time": 1796369084,
+        "comments_url": "https://news.ycombinator.com/item?id=50757517"
+      },
+      "hot_score": 4.3,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "title_zh": "避免尴尬正变得越来越昂贵",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 23:29 PT",
+      "image_url": "https://tornikeo.com/assets/img/og/avoiding-embarrassment.png",
+      "summary_en": "The essay argues that intellectual work historically offered a way to earn money without selling directly, risking much capital, or facing public embarrassment. It connects that privilege to the changing value of brainpower as AI alters the economics of knowledge work.",
+      "summary_zh": "文章认为，知识工作过去提供了一种谋生方式：无需直接销售、承担大量个人资本风险或公开面对尴尬。文章将这种优势与 AI 改变知识劳动经济价值的趋势联系起来。",
+      "hn": {
+        "id": 50757548,
+        "type": "story",
+        "by": "tornikeo",
+        "score": 294,
+        "descendants": 191,
+        "time": 1796369358,
+        "comments_url": "https://news.ycombinator.com/item?id=50757548"
+      },
+      "hot_score": 4.19,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "title_zh": "保障 Chrome 中的 HTTPS 连接安全",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 21:16 PT",
+      "image_url": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
+      "summary_en": "Chrome plans to stop trusting certificate-authority keys using ECDSA P-256 beginning March 15, 2027. Sites whose certificate chains include a P-256 CA key will need replacement certificates, or Chrome will show users a full-page warning. Google recommends that operators check their certificate chains and migrate before the deadline.",
+      "summary_zh": "Chrome 计划从 2027 年 3 月 15 日起停止信任使用 ECDSA P-256 的证书颁发机构密钥。证书链中包含 P-256 CA 密钥的网站需要更换证书，否则 Chrome 将向用户显示整页警告。Google 建议网站运营者检查证书链，并在期限前完成迁移。",
+      "hn": {
+        "id": 50756729,
+        "type": "story",
+        "by": "arwt",
+        "score": 411,
+        "descendants": 221,
+        "time": 1796361416,
+        "comments_url": "https://news.ycombinator.com/item?id=50756729"
+      },
+      "hot_score": 4.17,
+      "tags": [
+        "Security"
+      ]
+    },
+    {
+      "title_en": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "title_zh": "没有线程的操作系统：Actor 模型",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 01:34 PT",
+      "image_url": "https://www.timdbg.com/avatar.jpg",
+      "summary_en": "The author is building DbgOS from scratch in Rust and is using it to explore different approaches to OS concurrency. The model originated in a 1973 paper by Carl Hewitt, Peter Bishop, and Richard Steiger, and is often associated with Erlang.",
+      "summary_zh": "作者正用 Rust 从头构建 DbgOS，并借此探索操作系统并发的不同方案。文章考察了 Actor 模型：每个 Actor 独立运行，拥有自己的邮箱，并通过发送消息通信，而不直接共享数据。该模型起源于 Carl Hewitt、Peter Bishop 和 Richard Steiger 1973 年发表的论文，也常与 Erlang 联系在一起。",
+      "hn": {
+        "id": 50758542,
+        "type": "story",
+        "by": "ingve",
+        "score": 194,
+        "descendants": 93,
+        "time": 1796376853,
+        "comments_url": "https://news.ycombinator.com/item?id=50758542"
+      },
+      "hot_score": 4.09,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "title_zh": "Rex 现已向所有人开放",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 09:20 PT",
+      "image_url": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+      "summary_en": "Rex is now available to everyone, with its waitlist removed. No invitation or account is required, and the software can be downloaded immediately. It combines a terminal frontend with a multiplexer backend as part of an effort to build a multiplexer for all work.",
+      "summary_zh": "Rex 现已向所有人开放，并取消了候补名单。用户无需邀请或账户即可下载使用。它将终端前端与强大的复用器后端结合起来，作为构建统一工作复用器的一项早期成果。",
+      "hn": {
+        "id": 50749139,
+        "type": "story",
+        "by": "kylebarron",
+        "score": 991,
+        "descendants": 346,
+        "time": 1796318453,
+        "comments_url": "https://news.ycombinator.com/item?id=50749139"
+      },
+      "tags": [
+        "Programming",
+        "Web"
+      ],
+      "hot_score": 3.07
+    },
+    {
+      "title_en": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title_zh": "Prelude 9B：欧洲开放模型",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 09:32 PT",
+      "image_url": "https://openeurollm.eu/opengraph-image.jpg",
+      "summary_en": "The OpenEuroLLM consortium has announced Prelude 9B, its first official model. It is a dense, text-only base model and the first release in a new model family. The release includes multiple checkpoints, training data, training configuration and code, W&B logs, and evaluation results under Apache 2.0.",
+      "summary_zh": "OpenEuroLLM 联盟发布了 Prelude 9B，这是其首个官方模型。它是一款稠密型纯文本基础模型，也是全新模型家族的首个成员。此次发布包含多个检查点、训练数据、训练配置与代码、W&B 训练日志及评测结果，全部采用 Apache 2.0 许可证。",
+      "hn": {
+        "id": 50749376,
+        "type": "story",
+        "by": "magru",
+        "score": 939,
+        "descendants": 258,
+        "time": 1796319171,
+        "comments_url": "https://news.ycombinator.com/item?id=50749376"
+      },
+      "tags": [
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 2.96
+    },
+    {
+      "title_en": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "title_zh": "OpenAI 难以筹集资金：“泡沫已经泄气”",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 20:14 PT",
+      "image_url": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+      "summary_en": "OpenAI is reportedly struggling to meet a recent fundraising target even after lowering it, as investors question the company’s spending. The Sam Altman-led company is having difficulty closing a $20 billion funding round, while Anthropic is attracting substantial investor interest.",
+      "summary_zh": "据报道，即使已经下调近期融资目标，OpenAI 仍难以完成筹资，投资者也开始质疑公司的支出。由 Sam Altman 领导的 OpenAI 难以完成一轮 200 亿美元融资，而 Anthropic 正在吸引大量投资者资金。",
+      "hn": {
+        "id": 50756365,
+        "type": "story",
+        "by": "ryan_j_naughton",
+        "score": 322,
+        "descendants": 290,
+        "time": 1796357652,
+        "comments_url": "https://news.ycombinator.com/item?id=50756365"
+      },
+      "hot_score": 2.83,
+      "tags": [
+        "Business",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "title_zh": "NSA 建议立即转向后量子密码学",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 07:52 PT",
+      "image_url": null,
+      "summary_en": "The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.",
+      "summary_zh": "美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。",
+      "hn": {
+        "id": 50730738,
+        "type": "story",
+        "by": "intunderflow",
+        "score": 2745,
+        "descendants": 1292,
+        "time": 1796226747,
+        "comments_url": "https://news.ycombinator.com/item?id=50730738"
+      },
+      "tags": [
+        "Security",
+        "Science"
+      ],
+      "hot_score": 2.38
+    },
+    {
+      "title_en": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "title_zh": "软件的未来属于开源",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 22:34 PT",
+      "image_url": "https://bexx.io/static/img/og-image.f03c74490673.png",
+      "summary_en": "The author describes an attempt to build a Rust-based Kubernetes Gateway API controller and proxy, motivated by performance and memory-safety goals. The project was shelved partly because the Rust Kubernetes client ecosystem lacked sustained maintenance and needed features. When revisited months later, the once-open space had become crowded with dozens of similar open-source projects.",
+      "summary_zh": "作者曾尝试构建基于 Rust 的 Kubernetes Gateway API 控制器和代理，原因包括性能与内存安全方面的考虑。由于 Rust Kubernetes 客户端生态缺乏持续维护承诺，并且缺少所需功能，该项目后来被搁置。几个月后重新审视时，这个曾经看似空白的领域已经出现了数十个类似的开源项目。",
+      "hn": {
+        "id": 50757204,
+        "type": "story",
+        "by": "bexxmodd",
+        "score": 180,
+        "descendants": 142,
+        "time": 1796366096,
+        "comments_url": "https://news.ycombinator.com/item?id=50757204"
+      },
+      "hot_score": 2.21,
+      "tags": [
+        "Open Source",
+        "Programming",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title_zh": "开放权重模型落后多少？",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 08:22 PT",
+      "image_url": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp",
+      "summary_en": "The analysis compares open-weight and proprietary language models from 2024 to 2026. It measures the lag in days between open-weight models reaching scores previously achieved by frontier proprietary models. The comparison uses the Artificial Analysis Progress Index v1 to place releases over time on a common scale.",
+      "summary_zh": "这项分析比较了 2024 至 2026 年间的开放权重模型和专有语言模型。它用天数衡量开放权重模型达到此前前沿专有模型成绩时所存在的时间差。为在统一尺度上比较不同时间的模型发布，分析采用了 Artificial Analysis Progress Index v1。",
+      "hn": {
+        "id": 50748168,
+        "type": "story",
+        "by": "ModelForge",
+        "score": 756,
+        "descendants": 594,
+        "time": 1796314977,
+        "comments_url": "https://news.ycombinator.com/item?id=50748168"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 2.19
+    },
+    {
+      "title_en": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "title_zh": "Cloudflare 将于 2027 年全面采用后量子密码",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 04:26 PT",
+      "image_url": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+      "summary_en": "Cloudflare has moved its deadline for becoming fully post-quantum from 2029 to 2027. The company says AI-accelerated research has made the transition more urgent, after nearly a decade of work on post-quantum encryption, including experiments, customer deployments, and standards development. Cloudflare has already made post-quantum encryption available to all customers for free.",
+      "summary_zh": "Cloudflare 将全面采用后量子密码的期限从 2029 年提前至 2027 年。公司表示，人工智能加速的研究使这一转型更加紧迫；此前它已在后量子加密领域投入近十年，开展实验、部署客户功能并参与标准制定。Cloudflare 已向所有客户免费提供后量子加密。",
+      "hn": {
+        "id": 50744609,
+        "type": "story",
+        "by": "jupenur",
+        "score": 892,
+        "descendants": 445,
+        "time": 1796300798,
+        "comments_url": "https://news.ycombinator.com/item?id=50744609"
+      },
+      "tags": [
+        "Security",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 2.0
+    },
+    {
+      "title_en": "NixOS 26.11",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title_zh": "NixOS 26.11",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 11:24 PT",
+      "image_url": "https://nixos.org/blog/announcements/2026/nixos-2611/index.webp",
+      "summary_en": "NixOS 26.11, named “Zokor,” has been publicly released. The release is maintained by the NixOS release managers and continues the distribution's focus on reproducible, declarative, and reliable system configuration. Nixpkgs can also be used on other Linux systems and macOS through the Nix package manager.",
+      "summary_zh": "NixOS 26.11“Zokor”现已公开发布。该版本由 NixOS 发布管理者维护，延续了这一发行版对可复现、声明式和可靠系统配置的关注。Nixpkgs 也可通过 Nix 包管理器用于其他 Linux 系统和 macOS。",
+      "hn": {
+        "id": 50751083,
+        "type": "story",
+        "by": "lostmsu",
+        "score": 478,
+        "descendants": 218,
+        "time": 1796325874,
+        "comments_url": "https://news.ycombinator.com/item?id=50751083"
+      },
+      "tags": [
+        "Open Source",
+        "DevOps"
+      ],
+      "hot_score": 1.73
+    },
+    {
+      "title_en": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "title_zh": "Wax：面向 WebAssembly 的易用语法",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 07:12 PT",
+      "image_url": "https://tarides.com/blog/images/rosetta_stone-1360w.webp",
+      "summary_en": "Wax is a Rust-like syntax for WebAssembly, supported by an OCaml toolchain that converts between Wax, WAT, and binary Wasm in all directions. It is intended to make WebAssembly code easier to write and manipulate. The project is relevant to wasm_of_ocaml, whose hand-written runtime contains nearly 27,000 lines of WebAssembly for operations such as strings, hashing, marshalling, and effect handlers.",
+      "summary_zh": "Wax 是一种类似 Rust 的 WebAssembly 语法，并配套提供 OCaml 工具链，可在 Wax、WAT 和二进制 Wasm 之间双向转换。它旨在让 WebAssembly 代码更易编写和处理。该项目与 wasm_of_ocaml 有关，后者的手写运行时包含近 2.7 万行 WebAssembly，用于字符串、哈希、编组和效果处理器等操作。",
+      "hn": {
+        "id": 50761885,
+        "type": "story",
+        "by": "theanonymousone",
+        "score": 12,
+        "descendants": 1,
+        "time": 1796397141,
+        "comments_url": "https://news.ycombinator.com/item?id=50761885"
+      },
+      "hot_score": 1.64,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title_zh": "Tailscale v1.106 加入后量子密钥交换",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 10:29 PT",
+      "image_url": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe",
+      "summary_en": "Tailscale 1.106 adds post-quantum key exchange to defend against “harvest now, decrypt later” attacks. The change follows renewed guidance from the NSA urging operators of US national security systems to accelerate migration to post-quantum cryptography. The NSA has recommended moving away from RSA and elliptic-curve cryptography toward PQC by the end of 2030.",
+      "summary_zh": "Tailscale 1.106 加入了后量子密钥交换，以防御“现在窃取、以后解密”攻击。此举正值美国国家安全局再次敦促相关系统运营者加快迁移到后量子密码学之际。NSA 建议在 2030 年底前逐步弃用 RSA 和椭圆曲线密码学，转向后量子密码学。",
+      "hn": {
+        "id": 50750276,
+        "type": "story",
+        "by": "tatersolid",
+        "score": 482,
+        "descendants": 93,
+        "time": 1796322542,
+        "comments_url": "https://news.ycombinator.com/item?id=50750276"
+      },
+      "tags": [
+        "Security",
+        "Science"
+      ],
+      "hot_score": 1.63
+    },
+    {
+      "title_en": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "title_zh": "MiniMax-M4：开放权重、原生多模态混合专家模型",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 07:52 PT",
+      "image_url": "https://opengraph.githubassets.com/d6f5da814dce3e64183a5e1faa3ce9b9e626d38954e530106cf1db7386294083/MiniMax-AI/MiniMax-M4",
+      "summary_en": "MiniMax presents M4 as an open-weight, natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active parameters per token, and a one-million-token context window. Its design includes Sparse Attention 2 and MFlashKV, which can offload runtime KV caches directly to SSDs to address HBM capacity limits. The training strategy scales reinforcement learning across clusters and then consolidates specialized capabilities through multi-teacher on-policy distillation.",
+      "summary_zh": "MiniMax 将 M4 定义为开放权重、原生多模态的混合专家模型，拥有 2.74 万亿总参数、每个 token 激活 660 亿参数，以及 100 万 token 的上下文窗口。其设计包含 Sparse Attention 2 和 MFlashKV，可将运行时 KV 缓存直接卸载到 SSD，以应对 HBM 容量限制。训练策略先跨集群扩展强化学习，再通过多教师在线蒸馏整合不同专门模型的能力。",
+      "hn": {
+        "id": 50747624,
+        "type": "story",
+        "by": "cmrdporcupine",
+        "score": 542,
+        "descendants": 186,
+        "time": 1796313154,
+        "comments_url": "https://news.ycombinator.com/item?id=50747624"
+      },
+      "tags": [
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 1.51
+    },
+    {
+      "title_en": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "title_zh": "macOS 27.3：新的“辅助功能”权限警告",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 13:41 PT",
+      "image_url": "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg",
+      "summary_en": "macOS 27.3 introduces a new process for granting the permission formerly known as Accessibility. The permission has already been renamed twice: to “Device Control and Data Access” in macOS 27.0 and now to “System & App Protection Override.” The latest name is described as potentially intimidating and confusing.",
+      "summary_zh": "macOS 27.3 引入了新的权限授予流程，涉及此前称为“辅助功能”的权限。该权限已经两次更名：macOS 27.0 中改为“设备控制与数据访问”，如今又改为“系统与 App 保护覆盖”。最新名称被认为可能显得吓人且令人困惑。",
+      "hn": {
+        "id": 50752861,
+        "type": "story",
+        "by": "latexr",
+        "score": 341,
+        "descendants": 247,
+        "time": 1796334078,
+        "comments_url": "https://news.ycombinator.com/item?id=50752861"
+      },
+      "tags": [
+        "Security"
+      ],
+      "hot_score": 1.49
+    },
+    {
+      "title_en": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title_zh": "在单块 RTX 4090 上运行未修改的 7480 亿参数 DeepSeek-V4.1-Flash",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 12:30 PT",
+      "image_url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+      "summary_en": "Axel Engine served the full 748-billion-parameter DeepSeek-V4.1-Flash at its release precision on one machine with a 24 GB RTX 4090 and an AMD EPYC 9534 CPU socket. The run used 468.1 GiB of resident host RAM for the model's 510.3 GB of FP8 and MXFP4 weights. In a recorded test, the model generated 6,862 tokens in 91.61 seconds, averaging 74.91 tokens per second end to end.",
+      "summary_zh": "Axel Engine 在一台配备 24 GB RTX 4090 和 AMD EPYC 9534 CPU 的机器上，以发布时的精度运行了完整的 7480 亿参数 DeepSeek-V4.1-Flash。由于模型的 FP8 和 MXFP4 权重文件大小为 510.3 GB，此次运行使用了 468.1 GiB 的主机内存。录制测试中，模型在 91.61 秒内生成 6862 个 token，端到端平均速度为每秒 74.91 个 token。",
+      "hn": {
+        "id": 50751970,
+        "type": "story",
+        "by": "bobbitybobob",
+        "score": 374,
+        "descendants": 91,
+        "time": 1796329854,
+        "comments_url": "https://news.ycombinator.com/item?id=50751970"
+      },
+      "tags": [
+        "AI",
+        "Hardware"
+      ],
+      "hot_score": 1.48
+    },
+    {
+      "title_en": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "title_zh": "Jensen Huang 在参议院委员会出席期间采取强硬立场",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 15:09 PT",
+      "image_url": null,
+      "summary_en": "Nvidia CEO Jensen Huang appeared before a US Senate committee. The report characterizes his approach during the appearance as defiant. No further details about the testimony are established here.",
+      "summary_zh": "英伟达 CEO 黄仁勋出席了美国参议院委员会的听证。报道将他在出席期间采取的立场描述为强硬。现有信息未提供有关证词内容的更多细节。",
+      "hn": {
+        "id": 50753804,
+        "type": "story",
+        "by": "JumpCrisscross",
+        "score": 283,
+        "descendants": 839,
+        "time": 1796339387,
+        "comments_url": "https://news.ycombinator.com/item?id=50753804"
+      },
+      "tags": [
+        "Politics",
+        "Business"
+      ],
+      "hot_score": 1.42
+    },
+    {
+      "title_en": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "title_zh": "Laravel for COBOL",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 08:37 PT",
+      "image_url": "https://opengraph.githubassets.com/e64cedf32a39f0cf97c1c4b6d14e3c7b5590526a940bbdb0ef42194b018cd706/pihedy/laravel-cobol",
+      "summary_en": "Laravel for COBOL is a project intended to bring Laravel-style development concepts to COBOL. Its repository invites contributions and provides sections covering the motivation, a taste of the project, setup, performance, and its roadmap.",
+      "summary_zh": "Laravel for COBOL 是一个旨在将 Laravel 风格开发理念带到 COBOL 的项目。其代码库开放贡献，并提供项目缘由、示例、入门、性能和路线图等内容。",
+      "hn": {
+        "id": 50748433,
+        "type": "story",
+        "by": "choult",
+        "score": 465,
+        "descendants": 162,
+        "time": 1796315864,
+        "comments_url": "https://news.ycombinator.com/item?id=50748433"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.37
+    },
+    {
+      "title_en": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "title_zh": "Memtest86+ v9.10 为多插槽服务器增加 NUMA 支持",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 20:17 PT",
+      "image_url": "https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "summary_en": "Memtest86+ v9.10 adds NUMA support for multi-socket and multi-node servers, with testing reported to be up to twice as fast. The release also expands Memory Controller Information support to more older CPUs, including pre-Zen AMD and older Intel processors.",
+      "summary_zh": "Memtest86+ v9.10 为多插槽和多节点服务器增加 NUMA 支持，据称测试速度最高可提升至原来的两倍。该版本还将内存控制器信息支持扩展到更多老款 CPU，包括 Zen 之前的 AMD 处理器和较早的英特尔处理器。",
+      "hn": {
+        "id": 50756380,
+        "type": "story",
+        "by": "FiderHi",
+        "score": 133,
+        "descendants": 6,
+        "time": 1796357826,
+        "comments_url": "https://news.ycombinator.com/item?id=50756380"
+      },
+      "hot_score": 1.17,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "title_zh": "Claude 中的个人财务功能",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 16:23 PT",
+      "image_url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og",
+      "summary_en": "Claude's Personal Finance feature lets users connect bank and card accounts and ask questions about their money in natural language. It provides read-only access and cannot move, manage, or invest funds. Claude can explain balances, transactions, and unfamiliar financial terms without ads or sponsored recommendations.",
+      "summary_zh": "Claude 的个人财务功能允许用户连接银行和信用卡账户，并用自然语言询问自己的财务状况。该功能仅提供只读访问，无法转移、管理或投资资金。Claude 可以解释余额、交易和陌生的金融术语，且不包含广告或赞助推荐。",
+      "hn": {
+        "id": 50754549,
+        "type": "story",
+        "by": "alwillis",
+        "score": 194,
+        "descendants": 192,
+        "time": 1796343785,
+        "comments_url": "https://news.ycombinator.com/item?id=50754549"
+      },
+      "tags": [
+        "AI",
+        "Finance"
+      ],
+      "hot_score": 1.09
+    },
+    {
+      "title_en": "Plain Text Accounting",
+      "url": "https://plaintextaccounting.org/",
+      "title_zh": "纯文本记账",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 20:29 PT",
+      "image_url": "https://plaintextaccounting.org/images/pta-avatar.jpg",
+      "summary_en": "Plain text accounting is a bookkeeping approach that stores accounts in plain text files and uses efficient, command-line-friendly software. The ecosystem includes tools such as Ledger, hledger, and Beancount, along with documentation, application comparisons, import utilities, reporting tools, and editor integrations.",
+      "summary_zh": "纯文本记账是一种将账目存储在纯文本文件中的记账方式，并使用高效、适合命令行操作的软件。其生态包括 Ledger、hledger 和 Beancount 等工具，以及文档、应用对比、数据导入工具、报表工具和编辑器集成。",
+      "hn": {
+        "id": 50756452,
+        "type": "story",
+        "by": "saikatsg",
+        "score": 116,
+        "descendants": 46,
+        "time": 1796358563,
+        "comments_url": "https://news.ycombinator.com/item?id=50756452"
+      },
+      "hot_score": 1.05,
+      "tags": [
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Am I a developer or just a good Googler? (2013)",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "title_zh": "我是开发者，还是只是个擅长搜索 Google 的人？（2013）",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 17:49 PT",
+      "image_url": "https://www.hanselman.com/blog/content/binary/Windows-Live-Writer/Am-I-really-a-developer-or-just-a-good-g_E2E7/swim_41dc9701-1270-4b74-8f4b-1ad1ed1fc795.jpg",
+      "summary_en": "A young person wrote to ask whether being good at finding answers through Google made them a developer or merely a “googler.” The post presents that question as the starting point for considering what it means to be a developer.",
+      "summary_zh": "一名年轻人来信询问：擅长通过 Google 找答案，究竟算开发者，还是只是一个“会搜索的人”？文章以这个问题为起点，思考成为开发者意味着什么。",
+      "hn": {
+        "id": 50755297,
+        "type": "story",
+        "by": "bariumbitmap",
+        "score": 143,
+        "descendants": 73,
+        "time": 1796348941,
+        "comments_url": "https://news.ycombinator.com/item?id=50755297"
+      },
+      "hot_score": 0.94,
+      "tags": [
+        "Career"
+      ]
+    },
+    {
+      "title_en": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "title_zh": "量子紧急状态下如何硬分叉以挽救大部分资金（2024）",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 12:15 PT",
+      "image_url": "https://ethresear.ch/uploads/default/original/2X/6/6097a53a28665397488e4a3ae79aa3c6384d6cc3.png",
+      "summary_en": "The proposal considers a scenario in which quantum computers become available suddenly and attackers can use them to steal cryptocurrency funds. It discusses quantum-resistant signatures such as Winternitz signatures and STARKs, as well as user migration after account abstraction. If there is not enough time for gradual migration, the proposal asks how a hard fork could protect most users' funds.",
+      "summary_zh": "该提案讨论了一种情境：量子计算机突然可用，攻击者能够利用它们窃取加密货币资金。文中讨论了 Winternitz 签名和 STARK 等抗量子签名方案，以及账户抽象到位后用户自行迁移的可能性。如果没有足够时间逐步迁移，提案进一步探讨如何通过硬分叉保护大多数用户的资金。",
+      "hn": {
+        "id": 50751763,
+        "type": "story",
+        "by": "olaird25",
+        "score": 179,
+        "descendants": 74,
+        "time": 1796328919,
+        "comments_url": "https://news.ycombinator.com/item?id=50751763"
+      },
+      "tags": [
+        "Finance",
+        "Security",
+        "Science"
+      ],
+      "hot_score": 0.69
+    },
+    {
+      "title_en": "Flux 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "title_zh": "FLUX 3.1 Image",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 10:30 PT",
+      "image_url": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+      "summary_en": "Black Forest Labs has introduced FLUX 3.1 Image, an image model for generation and editing. The company says it can generate or edit images in three seconds and supports consistent use of multiple references. It is also designed for precise, pixel-level edits at scale.",
+      "summary_zh": "Black Forest Labs 发布了用于图像生成和编辑的 FLUX 3.1 Image。公司称该模型可在 3 秒内生成或编辑图像，并支持一致地使用多个参考图像。它还面向大规模、精确到像素级的编辑任务。",
+      "hn": {
+        "id": 50750293,
+        "type": "story",
+        "by": "leumon",
+        "score": 173,
+        "descendants": 71,
+        "time": 1796322620,
+        "comments_url": "https://news.ycombinator.com/item?id=50750293"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 0.58
+    },
+    {
+      "title_en": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "title_zh": "会反过来入侵黑客代理的蜜罐",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 13:20 PT",
+      "image_url": "https://opengraph.githubassets.com/d591363a55b4e73c4a4f660e45dbbe4e5b43a8693d8e7879a40194fa8e1e86f8/NebuSec/ArtexPot",
+      "summary_en": "ArtexPot is a set of seven fake targets designed for the autonomous AI penetration-testing agent ARTEX. Each target offers something the agent seeks, such as credentials, source code, or an exploit, in a form whose normal handling executes code inside the agent's own container. The setup achieves this without using prompt injection.",
+      "summary_zh": "ArtexPot 为自主 AI 渗透测试代理 ARTEX 构建了七个虚假目标。每个蜜罐都会以一种正常处理就能在代理自身容器中执行代码的形式，提供代理可能想要的凭据、源代码或可用漏洞。该设计不使用提示注入。",
+      "hn": {
+        "id": 50752625,
+        "type": "story",
+        "by": "_____k",
+        "score": 136,
+        "descendants": 39,
+        "time": 1796332834,
+        "comments_url": "https://news.ycombinator.com/item?id=50752625"
+      },
+      "tags": [
+        "Security",
+        "Open Source",
+        "AI"
+      ],
+      "hot_score": 0.58
+    },
+    {
+      "title_en": "Transferring Human Thoughts into Qwen",
+      "url": "https://ruxytrace.com/research/thought-transfer/",
+      "title_zh": "将人类思想传入 Qwen",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:20 PT",
+      "image_url": "https://ruxytrace.com/assets/research/thought-transfer/og-thought-transfer.jpg",
+      "summary_en": "Researchers trained a small adapter to map implanted-electrode brain recordings into Qwen2.5-7B. The recordings came from a person silently saying sentences, and Qwen was prompted without words or hints from those sentences. In 21 of 100 test recordings, the model produced the sentence word for word; the method requires implanted electrodes and a willing speaker.",
+      "summary_zh": "研究人员训练了一个小型适配器，将植入式电极采集的脑部记录映射到 Qwen2.5-7B。记录来自一名在脑中默念句子的人，而研究人员没有向 Qwen 提供这些句子的文字或提示。在 100 次测试中，模型有 21 次逐字写出了对应句子；该方法需要植入式电极和自愿参与者。",
+      "hn": {
+        "id": 50745210,
+        "type": "story",
+        "by": "pioborgelt",
+        "score": 233,
+        "descendants": 125,
+        "time": 1796304042,
+        "comments_url": "https://news.ycombinator.com/item?id=50745210"
+      },
+      "tags": [
+        "AI",
+        "Science"
+      ],
+      "hot_score": 0.55
+    },
+    {
+      "title_en": "All software sucks (2007)",
+      "url": "https://harmful.cat-v.org/software/",
+      "title_zh": "所有软件都糟透了",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:16 PT",
+      "image_url": null,
+      "summary_en": "The piece presents the argument that software broadly suffers from serious flaws. It offers a sweeping critique of the state of software rather than describing a specific product.",
+      "summary_zh": "文章提出这样一个观点：软件整体上都存在严重缺陷。它是对软件现状的广泛批评，而非针对某个具体产品。",
+      "hn": {
+        "id": 50745164,
+        "type": "story",
+        "by": "archargelod",
+        "score": 212,
+        "descendants": 255,
+        "time": 1796303816,
+        "comments_url": "https://news.ycombinator.com/item?id=50745164"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.5
+    },
+    {
+      "title_en": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "title_zh": "Show HN：misa77——解压速度最高比 zstd 快三倍，压缩比也更高",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 00:07 PT",
+      "image_url": "https://opengraph.githubassets.com/65f54515055d80be22ed90b7e77676419caf37d4fbaab1962c2fe6551bb7dcb0/welcome-to-the-sunny-side/misa77",
+      "summary_en": "misa77 is an LZ-based compression library designed for write-once, read-many workloads. It prioritizes decompression throughput and claims faster decompression than LZ4 and zstd while achieving better compression ratios. The stated tradeoff is slower compression.",
+      "summary_zh": "misa77 是一个面向“一次写入、多次读取”场景的 LZ 压缩库。它优先追求解压吞吐量，并声称解压速度比 LZ4 和 zstd 更快，同时具备更高的压缩比。相应的取舍是压缩速度较慢。",
+      "hn": {
+        "id": 50742379,
+        "type": "story",
+        "by": "nonadhocproblem",
+        "score": 275,
+        "descendants": 91,
+        "time": 1796285271,
+        "comments_url": "https://news.ycombinator.com/item?id=50742379"
+      },
+      "tags": [
+        "Show HN",
+        "Programming"
+      ],
+      "hot_score": 0.48
+    },
+    {
+      "title_en": "Fingerprinting Chess Players by Their Move Timings",
+      "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "title_zh": "通过走子时间识别棋手",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 07:40 PT",
+      "image_url": "https://healeycodes.com/posts/fingerprinting-chess-players-by-their-move-timings/og.png",
+      "summary_en": "The project trains a small model to recognize chess players from the time they spend considering moves. Its author found that chess-clock data contains a surprising amount of identifying signal. The work reports what appear to be three novel observations about move timings.",
+      "summary_zh": "该项目训练了一个小模型，尝试根据棋手思考每步棋所用的时间识别其身份。作者发现，棋钟数据中包含出人意料的身份识别信号。这项研究提出了三个看起来与走子时间有关的新观察。",
+      "hn": {
+        "id": 50747426,
+        "type": "story",
+        "by": "healeycodes",
+        "score": 156,
+        "descendants": 53,
+        "time": 1796312453,
+        "comments_url": "https://news.ycombinator.com/item?id=50747426"
+      },
+      "tags": [
+        "AI",
+        "Data"
+      ],
+      "hot_score": 0.43
+    },
+    {
+      "title_en": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "title_zh": "CleanYourTV：移除 Android TV 和 Google TV 的广告与臃肿软件",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 07:44 PT",
+      "image_url": "https://cleanyour.tv/docs/og.png",
+      "summary_en": "CleanYourTV disables ads and bloatware on Android TV and Google TV over Wi-Fi and replaces the home screen with a small, Apple TV-style launcher. It requires no root access, uninstalls nothing, and can be fully reversed with one command. Users must first enable Wi-Fi debugging in Developer options.",
+      "summary_zh": "CleanYourTV 可通过 Wi-Fi 关闭 Android TV 和 Google TV 上的广告与臃肿软件，并用一个简洁的 Apple TV 风格启动器替换主屏幕。它无需 root，不会卸载任何内容，还可用一条命令完全恢复。用户首先需要在开发者选项中启用 Wi-Fi 调试。",
+      "hn": {
+        "id": 50762368,
+        "type": "story",
+        "by": "kls0e",
+        "score": 3,
+        "descendants": 2,
+        "time": 1796399069,
+        "comments_url": "https://news.ycombinator.com/item?id=50762368"
+      },
+      "hot_score": 0.43,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Mistral Crash Dynamics, aka Crashtral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "title_zh": "Mistral Crash Dynamics，又名 Crashtral",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 06:02 PT",
+      "image_url": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog%20(1).png",
+      "summary_en": "Mistral has introduced Crashtral, a physics foundation model for vehicle crash simulation. It predicts how vehicle structures deform in frontal impacts within seconds and generalizes crash physics across vehicles with millimeter-scale accuracy. Crashtral is an early preview in Mistral's Forged models family, with weights scheduled for release in January 2027.",
+      "summary_zh": "Mistral 发布了 Crashtral，这是一款用于车辆碰撞模拟的物理基础模型。它能在数秒内预测车辆结构在正面碰撞中的变形，并以毫米级精度将碰撞物理规律泛化到不同车辆。Crashtral 属于 Mistral 的 Forged models 系列，目前为早期预览版，权重计划于 2027 年 1 月发布。",
+      "hn": {
+        "id": 50745806,
+        "type": "story",
+        "by": "acossta",
+        "score": 168,
+        "descendants": 16,
+        "time": 1796306545,
+        "comments_url": "https://news.ycombinator.com/item?id=50745806"
+      },
+      "tags": [
+        "AI",
+        "Science"
+      ],
+      "hot_score": 0.41
+    },
+    {
+      "title_en": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "url": "https://github.com/giovantenne/nixorium",
+      "title_zh": "Show HN：Nixorium——用于学校实验室的 NixOS 集群管理工具",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 06:15 PT",
+      "image_url": "https://opengraph.githubassets.com/d998a1157b4b37398119c35eb63a2cd17adb7f72542e61090b876137e69237ae/giovantenne/nixorium",
+      "summary_en": "Nixorium manages a room of Linux PCs from a single controller running NixOS. The controller stores descriptions of the computers, accounts, software, and student desktop, then installs and updates every machine over the local network. Student PCs can operate without their own internet access, boot from local disks, run applications locally, and return to a clean desktop at each boot.",
+      "summary_zh": "Nixorium 通过一台运行 NixOS 的控制器统一管理一间实验室中的 Linux 电脑。控制器保存计算机、账户、软件和学生桌面的描述，并通过局域网安装和更新所有机器。学生电脑无需独立联网即可工作，从本地磁盘启动、在本机运行应用，并在每次启动时恢复为干净的桌面环境。",
+      "hn": {
+        "id": 50746009,
+        "type": "story",
+        "by": "zener79",
+        "score": 145,
+        "descendants": 52,
+        "time": 1796307312,
+        "comments_url": "https://news.ycombinator.com/item?id=50746009"
+      },
+      "tags": [
+        "Show HN",
+        "Open Source",
+        "Education"
+      ],
+      "hot_score": 0.36
+    },
+    {
+      "title_en": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
+      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+      "title_zh": "有人把自己的 1994 年 Jeep Cherokee 接入了 ChatGPT",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 13:04 PT",
+      "image_url": "https://www.thedrive.com/wp-content/uploads/2026/12/jeep-chatgpt.jpg?w=1200",
+      "summary_en": "Muha”Hmmad Zulali built an AI-controlled system for his 1994 Jeep Cherokee using an ESP32 microcontroller and relay boards wired into the vehicle's electrical system. Claude or ChatGPT can control stock features such as starting the Jeep, checking fuel, washing the windshield, turning on headlights, and lowering windows. The system also adds functions not originally available on the 1994 vehicle.",
+      "summary_zh": "Muha”Hmmad Zulali 使用 ESP32 微控制器和连接车辆电路的继电器板，为自己的 1994 年 Jeep Cherokee 制作了 AI 控制系统。Claude 或 ChatGPT 可以控制启动车辆、检查油量、清洗挡风玻璃、打开车灯和降下车窗等原有功能。该系统还为这辆 1994 年汽车增加了原本不具备的功能。",
+      "hn": {
+        "id": 50736151,
+        "type": "story",
+        "by": "thehoff",
+        "score": 264,
+        "descendants": 136,
+        "time": 1796245464,
+        "comments_url": "https://news.ycombinator.com/item?id=50736151"
+      },
+      "tags": [
+        "AI",
+        "Programming"
+      ],
+      "hot_score": 0.28
+    },
+    {
+      "title_en": "Launching S3 Wormhole",
+      "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+      "title_zh": "推出 S3 Wormhole",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 13:15 PT",
+      "image_url": "https://www.daemonology.net/blog/s3-wormhole.png",
+      "summary_en": "S3 Wormhole is introduced in the context of AWS’s multi-region resilience design. AWS Regions use multiple Availability Zones, with separate data centers, power, networking, and backup infrastructure to reduce shared failure points. The available excerpt does not explain S3 Wormhole’s specific implementation or capabilities.",
+      "summary_zh": "S3 Wormhole 的介绍建立在 AWS 多区域韧性设计的背景上。AWS 区域由多个可用区组成，各可用区拥有独立的数据中心、电力、网络和备用基础设施，以减少共同故障点。现有节选没有说明 S3 Wormhole 的具体实现或功能。",
+      "hn": {
+        "id": 50736311,
+        "type": "story",
+        "by": "lewww",
+        "score": 238,
+        "descendants": 65,
+        "time": 1796246108,
+        "comments_url": "https://news.ycombinator.com/item?id=50736311"
+      },
+      "tags": [
+        "DevOps"
+      ],
+      "hot_score": 0.25
+    },
+    {
+      "title_en": "What Could Object Pascal Look Like in 2030?",
+      "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+      "title_zh": "2030 年的 Object Pascal 会是什么样？",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 05:50 PT",
+      "image_url": "https://blogs.remobjects.com/content/images/size/w1200/2026/12/a-vision-for-pascal-dave-video-banner-no-text-01.jpeg",
+      "summary_en": "A transcript of a Pascal talk examines the current state of Object Pascal and considers what the language could look like in 2030. The talk presents a vision for Object Pascal and calls for efforts to keep it relevant to future software development.",
+      "summary_zh": "一场 Pascal 演讲的文字稿审视了 Object Pascal 的现状，并探讨这种语言到 2030 年可能的发展形态。演讲提出了 Object Pascal 的愿景，并呼吁采取行动，使其继续适应未来的软件开发。",
+      "hn": {
+        "id": 50745638,
+        "type": "story",
+        "by": "carteragecat",
+        "score": 88,
+        "descendants": 55,
+        "time": 1796305802,
+        "comments_url": "https://news.ycombinator.com/item?id=50745638"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.21
+    },
+    {
+      "title_en": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+      "title_zh": "检查一块老式 RAM 芯片：发现其为使用不同芯片裸片的仿冒品（2017）",
+      "is_new": true,
+      "created_display": "Created: Dec 03, 2026 / 07:11 PT",
+      "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN77gDLs9d3QBlm-FWpKPA8fzkNsxuI1yJ4KM4vkRspP9c1_dYM_kmuoRpNMXW2_dTOS8Z-HvFcH84bsls2JdTuZo8MT8bnSsOxosTiP-rOZ51tjPc7IvFaHz_Hi-lxq4o-EeodLwDBnx4/w1200-h630-p-k-no-nu/i3101.jpg",
+      "summary_en": "An examination of a die photo from a vintage 74LS189 64-bit TTL RAM chip raised questions because its layout did not resemble the expected 16 rows by 4 columns of memory cells. The 74LS189 was an early 1976 static RAM containing sixteen 4-bit words and was considered an improved version of Intel’s 1969 3101 RAM. The photographed die appeared not to contain the expected 64 memory elements, suggesting that the chip was counterfeit and used a different die.",
+      "summary_zh": "对一块老式 74LS189 64 位 TTL RAM 芯片裸片照片的分析引发了疑问，因为其布局不像预期的 16 行、4 列存储单元。74LS189 是一种早期静态 RAM，诞生于 1976 年，包含 16 个 4 位字，被认为是英特尔 1969 年 3101 RAM 的改进版。照片中的裸片似乎并不包含预期的 64 个存储单元，这表明该芯片可能是使用了不同裸片的仿冒品。",
+      "hn": {
+        "id": 50746915,
+        "type": "story",
+        "by": "dverlaeckt80",
+        "score": 36,
+        "descendants": 5,
+        "time": 1796310675,
+        "comments_url": "https://news.ycombinator.com/item?id=50746915"
+      },
+      "hot_score": 0.09,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "url": "https://github.com/adriantips/boltossource",
+      "title_zh": "Show HN：从零编写的定制 X64-86 操作系统",
+      "is_new": true,
+      "created_display": "Created: Dec 02, 2026 / 22:51 PT",
+      "image_url": "https://opengraph.githubassets.com/f4c315959a99467741c354a6c75199370ec697eca6650d3e008bb9da07dbe9a7/adriantips/boltossource",
+      "summary_en": "BoltOS is a hobby operating system written from scratch for desktop systems and the Orange Pi Zero 3, with an ARM version booting through U-Boot. The project contains about 170,000 lines of code; roughly 10% was AI-assisted, while the rest was written by the author. The author is seeking feedback and suggestions for future additions.",
+      "summary_zh": "BoltOS 是一个从零编写的业余操作系统，面向桌面系统和 Orange Pi Zero 3，ARM 版本通过 U-Boot 启动。项目约有 17 万行代码，其中约 10% 使用了 AI 辅助，其余由作者亲自编写。作者正在寻求反馈，并征集后续功能建议。",
+      "hn": {
+        "id": 50741720,
+        "type": "story",
+        "by": "adrianbyte",
+        "score": 52,
+        "descendants": 33,
+        "time": 1796280672,
+        "comments_url": "https://news.ycombinator.com/item?id=50741720"
+      },
+      "hot_score": 0.08,
+      "tags": [
+        "Show HN",
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "url": "https://playground.archlang.uk/",
+      "title_zh": "Show HN：ArchLang——将平面图作为代码编译为 SVG、DXF 和 PDF",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 13:08 PT",
+      "image_url": "https://playground.archlang.uk/brand/archlang-og.png",
+      "summary_en": "ArchLang is a small language that compiles code into professional SVG floor plans directly in the browser. Its live playground provides a CodeMirror 6 editor with syntax highlighting and inline linting, and compilation runs client-side. The project also includes commands for validating a plan against an intent and scoring it against a brief.",
+      "summary_zh": "ArchLang 是一种小型语言，可在浏览器中将代码编译为专业的 SVG 平面图。它的在线 playground 提供带语法高亮和行内检查的 CodeMirror 6 编辑器，编译在客户端完成。项目还提供命令，用于根据设计意图验证平面图，并依据需求说明进行评分。",
+      "hn": {
+        "id": 50706368,
+        "type": "story",
+        "by": "chanmeng",
+        "score": 257,
+        "descendants": 67,
+        "time": 1796072894,
+        "comments_url": "https://news.ycombinator.com/item?id=50706368"
+      },
+      "tags": [
+        "Show HN",
+        "Open Source",
+        "Programming",
+        "Web"
+      ],
+      "hot_score": 0.07
+    },
+    {
+      "title_en": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+      "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+      "title_zh": "斯特勒海牛：首种被人类导致灭绝的历史海洋哺乳动物",
+      "is_new": true,
+      "created_display": "Created: Dec 01, 2026 / 02:17 PT",
+      "image_url": "https://www.nhm.ac.uk/content/dam/nhm-www/discover/stellers-sea-cow/stellers-sea-cow-image-full-width.jpg",
+      "summary_en": "Humans completely eradicated Steller's sea cow within 27 years of the species being formally described. The animal was a marine mammal unlike anything living today. The account presents it as the first historically documented marine-mammal extinction caused by humans.",
+      "summary_zh": "斯特勒海牛在被正式描述后的 27 年内就被人类彻底灭绝。这种动物是一种如今已无同类的海洋哺乳动物。相关记述将其视为历史上首种有记录的、由人类导致灭绝的海洋哺乳动物。",
+      "hn": {
+        "id": 50713045,
+        "type": "story",
+        "by": "zeristor",
+        "score": 197,
+        "descendants": 76,
+        "time": 1796120261,
+        "comments_url": "https://news.ycombinator.com/item?id=50713045"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.07
+    },
+    {
+      "title_en": "This Lady Is Hitting Every Shop in NYC (2024)",
+      "url": "https://annekadet.substack.com/p/locavore",
+      "title_zh": "这位女士正在逛遍纽约市的每一家商店（2024）",
+      "is_new": true,
+      "created_display": "Created: Nov 30, 2026 / 09:24 PT",
+      "image_url": null,
+      "summary_en": "The story follows a woman visiting shops across New York City. It is presented as a 2024 account.",
+      "summary_zh": "这则故事记录了一名女士逛遍纽约市各家商店的经历。内容被标注为 2024 年的记录。",
+      "hn": {
+        "id": 50702816,
+        "type": "story",
+        "by": "NaOH",
+        "score": 138,
+        "descendants": 55,
+        "time": 1796059454,
+        "comments_url": "https://news.ycombinator.com/item?id=50702816"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 0.04
+    }
+  ]
+}
