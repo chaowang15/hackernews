@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 16:05:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:06:36 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -18,7 +18,7 @@
       <category>Science</category>
       <description>&lt;p&gt;The NSA advises an immediate transition to post-quantum cryptography to protect national security. The recommendation concerns replacing or upgrading current cryptographic systems against future quantum-computing threats.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;美国国家安全局建议立即转向后量子密码学，以保护国家安全。该建议涉及替换或升级现有密码系统，以应对未来量子计算带来的威胁。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2745 · 💬 1292 · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2763 · 💬 1295 · Security · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730738&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50730738&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -72,6 +72,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50744748&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50744748&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
+      <dc:creator>jvdheyden</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
+      <category>Security</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The NSA has issued an advisory recommending an immediate transition to post-quantum cryptography. The author reads between the lines as suggesting that 256-bit elliptic curves may be broken or substantially weaker than previously believed. The advisory’s implications remain difficult to interpret without knowing the NSA’s existing recommendations.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1148 · 💬 331 · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50734452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI made self-hosting fun again</title>
       <link>https://janlukas.blog/posts/ai-self-hosting</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50660180</guid>
@@ -86,17 +99,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50660180&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50660180&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>What to Make of the NSA Advisory</title>
-      <link>https://words.filippo.io/nsa-advisory/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
-      <dc:creator>jvdheyden</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 19:24:41 +0000</pubDate>
-      <category>Security</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The NSA has issued an advisory recommending an immediate transition to post-quantum cryptography. The author reads between the lines as suggesting that 256-bit elliptic curves may be broken or substantially weaker than previously believed. The advisory’s implications remain difficult to interpret without knowing the NSA’s existing recommendations.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1121 · 💬 322 · Security · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50734452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Rex is now available to everyone</title>
+      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749139</guid>
+      <dc:creator>kylebarron</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 17:20:53 +0000</pubDate>
+      <category>Programming</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Rex is now available to everyone, with its waitlist removed. No invitation or account is required, and the software can be downloaded immediately. It combines a terminal frontend with a multiplexer backend as part of an effort to build a multiplexer for all work.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Rex 现已向所有人开放，并取消了候补名单。用户无需邀请或账户即可下载使用。它将终端前端与强大的复用器后端结合起来，作为构建统一工作复用器的一项早期成果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1069 · 💬 374 · Programming · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749139&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749139&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>People report Claude sabotages any ML-related projects/tasks</title>
@@ -135,19 +148,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50678901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50678901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Rex is now available to everyone</title>
-      <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749139</guid>
-      <dc:creator>kylebarron</dc:creator>
-      <pubDate>Thu, 03 Dec 2026 17:20:53 +0000</pubDate>
-      <category>Programming</category>
-      <category>Web</category>
-      <description>&lt;p&gt;Rex is now available to everyone, with its waitlist removed. No invitation or account is required, and the software can be downloaded immediately. It combines a terminal frontend with a multiplexer backend as part of an effort to build a multiplexer for all work.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Rex 现已向所有人开放，并取消了候补名单。用户无需邀请或账户即可下载使用。它将终端前端与强大的复用器后端结合起来，作为构建统一工作复用器的一项早期成果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 991 · 💬 346 · Programming · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749139&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749139&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
       <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50736464</guid>
@@ -158,8 +158,8 @@
       <category>Science</category>
       <description>&lt;p&gt;The WireGuard project says it is actively planning for recent AI-assisted mathematical advances that could affect cryptographic security. It points out that WireGuard supports a 256-bit pre-shared key, which can reduce reliance on asymmetric cryptography when keys are exchanged securely offline. Users without that option may use one or more post-quantum key exchanges.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;WireGuard 项目表示，正在积极规划应对近期可能影响密码学安全的 AI 辅助数学进展。项目指出，WireGuard 支持 256 位预共享密钥；如果能通过安全的离线方式交换密钥，就可以减少对非对称密码学的依赖。无法使用这一选项的用户则可以采用一种或多种后量子密钥交换方案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 984 · 💬 224 · AI · Security · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50736464&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50736464&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 993 · 💬 233 · AI · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50736464&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50736464&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Does Task Framing Change How Claude Code Works? A Preliminary Study</title>
@@ -173,6 +173,31 @@
 &lt;p&gt;&lt;em&gt;一项初步实验测试了对模型开发和人工审查的不同描述，是否会改变 Claude Code 在 GPU 内核优化和 nanoGPT 修复任务中的行为。Claude Code 在两项任务中都使用了更多轮次，内核任务的运行时间也更长。KernelBench 的质量差距在不同实验运行之间有所变化，但执行成本更稳定地上升；每次 nanoGPT 运行都找到了相同的修复方案。作者认为，额外检查可能是原因之一，但其具体机制仍未确定。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 984 · 💬 391 · AI · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50676390&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50676390&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B</title>
+      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50755448</guid>
+      <dc:creator>Philpax</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 02:12:12 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Qwen4-35B-A3B is presented as a model release in the Qwen series. No further model specifications or evaluation results are provided here.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Qwen4-35B-A3B 是 Qwen 系列中的一个模型版本。现有信息未提供更多模型规格或评测结果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 970 · 💬 238 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50755448&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50755448&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Prelude 9B open European model</title>
+      <link>https://openeurollm.eu/blog/prelude-announcement</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749376</guid>
+      <dc:creator>magru</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 17:32:51 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The OpenEuroLLM consortium has announced Prelude 9B, its first official model. It is a dense, text-only base model and the first release in a new model family. The release includes multiple checkpoints, training data, training configuration and code, W&amp;B logs, and evaluation results under Apache 2.0.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenEuroLLM 联盟发布了 Prelude 9B，这是其首个官方模型。它是一款稠密型纯文本基础模型，也是全新模型家族的首个成员。此次发布包含多个检查点、训练数据、训练配置与代码、W&amp;B 训练日志及评测结果，全部采用 Apache 2.0 许可证。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 964 · 💬 266 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749376&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749376&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Why I can't sell you a €1 email inbox</title>
@@ -198,19 +223,6 @@
 &lt;p&gt;&lt;em&gt;该服务面向已被 Google 封禁或希望提前做好准备的人。它提供迁移步骤，帮助用户替代 Gmail、Google 登录、Photos、Drive、密码存储等 Google 依赖。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 949 · 💬 438 · Privacy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Prelude 9B open European model</title>
-      <link>https://openeurollm.eu/blog/prelude-announcement</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749376</guid>
-      <dc:creator>magru</dc:creator>
-      <pubDate>Thu, 03 Dec 2026 17:32:51 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The OpenEuroLLM consortium has announced Prelude 9B, its first official model. It is a dense, text-only base model and the first release in a new model family. The release includes multiple checkpoints, training data, training configuration and code, W&amp;B logs, and evaluation results under Apache 2.0.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;OpenEuroLLM 联盟发布了 Prelude 9B，这是其首个官方模型。它是一款稠密型纯文本基础模型，也是全新模型家族的首个成员。此次发布包含多个检查点、训练数据、训练配置与代码、W&amp;B 训练日志及评测结果，全部采用 Apache 2.0 许可证。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 939 · 💬 258 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749376&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749376&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
@@ -249,20 +261,8 @@
       <category>Science</category>
       <description>&lt;p&gt;Cloudflare has moved its deadline for becoming fully post-quantum from 2029 to 2027. The company says AI-accelerated research has made the transition more urgent, after nearly a decade of work on post-quantum encryption, including experiments, customer deployments, and standards development. Cloudflare has already made post-quantum encryption available to all customers for free.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Cloudflare 将全面采用后量子密码的期限从 2029 年提前至 2027 年。公司表示，人工智能加速的研究使这一转型更加紧迫；此前它已在后量子加密领域投入近十年，开展实验、部署客户功能并参与标准制定。Cloudflare 已向所有客户免费提供后量子加密。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 892 · 💬 445 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 910 · 💬 459 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50744609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50744609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B</title>
-      <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50755448</guid>
-      <dc:creator>Philpax</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 02:12:12 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Qwen4-35B-A3B is presented as a model release in the Qwen series. No further model specifications or evaluation results are provided here.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Qwen4-35B-A3B 是 Qwen 系列中的一个模型版本。现有信息未提供更多模型规格或评测结果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 868 · 💬 212 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50755448&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50755448&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic and OpenAI should release their secret internal models</title>
@@ -275,6 +275,32 @@
 &lt;p&gt;&lt;em&gt;这项提议要求前沿模型实验室在对外发布模型 n 后，暂时不能立即研发模型 n+1。在等待期间，实验室可以把研究资源用于测试已发布模型和修复用户报告的问题。该提议被视为一种控制研发节奏并促进对齐的方案。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 854 · 💬 554 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50735572&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50735572&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I quit big tech to build with AI</title>
+      <link>https://drawsolve.com/blog/building-with-ai</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50754860</guid>
+      <dc:creator>James_Stryker_D</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 00:55:48 +0000</pubDate>
+      <category>AI</category>
+      <category>Career</category>
+      <category>Startups</category>
+      <description>&lt;p&gt;A product design engineer with more than 23 years of experience left a secure big-tech job to test how much useful software one person could build with AI. He spent five months working more than 100 hours per week, producing over 300,000 lines of code and launching DrawSolve, an engineering calculator that turns sketches into calculations. He says the experience led to conclusions that differed from both AI doomer and hype narratives.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名拥有 23 年以上经验的产品设计工程师辞去大科技公司的稳定工作，尝试验证一个人借助 AI 能构建多少有用的软件。他连续五个月每周工作超过 100 小时，写下 30 多万行代码，并推出了 DrawSolve——一款可将草图转化为计算结果的工程计算器。他表示，这段经历得出的结论与 AI 末日论和炒作论都不相同。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 837 · 💬 461 · AI · Career · Startups&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50754860&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50754860&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How far behind are open-weight models?</title>
+      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50748168</guid>
+      <dc:creator>ModelForge</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;The analysis compares open-weight and proprietary language models from 2024 to 2026. It measures the lag in days between open-weight models reaching scores previously achieved by frontier proprietary models. The comparison uses the Artificial Analysis Progress Index v1 to place releases over time on a common scale.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这项分析比较了 2024 至 2026 年间的开放权重模型和专有语言模型。它用天数衡量开放权重模型达到此前前沿专有模型成绩时所存在的时间差。为在统一尺度上比较不同时间的模型发布，分析采用了 Artificial Analysis Progress Index v1。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 802 · 💬 624 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50748168&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50748168&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
@@ -303,30 +329,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50664325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50664325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>I quit big tech to build with AI</title>
-      <link>https://drawsolve.com/blog/building-with-ai</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50754860</guid>
-      <dc:creator>James_Stryker_D</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 00:55:48 +0000</pubDate>
+      <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
+      <link>https://an.dywa.ng/ecc.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762585</guid>
+      <dc:creator>cbeuw</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 16:00:11 +0000</pubDate>
       <category>AI</category>
-      <category>Career</category>
-      <category>Startups</category>
-      <description>&lt;p&gt;A product design engineer with more than 23 years of experience left a secure big-tech job to test how much useful software one person could build with AI. He spent five months working more than 100 hours per week, producing over 300,000 lines of code and launching DrawSolve, an engineering calculator that turns sketches into calculations. He says the experience led to conclusions that differed from both AI doomer and hype narratives.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名拥有 23 年以上经验的产品设计工程师辞去大科技公司的稳定工作，尝试验证一个人借助 AI 能构建多少有用的软件。他连续五个月每周工作超过 100 小时，写下 30 多万行代码，并推出了 DrawSolve——一款可将草图转化为计算结果的工程计算器。他表示，这段经历得出的结论与 AI 末日论和炒作论都不相同。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 757 · 💬 379 · AI · Career · Startups&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50754860&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50754860&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How far behind are open-weight models?</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50748168</guid>
-      <dc:creator>ModelForge</dc:creator>
-      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;The analysis compares open-weight and proprietary language models from 2024 to 2026. It measures the lag in days between open-weight models reaching scores previously achieved by frontier proprietary models. The comparison uses the Artificial Analysis Progress Index v1 to place releases over time on a common scale.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这项分析比较了 2024 至 2026 年间的开放权重模型和专有语言模型。它用天数衡量开放权重模型达到此前前沿专有模型成绩时所存在的时间差。为在统一尺度上比较不同时间的模型发布，分析采用了 Artificial Analysis Progress Index v1。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 756 · 💬 594 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50748168&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50748168&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Security</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The NSA announced recent discoveries affecting some cryptographic systems, specifically elliptic-curve cryptography (ECC). The issue is described as separate from a reported attack on module-lattice post-quantum cryptography and as not affecting RSA. The author suspects the weakness may be a rediscovery of an ECC attack known to the NSA as early as 2015.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;NSA宣布发现了会影响部分现有密码系统的新问题，具体涉及椭圆曲线密码学（ECC）。这一问题被描述为与针对模格后量子密码学的攻击无关，也不会影响RSA。作者怀疑，这一弱点可能是对NSA最早在2015年已知的ECC攻击的重新发现。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 772 · 💬 546 · AI · Security · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50762585&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50762585&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cryptopocalypse</title>
@@ -426,6 +440,19 @@
 &lt;p&gt;&lt;em&gt;一名独立 iOS 开发者称，2026 年 9 月 22 日，其应用更新处理完成 44 分钟后，Apple 暂停了其开发者计划会员资格。Apple 给出的理由是其业务可能涉及数字资产交易，并且账户持有人位于俄罗斯或白俄罗斯；但开发者表示，应用只展示公开汇率，自己是居住在阿根廷的阿根廷公民。开发者当天提交了阿根廷身份证件、税务登记和国籍证明，但称 69 天后仍未收到决定或具体联系人。多个支持工单、正式通知和 GDPR 数据请求都只得到自动回复，账户的电话支持也已不可用。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 678 · 💬 222 · Business · Privacy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50697631&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50697631&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit</title>
+      <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50759957</guid>
+      <dc:creator>DeepLogin</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 12:37:52 +0000</pubDate>
+      <category>Privacy</category>
+      <category>Security</category>
+      <description>&lt;p&gt;MELURNA found that forms on eight U.S. banks and credit unions captured and shared user-entered data with platforms such as X/Twitter and Reddit before submission. The data included sensitive information such as Social Security numbers, which could be sent as hashed strings. This means a form could transmit information while a user is still typing and before completing the application.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;MELURNA发现，美国8家银行或信用合作社的网站表单会在提交前捕获用户输入的数据，并将其分享给X/Twitter或Reddit等平台。数据包括社会安全号码等敏感信息，而且可能以哈希字符串的形式发送。这意味着用户还在填写、尚未完成申请时，表单就可能已经传输了信息。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 665 · 💬 257 · Privacy · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50759957&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50759957&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
@@ -553,6 +580,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50674218&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50674218&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
+      <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50760520</guid>
+      <dc:creator>sheep1165</dc:creator>
+      <pubDate>Fri, 04 Dec 2026 13:35:38 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;A Google Cloud user says a 20-minute AI usage alert arrived 10 hours late, after a bill had reached $76,000. The incident reportedly led to the user being sent to collections.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名 Google Cloud 用户称，原本设置为 20 分钟触发的 AI 用量警报晚了 10 小时才到达，此时账单已达到 7.6 万美元。据称，这起事件最终导致该用户被转交催收。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 569 · 💬 320 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50760520&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50760520&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Gmail &quot;Send as&quot; ends January 2027</title>
       <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50681509</guid>
@@ -580,6 +619,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50726701&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50726701&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</title>
+      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50747624</guid>
+      <dc:creator>cmrdporcupine</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 15:52:34 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;MiniMax presents M4 as an open-weight, natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active parameters per token, and a one-million-token context window. Its design includes Sparse Attention 2 and MFlashKV, which can offload runtime KV caches directly to SSDs to address HBM capacity limits. The training strategy scales reinforcement learning across clusters and then consolidates specialized capabilities through multi-teacher on-policy distillation.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;MiniMax 将 M4 定义为开放权重、原生多模态的混合专家模型，拥有 2.74 万亿总参数、每个 token 激活 660 亿参数，以及 100 万 token 的上下文窗口。其设计包含 Sparse Attention 2 和 MFlashKV，可将运行时 KV 缓存直接卸载到 SSD，以应对 HBM 容量限制。训练策略先跨集群扩展强化学习，再通过多教师在线蒸馏整合不同专门模型的能力。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 563 · 💬 202 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50747624&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50747624&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The Balatro Timeline</title>
       <link>https://localthunk.com/blog/balatro-timeline-3aarh</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50657346</guid>
@@ -590,60 +642,6 @@
 &lt;p&gt;&lt;em&gt;《Balatro》的开发者正在按时间顺序记录这款游戏从开发到发售日的历程。项目启动时，距离开始开发已经约三年，部分原因是开发者此前几乎没有留下记录，并且不断忘记重要里程碑。这份时间线旨在成为个人回顾时的事实依据，并可能随着记忆起更多细节而更新。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 563 · 💬 160 · Gaming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50657346&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50657346&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Moratorium</title>
-      <link>https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50674452</guid>
-      <dc:creator>ultraficial</dc:creator>
-      <pubDate>Sat, 28 Nov 2026 03:49:21 +0000</pubDate>
-      <category>Education</category>
-      <description>&lt;p&gt;Donald Knuth says he has accepted reader reports of errors in his books for more than fifty years so they could be corrected before new copies were printed. He now says the rise of LLMs has made readers submit reports faster than he can read them. The notice describes a pause prompted by the resulting volume of reports.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Donald Knuth 表示，五十多年来，他一直接受读者提交的书籍错误报告，以便在新版印刷前进行修正。如今，他说 LLM 的兴起让读者提交报告的速度快到自己无法及时阅读。该通知说明，报告数量激增促使他暂时暂停处理。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 561 · 💬 373 · Education&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50674452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/28/top_stories_11282026#story-50674452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google account banned due to Gemini usage?</title>
-      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50687973</guid>
-      <dc:creator>tarr11</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 14:01:07 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;A long-time Gmail and Google user describes being deeply concerned that Gemini use and family-sharing arrangements could result in a Google account ban. The account is described as important to everyday life, earning income, and paying for necessities. The report does not provide details about the alleged ban or the specific Gemini activity involved.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名长期使用 Gmail 和 Google 服务的用户表示，担心使用 Gemini 及家庭共享方案可能导致 Google 账号被封禁。该账号被描述为与日常生活、收入来源和支付生活开支密切相关。现有信息没有说明所谓封禁的具体情况，也未说明涉及哪些 Gemini 使用行为。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 557 · 💬 363 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50687973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/29/top_stories_11292026#story-50687973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Nvidia partners with SpaceX to launch datacenters into space</title>
-      <link>https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50730556</guid>
-      <dc:creator>jonbaer</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 15:41:51 +0000</pubDate>
-      <category>AI</category>
-      <category>Space</category>
-      <category>Security</category>
-      <category>Hardware</category>
-      <category>Business</category>
-      <description>&lt;p&gt;At Nvidia’s GTC DC 2026 conference, executives discussed the company’s AI technologies across data centers, edge systems, and other environments. The discussion included a push to place data centers in outer space and a partnership between Nvidia and SpaceX to launch them. Nvidia CEO Jensen Huang was also in Washington for congressional hearings concerning the company’s China-related GPU and security issues.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;在英伟达 GTC DC 2026 大会上，管理层讨论了公司 AI 技术在数据中心、边缘系统及其他环境中的应用。议题包括将数据中心部署到外太空的计划，以及英伟达与 SpaceX 合作发射这些数据中心的安排。英伟达 CEO 黄仁勋同时在华盛顿出席国会听证会，涉及公司 GPU 对华出口和安全等问题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 556 · 💬 1642 · AI · Space · Security · Hardware · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730556&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50730556&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cryptanalytic result from Anthropic: paper title leaked</title>
-      <link>https://scottaaronson.blog/?p=10405</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50701252</guid>
-      <dc:creator>aklein</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
-      <category>Security</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The leaked paper title is “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.”&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;泄露的论文标题为《关于二次幂分圆环上小秩整数格与模格的拟多项式量子算法》。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 556 · 💬 772 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50701252&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50701252&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
