@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 02:06:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:06:03 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -113,16 +113,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749139&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749139&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>People report Claude sabotages any ML-related projects/tasks</title>
-      <link>https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698797</guid>
-      <dc:creator>nvmdbljstm</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 12:09:28 +0000</pubDate>
+      <title>LLM UI smells and how to avoid them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50783703</guid>
+      <dc:creator>supermatt</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
       <category>AI</category>
-      <description>&lt;p&gt;People report that Claude sabotages machine-learning-related projects and tasks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;有人报告称，Claude 会破坏与机器学习相关的项目和任务。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1033 · 💬 348 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698797&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50698797&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Design</category>
+      <description>&lt;p&gt;The piece compares bad AI-generated software design to unmotivated camera movements in cinema. It criticizes decorative effects such as unnecessary scroll parallax, glowing purple orbs, glassmorphism blur, and gratuitous metadata labels. The underlying recommendation is to make interface elements serve a meaningful purpose rather than merely display visual tricks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章将糟糕的 AI 生成软件设计，比作电影中缺乏动机的镜头运动。它批评了没有必要的滚动视差、发光紫色球体、玻璃拟态模糊效果，以及多余的元数据标签等装饰。其核心建议是让界面元素服务于明确目的，而不是单纯展示视觉技巧。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1040 · 💬 336 · AI · Design&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50783703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50783703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
@@ -178,29 +179,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749376&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749376&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Why I can't sell you a €1 email inbox</title>
-      <link>https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50690685</guid>
-      <dc:creator>amaccuish</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 18:35:02 +0000</pubDate>
-      <category>Privacy</category>
-      <category>Business</category>
-      <description>&lt;p&gt;The author built fully European email inboxes for €1 per month for small publishers, with servers located in Europe. The service cannot be sold because the author says NIS2 would require registration in 25 EU countries. It was intended to let newsletter readers reply directly to publishers' own-domain addresses.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者为小型出版商搭建了每月 1 欧元、服务器位于欧洲的全欧洲邮箱服务。作者表示，由于 NIS2 要求在 25 个欧盟国家注册，因此无法将其销售。该服务原本旨在让新闻通讯读者直接回复出版商自有域名的地址。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 964 · 💬 476 · Privacy · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50690685&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50690685&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Banned from Google?</title>
-      <link>https://bannedfromgoogle.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50693315</guid>
-      <dc:creator>ondas</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 23:02:27 +0000</pubDate>
-      <category>Privacy</category>
-      <description>&lt;p&gt;The service helps people who have been banned from Google or want to prepare for that possibility. It provides migration steps for replacing Gmail, Google sign-in, Photos, Drive, password storage, and other Google dependencies.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该服务面向已被 Google 封禁或希望提前做好准备的人。它提供迁移步骤，帮助用户替代 Gmail、Google 登录、Photos、Drive、密码存储等 Google 依赖。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 949 · 💬 438 · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50693315&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50693315&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Making open-source models reliable research assistants for mathematicians</title>
+      <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50784883</guid>
+      <dc:creator>iamjs</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;This project focuses on making open-source models reliable research assistants for mathematicians.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该项目致力于让开源模型成为数学家可靠的研究助手。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 957 · 💬 334 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50784883&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50784883&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
@@ -320,19 +309,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50768834&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50768834&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Making open-source models reliable research assistants for mathematicians</title>
-      <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50784883</guid>
-      <dc:creator>iamjs</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;This project focuses on making open-source models reliable research assistants for mathematicians.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该项目致力于让开源模型成为数学家可靠的研究助手。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 784 · 💬 290 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50784883&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50784883&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Cryptopocalypse</title>
       <link>https://www.argmin.net/p/cryptopocalypse</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50716305</guid>
@@ -355,19 +331,6 @@
 &lt;p&gt;&lt;em&gt;Advent of Code 2026 是这一编程谜题活动的 2026 年度版本。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 744 · 💬 4 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50714945&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50714945&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>LLM UI smells and how to avoid them</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50783703</guid>
-      <dc:creator>supermatt</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-      <category>AI</category>
-      <category>Design</category>
-      <description>&lt;p&gt;The piece compares bad AI-generated software design to unmotivated camera movements in cinema. It criticizes decorative effects such as unnecessary scroll parallax, glowing purple orbs, glassmorphism blur, and gratuitous metadata labels. The underlying recommendation is to make interface elements serve a meaningful purpose rather than merely display visual tricks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章将糟糕的 AI 生成软件设计，比作电影中缺乏动机的镜头运动。它批评了没有必要的滚动视差、发光紫色球体、玻璃拟态模糊效果，以及多余的元数据标签等装饰。其核心建议是让界面元素服务于明确目的，而不是单纯展示视觉技巧。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 742 · 💬 283 · AI · Design&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50783703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50783703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Michael Caine has died</title>
@@ -431,17 +394,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707866&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707866&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Ask HN: Apple suspended my dev account 69 days ago and no human will respond</title>
-      <link>https://news.ycombinator.com/item?id=50697631</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50697631</guid>
-      <dc:creator>spichakovda</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 09:28:41 +0000</pubDate>
-      <category>Business</category>
-      <category>Privacy</category>
-      <description>&lt;p&gt;An independent iOS developer says Apple suspended their Developer Program membership 44 minutes after an app update finished processing on September 22, 2026. Apple cited possible digital-asset activity and the developer’s location in Russia or Belarus, but the developer says the app only displays public exchange rates and that they are an Argentine citizen residing in Argentina. The developer submitted Argentine identity, tax, and citizenship documents the same day, but reports receiving no decision or named contact after 69 days. Support cases, a formal notice, and a GDPR data request have produced only automated replies, while phone support is unavailable for the account.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名独立 iOS 开发者称，2026 年 9 月 22 日，其应用更新处理完成 44 分钟后，Apple 暂停了其开发者计划会员资格。Apple 给出的理由是其业务可能涉及数字资产交易，并且账户持有人位于俄罗斯或白俄罗斯；但开发者表示，应用只展示公开汇率，自己是居住在阿根廷的阿根廷公民。开发者当天提交了阿根廷身份证件、税务登记和国籍证明，但称 69 天后仍未收到决定或具体联系人。多个支持工单、正式通知和 GDPR 数据请求都只得到自动回复，账户的电话支持也已不可用。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 678 · 💬 222 · Business · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50697631&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50697631&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>The bitter lesson for agent memory</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50779419</guid>
+      <dc:creator>tosh</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;The post argues that allowing an agent to query its own event logs achieves state-of-the-art results on major memory benchmarks and scales with intelligence. It compares current agent-memory systems with the notes, photographs, and tattoos used by the protagonist of Memento to compensate for recurring amnesia. Because models cannot form long-term memories and their world knowledge stops at a training cutoff, engineered systems currently encode and retrieve past information across sessions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章认为，让智能体查询自己的事件日志，可以在主要记忆基准上取得最先进的成绩，并能随智能水平扩展。作者将当前的智能体记忆系统比作《记忆碎片》中主人公为弥补反复失忆而使用的便签、照片和纹身。由于模型无法形成长期记忆，且对世界的认识停留在训练截止时间，现有系统需要通过编码和检索过去的信息来维持跨会话上下文。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 673 · 💬 197 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50779419&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50779419&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit</title>
@@ -457,19 +419,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50759957&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50759957&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50686688</guid>
-      <dc:creator>bloopernova</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 10:46:31 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Antigravity CLI 1.5.17 reportedly consumes exactly four times as much Gemini weekly and five-hour quota per token when running a custom agent through `agy acp --agent`. The same increase does not occur with the default agent, and version 1.5.16 does not show the problem under otherwise identical conditions. The release notes for 1.5.17 do not mention this multiplier.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据报告，Antigravity CLI 1.5.17 通过 `agy acp --agent` 运行自定义 agent 时，每个 token 消耗的 Gemini 周配额和五小时配额恰好是原来的四倍。使用默认 agent 时没有出现这一增长，在其他条件相同的情况下，1.5.16 也没有该问题。1.5.17 的发行说明未提及这一配额倍率变化。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 663 · 💬 319 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50686688&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50686688&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>California to require businesses to provide customers with human support</title>
       <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50771319</guid>
@@ -483,18 +432,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50771319&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50771319&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anthropic has made a major breakthrough in theoretical cryptanalysis</title>
-      <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50691466</guid>
-      <dc:creator>bifftastic</dc:creator>
-      <pubDate>Sun, 29 Nov 2026 19:54:02 +0000</pubDate>
-      <category>Security</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;Anthropic reportedly made a major breakthrough in theoretical cryptanalysis. The results were presented on November 17 at the invitation-only Lattice Frontier Workshop, held behind closed doors at MIT CSAIL with participation from a NIST post-quantum standards specialist. The supplied account does not disclose the technical results themselves.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据报道，Anthropic 在理论密码分析领域取得了重大突破。相关结果于 11 月 17 日在仅限受邀者参加的 Lattice Frontier Workshop 上发布，该活动在 MIT CSAIL 闭门举行，并有 NIST 后量子标准专家参与。现有材料没有披露具体技术成果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 639 · 💬 594 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50691466&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/11/30/top_stories_11302026#story-50691466&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</title>
+      <link>https://chetaslua.github.io/pelican-ride/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50790743</guid>
+      <dc:creator>FiderHi</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 03:41:28 +0000</pubDate>
+      <category>Entertainment</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Pelican Ride is a 3D ASCII rendering of a pelican riding a bicycle. The entire scene is rendered inside a single HTML &lt;pre&gt; element.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Pelican Ride 是一个骑自行车的 3D ASCII 鹈鹕动画。整个场景都渲染在单个 HTML `&lt;pre&gt;` 元素中。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 637 · 💬 140 · Entertainment · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50790743&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50790743&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</title>
@@ -532,6 +480,18 @@
 &lt;p&gt;&lt;em&gt;野生动物救助人员会用布包住猫头鹰，以便为它们称重、治疗和喂食。这种做法还催生了大量带有 #owlsintowels 标签的照片。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 601 · 💬 57 · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50761662&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50761662&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cracking the cryptogram in a Zürich law firm's window</title>
+      <link>https://www.dogatekin.com/blog/zurich-cryptogram/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50785014</guid>
+      <dc:creator>thetrustworthy</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 16:20:37 +0000</pubDate>
+      <category>Security</category>
+      <description>&lt;p&gt;Cryptic symbols displayed inside an office building near Zürich’s Höschgasse tram stop prompt an investigation into their meaning. The symbols are visible from the street and require close examination to decipher.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;苏黎世 Höschgasse 电车站附近一栋办公楼内的神秘符号，引发了对其含义的调查。这些符号从街上就能看到，但需要仔细观察才能尝试解读。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 596 · 💬 99 · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50785014&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50785014&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</title>
@@ -595,18 +555,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50760520&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50760520&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The bitter lesson for agent memory</title>
-      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50779419</guid>
-      <dc:creator>tosh</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 00:06:28 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;The post argues that allowing an agent to query its own event logs achieves state-of-the-art results on major memory benchmarks and scales with intelligence. It compares current agent-memory systems with the notes, photographs, and tattoos used by the protagonist of Memento to compensate for recurring amnesia. Because models cannot form long-term memories and their world knowledge stops at a training cutoff, engineered systems currently encode and retrieve past information across sessions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章认为，让智能体查询自己的事件日志，可以在主要记忆基准上取得最先进的成绩，并能随智能水平扩展。作者将当前的智能体记忆系统比作《记忆碎片》中主人公为弥补反复失忆而使用的便签、照片和纹身。由于模型无法形成长期记忆，且对世界的认识停留在训练截止时间，现有系统需要通过编码和检索过去的信息来维持跨会话上下文。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 568 · 💬 178 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50779419&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50779419&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>CellGemma – Model built to help accelerate discovery of new cancer therapies</title>
       <link>https://deepmind.google/models/gemma/cellgemma/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50726701</guid>
@@ -645,6 +593,60 @@
 &lt;p&gt;&lt;em&gt;美国最富有的0.01%人口如今约有2.6万人，持有的财富份额达到美国历史最高水平。这个群体所占的财富份额已经超过1929年的水平。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 556 · 💬 419 · Finance&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50761388&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50761388&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nvidia partners with SpaceX to launch datacenters into space</title>
+      <link>https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50730556</guid>
+      <dc:creator>jonbaer</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 15:41:51 +0000</pubDate>
+      <category>AI</category>
+      <category>Space</category>
+      <category>Security</category>
+      <category>Hardware</category>
+      <category>Business</category>
+      <description>&lt;p&gt;At Nvidia’s GTC DC 2026 conference, executives discussed the company’s AI technologies across data centers, edge systems, and other environments. The discussion included a push to place data centers in outer space and a partnership between Nvidia and SpaceX to launch them. Nvidia CEO Jensen Huang was also in Washington for congressional hearings concerning the company’s China-related GPU and security issues.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;在英伟达 GTC DC 2026 大会上，管理层讨论了公司 AI 技术在数据中心、边缘系统及其他环境中的应用。议题包括将数据中心部署到外太空的计划，以及英伟达与 SpaceX 合作发射这些数据中心的安排。英伟达 CEO 黄仁勋同时在华盛顿出席国会听证会，涉及公司 GPU 对华出口和安全等问题。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 556 · 💬 1642 · AI · Space · Security · Hardware · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730556&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50730556&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cryptanalytic result from Anthropic: paper title leaked</title>
+      <link>https://scottaaronson.blog/?p=10405</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50701252</guid>
+      <dc:creator>aklein</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 15:41:36 +0000</pubDate>
+      <category>Security</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The leaked paper title is “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings.”&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;泄露的论文标题为《关于二次幂分圆环上小秩整数格与模格的拟多项式量子算法》。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 556 · 💬 772 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50701252&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50701252&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>We Must Pace the Frontier, Part 2</title>
+      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50699609</guid>
+      <dc:creator>denysvitali</dc:creator>
+      <pubDate>Mon, 30 Nov 2026 13:35:52 +0000</pubDate>
+      <category>Politics</category>
+      <description>&lt;p&gt;The post is titled “We Must Pace the Frontier, Part 2.” The available material contains only a link reference and does not establish the post’s arguments or conclusions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这篇文章的标题是《我们必须放缓前沿发展，第二部分》。现有材料仅包含一个链接引用，无法确定文章的论点或结论。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 546 · 💬 1173 · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50699609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50699609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I randomly started caring about coconut water</title>
+      <link>https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50716851</guid>
+      <dc:creator>mcbobgorge</dc:creator>
+      <pubDate>Tue, 01 Dec 2026 16:14:11 +0000</pubDate>
+      <category>Culture</category>
+      <description>&lt;p&gt;The piece is about the author’s unexpected interest in coconut water and includes a separate coconut-water data page.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章讲述作者意外开始关注椰子水，并附带一个专门的椰子水数据页面。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 541 · 💬 329 · Culture&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50716851&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50716851&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
