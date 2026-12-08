@@ -1,0 +1,1213 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 22,
+    "reused_history": 0,
+    "new_llm_enriched": 28,
+    "scrape_time_display": "08:04, December 08, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/08",
+    "content_date": "2026-12-08",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 08, 2026 (PST)",
+    "run_time_utc": "2026-12-08 16:04:16 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-08 16:05:27 UTC"
+  },
+  "items": [
+    {
+      "title_en": "HashiCorp Has Been Breached",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "title_zh": "HashiCorp 遭到入侵",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 04:57 PT",
+      "image_url": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+      "summary_en": "HashiCorp detected potentially malicious activity in its continuous integration systems on December 5, 2026, and took steps to contain it. The company is investigating whether credentials used for software building, signing, and distribution were accessed without authorization, as well as whether published releases were affected. The investigation is ongoing.",
+      "summary_zh": "HashiCorp 于 2026 年 12 月 5 日发现其持续集成系统存在潜在恶意活动，并采取措施遏制事件。该公司正在调查用于软件构建、签名和分发的凭据是否遭到未经授权的访问，以及已发布的软件版本是否受到影响。目前调查仍在进行中。",
+      "hn": {
+        "id": 50807594,
+        "type": "story",
+        "by": "Arqu",
+        "score": 554,
+        "descendants": 202,
+        "time": 1796734635,
+        "comments_url": "https://news.ycombinator.com/item?id=50807594"
+      },
+      "hot_score": 29.07,
+      "tags": [
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "title_zh": "十年前我曾向 HN 求助",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 00:17 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "Ten years after graduating with a software engineering degree, the author recalls struggling to find work and living with their parents. After more than 250 applications, they eventually found a job and later reported improvements in housing, fitness, and daily life. Medical help eventually led to diagnoses of ADHD and mild depression, both of which are now being treated.",
+      "summary_zh": "软件工程专业毕业十年后，作者回顾了自己求职困难、与父母同住的经历。投出 250 多份申请后，作者最终找到了工作，住房、身体状况和日常生活也逐渐改善。后来寻求医疗帮助使作者被诊断出患有 ADHD 和轻度抑郁症，目前两者都在接受治疗。",
+      "hn": {
+        "id": 50805617,
+        "type": "story",
+        "by": "throwAwayXYZ69",
+        "score": 1004,
+        "descendants": 167,
+        "time": 1796717854,
+        "comments_url": "https://news.ycombinator.com/item?id=50805617"
+      },
+      "hot_score": 16.49,
+      "tags": [
+        "Career",
+        "Health"
+      ]
+    },
+    {
+      "title_en": "Donald Knuth, Near the End",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title_zh": "唐纳德·克努特：临近终点",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 06:48 PT",
+      "image_url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+      "summary_en": "Donald Knuth gave his annual Christmas Lecture, titled “Claude and The Art of Computer Programming.” The account describes Knuth as the creator of The Art of Computer Programming and reflects on the difficulty of fully understanding his work. It also notes the broad admiration he receives from readers and viewers.",
+      "summary_zh": "唐纳德·克努特发表了年度圣诞讲座，题为《克劳德与计算机程序设计艺术》。文章将他称为《计算机程序设计艺术》的作者，并感慨其作品很难被完全理解。文章也提到，尽管真正能理解他的人寥寥无几，他仍受到众多读者和观众的敬仰。",
+      "hn": {
+        "id": 50809071,
+        "type": "story",
+        "by": "encyclopedism",
+        "score": 112,
+        "descendants": 50,
+        "time": 1796741333,
+        "comments_url": "https://news.ycombinator.com/item?id=50809071"
+      },
+      "hot_score": 13.11,
+      "tags": [
+        "Programming",
+        "Education",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "title_zh": "因屡次泄露政府机密而闻名的《战争雷霆》论坛将关闭",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 04:29 PT",
+      "image_url": "https://staticfiles.warthunder.com/upload/image/0_2026/12_December/Forum/forum_2aad712fc9d8ccdfd9b483820f66c4ed.jpg",
+      "summary_en": "The official War Thunder forum will become read-only on December 28 and be removed entirely after February 8. Once removed, all posts, comments, messages, and other forum data will be deleted. The closure will not affect Gaijin accounts, game access, progress, or in-game items.",
+      "summary_zh": "《战争雷霆》官方论坛将于 12 月 28 日起变为只读，并在 2 月 8 日之后彻底移除。论坛删除后，所有帖子、评论、消息及其他论坛数据都将被删除。关闭论坛不会影响 Gaijin 账户、游戏访问权限、游戏进度或游戏内物品。",
+      "hn": {
+        "id": 50807349,
+        "type": "story",
+        "by": "DeepLogin",
+        "score": 174,
+        "descendants": 128,
+        "time": 1796732964,
+        "comments_url": "https://news.ycombinator.com/item?id=50807349"
+      },
+      "hot_score": 7.78,
+      "tags": [
+        "Security",
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "title_zh": "2027 年 R2 定价更新",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 07:11 PT",
+      "image_url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/og.png?v=18f25958540ef033",
+      "summary_en": "Cloudflare will raise R2 Standard storage pricing from $0.015 to $0.0185 per GB-month in 2027. The company says the change reflects rising hardware costs, while egress remains free across its global network. All other R2 rates will remain unchanged, and new high-bandwidth options will provide faster throughput.",
+      "summary_zh": "Cloudflare 将在 2027 年把 R2 Standard 存储价格从每 GB 月费 0.015 美元上调至 0.0185 美元。该公司表示，此次调整是为了应对全球硬件成本上涨，但通过其全球网络提供的出站流量仍然免费。其他 R2 费率保持不变，同时将推出支持更高吞吐量的新选项。",
+      "hn": {
+        "id": 50809372,
+        "type": "story",
+        "by": "esnard",
+        "score": 42,
+        "descendants": 28,
+        "time": 1796742718,
+        "comments_url": "https://news.ycombinator.com/item?id=50809372"
+      },
+      "hot_score": 6.06,
+      "tags": [
+        "Business",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Australia Post Hacked",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "title_zh": "澳大利亚邮政遭到黑客攻击",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 07:15 PT",
+      "image_url": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
+      "summary_en": "Australia Post says data belonging to about 5 million customers and hundreds of thousands of staff members was accessed in a cybersecurity incident. The government-owned operator discovered the hack on Friday and said it had contained the incident by Tuesday night. The scope includes both customer and employee data.",
+      "summary_zh": "澳大利亚邮政表示，一起网络安全事件导致约 500 万名客户和数十万名员工的数据被访问。这家国有运营商于周五发现遭到入侵，并在周二晚间表示事件已得到控制。受影响范围包括客户数据和员工数据。",
+      "hn": {
+        "id": 50809429,
+        "type": "story",
+        "by": "armcat",
+        "score": 36,
+        "descendants": 17,
+        "time": 1796742931,
+        "comments_url": "https://news.ycombinator.com/item?id=50809429"
+      },
+      "hot_score": 5.37,
+      "tags": [
+        "Security",
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title_zh": "感谢 HN：六年的数学学习",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 10:46 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A Hacker News comment inspired the author to begin studying mathematics through an Open University module six years ago. Despite working full time and having been away from formal education for 15 years, the author continued from one module to the next and completed a Master's degree in Mathematics with Distinction earlier this year. The author describes the experience and the topics studied in a related blog post.",
+      "summary_zh": "六年前，一条 Hacker News 评论启发作者通过开放大学的一门课程开始学习数学。尽管作者当时全职工作，并已离开正规教育 15 年，仍不断完成后续课程，并于今年早些时候以优异成绩获得数学硕士学位。作者在相关文章中回顾了这段经历和所学主题。",
+      "hn": {
+        "id": 50798828,
+        "type": "story",
+        "by": "susam",
+        "score": 1196,
+        "descendants": 146,
+        "time": 1796669169,
+        "comments_url": "https://news.ycombinator.com/item?id=50798828"
+      },
+      "tags": [
+        "Education"
+      ],
+      "hot_score": 4.12
+    },
+    {
+      "title_en": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "title_zh": "Show HN：蓝闪蝶的高斯泼溅",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 04:47 PT",
+      "image_url": "https://s3-eu-west-1.amazonaws.com/images.playcanvas.com/splat/5a0f9818/v1/xl.webp",
+      "summary_en": "This Show HN project presents a Gaussian-splat rendering of a Blue Morpho butterfly. The project page also links to related scenes featuring several other Morpho species. No further technical details are provided in the supplied description.",
+      "summary_zh": "这个 Show HN 项目展示了蓝闪蝶的高斯泼溅渲染效果。项目页面还链接到多个其他 Morpho 蝶种的相关场景。现有描述没有提供更多技术细节。",
+      "hn": {
+        "id": 50807506,
+        "type": "story",
+        "by": "danybittel",
+        "score": 79,
+        "descendants": 16,
+        "time": 1796734069,
+        "comments_url": "https://news.ycombinator.com/item?id=50807506"
+      },
+      "hot_score": 3.88,
+      "tags": [
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Nvidia legal chief distances himself from customer vetting over smuggling",
+      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+      "title_zh": "英伟达首席法务官撇清自己与客户走私审查的关系",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 04:56 PT",
+      "image_url": null,
+      "summary_en": "Nvidia’s chief legal officer distances himself from customer vetting related to smuggling. The item concerns the executive’s position on responsibility for screening customers in the context of alleged smuggling.",
+      "summary_zh": "英伟达首席法务官撇清了自己与涉及走私的客户审查之间的关系。该报道涉及这名高管对于涉嫌走私背景下客户筛查责任的立场。",
+      "hn": {
+        "id": 50807583,
+        "type": "story",
+        "by": "gwu78",
+        "score": 75,
+        "descendants": 81,
+        "time": 1796734580,
+        "comments_url": "https://news.ycombinator.com/item?id=50807583"
+      },
+      "hot_score": 3.87,
+      "tags": [
+        "Legal"
+      ]
+    },
+    {
+      "title_en": "Ask HN: How do I make less mistakes?",
+      "url": "https://news.ycombinator.com/item?id=50808369",
+      "title_zh": "Ask HN：我该如何少犯错误？",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 05:59 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The discussion asks how to reduce frequent mistakes that can grow into major problems. The author says slowing down prevents some errors but makes everything take too long, and that the issue affects their entire life rather than one specific area.",
+      "summary_zh": "这场讨论询问如何减少那些可能演变成严重问题的频繁错误。发帖者表示，放慢速度能避免一些错误，却会让所有事情耗时过长，而且这个问题影响生活的各个方面，而非某一个特定领域。",
+      "hn": {
+        "id": 50808369,
+        "type": "story",
+        "by": "codingrightnow",
+        "score": 50,
+        "descendants": 70,
+        "time": 1796738384,
+        "comments_url": "https://news.ycombinator.com/item?id=50808369"
+      },
+      "hot_score": 3.87,
+      "tags": [
+        "Career"
+      ]
+    },
+    {
+      "title_en": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title_zh": "自 4.11 内核起，Linux 上的非特权用户可劫持 TCP 端口",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 13:06 PT",
+      "image_url": "https://www.openwall.com/logo.png",
+      "summary_en": "The report describes a Linux kernel issue present since version 4.11 that allows unprivileged users to hijack TCP ports. The supplied material does not provide further technical details about the attack or affected configurations.",
+      "summary_zh": "一份报告指出，Linux 内核自 4.11 版本起存在允许非特权用户劫持 TCP 端口的问题。现有信息未提供攻击方式或受影响配置的更多技术细节。",
+      "hn": {
+        "id": 50800677,
+        "type": "story",
+        "by": "acossta",
+        "score": 712,
+        "descendants": 164,
+        "time": 1796677586,
+        "comments_url": "https://news.ycombinator.com/item?id=50800677"
+      },
+      "tags": [
+        "Security"
+      ],
+      "hot_score": 2.97
+    },
+    {
+      "title_en": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title_zh": "Ask HN：学习是浪费时间吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 09:37 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The author spent roughly three years and 3,100 hours building a time-tracking application they had wanted. After someone claimed AI could clone it in 25 minutes, a broken clone appeared five minutes later, prompting questions about the value of learning software skills as AI improves. The author asks what future-oriented skills people should develop if AI eventually produces entire applications in a day.",
+      "summary_zh": "作者花了约三年、3,100 小时开发一款一直想要的时间追踪应用。有人声称 AI 可以在 25 分钟内将其复制出来，五分钟后便展示了一个虽然问题严重但已能运行的克隆版本，这让作者开始质疑随着 AI 进步，学习软件技能还有多少价值。作者想知道，如果 AI 最终能在一天内生成完整应用，人们现在应该培养哪些面向未来的技能。",
+      "hn": {
+        "id": 50797973,
+        "type": "story",
+        "by": "dylanhouli",
+        "score": 899,
+        "descendants": 776,
+        "time": 1796665056,
+        "comments_url": "https://news.ycombinator.com/item?id=50797973"
+      },
+      "tags": [
+        "Education",
+        "Career",
+        "AI",
+        "Privacy"
+      ],
+      "hot_score": 2.84
+    },
+    {
+      "title_en": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "title_zh": "Alpöge 声称证明了 ABC、Vojta 及其他重要数论猜想",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 15:34 PT",
+      "image_url": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg",
+      "summary_en": "An anonymous mathematician and a collaborator claim to have obtained proofs of the ABC conjecture and several other major number-theory conjectures, including Vojta-related results. The claims reportedly relied heavily on Claude. The supplied text does not provide independently verified proofs or confirmation of the results.",
+      "summary_zh": "一名目前匿名的数学家及其合作者声称，已经证明了 ABC 猜想以及包括 Vojta 相关结果在内的多个重要数论猜想。据称，这些工作大量借助了 Claude。现有文字没有提供经过独立验证的证明或结果确认。",
+      "hn": {
+        "id": 50802204,
+        "type": "story",
+        "by": "magoghm",
+        "score": 545,
+        "descendants": 523,
+        "time": 1796686446,
+        "comments_url": "https://news.ycombinator.com/item?id=50802204"
+      },
+      "tags": [
+        "Science",
+        "AI"
+      ],
+      "hot_score": 2.84
+    },
+    {
+      "title_en": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "title_zh": "Anthropic 首次付款，创纪录的 11 亿英镑和解金",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 07:34 PT",
+      "image_url": "https://static.independent.co.uk/2022/06/15/10/73cbd869df485f14a3008306033f3efeY29udGVudHNlYXJjaGFwaSwxNjU1MzcwNDAy-2.65716230.jpg?width=1200&height=800&crop=1200:800",
+      "summary_en": "Anthropic has made its first payment toward a record £1.1 billion settlement. The settlement concerns a legal dispute involving Anthropic.",
+      "summary_zh": "Anthropic 已为一项创纪录的 11 亿英镑和解协议支付首笔款项。该和解协议涉及 Anthropic 面临的一起法律纠纷。",
+      "hn": {
+        "id": 50809692,
+        "type": "story",
+        "by": "girish_r",
+        "score": 13,
+        "descendants": 0,
+        "time": 1796744063,
+        "comments_url": "https://news.ycombinator.com/item?id=50809692"
+      },
+      "hot_score": 2.28,
+      "tags": [
+        "Legal",
+        "Business",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "title_zh": "Allstate CEO：大范围技术中断是“必要的”，也是“有意为之”",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 17:43 PT",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640",
+      "summary_en": "Allstate CEO Tom Wilson said the insurer deliberately shut down its systems, causing an outage that disrupted operations for more than a week. The company discussed security threats but did not confirm whether it had suffered a cyberattack or explain what triggered the shutdown. The lack of detail reportedly frustrated agency owners and left the broader consequences unclear.",
+      "summary_zh": "Allstate 首席执行官 Tom Wilson 表示，公司有意关闭了系统，导致业务中断超过一周。公司领导层讨论了安全威胁，但没有确认是否遭到网络攻击，也未解释触发关停的原因。据报道，信息披露不足令代理机构负责人感到不满，也使更广泛的影响仍不明确。",
+      "hn": {
+        "id": 50803268,
+        "type": "story",
+        "by": "wglb",
+        "score": 327,
+        "descendants": 180,
+        "time": 1796694188,
+        "comments_url": "https://news.ycombinator.com/item?id=50803268"
+      },
+      "tags": [
+        "Security",
+        "Business"
+      ],
+      "hot_score": 2.13
+    },
+    {
+      "title_en": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "title_zh": "他们正在野外“氛围编程”",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 09:00 PT",
+      "image_url": null,
+      "summary_en": "The author works with ocean scientists and describes meeting reef conservationists who are overworked and trying to determine how to save damaged ecosystems. The author has noticed that many field workers are using AI agents to build software. The observation places AI-assisted programming in the practical setting of environmental fieldwork.",
+      "summary_zh": "作者从事帮助海洋科学家观测海洋的工作，并描述了与过度劳累、试图拯救受损生态系统的珊瑚礁保护人员交流的经历。作者注意到，许多野外工作人员正在使用 AI 代理构建软件。这一观察展示了 AI 辅助编程在环境实地工作的实际应用。",
+      "hn": {
+        "id": 50797510,
+        "type": "story",
+        "by": "nathanfig",
+        "score": 646,
+        "descendants": 340,
+        "time": 1796662854,
+        "comments_url": "https://news.ycombinator.com/item?id=50797510"
+      },
+      "tags": [
+        "AI",
+        "Programming"
+      ],
+      "hot_score": 1.95
+    },
+    {
+      "title_en": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "title_zh": "Jeveration：冻结的视觉语言模型，以一次决策生成 512 像素图像",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 23:54 PT",
+      "image_url": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg",
+      "summary_en": "Jeveration uses a frozen vision-language model to produce a complete 512-pixel image as one decision in a single forward pass. It reportedly runs in 78 milliseconds on one H200, 122 times faster than Janus-Pro-7B, and one checkpoint supports text-to-image, image-to-image, and dense prediction. The authors say distribution matching controls composition while a correction stage refines details.",
+      "summary_zh": "Jeveration 使用冻结的视觉语言模型，在一次前向计算中将整张 512 像素图像作为一个决策生成。据称它在一块 H200 上耗时 78 毫秒，比 Janus-Pro-7B 快 122 倍；同一个检查点还支持文生图、图生图和密集预测。作者表示，分布匹配负责构图，而校正阶段负责细节优化。",
+      "hn": {
+        "id": 50805459,
+        "type": "story",
+        "by": "Naracion",
+        "score": 124,
+        "descendants": 18,
+        "time": 1796716460,
+        "comments_url": "https://news.ycombinator.com/item?id=50805459"
+      },
+      "hot_score": 1.89,
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "title_zh": "在 Zoom 自定义视频编解码器中发现零日远程代码执行漏洞",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 17:32 PT",
+      "image_url": "https://mrbruh.com/zoom/zoom_ida_function_count.avif",
+      "summary_en": "The researcher reports finding an apparently unpatched buffer overflow in Zoom’s in-house H.264 video decoder. They describe it as a zero-day remote-code-execution vulnerability and say Zoom closed the report as “Informative.” The discovery was prompted by an earlier write-up in which AI was used to find a Zoom vulnerability.",
+      "summary_zh": "研究人员称在 Zoom 自研的 H.264 视频解码器中发现了一个似乎尚未修复的缓冲区溢出漏洞。研究人员将其描述为零日远程代码执行漏洞，并表示 Zoom 以“信息性”结论关闭了该报告。此前一篇利用 AI 发现 Zoom 漏洞的分析文章促成了这次研究。",
+      "hn": {
+        "id": 50803168,
+        "type": "story",
+        "by": "mtlynch",
+        "score": 291,
+        "descendants": 47,
+        "time": 1796693575,
+        "comments_url": "https://news.ycombinator.com/item?id=50803168"
+      },
+      "hot_score": 1.86,
+      "tags": [
+        "Security",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "title_zh": "Show HN：我在一件 3 美元的衬衫上发现了失效的微软网址，并注册了它",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 11:11 PT",
+      "image_url": "https://defyallchallenges.com/og.jpg",
+      "summary_en": "A second-hand Microsoft Visual Studio conference T-shirt bought for $3 carried the domain defyallchallenges.com, which was no longer owned. Microsoft had used the domain in a 2007 advertising campaign involving video games and printed it on conference shirts. The finder registered the abandoned domain after noticing that the shirt still pointed people toward a defunct website.",
+      "summary_zh": "一件花 3 美元买来的微软 Visual Studio 大会二手 T 恤上印有域名 defyallchallenges.com，而该域名当时已无人持有。微软曾在 2007 年一场结合电子游戏的广告活动中使用该域名，并将其印在大会 T 恤上。发现者注意到这件 T 恤仍把人们引向一个已不存在的网站后，注册了这个被遗弃的域名。",
+      "hn": {
+        "id": 50799160,
+        "type": "story",
+        "by": "blnkhz",
+        "score": 473,
+        "descendants": 98,
+        "time": 1796670684,
+        "comments_url": "https://news.ycombinator.com/item?id=50799160"
+      },
+      "tags": [
+        "Show HN",
+        "Web"
+      ],
+      "hot_score": 1.68
+    },
+    {
+      "title_en": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title_zh": "Cohere Transcribe 2：开放权重语音识别模型",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 11:49 PT",
+      "image_url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+      "summary_en": "Cohere says Transcribe 2 had the lowest English word error rate among open-weight models as of December 2026. The release adds a 450-million-parameter Nano model and word-level timestamps. These additions expand the model's available size and transcription metadata options.",
+      "summary_zh": "Cohere 表示，截至 2026 年 12 月，Transcribe 2 在开放权重模型中拥有最低的英语词错误率。此次发布新增了 4.5 亿参数的 Nano 模型和逐词时间戳功能。这些更新扩展了模型的尺寸选择和转录元数据能力。",
+      "hn": {
+        "id": 50799662,
+        "type": "story",
+        "by": "handfuloflight",
+        "score": 408,
+        "descendants": 118,
+        "time": 1796672994,
+        "comments_url": "https://news.ycombinator.com/item?id=50799662"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 1.53
+    },
+    {
+      "title_en": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "title_zh": "存在 21 年的 Linux 内核缺陷可通过特制 IPv6 数据包绕过防火墙",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 13:20 PT",
+      "image_url": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480",
+      "summary_en": "CVE-2026-139281 allows crafted IPv6 packets to bypass stateful Linux firewall rules and reach services that should be blocked. The vulnerability affects the IPv6 connection-tracking subsystem in Netfilter and is rated CVSS 9.1. It stems from fragment reassembly code that stores a Next Header offset in an 8-bit variable, causing the offset to wrap to zero when extension headers push it beyond 255 bytes. Immediate patching is recommended because the flaw could enable unauthorized access to internal services.",
+      "summary_zh": "CVE-2026-139281 允许攻击者构造 IPv6 数据包，绕过 Linux 有状态防火墙规则并访问本应被阻止的服务。该漏洞影响 Netfilter 的 IPv6 连接跟踪子系统，CVSS 评分为 9.1。问题源于分片重组代码使用 8 位变量保存 Next Header 偏移量；当扩展头将偏移推过 255 字节时，数值会回绕为零。由于可能导致未经授权访问内部服务，建议立即安装补丁。",
+      "hn": {
+        "id": 50800830,
+        "type": "story",
+        "by": "talboren",
+        "score": 335,
+        "descendants": 109,
+        "time": 1796678441,
+        "comments_url": "https://news.ycombinator.com/item?id=50800830"
+      },
+      "tags": [
+        "Security",
+        "Privacy"
+      ],
+      "hot_score": 1.42
+    },
+    {
+      "title_en": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "title_zh": "小小的善意比你想象的更重要（2023）",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 08:44 PT",
+      "image_url": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200",
+      "summary_en": "Small gestures such as texting a friend, writing a thank-you note, or complimenting a stranger are appreciated by the people who receive them. Such acts can brighten someone's day, yet people often hesitate to make them because they fear imposing or being rejected. The discussion encourages people not to overthink these simple expressions of appreciation.",
+      "summary_zh": "给朋友发短信、写感谢便签或赞美陌生人等小小举动，都会得到接受者的重视。这些行为可能让对方的一天变得更愉快，但人们常因担心打扰对方或遭到拒绝而犹豫。文章鼓励人们不要过度考虑，勇于表达这些简单的善意。",
+      "hn": {
+        "id": 50797321,
+        "type": "story",
+        "by": "NaOH",
+        "score": 429,
+        "descendants": 250,
+        "time": 1796661874,
+        "comments_url": "https://news.ycombinator.com/item?id=50797321"
+      },
+      "tags": [
+        "Culture"
+      ],
+      "hot_score": 1.27
+    },
+    {
+      "title_en": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "title_zh": "Ask HN：AI“技能”是否无关紧要？",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 07:39 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The author argues that AI skill may be largely irrelevant because output quality is determined mainly by the user's domain knowledge and the model's capabilities. They acknowledge that users can still misuse AI tools, such as by failing to provide basic context, and that workflows matter for individual habits and repeated tasks. However, they argue that wikis, graph databases, project-management frameworks, and similar techniques do not substantially raise output quality beyond those two factors.",
+      "summary_zh": "作者认为，AI 技能可能基本无关紧要，因为成果质量主要取决于用户的领域知识和模型能力。作者也承认，用户仍可能因未提供基本上下文等原因而错误使用 AI；工作流对于个人习惯和重复任务同样有作用。但作者认为，维基、图数据库、项目管理框架等方法，并不能在这两个因素之外显著提升最终产出质量。",
+      "hn": {
+        "id": 50796504,
+        "type": "story",
+        "by": "nonethewiser",
+        "score": 448,
+        "descendants": 400,
+        "time": 1796657946,
+        "comments_url": "https://news.ycombinator.com/item?id=50796504"
+      },
+      "tags": [
+        "AI"
+      ],
+      "hot_score": 1.23
+    },
+    {
+      "title_en": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title_zh": "TeamViewer 客户端中的严重漏洞链",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 03:35 PT",
+      "image_url": "https://www.teamviewer.com/poster.png",
+      "summary_en": "A critical vulnerability chain affects TeamViewer clients.",
+      "summary_zh": "TeamViewer 客户端受到一条严重漏洞链的影响。",
+      "hn": {
+        "id": 50793983,
+        "type": "story",
+        "by": "gaybees",
+        "score": 571,
+        "descendants": 155,
+        "time": 1796643317,
+        "comments_url": "https://news.ycombinator.com/item?id=50793983"
+      },
+      "tags": [
+        "Security"
+      ],
+      "hot_score": 1.21
+    },
+    {
+      "title_en": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "title_zh": "没有互联网也没问题：为高山小屋搭建离网 LoRa",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 02:46 PT",
+      "image_url": "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp",
+      "summary_en": "The project builds an off-grid LoRa link between an alpine hut and the author's parents' house using an ESP32 and an EBYTE E32 module. The hut in the Austrian Alps has no internet connection and relies entirely on solar power, while the planned sensors will monitor temperature, solar output, and battery status. The two locations are about 3 km apart, and a Python script using a digital elevation model confirmed a direct line of sight suitable for radio communication.",
+      "summary_zh": "该项目使用 ESP32 和 EBYTE E32 模块，在一座高山小屋与作者父母家之间搭建离网 LoRa 链路。这座位于奥地利阿尔卑斯山的小屋没有互联网，只靠太阳能供电；计划安装的传感器将监测温度、太阳能发电量和电池状态。两地直线距离约 3 公里，作者通过结合数字高程模型的 Python 脚本确认两地具备适合无线通信的直视路径。",
+      "hn": {
+        "id": 50793627,
+        "type": "story",
+        "by": "quintussss",
+        "score": 585,
+        "descendants": 189,
+        "time": 1796640380,
+        "comments_url": "https://news.ycombinator.com/item?id=50793627"
+      },
+      "tags": [
+        "Hardware",
+        "Programming",
+        "Energy"
+      ],
+      "hot_score": 1.19
+    },
+    {
+      "title_en": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "title_zh": "所以现在所有软件在金钱意义上都是免费的吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 00:43 PT",
+      "image_url": "https://matduggan.com/content/images/2026/11/image.png",
+      "summary_en": "The essay begins with a message claiming that someone had made a free AI version of the Adobe suite. The author reacts skeptically to the recurring technology narrative that difficult problems have been solved cheaply and effortlessly. It uses that premise to question what “free” software means in the AI era.",
+      "summary_zh": "文章从一条消息开始：有人用 AI 做出了免费的 Adobe 套件替代品。作者对科技行业反复出现的“以低成本、低努力解决困难问题”的叙事持怀疑态度。文章以此为切入点，追问 AI 时代“免费”软件究竟意味着什么。",
+      "hn": {
+        "id": 50792816,
+        "type": "story",
+        "by": "self",
+        "score": 633,
+        "descendants": 483,
+        "time": 1796633026,
+        "comments_url": "https://news.ycombinator.com/item?id=50792816"
+      },
+      "tags": [
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 1.15
+    },
+    {
+      "title_en": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "title_zh": "Neural Deformable Optimizer：用于布料模拟的学习型迭代求解器",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 18:03 PT",
+      "image_url": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+      "summary_en": "Neural Deformable Optimizer, or NeDO, is a learned iterative solver for cloth simulation that minimizes the incremental potential of implicit Euler. It is trained without a teacher solver or simulation data, using the incremental potential itself as the loss, and can interleave numerical techniques to prevent penetration. In the reported tests, it achieved much lower residuals than VBD and Newton at the same wall-clock time, ran faster than real time on a commodity GPU for a 45,000-triangle outfit, and produced zero intersections on tested sequences. Because each iteration remains an ordinary optimization state, additional iterations can improve accuracy.",
+      "summary_zh": "Neural Deformable Optimizer（NeDO）是一种用于布料模拟的学习型迭代求解器，通过最小化隐式 Euler 方法的增量势能来工作。它无需教师求解器或模拟数据训练，而是直接将增量势能作为损失函数，并可结合数值技术避免穿透。报告中的测试显示，在相同运行时间下，NeDO 的残差远低于 VBD 和 Newton；在普通 GPU 上模拟一件含 4.5 万个三角形的服装时，它还快于实时，并在测试序列中实现零交叉。由于每次迭代都是普通的优化状态，增加迭代次数即可进一步提高精度。",
+      "hn": {
+        "id": 50803387,
+        "type": "story",
+        "by": "lnyan",
+        "score": 154,
+        "descendants": 21,
+        "time": 1796695403,
+        "comments_url": "https://news.ycombinator.com/item?id=50803387"
+      },
+      "hot_score": 1.04,
+      "tags": [
+        "AI",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "title_zh": "特斯拉与 SpaceX 结束合并谈判",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 04:12 PT",
+      "image_url": null,
+      "summary_en": "Tesla and SpaceX have ended talks over a proposed large-scale merger. The deal would have combined the two companies, but the negotiations did not result in an agreement.",
+      "summary_zh": "特斯拉与 SpaceX 已结束有关大规模合并的谈判。这项交易原本将把两家公司合并，但谈判最终未达成协议。",
+      "hn": {
+        "id": 50794287,
+        "type": "story",
+        "by": "ViktorRay",
+        "score": 368,
+        "descendants": 600,
+        "time": 1796645530,
+        "comments_url": "https://news.ycombinator.com/item?id=50794287"
+      },
+      "tags": [
+        "Business",
+        "Space"
+      ],
+      "hot_score": 0.81
+    },
+    {
+      "title_en": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+      "title_zh": "捕捉提升效应：衡量广告对 Netflix 的影响",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 06:45 PT",
+      "image_url": null,
+      "summary_en": "The item concerns measuring the impact of advertising on Netflix. It focuses on identifying and quantifying the effect, or “uplift,” associated with Netflix ads.",
+      "summary_zh": "该项目关注衡量广告对 Netflix 的影响。其重点是识别并量化 Netflix 广告带来的“提升效应”。",
+      "hn": {
+        "id": 50809016,
+        "type": "story",
+        "by": "mfrw",
+        "score": 7,
+        "descendants": 10,
+        "time": 1796741102,
+        "comments_url": "https://news.ycombinator.com/item?id=50809016"
+      },
+      "hot_score": 0.68,
+      "tags": [
+        "Business",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "title_zh": "GitHub 需要集体协作式的治理工具",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 08:54 PT",
+      "image_url": "https://blog.yossarian.net/assets/slop-spammers.png",
+      "summary_en": "GitHub's current moderation tools make it difficult for open-source maintainers to coordinate moderation across projects because they operate at the level of individual accounts and organizations. The proposal calls for primitives that would let maintainers collaborate and apply moderation decisions in bulk. The issue is especially pressing amid a significant spam problem on GitHub.",
+      "summary_zh": "GitHub 现有的审核工具以个人账户和组织为作用范围，使开源维护者难以跨项目协作治理。文章建议提供新的基础能力，让维护者能够协作并批量执行审核决定。在 GitHub 面临严重垃圾信息问题的情况下，这一需求尤其突出。",
+      "hn": {
+        "id": 50797440,
+        "type": "story",
+        "by": "woodruffw",
+        "score": 215,
+        "descendants": 129,
+        "time": 1796662466,
+        "comments_url": "https://news.ycombinator.com/item?id=50797440"
+      },
+      "tags": [
+        "Open Source",
+        "Programming"
+      ],
+      "hot_score": 0.64
+    },
+    {
+      "title_en": "Asked coding agents to record the problems while working, they recorded nothing",
+      "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+      "title_zh": "让编码代理在工作时记录问题，结果它们什么也没记录",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 23:52 PT",
+      "image_url": "https://deepsense.ai/wp-content/smush-webp/2026/10/Harness-cover.png.webp",
+      "summary_en": "The author argues that reliable coding agents require better systems around the models rather than simply better prompts. These systems include documentation, context loading, validation, feedback loops, golden sets, retrieval-augmented generation, evaluation, and monitoring. The team’s HyperCode project, which prepares repository context for agents, won an OpenAI Codex hackathon and informed this approach. The goal is more predictable delivery with fewer avoidable agent mistakes reaching code review.",
+      "summary_zh": "作者认为，想让编码代理更可靠，关键不只是改进提示词，还要为模型设计更完善的周边系统。这些系统包括文档、上下文加载、验证、反馈循环、黄金数据集、检索增强生成、评估和监控。作者所在团队开发的 HyperCode 能在代理开始工作前准备相关仓库上下文，并凭此赢得了 OpenAI Codex 黑客马拉松。其目标是让交付更可预测，减少可避免的代理错误进入代码审查。",
+      "hn": {
+        "id": 50805448,
+        "type": "story",
+        "by": "nvmdbljstm",
+        "score": 43,
+        "descendants": 18,
+        "time": 1796716329,
+        "comments_url": "https://news.ycombinator.com/item?id=50805448"
+      },
+      "hot_score": 0.64,
+      "tags": [
+        "AI",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "title_zh": "在 Linux 浏览器标签页中运行由 WebAssembly 编译的 Android 17",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 01:06 PT",
+      "image_url": null,
+      "summary_en": "The project runs Android entirely inside a browser tab. It presents a real Android 17 phone image based on LineageOS 24, with a Linux kernel compiled to WebAssembly using unkernel.",
+      "summary_zh": "该项目让 Android 完全运行在浏览器标签页中。它展示的是基于 LineageOS 24 的真实 Android 17 手机系统镜像，其 Linux 内核通过 unkernel 编译为 WebAssembly。",
+      "hn": {
+        "id": 50792971,
+        "type": "story",
+        "by": "lucamark",
+        "score": 332,
+        "descendants": 69,
+        "time": 1796634387,
+        "comments_url": "https://news.ycombinator.com/item?id=50792971"
+      },
+      "tags": [
+        "Web",
+        "Programming"
+      ],
+      "hot_score": 0.61
+    },
+    {
+      "title_en": "Ask HN: What is your personal infosec setup?",
+      "url": "https://news.ycombinator.com/item?id=50807868",
+      "title_zh": "Ask HN：你的个人信息安全配置是什么？",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 05:19 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The discussion asks what people are doing to protect their personal information security amid recent breaches. The author uses 1Password and enables two-factor authentication on important accounts, but is seeking additional measures.",
+      "summary_zh": "这场讨论询问人们在近期多起数据泄露之后如何保护个人信息安全。发帖者正在使用 1Password，并为重要账户启用双因素认证，但希望了解更多可采取的措施。",
+      "hn": {
+        "id": 50807868,
+        "type": "story",
+        "by": "refrigerator",
+        "score": 11,
+        "descendants": 6,
+        "time": 1796735996,
+        "comments_url": "https://news.ycombinator.com/item?id=50807868"
+      },
+      "hot_score": 0.6,
+      "tags": [
+        "Security",
+        "Privacy"
+      ]
+    },
+    {
+      "title_en": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "title_zh": "超越“定理经济”",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 15:56 PT",
+      "image_url": null,
+      "summary_en": "The discussion centers on David Bessis's writing about the so-called theorem economy and the upheaval mathematics is facing. The supplied text describes Bessis as a mathematician who addresses what many mathematicians value while engaging with difficult questions around AI without taking an overtly pro- or anti-AI stance. It also notes that his earlier essay was widely shared in mathematical circles.",
+      "summary_zh": "这篇讨论围绕 David Bessis 关于所谓“定理经济”以及数学界当前动荡的文章展开。现有文字将 Bessis 描述为一名数学家：他讨论许多数学家重视的内容，并直面 AI 带来的难题，同时没有明显站在支持或反对 AI 的一方。其此前的相关文章曾在数学圈广泛传播。",
+      "hn": {
+        "id": 50802424,
+        "type": "story",
+        "by": "jlev1",
+        "score": 110,
+        "descendants": 37,
+        "time": 1796687779,
+        "comments_url": "https://news.ycombinator.com/item?id=50802424"
+      },
+      "tags": [
+        "Science",
+        "AI"
+      ],
+      "hot_score": 0.59
+    },
+    {
+      "title_en": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "title_zh": "议员调查身份验证公司的数据安全问题",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 07:19 PT",
+      "image_url": "https://krebsonsecurity.com/b-flashpoint/1.png",
+      "summary_en": "U.S. lawmakers are investigating the data security and privacy practices of major identity-verification companies. The inquiry follows a breach at IDScan.net that exposed digital scans of more than 153 million driver's licenses from people in the United States and Canada. A separate study of more than two dozen identity-verification kiosk vendors found that many do not disclose image-handling and retention policies, which are often left to customers and system integrators.",
+      "summary_zh": "美国议员正在调查主要身份验证公司的数据安全和隐私做法。此次调查发生在 IDScan.net 遭遇数据泄露之后，该事件暴露了美国和加拿大超过 1.53 亿人的驾照数字扫描件。另一项针对二十多家身份验证 kiosk 供应商的研究发现，许多公司没有公布图像处理和保存政策，而这些决定往往交由商业客户和系统集成商处理。",
+      "hn": {
+        "id": 50796259,
+        "type": "story",
+        "by": "Bender",
+        "score": 208,
+        "descendants": 83,
+        "time": 1796656781,
+        "comments_url": "https://news.ycombinator.com/item?id=50796259"
+      },
+      "tags": [
+        "Security",
+        "Privacy"
+      ],
+      "hot_score": 0.56
+    },
+    {
+      "title_en": "Let's Make a Theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "title_zh": "来制作一台特雷门琴",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 15:45 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!KGQM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4947:0.5907:2.02!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e78b4f6-2055-4218-888f-ebeb4e653199_2500x2171.jpeg",
+      "summary_en": "This project is a guide to building a theremin. It presents a collection of more serious theremin circuits and is framed as a way to entertain guests, confuse pets, and annoy the family.",
+      "summary_zh": "这是一个制作特雷门琴的项目指南。内容汇集了多种更为严肃的特雷门琴电路，并将其描述为一种可以招待客人、迷惑宠物和“打扰”家人的制作项目。",
+      "hn": {
+        "id": 50802312,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 80,
+        "descendants": 24,
+        "time": 1796687113,
+        "comments_url": "https://news.ycombinator.com/item?id=50802312"
+      },
+      "hot_score": 0.42,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "The life and times of \"Colorless green ideas sleep furiously\" (2010)",
+      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "title_zh": "“无色的绿色思想疯狂地睡眠”的前世今生（2010）",
+      "is_new": true,
+      "created_display": "Created: Dec 07, 2026 / 15:50 PT",
+      "image_url": null,
+      "summary_en": "This item traces the history and significance of the sentence “Colorless green ideas sleep furiously.” It is a 2010 account devoted to the famous linguistics example.",
+      "summary_zh": "这篇文章追溯了“无色的绿色思想疯狂地睡眠”这句话的历史和意义。内容围绕这一著名语言学例句展开。",
+      "hn": {
+        "id": 50802361,
+        "type": "story",
+        "by": "comeagain",
+        "score": 47,
+        "descendants": 35,
+        "time": 1796687444,
+        "comments_url": "https://news.ycombinator.com/item?id=50802361"
+      },
+      "hot_score": 0.25,
+      "tags": [
+        "Science",
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "title_zh": "OpenRouter 标为 GPT-4 和 GPT-3.5 的端点实际指向 GPT-4.1 mini/4o",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 16:55 PT",
+      "image_url": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:flxq4uyjfotciovpw3x3fxnu/bafkreidue5dx2uycvua7aq6vblypoda4k4p357dyn5uzxmxxmyltcfnvia",
+      "summary_en": "OpenRouter endpoints labeled GPT-4 and GPT-3.5 were found to route requests to GPT-4.1 mini/4o. The mismatch matters for researchers trying to reproduce papers that used GPT-4 or GPT-3.5. It also illustrates the broader difficulty of conducting research against older model versions when endpoint behavior changes.",
+      "summary_zh": "有人发现，OpenRouter 标记为 GPT-4 和 GPT-3.5 的端点实际上会将请求转发到 GPT-4.1 mini/4o。对于试图复现使用 GPT-4 或 GPT-3.5 的论文的研究人员来说，这种不一致十分重要。这也体现出端点行为变化后，针对旧模型版本开展研究会面临普遍困难。",
+      "hn": {
+        "id": 50779738,
+        "type": "story",
+        "by": "luu",
+        "score": 150,
+        "descendants": 71,
+        "time": 1796518553,
+        "comments_url": "https://news.ycombinator.com/item?id=50779738"
+      },
+      "tags": [
+        "AI",
+        "Programming"
+      ],
+      "hot_score": 0.08
+    },
+    {
+      "title_en": "First footage of an anglerfish sucking prey into its toothed maw",
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "title_zh": "首次拍到鮟鱇鱼将猎物吸入带齿大口的画面",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 17:50 PT",
+      "image_url": null,
+      "summary_en": "New footage shows an anglerfish sucking prey into its toothed mouth.",
+      "summary_zh": "新画面首次展示了鮟鱇鱼将猎物吸入带齿大口的过程。",
+      "hn": {
+        "id": 50780079,
+        "type": "story",
+        "by": "colinprince",
+        "score": 117,
+        "descendants": 27,
+        "time": 1796521805,
+        "comments_url": "https://news.ycombinator.com/item?id=50780079"
+      },
+      "tags": [
+        "Science"
+      ],
+      "hot_score": 0.06
+    },
+    {
+      "title_en": "Nokia Composer in 512 Bytes",
+      "url": "https://zserge.com/posts/nokia/",
+      "title_zh": "512 字节实现诺基亚作曲器",
+      "is_new": true,
+      "created_display": "Created: Dec 06, 2026 / 03:42 PT",
+      "image_url": "https://zserge.com/logo.png",
+      "summary_en": "This project builds a tiny old-school music composer inspired by RTTTL and the ringtone composer found on phones such as the Nokia 3310 and 3210. It recreates the experience of arranging notes and pauses to produce simple tunes.",
+      "summary_zh": "这个项目制作了一个受 RTTTL 以及诺基亚 3310、3210 等手机铃声编辑器启发的微型复古作曲器。它重新实现了通过排列音符和停顿来创作简单旋律的体验。",
+      "hn": {
+        "id": 50783076,
+        "type": "story",
+        "by": "sph",
+        "score": 70,
+        "descendants": 21,
+        "time": 1796557328,
+        "comments_url": "https://news.ycombinator.com/item?id=50783076"
+      },
+      "hot_score": 0.05,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+      "url": "https://news.ycombinator.com/item?id=50782864",
+      "title_zh": "Clx 0.6.0：Lua 原生编译器通过 Lua 5.5.1 测试套件",
+      "is_new": true,
+      "created_display": "Created: Dec 06, 2026 / 03:01 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "Clx 0.6.0 is an ahead-of-time Lua 5.5 compiler that produces standalone native executables, object files, and static libraries. The release’s main milestone is passing the official Lua 5.5.1 test suite on Linux, macOS, and Windows. The project includes a website, source code, and changelog.",
+      "summary_zh": "Clx 0.6.0 是一个面向 Lua 5.5 的提前编译器，可生成独立原生可执行文件、目标文件和静态库。该版本的主要里程碑是在 Linux、macOS 和 Windows 上通过官方 Lua 5.5.1 测试套件。项目同时提供网站、源代码和更新日志。",
+      "hn": {
+        "id": 50782864,
+        "type": "story",
+        "by": "_samt_",
+        "score": 64,
+        "descendants": 16,
+        "time": 1796554902,
+        "comments_url": "https://news.ycombinator.com/item?id=50782864"
+      },
+      "hot_score": 0.05,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Real Tracks Are Becoming Too Expensive for Racing Games",
+      "url": "https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games",
+      "title_zh": "真实赛道对赛车游戏来说越来越贵",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 13:40 PT",
+      "image_url": "https://www.thedrive.com/wp-content/uploads/2026/12/i1SXSQqBm9jpcO.jpg?quality=85&w=1200",
+      "summary_en": "Racing games may lose well-known real-world tracks because licensing fees are becoming unsustainably high. These games depend heavily on licenses for both vehicles and circuits, which also makes older titles harder to re-release unchanged. Tim Wheatley of RaceSimCentral recently discussed the issue, citing rising fees from Motorsport Vision, which owns many U.K. circuits.",
+      "summary_zh": "由于授权费用变得难以持续，赛车游戏可能会失去一些知名的真实赛道。这类游戏高度依赖车辆和赛道授权，这也使旧作品更难以原样重新发行。RaceSimCentral 的 Tim Wheatley 最近讨论了这一问题，并提到拥有多条英国赛道的 Motorsport Vision 正在提高授权费用。",
+      "hn": {
+        "id": 50767286,
+        "type": "story",
+        "by": "haunter",
+        "score": 130,
+        "descendants": 200,
+        "time": 1796420433,
+        "comments_url": "https://news.ycombinator.com/item?id=50767286"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Business",
+        "Entertainment"
+      ]
+    },
+    {
+      "title_en": "Chrome Prerendering Is Weird",
+      "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+      "title_zh": "Chrome 的预渲染很奇怪",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 06:36 PT",
+      "image_url": "https://tombennet.dev/og/blog/chrome-prerendering-is-weird.png",
+      "summary_en": "Chrome may fully prerender the top address-bar suggestion before the user presses Enter, including executing JavaScript and persisting changes to localStorage. This documented behavior caused an intermittent problem in Synthesia’s onboarding flow, where state could change even when the page was never actively visited. The issue was difficult to reproduce because it did not occur while the author was actively watching for it.",
+      "summary_zh": "用户按下 Enter 之前，Chrome 可能已经完整预渲染地址栏中的首个建议，包括执行 JavaScript 并保存对 localStorage 的修改。这一有文档记录的行为导致 Synthesia 的引导流程出现间歇性问题：即使用户从未主动访问页面，状态也可能发生变化。由于作者在主动观察问题时反而无法触发它，因此该问题很难复现。",
+      "hn": {
+        "id": 50773985,
+        "type": "story",
+        "by": "bucket2015",
+        "score": 99,
+        "descendants": 40,
+        "time": 1796481372,
+        "comments_url": "https://news.ycombinator.com/item?id=50773985"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Web",
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+      "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+      "title_zh": "用 R 分析维基百科页面浏览量：统计学文章四年间失去超过一半读者",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 05:28 PT",
+      "image_url": "https://datascienceplus.com/wp-content/uploads/2026/09/loess-wikipedia-statistics-pageviews-plot-1.png",
+      "summary_en": "An analysis of Wikimedia human-visit data found that statistics articles now receive less than half as many readers as they did four years ago. Their readership is also declining faster than Wikipedia overall, potentially as users turn to chatbots or search-page answers for concepts such as p-values and standard deviation. The analysis uses monthly article counts from the Wikimedia REST API with R and httr2, while the older pageviews package has been archived from CRAN.",
+      "summary_zh": "对 Wikimedia 人类访问数据的分析发现，统计学文章目前的读者数量已不足四年前的一半。其读者流失速度也快于维基百科整体，用户可能转而通过聊天机器人或搜索页面直接了解 p 值、标准差等概念。该分析使用 R 和 httr2 调用 Wikimedia REST API 的月度文章浏览量；旧版 pageviews 软件包已从 CRAN 归档。",
+      "hn": {
+        "id": 50773291,
+        "type": "story",
+        "by": "kkk4seis",
+        "score": 98,
+        "descendants": 79,
+        "time": 1796477286,
+        "comments_url": "https://news.ycombinator.com/item?id=50773291"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "title_zh": "脱水“水熊”或能在火星存活千年",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 07:33 PT",
+      "image_url": "https://psu-gatsby-files-prod.s3.amazonaws.com/s3fs-public/styles/16_9_1000w/public/2026/12/tardigrade_4x3.jpg?h=1fb1330a&itok=j0LAdlPH",
+      "summary_en": "An international study co-led by researchers at Penn State Altoona found that tardigrades could potentially survive on Mars for 1,000 years or more in a dormant state if properly shielded. Without protection, Martian ionizing radiation and surface minerals would overwhelm them, despite their ability to endure extreme temperatures, starvation, and the vacuum of space. The findings position tardigrades as a model for studying the limits of life beyond Earth.",
+      "summary_zh": "由宾夕法尼亚州立大学阿尔图纳分校研究人员共同领导的一项国际研究发现，如果得到适当屏蔽，水熊虫可能以休眠状态在火星存活 1,000 年甚至更久。尽管它们能承受极端温度、饥饿和太空真空，但火星上的电离辐射和地表矿物会在没有保护的情况下击败它们。这项研究使水熊虫成为探索地外生命生存极限的一个模型。",
+      "hn": {
+        "id": 50762214,
+        "type": "story",
+        "by": "gmays",
+        "score": 108,
+        "descendants": 40,
+        "time": 1796398404,
+        "comments_url": "https://news.ycombinator.com/item?id=50762214"
+      },
+      "tags": [
+        "Science",
+        "Space"
+      ],
+      "hot_score": 0.03
+    },
+    {
+      "title_en": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "url": "https://est900.com/writeup",
+      "title_zh": "从 2000 年的 Motorola T900 寻呼机到 ESP32 Meshtastic 节点",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 11:27 PT",
+      "image_url": "https://est900.com/assets/wiring-unbranded.png",
+      "summary_en": "The EST900 project brings a childhood Motorola T900 pager back to life with modern connectivity. The author received the transparent blue two-way pager in 2000, before mobile phones were affordable for many children. The project connects that early personal communication device to an ESP32-based Meshtastic node.",
+      "summary_zh": "EST900 项目为儿时的 Motorola T900 寻呼机加入现代连接能力，使其重新焕发生机。作者在 2000 年收到这台透明蓝色双向寻呼机，当时手机对许多孩子来说仍然过于昂贵。该项目将这台早期个人通信设备连接到基于 ESP32 的 Meshtastic 节点。",
+      "hn": {
+        "id": 50776954,
+        "type": "story",
+        "by": "titusblair",
+        "score": 67,
+        "descendants": 5,
+        "time": 1796498864,
+        "comments_url": "https://news.ycombinator.com/item?id=50776954"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "title_zh": "不要相信单次读取：用多数表决修复 40 年前的 Apple II 软盘",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 14:10 PT",
+      "image_url": "https://norsewanderer.com/blog/images/Diagram Vote.svg",
+      "summary_en": "The Apple II archiving project describes a consensus-repair method for aging physical disks. It merges multiple re-reads of the same disk by selecting data through a voting process. The approach is presented as a way to avoid relying on any single imperfect read.",
+      "summary_zh": "这个 Apple II 归档项目介绍了一种修复老旧物理磁盘的共识修复方法。它通过对同一张磁盘进行多次读取，并以投票方式合并数据来恢复内容。该方法旨在避免依赖任何一次可能存在错误的读取结果。",
+      "hn": {
+        "id": 50778436,
+        "type": "story",
+        "by": "mheilemann",
+        "score": 41,
+        "descendants": 21,
+        "time": 1796508600,
+        "comments_url": "https://news.ycombinator.com/item?id=50778436"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
+      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
+      "title_zh": "《Kasbah 女郎》：爱尔兰最臭名昭著妓院的故事",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 08:35 PT",
+      "image_url": "https://garethstack.wordpress.com/wp-content/uploads/2026/12/ladies.webp",
+      "summary_en": "The author writes about Dave Mullins’s 1994 book, Ladies of the Kasbah, which tells the story of Ireland’s most infamous brothel and the women who worked there. The author found the out-of-print book at a military memorabilia shop in Meath. The shop sells items ranging from trench art and military uniforms to World War II medals.",
+      "summary_zh": "作者介绍了戴夫·穆林斯 1994 年出版的《Kasbah 女郎》，这本书讲述了爱尔兰最臭名昭著的妓院及在那里工作的女性。作者在米斯郡一家军品纪念品商店找到了这本已经被遗忘的书。该店出售的物品包括战壕艺术品、军服和二战勋章等。",
+      "hn": {
+        "id": 50775173,
+        "type": "story",
+        "by": "dbspin",
+        "score": 35,
+        "descendants": 6,
+        "time": 1796488553,
+        "comments_url": "https://news.ycombinator.com/item?id=50775173"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Culture"
+      ]
+    },
+    {
+      "title_en": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "title_zh": "重新利用暗光纤，对城市野生动物进行高分辨率监测",
+      "is_new": true,
+      "created_display": "Created: Dec 05, 2026 / 15:57 PT",
+      "image_url": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs43247-025-02904-y/MediaObjects/43247_2025_2904_Fig1_HTML.png",
+      "summary_en": "Researchers repurposed 20 kilometers of unused dark fiber in an active telecommunications cable as a dense network of vibration sensors. Over 39 days, they monitored Norway rat activity on an 810-meter section inside an inaccessible urban tunnel in China. Rat activity was reduced by high winds, cloud cover, and temperatures outside the animals’ thermoneutral range, while the system also captured individual movements and social chases. The results demonstrate a scalable way to monitor hidden wildlife using existing fiber infrastructure.",
+      "summary_zh": "研究人员将一条现役电信电缆中 20 公里的闲置暗光纤改造成由大量振动传感器组成的监测网络。在中国一条无法进入的城市隧道内，他们利用其中 810 米的光纤连续 39 天监测褐家鼠活动。强风、云层覆盖以及超出其热中性区间的温度都会降低老鼠的活动，系统还捕捉到了个体移动和群体追逐。研究表明，利用现有光纤基础设施可以规模化监测隐蔽的城市野生动物。",
+      "hn": {
+        "id": 50779353,
+        "type": "story",
+        "by": "rendx",
+        "score": 20,
+        "descendants": 1,
+        "time": 1796515072,
+        "comments_url": "https://news.ycombinator.com/item?id=50779353"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Science",
+        "Privacy",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Cursed circuits #7: incandescent gain control",
+      "url": "https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain",
+      "title_zh": "诡异电路 #7：白炽灯增益控制",
+      "is_new": true,
+      "created_display": "Created: Dec 04, 2026 / 20:45 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!vZLf!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb211f9d-17b3-4cd0-9c1a-d2f79faee6d9_2000x1334.jpeg",
+      "summary_en": "This project examines an incandescent-lamp-based gain-control circuit. It also considers whether modern surface-mount PTC fuses could replace the original component, while noting that their temperature-response curve differs substantially.",
+      "summary_zh": "这个项目研究了一种基于白炽灯的增益控制电路。作者还探讨了现代表面贴装 PTC 保险丝能否替代原有元件，同时指出两者的温度响应曲线差异很大。",
+      "hn": {
+        "id": 50770347,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 10,
+        "descendants": 5,
+        "time": 1796445919,
+        "comments_url": "https://news.ycombinator.com/item?id=50770347"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Hardware"
+      ]
+    }
+  ]
+}

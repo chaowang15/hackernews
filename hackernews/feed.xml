@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:07:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:05:49 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -87,6 +87,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50775641&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50775641&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Thank You HN: Six Years of Mathematics</title>
+      <link>https://news.ycombinator.com/item?id=50798828</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50798828</guid>
+      <dc:creator>susam</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 18:46:09 +0000</pubDate>
+      <category>Education</category>
+      <description>&lt;p&gt;A Hacker News comment inspired the author to begin studying mathematics through an Open University module six years ago. Despite working full time and having been away from formal education for 15 years, the author continued from one module to the next and completed a Master's degree in Mathematics with Distinction earlier this year. The author describes the experience and the topics studied in a related blog post.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;六年前，一条 Hacker News 评论启发作者通过开放大学的一门课程开始学习数学。尽管作者当时全职工作，并已离开正规教育 15 年，仍不断完成后续课程，并于今年早些时候以优异成绩获得数学硕士学位。作者在相关文章中回顾了这段经历和所学主题。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1196 · 💬 146 · Education&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50798828&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50798828&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>What to Make of the NSA Advisory</title>
       <link>https://words.filippo.io/nsa-advisory/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
@@ -124,6 +136,19 @@
 &lt;p&gt;&lt;em&gt;Rex 现已向所有人开放，并取消了候补名单。用户无需邀请或账户即可下载使用。它将终端前端与强大的复用器后端结合起来，作为构建统一工作复用器的一项早期成果。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1069 · 💬 374 · Programming · Web&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749139&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749139&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ten years ago I asked HN for help</title>
+      <link>https://news.ycombinator.com/item?id=50805617</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50805617</guid>
+      <dc:creator>throwAwayXYZ69</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 08:17:34 +0000</pubDate>
+      <category>Career</category>
+      <category>Health</category>
+      <description>&lt;p&gt;Ten years after graduating with a software engineering degree, the author recalls struggling to find work and living with their parents. After more than 250 applications, they eventually found a job and later reported improvements in housing, fitness, and daily life. Medical help eventually led to diagnoses of ADHD and mild depression, both of which are now being treated.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;软件工程专业毕业十年后，作者回顾了自己求职困难、与父母同住的经历。投出 250 多份申请后，作者最终找到了工作，住房、身体状况和日常生活也逐渐改善。后来寻求医疗帮助使作者被诊断出患有 ADHD 和轻度抑郁症，目前两者都在接受治疗。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1004 · 💬 167 · Career · Health&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50805617&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50805617&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
@@ -192,20 +217,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749376&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749376&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
-      <link>https://github.com/QuixiAI/nvdriver</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50698903</guid>
-      <dc:creator>rreyes1979</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 12:24:47 +0000</pubDate>
-      <category>Open Source</category>
-      <category>Programming</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;Nvdriver is a clean-room, open-source, no_std Rust kernel driver intended as a drop-in replacement for Nvidia’s proprietary Linux driver. It is designed to work with unmodified Nvidia userspace software such as CUDA, PyTorch, cuDNN, NCCL, llama.cpp, nvidia-smi, and NVENC/NVDEC. The project also claims support for features including PCIe and BAR1 peer-to-peer transfers, GPUDirect RDMA, unlocked NVENC sessions, and GPU architectures from Maxwell through Rubin. On Tesla V100 cards, it additionally exposes higher HBM2 memory clocks and dynamic P0 boost.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Nvdriver 是一个采用纯净室实现、以 no_std Rust 编写的开源内核驱动，目标是替代 Nvidia 的专有 Linux 驱动。它旨在兼容未经修改的 Nvidia 用户态软件，包括 CUDA、PyTorch、cuDNN、NCCL、llama.cpp、nvidia-smi 以及 NVENC/NVDEC。项目还声称支持 PCIe 和 BAR1 点对点传输、GPUDirect RDMA、解锁的 NVENC 会话，以及从 Maxwell 到 Rubin 的 GPU 架构。在 Tesla V100 上，它还提供更高的 HBM2 内存频率和动态 P0 加速。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 925 · 💬 460 · Open Source · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50698903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50698903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Don't Trust People Who Talk Like This</title>
       <link>https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50728302</guid>
@@ -230,6 +241,21 @@
 &lt;p&gt;&lt;em&gt;Cloudflare 将全面采用后量子密码的期限从 2029 年提前至 2027 年。公司表示，人工智能加速的研究使这一转型更加紧迫；此前它已在后量子加密领域投入近十年，开展实验、部署客户功能并参与标准制定。Cloudflare 已向所有客户免费提供后量子加密。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 910 · 💬 459 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50744609&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50744609&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: Is learning a waste of time?</title>
+      <link>https://news.ycombinator.com/item?id=50797973</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50797973</guid>
+      <dc:creator>dylanhouli</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 17:37:36 +0000</pubDate>
+      <category>Education</category>
+      <category>Career</category>
+      <category>AI</category>
+      <category>Privacy</category>
+      <description>&lt;p&gt;The author spent roughly three years and 3,100 hours building a time-tracking application they had wanted. After someone claimed AI could clone it in 25 minutes, a broken clone appeared five minutes later, prompting questions about the value of learning software skills as AI improves. The author asks what future-oriented skills people should develop if AI eventually produces entire applications in a day.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者花了约三年、3,100 小时开发一款一直想要的时间追踪应用。有人声称 AI 可以在 25 分钟内将其复制出来，五分钟后便展示了一个虽然问题严重但已能运行的克隆版本，这让作者开始质疑随着 AI 进步，学习软件技能还有多少价值。作者想知道，如果 AI 最终能在一天内生成完整应用，人们现在应该培养哪些面向未来的技能。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 899 · 💬 776 · Education · Career · AI · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50797973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50797973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google Play Integrity locks out alternative operating systems</title>
@@ -283,20 +309,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50748168&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50748168&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
-      <link>https://cirg.org/statements/1/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707834</guid>
-      <dc:creator>nwcs</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 22:55:32 +0000</pubDate>
-      <category>Security</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The Cryptography Incident Review Group issued a statement on Anthropic’s mathematical findings concerning lattice cryptography. The work covers structured module lattices, which underpin several NIST post-quantum cryptography standards, and unstructured lattices, which support less efficient systems that may offer fewer attack avenues. CIRG welcomed responsible disclosure of such research by frontier AI labs.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;密码学事件评审组发布声明，评估 Anthropic 关于格密码学的数学研究结果。研究涉及结构化的模格（多个 NIST 后量子密码标准以此为基础）以及非结构化格；后者支持效率较低、但可能具有更少攻击途径的密码系统。CIRG 对前沿 AI 实验室以负责任方式披露此类研究表示欢迎。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 801 · 💬 435 · Security · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707834&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707834&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>My OpenAI Dot made a discovery without me asking</title>
       <link>https://echo.ls/dots-cwc/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50768834</guid>
@@ -334,18 +346,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50787332&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50787332&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Advent of Code 2026</title>
-      <link>https://adventofcode.com/2026</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50714945</guid>
-      <dc:creator>meffmadd</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 13:47:57 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Advent of Code 2026 is the 2026 edition of the programming puzzle event.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Advent of Code 2026 是这一编程谜题活动的 2026 年度版本。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 744 · 💬 4 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50714945&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50714945&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Michael Caine has died</title>
       <link>https://deadline.com/2026/12/michael-caine-dead-2-1237237066/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50717648</guid>
@@ -380,6 +380,18 @@
 &lt;p&gt;&lt;em&gt;文章追问，当个人和机构不再培养真正的专业能力时，代价将由谁承担。它以 Ward Cunningham 在 1992 年将首次交付代码比作陷入“技术债务”的类比为起点，思考将智力工作外包出去的后果。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 716 · 💬 485 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50757517&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50757517&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50800677</guid>
+      <dc:creator>acossta</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 21:06:26 +0000</pubDate>
+      <category>Security</category>
+      <description>&lt;p&gt;The report describes a Linux kernel issue present since version 4.11 that allows unprivileged users to hijack TCP ports. The supplied material does not provide further technical details about the attack or affected configurations.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一份报告指出，Linux 内核自 4.11 版本起存在允许非特权用户劫持 TCP 端口的问题。现有信息未提供攻击方式或受影响配置的更多技术细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 712 · 💬 164 · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50800677&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50800677&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Ty 1.0: Fast Python type checker and language server</title>
@@ -433,19 +445,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50790743&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50790743&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Best Buy putting 4k UHD discs back on store shelves</title>
-      <link>https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50707866</guid>
-      <dc:creator>kartik147</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 22:58:26 +0000</pubDate>
-      <category>Entertainment</category>
-      <category>Business</category>
-      <description>&lt;p&gt;Best Buy has begun selling 4K Ultra HD Blu-rays again, three years after removing movie discs from its store shelves. The move began with Christopher Nolan’s The Odyssey, but CEO Jason Bonfig confirmed during the company’s November 24 earnings call that it was not a one-off. The decision was attributed to growing collector interest in physical media.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;在将电影光盘撤下门店货架三年后，百思买重新开始销售 4K Ultra HD 蓝光光盘。此举最初从克里斯托弗·诺兰的《奥德赛》开始，但 CEO Jason Bonfig 在 11 月 24 日的财报电话会上确认，这并非一次性行动。公司将这一决定归因于收藏者对实体媒体日益增长的兴趣。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 686 · 💬 563 · Entertainment · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50707866&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50707866&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit</title>
       <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50759957</guid>
@@ -459,16 +458,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50759957&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50759957&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Thank You HN: Six Years of Mathematics</title>
-      <link>https://news.ycombinator.com/item?id=50798828</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50798828</guid>
-      <dc:creator>susam</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 18:46:09 +0000</pubDate>
-      <category>Education</category>
-      <description>&lt;p&gt;A Hacker News comment inspired the author to begin studying mathematics through an Open University module six years ago. Despite working full time and having been away from formal education for 15 years, the author continued from one module to the next and completed a Master's degree in Mathematics with Distinction earlier this year. The author describes the experience and the topics studied in a related blog post.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;六年前，一条 Hacker News 评论启发作者通过开放大学的一门课程开始学习数学。尽管作者当时全职工作，并已离开正规教育 15 年，仍不断完成后续课程，并于今年早些时候以优异成绩获得数学硕士学位。作者在相关文章中回顾了这段经历和所学主题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 661 · 💬 78 · Education&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50798828&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50798828&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>They are vibecoding in the field</title>
+      <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50797510</guid>
+      <dc:creator>nathanfig</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 17:00:54 +0000</pubDate>
+      <category>AI</category>
+      <category>Programming</category>
+      <description>&lt;p&gt;The author works with ocean scientists and describes meeting reef conservationists who are overworked and trying to determine how to save damaged ecosystems. The author has noticed that many field workers are using AI agents to build software. The observation places AI-assisted programming in the practical setting of environmental fieldwork.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者从事帮助海洋科学家观测海洋的工作，并描述了与过度劳累、试图拯救受损生态系统的珊瑚礁保护人员交流的经历。作者注意到，许多野外工作人员正在使用 AI 代理构建软件。这一观察展示了 AI 辅助编程在环境实地工作的实际应用。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 646 · 💬 340 · AI · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50797510&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50797510&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>California to require businesses to provide customers with human support</title>
@@ -482,6 +482,19 @@
 &lt;p&gt;&lt;em&gt;加州将要求企业为客户提供人工支持。该要求涉及客户服务渠道，但目前没有更多实施细节。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 643 · 💬 377 · Legal · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50771319&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50771319&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>So all software is free as in money now?</title>
+      <link>https://matduggan.com/so-all-software-is-free-as-in-money-now/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50792816</guid>
+      <dc:creator>self</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 08:43:46 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The essay begins with a message claiming that someone had made a free AI version of the Adobe suite. The author reacts skeptically to the recurring technology narrative that difficult problems have been solved cheaply and effortlessly. It uses that premise to question what “free” software means in the AI era.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章从一条消息开始：有人用 AI 做出了免费的 Adobe 套件替代品。作者对科技行业反复出现的“以低成本、低努力解决困难问题”的叙事持怀疑态度。文章以此为切入点，追问 AI 时代“免费”软件究竟意味着什么。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 633 · 💬 483 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50792816&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50792816&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</title>
@@ -545,17 +558,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50762368&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50762368&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>CrowdGPT – A Collaboratively Trained AI</title>
-      <link>https://www.crowdgpt.net/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50705136</guid>
-      <dc:creator>Vxtzq</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 19:48:01 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;CrowdGPT is building an open, datacenterless AI system that runs on people’s computers. The community-driven project aims to train one shared model using contributed computing resources rather than dedicated new data centers. It describes the model as improving as more people run the app.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;CrowdGPT 正在构建一个运行于用户电脑上的开放、无数据中心 AI 系统。这个社区驱动的项目希望利用参与者提供的计算资源训练一个共享模型，而不是建设新的专用数据中心。项目称，运行应用的用户越多，模型就会不断改进。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 587 · 💬 238 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50705136&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50705136&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</title>
+      <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50793627</guid>
+      <dc:creator>quintussss</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 10:46:20 +0000</pubDate>
+      <category>Hardware</category>
+      <category>Programming</category>
+      <category>Energy</category>
+      <description>&lt;p&gt;The project builds an off-grid LoRa link between an alpine hut and the author's parents' house using an ESP32 and an EBYTE E32 module. The hut in the Austrian Alps has no internet connection and relies entirely on solar power, while the planned sensors will monitor temperature, solar output, and battery status. The two locations are about 3 km apart, and a Python script using a digital elevation model confirmed a direct line of sight suitable for radio communication.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该项目使用 ESP32 和 EBYTE E32 模块，在一座高山小屋与作者父母家之间搭建离网 LoRa 链路。这座位于奥地利阿尔卑斯山的小屋没有互联网，只靠太阳能供电；计划安装的传感器将监测温度、太阳能发电量和电池状态。两地直线距离约 3 公里，作者通过结合数字高程模型的 Python 脚本确认两地具备适合无线通信的直视路径。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 585 · 💬 189 · Hardware · Programming · Energy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Into which trinitarian heresy hath ye fallen?</title>
@@ -570,18 +584,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50764235&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50764235&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Philip Emanuel Weidmann has died</title>
-      <link>https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50704546</guid>
-      <dc:creator>theanonymousone</dc:creator>
-      <pubDate>Mon, 30 Nov 2026 19:15:22 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;Philip Emanuel Weidmann, identified in the title as the developer of Heretic, has died.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;标题所指的 Heretic 开发者 Philip Emanuel Weidmann 已去世。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 579 · 💬 254 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50704546&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/01/top_stories_12012026#story-50704546&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
       <link>https://twitter.com/game00dev/status/2129709935953076495</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50788769</guid>
@@ -592,6 +594,18 @@
 &lt;p&gt;&lt;em&gt;据称，Claude Code 默认会消耗用户自己的令牌，在未经提示的情况下为 Anthropic 准备反馈草稿。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 578 · 💬 162 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50788769&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50788769&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Critical Vulnerability Chain in TeamViewer Clients</title>
+      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50793983</guid>
+      <dc:creator>gaybees</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 11:35:17 +0000</pubDate>
+      <category>Security</category>
+      <description>&lt;p&gt;A critical vulnerability chain affects TeamViewer clients.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;TeamViewer 客户端受到一条严重漏洞链的影响。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 571 · 💬 155 · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793983&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793983&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
@@ -631,19 +645,6 @@
 &lt;p&gt;&lt;em&gt;Google DeepMind 的 CellGemma 是一个开放的生物学基础模型，用于预测人体细胞对不同治疗方法的反应。该模型基于 Gemma 4 E4B 架构构建。由于体积较小，生物学研究人员可以在一块现代工作站 GPU 上快速、低成本地运行大规模虚拟筛选。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 566 · 💬 112 · AI · Science · Health · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50726701&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/02/top_stories_12022026#story-50726701&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</title>
-      <link>https://github.com/MiniMax-AI/MiniMax-M4</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50747624</guid>
-      <dc:creator>cmrdporcupine</dc:creator>
-      <pubDate>Thu, 03 Dec 2026 15:52:34 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;MiniMax presents M4 as an open-weight, natively multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active parameters per token, and a one-million-token context window. Its design includes Sparse Attention 2 and MFlashKV, which can offload runtime KV caches directly to SSDs to address HBM capacity limits. The training strategy scales reinforcement learning across clusters and then consolidates specialized capabilities through multi-teacher on-policy distillation.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;MiniMax 将 M4 定义为开放权重、原生多模态的混合专家模型，拥有 2.74 万亿总参数、每个 token 激活 660 亿参数，以及 100 万 token 的上下文窗口。其设计包含 Sparse Attention 2 和 MFlashKV，可将运行时 KV 缓存直接卸载到 SSD，以应对 HBM 容量限制。训练策略先跨集群扩展强化学习，再通过多教师在线蒸馏整合不同专门模型的能力。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 563 · 💬 202 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50747624&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50747624&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
