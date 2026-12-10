@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:07:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:06:45 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -22,17 +22,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50730738&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50730738&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
-      <link>https://www.aboutamazon.com/amazon-ergo</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50718402</guid>
-      <dc:creator>mtw14</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
-      <category>AI</category>
+      <title>GitHub Sponsors took a $1k fee on a $1k donation</title>
+      <link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50837118</guid>
+      <dc:creator>hyperknot</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 12:11:35 +0000</pubDate>
       <category>Open Source</category>
-      <description>&lt;p&gt;Amazon has released Ergo, describing it as a fast, cost-effective open-weights model. The model is available through Amazon's Hugging Face repositories.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;亚马逊发布了 Ergo，将其定位为快速且具成本效益的开放权重模型。该模型已通过亚马逊在 Hugging Face 上的仓库提供。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1814 · 💬 713 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50718402&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50718402&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Programming</category>
+      <description>&lt;p&gt;OpenFreeMap’s one-time sponsorships through GitHub Sponsors were never paid out to the project. Receipts show that a $1,000 donation was recorded as GitHub’s fee, while only the 6% fee was paid out. OpenFreeMap had grown to 219 million monthly unique visitors and served 2 PB of data per month, making the payment failure especially significant for the project.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenFreeMap 通过 GitHub Sponsors 收到的一次性赞助款从未实际支付给项目。收据显示，一笔 1000 美元的捐款被记成了 GitHub 的手续费，而项目只收到了 6% 的手续费金额。此时 OpenFreeMap 已发展到每月 2.19 亿独立访客、每月提供 2 PB 数据，这使得付款故障对项目尤为重要。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1677 · 💬 370 · Open Source · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50837118&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50837118&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Ten years ago I asked HN for help</title>
@@ -72,19 +72,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50798828&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50798828&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>I wish we’d stop talking about how we’re going to cure cancer</title>
-      <link>https://www.science.org/content/blog-post/stop-it-just-stop-it</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50744748</guid>
-      <dc:creator>surprisetalk</dc:creator>
-      <pubDate>Thu, 03 Dec 2026 12:40:15 +0000</pubDate>
-      <category>Science</category>
-      <category>Health</category>
-      <description>&lt;p&gt;The piece argues against repeatedly discussing cancer as if a universal cure were imminent. It calls for more restrained language about progress toward treating the disease.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章反对反复谈论癌症，仿佛通用治愈方法即将出现。它呼吁以更克制的语言描述癌症治疗的进展。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1244 · 💬 776 · Science · Health&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50744748&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50744748&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Your Attention Costs $100k</title>
       <link>https://tornikeo.com/your-attention-costs-100k/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50772169</guid>
@@ -96,6 +83,20 @@
 &lt;p&gt;&lt;em&gt;AI 初创公司正付费给 Doomers AI 等机构，在 X 上策划病毒式产品发布。Doomers AI 主页列出的四个客户发布项目看似自然走红，但据称每个项目都曾以 10 万美元的价格策划，如今价格已涨至 20 万美元。相关案例包含发布截图、Hacker News 讨论串和公开报价，展示了付费推广如何伪装成自然传播。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1237 · 💬 490 · AI · Startups&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50772169&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50772169&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The internet needs new locks. Don't let NSA pick them</title>
+      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826306</guid>
+      <dc:creator>charlieok</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
+      <category>Security</category>
+      <category>Privacy</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The spread of AI is exposing weaknesses in the encryption protecting the internet, forcing companies and governments to plan replacements. The author argues that they should choose the strongest options vetted by independent cryptographers rather than relying on NSA recommendations. The transition will be costly, but stronger choices could reduce the need for future emergency replacements.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;人工智能的发展正在暴露互联网加密机制的弱点，企业和政府因此需要规划替代方案。作者认为，应选择经过独立密码学家审查的最强方案，而不是依赖 NSA 的建议。升级成本高昂，但现在采用更强的方案可能减少未来紧急替换的需要。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1235 · 💬 495 · Security · Privacy · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50826306&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50826306&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
@@ -149,6 +150,19 @@
 &lt;p&gt;&lt;em&gt;文章将糟糕的 AI 生成软件设计，比作电影中缺乏动机的镜头运动。它批评了没有必要的滚动视差、发光紫色球体、玻璃拟态模糊效果，以及多余的元数据标签等装饰。其核心建议是让界面元素服务于明确目的，而不是单纯展示视觉技巧。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1098 · 💬 349 · AI · Design&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50783703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50783703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</title>
+      <link>https://twitter.com/i/trending/2130681329087906197</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826766</guid>
+      <dc:creator>bigwheels</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
+      <category>AI</category>
+      <category>Legal</category>
+      <description>&lt;p&gt;Amended lawsuit filings allege that Anthropic co-founder Benjamin Mann used BitTorrent in June 2021 to obtain books from LibGen for Claude’s training data. The filings claim that Dario Amodei discussed and approved the plan, which allegedly involved 714 copyrighted works and more than $107 million in damages. A judge dismissed direct claims against Amodei but allowed the amended complaint to proceed.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;修改后的诉讼文件称，Anthropic 联合创始人 Benjamin Mann 于 2021 年 6 月使用 BitTorrent 从 LibGen 获取书籍，作为 Claude 的训练数据。文件称 Dario Amodei 曾讨论并批准该计划，涉及据称 714 部受版权保护的作品以及超过 1.07 亿美元的损害赔偿。法官驳回了针对 Amodei 的直接索赔，但允许修改后的诉状继续推进。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1091 · 💬 592 · AI · Legal&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50826766&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50826766&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
@@ -298,18 +312,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50770970&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50770970&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anthropic and OpenAI should release their secret internal models</title>
-      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50735572</guid>
-      <dc:creator>jekude</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 20:28:54 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;The proposal would prevent a frontier lab from working on model n+1 immediately after releasing model n externally. During the delay, labs could instead spend their research time testing the released model and fixing user-reported issues. The proposal is described as a possible approach to pacing and alignment.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这项提议要求前沿模型实验室在对外发布模型 n 后，暂时不能立即研发模型 n+1。在等待期间，实验室可以把研究资源用于测试已发布模型和修复用户报告的问题。该提议被视为一种控制研发节奏并促进对齐的方案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 854 · 💬 554 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50735572&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50735572&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>I quit big tech to build with AI</title>
       <link>https://drawsolve.com/blog/building-with-ai</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50754860</guid>
@@ -371,20 +373,6 @@
 &lt;p&gt;&lt;em&gt;一名目前匿名的数学家及其合作者声称，已经证明了 ABC 猜想以及包括 Vojta 相关结果在内的多个重要数论猜想。据称，这些工作大量借助了 Claude。现有文字没有提供经过独立验证的证明或结果确认。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 780 · 💬 756 · Science · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50802204&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50802204&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The internet needs new locks. Don't let NSA pick them</title>
-      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826306</guid>
-      <dc:creator>charlieok</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
-      <category>Security</category>
-      <category>Privacy</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The spread of AI is exposing weaknesses in the encryption protecting the internet, forcing companies and governments to plan replacements. The author argues that they should choose the strongest options vetted by independent cryptographers rather than relying on NSA recommendations. The transition will be costly, but stronger choices could reduce the need for future emergency replacements.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;人工智能的发展正在暴露互联网加密机制的弱点，企业和政府因此需要规划替代方案。作者认为，应选择经过独立密码学家审查的最强方案，而不是依赖 NSA 的建议。升级成本高昂，但现在采用更强的方案可能减少未来紧急替换的需要。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 754 · 💬 270 · Security · Privacy · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50826306&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50826306&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
@@ -475,6 +463,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50779419&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50779419&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>After Oakland installed classroom air purifiers, kids missed less school</title>
+      <link>https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50828982</guid>
+      <dc:creator>ceejayoz</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 21:16:45 +0000</pubDate>
+      <category>Education</category>
+      <category>Health</category>
+      <description>&lt;p&gt;A study found that installing air purifiers in classrooms and common areas at two Oakland schools reduced airborne bacteria and illness-related absences. The study was conducted in January and February 2025 and presented to the Oakland Unified School District’s facilities committee. The district subsequently placed purifiers in every preschool, special-education classroom, nurse’s office, and main office.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一项研究发现，在奥克兰两所学校的教室和公共区域安装空气净化器后，空气中的细菌减少，学生因生病缺课的情况也随之下降。研究于 2025 年 1 月和 2 月进行，并提交给奥克兰联合学区设施委员会。此后，该学区在所有学前班、特殊教育教室、护士办公室和行政办公室安装了净化器。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 694 · 💬 328 · Education · Health&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50828982&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50828982&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single &lt;pre&gt;</title>
       <link>https://chetaslua.github.io/pelican-ride/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50790743</guid>
@@ -501,6 +502,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50797510&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50797510&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836021</guid>
+      <dc:creator>janee</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 10:10:33 +0000</pubDate>
+      <category>Legal</category>
+      <description>&lt;p&gt;Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium on January 2, 2027, following a court order related to online infringement. The resolver will stop answering requests from clients whose IP addresses are geolocated to Belgium. Users and organizations relying on 1.1.1.1 will need to change DNS resolvers to avoid interruption.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;由于一项与在线侵权有关的法院命令，Cloudflare 将于 2027 年 1 月 2 日停止向比利时用户提供公共 DNS 解析器 1.1.1.1。届时，来自 IP 地址定位在比利时的客户端请求将不再得到响应。依赖 1.1.1.1 的个人和组织需要更换 DNS 解析器，以避免服务中断。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 675 · 💬 418 · Legal&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50836021&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50836021&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit</title>
       <link>https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50759957</guid>
@@ -525,19 +538,6 @@
 &lt;p&gt;&lt;em&gt;文章从一条消息开始：有人用 AI 做出了免费的 Adobe 套件替代品。作者对科技行业反复出现的“以低成本、低努力解决困难问题”的叙事持怀疑态度。文章以此为切入点，追问 AI 时代“免费”软件究竟意味着什么。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 653 · 💬 501 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50792816&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50792816&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</title>
-      <link>https://twitter.com/i/trending/2130681329087906197</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826766</guid>
-      <dc:creator>bigwheels</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
-      <category>AI</category>
-      <category>Legal</category>
-      <description>&lt;p&gt;Amended lawsuit filings allege that Anthropic co-founder Benjamin Mann used BitTorrent in June 2021 to obtain books from LibGen for Claude’s training data. The filings claim that Dario Amodei discussed and approved the plan, which allegedly involved 714 copyrighted works and more than $107 million in damages. A judge dismissed direct claims against Amodei but allowed the amended complaint to proceed.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;修改后的诉讼文件称，Anthropic 联合创始人 Benjamin Mann 于 2021 年 6 月使用 BitTorrent 从 LibGen 获取书籍，作为 Claude 的训练数据。文件称 Dario Amodei 曾讨论并批准该计划，涉及据称 714 部受版权保护的作品以及超过 1.07 亿美元的损害赔偿。法官驳回了针对 Amodei 的直接索赔，但允许修改后的诉状继续推进。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 652 · 💬 346 · AI · Legal&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50826766&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50826766&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>California to require businesses to provide customers with human support</title>
@@ -578,16 +578,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50785014&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50785014&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>The end of freelance web development</title>
-      <link>https://marcarea.com/weblog/2026/11/04/ai-and-me</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50732864</guid>
-      <dc:creator>vishnugupta</dc:creator>
-      <pubDate>Wed, 02 Dec 2026 18:00:41 +0000</pubDate>
-      <category>Career</category>
-      <description>&lt;p&gt;After 17 years as a freelancer, the author says they may soon shut down their web-development business. The available account does not provide further details about the reasons or timing.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;在从事自由职业 17 年后，作者表示自己可能很快会关闭网页开发业务。现有信息没有进一步说明原因或具体时间。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 615 · 💬 507 · Career&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50732864&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50732864&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>LibreOffice downloads and donations surge as Europe grows wary of US tech</title>
+      <link>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50827884</guid>
+      <dc:creator>gsky</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 19:55:07 +0000</pubDate>
+      <category>Open Source</category>
+      <category>Business</category>
+      <description>&lt;p&gt;LibreOffice, an open-source productivity suite, has seen downloads and donations surge as interest in digital sovereignty grows in Europe. The Document Foundation’s Italo Vignoli said the long-term steady growth accelerated unexpectedly amid geopolitical concerns. He linked the increase to rising interest in open-source software, open standards, and digital sovereignty.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;随着欧洲对数字主权的关注升温，开源办公套件 LibreOffice 的下载量和捐款均大幅增长。文档基金会成员 Italo Vignoli 表示，原本长期稳定的增长在地缘政治担忧加剧的背景下意外提速。他将这一增长与人们对开源软件、开放标准和数字主权的兴趣上升联系起来。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 615 · 💬 249 · Open Source · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50827884&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50827884&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>State of AI, 2026</title>
@@ -640,16 +641,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50762368&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50762368&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Into which trinitarian heresy hath ye fallen?</title>
-      <link>https://blesswrong.com</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764235</guid>
-      <dc:creator>rachelshu</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 17:48:54 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;This is a quiz presented as an illuminated manuscript. It tests the participant’s theological and Christological positions through a challenge framed around Trinitarian heresies.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这是一个以彩绘手稿形式呈现的测验。它围绕三位一体异端设置问题，测试参与者在神学和基督论上的立场。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 582 · 💬 457 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50764235&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50764235&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Theta – A foundation model trained on neural network weights directly</title>
+      <link>https://weightspacelabs.ai/theta/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50823377</guid>
+      <dc:creator>goatley</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 14:59:58 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Weight Space Labs presents Theta as a foundation model of neural networks. Across 50,000 training models, 94% of a model’s nearest neighbors in Theta’s latent space come from the same domain, such as text, vision, or audio. The system can compress a ResNet-50 by 2×, decode it, and refine it.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Weight Space Labs 发布了 Theta，并将其称为神经网络的基础模型。在 5 万个训练模型中，Theta 潜在空间里一个模型的最近邻有 94% 来自相同领域，例如文本、视觉或音频。该系统还能将 ResNet-50 压缩至原大小的一半，再进行解码和优化。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 584 · 💬 186 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50823377&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50823377&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
