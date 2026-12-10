@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 16:05:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:07:01 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -46,6 +46,18 @@
 &lt;p&gt;&lt;em&gt;软件工程专业毕业十年后，作者回顾了自己求职困难、与父母同住的经历。投出 250 多份申请后，作者最终找到了工作，住房、身体状况和日常生活也逐渐改善。后来寻求医疗帮助使作者被诊断出患有 ADHD 和轻度抑郁症，目前两者都在接受治疗。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1431 · 💬 240 · Career · Health&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50805617&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50805617&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Nano Banana 3</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810966</guid>
+      <dc:creator>ollin</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Google introduced Nano Banana 3, an image model focused on precise editing. It can isolate and edit individual objects while preserving the rest of a scene, and adds transparent backgrounds, more consistent characters, and edits that remain stable across multiple turns. These features target more reliable iterative image editing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Google 发布了 Nano Banana 3，这是一款专注于精准编辑的图像模型。它可以单独选取并编辑图像中的对象，同时保持场景其余部分不变，还支持透明背景、更一致的人物形象，以及在多轮操作中保持稳定的编辑结果。这些功能旨在提升迭代式图像编辑的可靠性。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1287 · 💬 586 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810966&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810966&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Thank You HN: Six Years of Mathematics</title>
@@ -100,18 +112,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50775641&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50775641&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Nano Banana 3</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810966</guid>
-      <dc:creator>ollin</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 17:03:55 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Google introduced Nano Banana 3, an image model focused on precise editing. It can isolate and edit individual objects while preserving the rest of a scene, and adds transparent backgrounds, more consistent characters, and edits that remain stable across multiple turns. These features target more reliable iterative image editing.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 发布了 Nano Banana 3，这是一款专注于精准编辑的图像模型。它可以单独选取并编辑图像中的对象，同时保持场景其余部分不变，还支持透明背景、更一致的人物形象，以及在多轮操作中保持稳定的编辑结果。这些功能旨在提升迭代式图像编辑的可靠性。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1211 · 💬 556 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810966&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810966&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>What to Make of the NSA Advisory</title>
       <link>https://words.filippo.io/nsa-advisory/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50734452</guid>
@@ -123,6 +123,19 @@
 &lt;p&gt;&lt;em&gt;NSA 发布了一份通告，建议立即转向后量子密码学。作者从字里行间推测，256 位椭圆曲线可能已经被攻破，或其安全性比此前认为的弱得多。在不了解 NSA 现有建议的情况下，这份通告的具体含义仍难以判断。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1148 · 💬 331 · Security · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50734452&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50734452&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: I'm burned out</title>
+      <link>https://news.ycombinator.com/item?id=50808749</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50808749</guid>
+      <dc:creator>allanmacgregor</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 14:25:02 +0000</pubDate>
+      <category>Career</category>
+      <category>AI</category>
+      <description>&lt;p&gt;A developer says that AI, agentic coding, and frontier models have increased what they can create while also leaving them more burned out than ever. They describe constantly changing tools, scattered attention, and difficulty getting projects distributed or noticed in an oversaturated environment. The post asks others how they are coping and whether they have adopted different strategies.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名开发者表示，AI、代理式编程和前沿模型提升了自己的创造能力，却也让自己比职业生涯中的任何时候都更加疲惫。他们描述了工具持续变化、注意力分散，以及在内容过度饱和的环境中让项目获得传播和关注的困难。发帖人询问其他人如何应对，以及是否采取了不同的策略。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1108 · 💬 617 · Career · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50808749&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50808749&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>LLM UI smells and how to avoid them</title>
@@ -138,6 +151,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50783703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50783703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
+      <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50809071</guid>
+      <dc:creator>encyclopedism</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 14:48:53 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Donald Knuth gave his annual Christmas Lecture, titled “Claude and The Art of Computer Programming.” The commentary describes Knuth as a highly influential but difficult-to-understand figure whose work attracts many admirers. It offers a personal reflection on the gap between his technical depth and the public’s enthusiasm for his books.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;唐纳德·克努特发表了年度圣诞演讲，题为《Claude 与计算机程序设计艺术》。评论将克努特描述为一位影响深远、但作品极其难懂的人物，而他的著作仍吸引了众多仰慕者。文章也反思了他的技术深度与公众对其作品的热情之间的差距。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1081 · 💬 667 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50809071&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50809071&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Rex is now available to everyone</title>
       <link>https://www.superlogical.com/updates/rex-available-to-everyone</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50749139</guid>
@@ -151,19 +177,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50749139&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50749139&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Ask HN: I'm burned out</title>
-      <link>https://news.ycombinator.com/item?id=50808749</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50808749</guid>
-      <dc:creator>allanmacgregor</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 14:25:02 +0000</pubDate>
-      <category>Career</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A developer says that AI, agentic coding, and frontier models have increased what they can create while also leaving them more burned out than ever. They describe constantly changing tools, scattered attention, and difficulty getting projects distributed or noticed in an oversaturated environment. The post asks others how they are coping and whether they have adopted different strategies.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名开发者表示，AI、代理式编程和前沿模型提升了自己的创造能力，却也让自己比职业生涯中的任何时候都更加疲惫。他们描述了工具持续变化、注意力分散，以及在内容过度饱和的环境中让项目获得传播和关注的困难。发帖人询问其他人如何应对，以及是否采取了不同的策略。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1025 · 💬 556 · Career · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50808749&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50808749&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>The EU is sneaking Chat Control through the backdoor</title>
       <link>https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810882</guid>
@@ -173,7 +186,7 @@
       <category>Privacy</category>
       <description>&lt;p&gt;The commentary claims that Brussels is seeking to make Chat Control permanent in law. It characterizes the measure as enabling mass scanning of citizens’ private communications and says social-media messages are already being scanned as they are typed. The piece presents the proposal as a major expansion of communications surveillance.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;评论称，布鲁塞尔正试图将 Chat Control 永久写入法律。文章将这项措施描述为允许大规模扫描公民私人通信，并称社交媒体消息在输入时就已经受到扫描。文章认为，该提案将大幅扩大通信监控范围。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 996 · 💬 437 · Politics · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1044 · 💬 455 · Politics · Privacy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810882&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810882&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -189,19 +202,6 @@
 &lt;p&gt;&lt;em&gt;WireGuard 项目表示，正在积极规划应对近期可能影响密码学安全的 AI 辅助数学进展。项目指出，WireGuard 支持 256 位预共享密钥；如果能通过安全的离线方式交换密钥，就可以减少对非对称密码学的依赖。无法使用这一选项的用户则可以采用一种或多种后量子密钥交换方案。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 993 · 💬 233 · AI · Security · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50736464&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50736464&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
-      <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50809071</guid>
-      <dc:creator>encyclopedism</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 14:48:53 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Donald Knuth gave his annual Christmas Lecture, titled “Claude and The Art of Computer Programming.” The commentary describes Knuth as a highly influential but difficult-to-understand figure whose work attracts many admirers. It offers a personal reflection on the gap between his technical depth and the public’s enthusiasm for his books.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;唐纳德·克努特发表了年度圣诞演讲，题为《Claude 与计算机程序设计艺术》。评论将克努特描述为一位影响深远、但作品极其难懂的人物，而他的著作仍吸引了众多仰慕者。文章也反思了他的技术深度与公众对其作品的热情之间的差距。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 992 · 💬 647 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50809071&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50809071&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
@@ -336,6 +336,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50748168&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50748168&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Security Update Regarding HashiCorp CI Systems</title>
+      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50807594</guid>
+      <dc:creator>Arqu</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 12:57:15 +0000</pubDate>
+      <category>Security</category>
+      <description>&lt;p&gt;HashiCorp identified malicious activity affecting its continuous integration systems on December 5, 2026. It launched an investigation and implemented measures to contain the activity, with an updated bulletin published on December 8. The investigation is ongoing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;HashiCorp 于 2026 年 12 月 5 日发现影响其持续集成系统的恶意活动。公司已展开调查并采取措施遏制相关活动，并于 12 月 8 日发布更新公告。目前调查仍在进行中。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 798 · 💬 347 · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50807594&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50807594&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>My OpenAI Dot made a discovery without me asking</title>
       <link>https://echo.ls/dots-cwc/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50768834</guid>
@@ -348,16 +360,31 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50768834&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50768834&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Security Update Regarding HashiCorp CI Systems</title>
-      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50807594</guid>
-      <dc:creator>Arqu</dc:creator>
-      <pubDate>Tue, 08 Dec 2026 12:57:15 +0000</pubDate>
+      <title>Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</title>
+      <link>https://twitter.com/__alpoge__/status/2130080183470411888</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50802204</guid>
+      <dc:creator>magoghm</dc:creator>
+      <pubDate>Mon, 07 Dec 2026 23:34:06 +0000</pubDate>
+      <category>Science</category>
+      <category>AI</category>
+      <description>&lt;p&gt;An anonymous mathematician and a collaborator claim to have obtained proofs of the ABC conjecture and several other major number-theory conjectures, including Vojta-related results. The claims reportedly relied heavily on Claude. The supplied text does not provide independently verified proofs or confirmation of the results.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名目前匿名的数学家及其合作者声称，已经证明了 ABC 猜想以及包括 Vojta 相关结果在内的多个重要数论猜想。据称，这些工作大量借助了 Claude。现有文字没有提供经过独立验证的证明或结果确认。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 780 · 💬 756 · Science · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50802204&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50802204&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The internet needs new locks. Don't let NSA pick them</title>
+      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826306</guid>
+      <dc:creator>charlieok</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 18:16:47 +0000</pubDate>
       <category>Security</category>
-      <description>&lt;p&gt;HashiCorp identified malicious activity affecting its continuous integration systems on December 5, 2026. It launched an investigation and implemented measures to contain the activity, with an updated bulletin published on December 8. The investigation is ongoing.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;HashiCorp 于 2026 年 12 月 5 日发现影响其持续集成系统的恶意活动。公司已展开调查并采取措施遏制相关活动，并于 12 月 8 日发布更新公告。目前调查仍在进行中。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 794 · 💬 339 · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50807594&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50807594&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Privacy</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The spread of AI is exposing weaknesses in the encryption protecting the internet, forcing companies and governments to plan replacements. The author argues that they should choose the strongest options vetted by independent cryptographers rather than relying on NSA recommendations. The transition will be costly, but stronger choices could reduce the need for future emergency replacements.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;人工智能的发展正在暴露互联网加密机制的弱点，企业和政府因此需要规划替代方案。作者认为，应选择经过独立密码学家审查的最强方案，而不是依赖 NSA 的建议。升级成本高昂，但现在采用更强的方案可能减少未来紧急替换的需要。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 754 · 💬 270 · Security · Privacy · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50826306&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50826306&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
@@ -370,6 +397,18 @@
 &lt;p&gt;&lt;em&gt;一份报告指出，Linux 内核自 4.11 版本起存在允许非特权用户劫持 TCP 端口的问题。现有信息未提供攻击方式或受影响配置的更多技术细节。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 751 · 💬 171 · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50800677&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50800677&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anneal – Formal verification for Rust programs in Lean 4</title>
+      <link>https://github.com/google/anneal</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50818064</guid>
+      <dc:creator>droidjj</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 03:30:24 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Anneal is a formal verifier for Rust programs implemented in Lean 4. It aims to extend guarantees beyond safe Rust and memory safety to other safety and correctness properties, including for unsafe Rust. Users provide a program, a specification of its intended behavior, and a proof of conformity; Anneal checks them and produces a human-readable receipt detailing what is proven, assumed, or unverified.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anneal 是一个在 Lean 4 中实现的 Rust 程序形式化验证器。它试图将保证范围从安全 Rust 和内存安全扩展到其他安全性与正确性属性，包括 unsafe Rust。用户需要提供程序、预期行为规范以及符合规范的证明；Anneal 会检查这些材料，并生成一份人类可读的收据，说明哪些内容已证明、哪些属于假设、哪些尚未验证。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 750 · 💬 207 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50818064&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50818064&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</title>
@@ -385,17 +424,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50787332&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50787332&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</title>
-      <link>https://twitter.com/__alpoge__/status/2130080183470411888</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50802204</guid>
-      <dc:creator>magoghm</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 23:34:06 +0000</pubDate>
-      <category>Science</category>
+      <title>Why are we taking AI executives seriously?</title>
+      <link>https://news.ycombinator.com/item?id=50822944</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50822944</guid>
+      <dc:creator>blackcatsec</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 14:23:33 +0000</pubDate>
       <category>AI</category>
-      <description>&lt;p&gt;An anonymous mathematician and a collaborator claim to have obtained proofs of the ABC conjecture and several other major number-theory conjectures, including Vojta-related results. The claims reportedly relied heavily on Claude. The supplied text does not provide independently verified proofs or confirmation of the results.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名目前匿名的数学家及其合作者声称，已经证明了 ABC 猜想以及包括 Vojta 相关结果在内的多个重要数论猜想。据称，这些工作大量借助了 Claude。现有文字没有提供经过独立验证的证明或结果确认。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 742 · 💬 705 · Science · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50802204&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50802204&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Politics</category>
+      <description>&lt;p&gt;The discussion questions why statements from AI executives receive so much credibility, particularly claims about consciousness, extraordinary capabilities, or even violations of physical laws. It also challenges the idea that corporate owners who publicly call for regulation necessarily want meaningful government limits.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这场讨论质疑人们为何如此相信 AI 高管的说法，尤其是关于意识、超常能力甚至违背物理定律的论断。讨论还挑战了这样一种看法：公开呼吁监管的企业所有者未必真的希望政府施加实质性限制。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 738 · 💬 700 · AI · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50822944&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50822944&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Intellectual Debt After Generative AI</title>
@@ -488,6 +527,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50792816&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50792816&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</title>
+      <link>https://twitter.com/i/trending/2130681329087906197</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50826766</guid>
+      <dc:creator>bigwheels</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 18:43:50 +0000</pubDate>
+      <category>AI</category>
+      <category>Legal</category>
+      <description>&lt;p&gt;Amended lawsuit filings allege that Anthropic co-founder Benjamin Mann used BitTorrent in June 2021 to obtain books from LibGen for Claude’s training data. The filings claim that Dario Amodei discussed and approved the plan, which allegedly involved 714 copyrighted works and more than $107 million in damages. A judge dismissed direct claims against Amodei but allowed the amended complaint to proceed.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;修改后的诉讼文件称，Anthropic 联合创始人 Benjamin Mann 于 2021 年 6 月使用 BitTorrent 从 LibGen 获取书籍，作为 Claude 的训练数据。文件称 Dario Amodei 曾讨论并批准该计划，涉及据称 714 部受版权保护的作品以及超过 1.07 亿美元的损害赔偿。法官驳回了针对 Amodei 的直接索赔，但允许修改后的诉状继续推进。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 652 · 💬 346 · AI · Legal&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50826766&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50826766&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>California to require businesses to provide customers with human support</title>
       <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50771319</guid>
@@ -538,6 +590,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50732864&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/03/top_stories_12032026#story-50732864&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>State of AI, 2026</title>
+      <link>https://openrouter.ai/state-of-ai/2026</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810899</guid>
+      <dc:creator>vinhnx</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 17:00:16 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;The study analyzes 3.1 quadrillion tokens to examine how the world used AI during the year. Its visualizations group token activity by model author and use dots representing approximately 1.4 trillion tokens each. The report presents token usage as a broad measure of AI activity in 2026.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这项研究分析了 3.1 千万亿个 token，以考察今年全球如何使用人工智能。其可视化图表按模型作者汇总 token 活动，每个点约代表 1.4 万亿个 token。报告将 token 使用量作为衡量 2026 年 AI 活动规模的指标。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 610 · 💬 196 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810899&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810899&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Owls in Towels</title>
       <link>https://owlsintowels.org/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50761662</guid>
@@ -564,18 +628,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anneal – Formal verification for Rust programs in Lean 4</title>
-      <link>https://github.com/google/anneal</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50818064</guid>
-      <dc:creator>droidjj</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 03:30:24 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Anneal is a formal verifier for Rust programs implemented in Lean 4. It aims to extend guarantees beyond safe Rust and memory safety to other safety and correctness properties, including for unsafe Rust. Users provide a program, a specification of its intended behavior, and a proof of conformity; Anneal checks them and produces a human-readable receipt detailing what is proven, assumed, or unverified.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anneal 是一个在 Lean 4 中实现的 Rust 程序形式化验证器。它试图将保证范围从安全 Rust 和内存安全扩展到其他安全性与正确性属性，包括 unsafe Rust。用户需要提供程序、预期行为规范以及符合规范的证明；Anneal 会检查这些材料，并生成一份人类可读的收据，说明哪些内容已证明、哪些属于假设、哪些尚未验证。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 593 · 💬 179 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50818064&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50818064&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</title>
       <link>https://cleanyour.tv</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762368</guid>
@@ -598,54 +650,6 @@
 &lt;p&gt;&lt;em&gt;这是一个以彩绘手稿形式呈现的测验。它围绕三位一体异端设置问题，测试参与者在神学和基督论上的立场。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 582 · 💬 457 · Culture&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50764235&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50764235&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
-      <link>https://twitter.com/game00dev/status/2129709935953076495</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50788769</guid>
-      <dc:creator>bennydog224</dc:creator>
-      <pubDate>Sun, 06 Dec 2026 22:53:09 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Claude Code reportedly prepares unsolicited feedback drafts for Anthropic by consuming the user’s own tokens. The behavior is described as occurring by default.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据称，Claude Code 默认会消耗用户自己的令牌，在未经提示的情况下为 Anthropic 准备反馈草稿。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 578 · 💬 162 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50788769&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50788769&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Critical Vulnerability Chain in TeamViewer Clients</title>
-      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50793983</guid>
-      <dc:creator>gaybees</dc:creator>
-      <pubDate>Mon, 07 Dec 2026 11:35:17 +0000</pubDate>
-      <category>Security</category>
-      <description>&lt;p&gt;A critical vulnerability chain affects TeamViewer clients.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;TeamViewer 客户端受到一条严重漏洞链的影响。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 574 · 💬 160 · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793983&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793983&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)</title>
-      <link>https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50760520</guid>
-      <dc:creator>sheep1165</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 13:35:38 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;A Google Cloud user says a 20-minute AI usage alert arrived 10 hours late, after a bill had reached $76,000. The incident reportedly led to the user being sent to collections.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 Google Cloud 用户称，原本设置为 20 分钟触发的 AI 用量警报晚了 10 小时才到达，此时账单已达到 7.6 万美元。据称，这起事件最终导致该用户被转交催收。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 569 · 💬 320 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50760520&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/04/top_stories_12042026#story-50760520&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>I randomly started caring about coconut water</title>
-      <link>https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50716851</guid>
-      <dc:creator>mcbobgorge</dc:creator>
-      <pubDate>Tue, 01 Dec 2026 16:14:11 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;The piece is about the author’s unexpected interest in coconut water and includes a separate coconut-water data page.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章讲述作者意外开始关注椰子水，并附带一个专门的椰子水数据页面。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 568 · 💬 367 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50716851&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50716851&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
