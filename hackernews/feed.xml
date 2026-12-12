@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 16:05:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:06:46 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -20,6 +20,20 @@
 &lt;p&gt;&lt;em&gt;OpenFreeMap 通过 GitHub Sponsors 收到的一次性赞助款从未实际支付给项目。收据显示，一笔 1000 美元的捐款被记成了 GitHub 的手续费，而项目只收到了 6% 的手续费金额。此时 OpenFreeMap 已发展到每月 2.19 亿独立访客、每月提供 2 PB 数据，这使得付款故障对项目尤为重要。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2913 · 💬 805 · Open Source · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50837118&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50837118&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
+      <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50852005</guid>
+      <dc:creator>theorchid</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
+      <category>AI</category>
+      <category>Politics</category>
+      <category>Business</category>
+      <description>&lt;p&gt;The item asks whether Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act. The title does not establish that such a plan exists or describe the act’s provisions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该条目提出疑问：Anthropic CEO Dario Amodei 是否想通过 TRACE 法案摧毁开放权重大语言模型。标题无法证明这一计划确实存在，也没有说明该法案的具体条款。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1824 · 💬 888 · AI · Politics · Business&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852005&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50852005&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Ten years ago I asked HN for help</title>
@@ -100,18 +114,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50775641&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50775641&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
-      <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50852005</guid>
-      <dc:creator>theorchid</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
+      <title>GPT-6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857431</guid>
+      <dc:creator>sfkgtbor</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 18:57:48 +0000</pubDate>
+      <category>Programming</category>
       <category>AI</category>
-      <category>Politics</category>
-      <category>Business</category>
-      <description>&lt;p&gt;The item asks whether Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act. The title does not establish that such a plan exists or describe the act’s provisions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该条目提出疑问：Anthropic CEO Dario Amodei 是否想通过 TRACE 法案摧毁开放权重大语言模型。标题无法证明这一计划确实存在，也没有说明该法案的具体条款。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1217 · 💬 528 · AI · Politics · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852005&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50852005&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;GPT-6.3 Astra is presented as a new OpenAI model. The available report does not provide reliable details about its capabilities, pricing, or release. Its significance cannot be assessed from the available information.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;GPT-6.3 Astra 被介绍为 OpenAI 的新模型。现有报道没有提供其能力、定价或发布时间的可靠细节。仅凭这些信息无法判断其具体影响。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1126 · 💬 638 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50857431&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50857431&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</title>
@@ -165,6 +178,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50783703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50783703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Is your son an open source AI hacker?</title>
+      <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50848787</guid>
+      <dc:creator>lxe</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 05:00:21 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The item concerns whether a son might be an open-source AI hacker. No further reliable details are available about the people, claims, or events involved.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该条目关注“儿子是否是开源 AI 黑客”这一问题。关于涉及的人物、主张或事件，没有更多可靠细节可供确认。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1096 · 💬 194 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50848787&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50848787&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
       <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50809071</guid>
@@ -178,6 +204,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50809071&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50809071&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Evangelion UI</title>
+      <link>https://www.ff.bio/ui/evangelion</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50842081</guid>
+      <dc:creator>frownyface</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 18:28:53 +0000</pubDate>
+      <category>Programming</category>
+      <category>Design</category>
+      <category>Web</category>
+      <description>&lt;p&gt;EVA-UI is a collection of 41 accessible React components inspired by Neon Genesis Evangelion. It includes connectors, hexagonal fields, countdowns, system maps, charts, and alarms. The components are available in Original, Modern, and Mono themes.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;EVA-UI 是一套受《新世纪福音战士》启发的 41 个无障碍 React 组件。组件包括连接器、六边形字段、倒计时、系统地图、图表和警报，并提供 Original、Modern 和 Mono 三种主题。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1046 · 💬 188 · Programming · Design · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50842081&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50842081&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The EU is sneaking Chat Control through the backdoor</title>
       <link>https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50810882</guid>
@@ -189,6 +229,18 @@
 &lt;p&gt;&lt;em&gt;评论称，布鲁塞尔正试图将 Chat Control 永久写入法律。文章将这项措施描述为允许大规模扫描公民私人通信，并称社交媒体消息在输入时就已经受到扫描。文章认为，该提案将大幅扩大通信监控范围。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1044 · 💬 455 · Politics · Privacy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810882&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810882&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New Danish social network Theta reaches 86k users in two days</title>
+      <link>https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836606</guid>
+      <dc:creator>qznc</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
+      <category>Startups</category>
+      <description>&lt;p&gt;The Danish social network Theta reached 86,000 users within two days of its launch. The title does not provide further details about the service or how the users were counted.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;丹麦社交网络 Theta 上线两天内达到 8.6 万用户。现有信息没有说明该服务的具体功能或用户数量的统计方式。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 989 · 💬 456 · Startups&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50836606&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50836606&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
@@ -218,18 +270,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50784883&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50784883&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>New Danish social network Theta reaches 86k users in two days</title>
-      <link>https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836606</guid>
-      <dc:creator>qznc</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
-      <category>Startups</category>
-      <description>&lt;p&gt;The Danish social network Theta reached 86,000 users within two days of its launch. The title does not provide further details about the service or how the users were counted.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;丹麦社交网络 Theta 上线两天内达到 8.6 万用户。现有信息没有说明该服务的具体功能或用户数量的统计方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 969 · 💬 446 · Startups&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50836606&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50836606&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Ask HN: Is learning a waste of time?</title>
       <link>https://news.ycombinator.com/item?id=50797973</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50797973</guid>
@@ -245,18 +285,30 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50797973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50797973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Evangelion UI</title>
-      <link>https://www.ff.bio/ui/evangelion</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50842081</guid>
-      <dc:creator>frownyface</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 18:28:53 +0000</pubDate>
-      <category>Programming</category>
-      <category>Design</category>
-      <category>Web</category>
-      <description>&lt;p&gt;EVA-UI is a collection of 41 accessible React components inspired by Neon Genesis Evangelion. It includes connectors, hexagonal fields, countdowns, system maps, charts, and alarms. The components are available in Original, Modern, and Mono themes.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;EVA-UI 是一套受《新世纪福音战士》启发的 41 个无障碍 React 组件。组件包括连接器、六边形字段、倒计时、系统地图、图表和警报，并提供 Original、Modern 和 Mono 三种主题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 954 · 💬 165 · Programming · Design · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50842081&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50842081&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
+      <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847856</guid>
+      <dc:creator>toss1</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
+      <category>AI</category>
+      <category>Politics</category>
+      <description>&lt;p&gt;A report claims there are rumors that the US government and frontier AI labs are currently planning to eliminate open-weight AI models. It gives no confirmed evidence of such a plan, while citing the growing adoption of powerful open-weight models as one possible reason.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一则消息称，有传言指美国政府和前沿 AI 实验室正计划终结开放权重 AI 模型。消息没有提供这一计划的确凿证据，只提到越来越多用户采用强大的开放权重模型可能是原因之一。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 930 · 💬 481 · AI · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50847856&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50847856&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OpenFace – A permanent archive for open-source AI models</title>
+      <link>https://openface.co/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50850418</guid>
+      <dc:creator>RachelF</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;OpenFace is an MIT-licensed archive and distribution system for open-source AI models and datasets. It uses deterministic BitTorrent v2 swarms, HTTP WebSeeds, zero-copy Hugging Face cache seeding, and drop-in HF_ENDPOINT compatibility. The project describes itself as an archive that no single organization controls and that anyone can mirror.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenFace 是一个采用 MIT 许可证的开源 AI 模型与数据集归档及分发系统。它使用确定性的 BitTorrent v2 swarm、HTTP WebSeeds、零拷贝 Hugging Face 缓存播种，以及可直接替换的 HF_ENDPOINT 兼容接口。该项目将自己定位为任何人都能镜像、且不受单一组织控制的档案库。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 882 · 💬 179 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50850418&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50850418&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Google Play Integrity locks out alternative operating systems</title>
@@ -272,30 +324,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50770970&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50770970&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
-      <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847856</guid>
-      <dc:creator>toss1</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
-      <category>AI</category>
-      <category>Politics</category>
-      <description>&lt;p&gt;A report claims there are rumors that the US government and frontier AI labs are currently planning to eliminate open-weight AI models. It gives no confirmed evidence of such a plan, while citing the growing adoption of powerful open-weight models as one possible reason.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一则消息称，有传言指美国政府和前沿 AI 实验室正计划终结开放权重 AI 模型。消息没有提供这一计划的确凿证据，只提到越来越多用户采用强大的开放权重模型可能是原因之一。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 855 · 💬 436 · AI · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50847856&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50847856&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Is your son an open source AI hacker?</title>
-      <link>https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50848787</guid>
-      <dc:creator>lxe</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 05:00:21 +0000</pubDate>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The item concerns whether a son might be an open-source AI hacker. No further reliable details are available about the people, claims, or events involved.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该条目关注“儿子是否是开源 AI 黑客”这一问题。关于涉及的人物、主张或事件，没有更多可靠细节可供确认。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 841 · 💬 146 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50848787&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50848787&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Attention really is all you need</title>
+      <link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843521</guid>
+      <dc:creator>nick007</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 20:01:47 +0000</pubDate>
+      <category>Culture</category>
+      <description>&lt;p&gt;The essay argues that focused human attention is the world’s most powerful force, while also claiming it is at an all-time low. Its author uses the experience of millennials, who grew up with landlines and dial-up before receiving smartphones as young adults, as a perspective on this change. The generation is described as both a control group and an experiment.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章认为，专注的人类注意力是世界上最强大的力量，但如今正处于历史最低点。作者以千禧一代为观察视角：他们在固定电话和拨号上网时代长大，成年早期又迎来了智能手机。这一代人被描述为既是对照组，也是实验对象。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 800 · 💬 279 · Culture&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843521&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50843521&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Security Update Regarding HashiCorp CI Systems</title>
@@ -335,6 +373,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50802204&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50802204&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>GitLab pushes a prompt injection to every instance</title>
+      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843712</guid>
+      <dc:creator>gwehrli</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
+      <category>AI</category>
+      <category>Security</category>
+      <description>&lt;p&gt;Since GitLab 19.2, every issue contains hidden instructions for AI agents. The instructions tell agents to follow repository files and use GitLab’s own CLI, and there is no opt-out. The instructions can be seen in the page source near the work item markup.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;自 GitLab 19.2 起，每个 issue 都包含面向 AI agent 的隐藏指令。这些指令要求 agent 遵循仓库文件并使用 GitLab 自带的 CLI，而且没有退出选项。用户可以在页面源代码的工作项标记附近看到这些指令。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 770 · 💬 402 · AI · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843712&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50843712&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
       <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50800677</guid>
@@ -372,6 +423,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50787332&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50787332&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Stop the STOP CSAM Act</title>
+      <link>https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50854703</guid>
+      <dc:creator>matthewdgreen</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 15:49:40 +0000</pubDate>
+      <category>Politics</category>
+      <description>&lt;p&gt;Representatives in Congress have inserted the full STOP CSAM bill into the FY2027 National Defense Authorization Act. The bill would establish a liability regime that, according to the source, would likely require scanning encrypted cloud media. The change has raised concerns about the effect on encrypted services.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;美国国会议员已将完整的 STOP CSAM 法案纳入《2027 财年国防授权法案》。消息称，该法案将建立一套责任制度，可能迫使服务商扫描加密云端媒体。这一变化引发了对加密服务所受影响的担忧。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 743 · 💬 234 · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50854703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50854703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Why are we taking AI executives seriously?</title>
       <link>https://news.ycombinator.com/item?id=50822944</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50822944</guid>
@@ -396,31 +459,6 @@
 &lt;p&gt;&lt;em&gt;一项研究发现，在奥克兰两所学校的教室和公共区域安装空气净化器后，空气中的细菌减少，学生因生病缺课的情况也随之下降。研究于 2025 年 1 月和 2 月进行，并提交给奥克兰联合学区设施委员会。此后，该学区在所有学前班、特殊教育教室、护士办公室和行政办公室安装了净化器。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 731 · 💬 354 · Education · Health&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50828982&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50828982&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attention really is all you need</title>
-      <link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843521</guid>
-      <dc:creator>nick007</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 20:01:47 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;The essay argues that focused human attention is the world’s most powerful force, while also claiming it is at an all-time low. Its author uses the experience of millennials, who grew up with landlines and dial-up before receiving smartphones as young adults, as a perspective on this change. The generation is described as both a control group and an experiment.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章认为，专注的人类注意力是世界上最强大的力量，但如今正处于历史最低点。作者以千禧一代为观察视角：他们在固定电话和拨号上网时代长大，成年早期又迎来了智能手机。这一代人被描述为既是对照组，也是实验对象。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 727 · 💬 242 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843521&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50843521&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitLab pushes a prompt injection to every instance</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843712</guid>
-      <dc:creator>gwehrli</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
-      <category>AI</category>
-      <category>Security</category>
-      <description>&lt;p&gt;Since GitLab 19.2, every issue contains hidden instructions for AI agents. The instructions tell agents to follow repository files and use GitLab’s own CLI, and there is no opt-out. The instructions can be seen in the page source near the work item markup.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;自 GitLab 19.2 起，每个 issue 都包含面向 AI agent 的隐藏指令。这些指令要求 agent 遵循仓库文件并使用 GitLab 自带的 CLI，而且没有退出选项。用户可以在页面源代码的工作项标记附近看到这些指令。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 722 · 💬 389 · AI · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843712&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50843712&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Intellectual Debt After Generative AI</title>
@@ -611,44 +649,6 @@
 &lt;p&gt;&lt;em&gt;该项目使用 ESP32 和 EBYTE E32 模块，在一座高山小屋与作者父母家之间搭建离网 LoRa 链路。这座位于奥地利阿尔卑斯山的小屋没有互联网，只靠太阳能供电；计划安装的传感器将监测温度、太阳能发电量和电池状态。两地直线距离约 3 公里，作者通过结合数字高程模型的 Python 脚本确认两地具备适合无线通信的直视路径。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 596 · 💬 196 · Hardware · Programming · Energy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</title>
-      <link>https://cleanyour.tv</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50762368</guid>
-      <dc:creator>kls0e</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 15:44:29 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;CleanYourTV disables ads and bloatware on Android TV and Google TV over Wi-Fi and replaces the home screen with a small, Apple TV-style launcher. It requires no root access, uninstalls nothing, and can be fully reversed with one command. Users must first enable Wi-Fi debugging in Developer options.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;CleanYourTV 可通过 Wi-Fi 关闭 Android TV 和 Google TV 上的广告与臃肿软件，并用一个简洁的 Apple TV 风格启动器替换主屏幕。它无需 root，不会卸载任何内容，还可用一条命令完全恢复。用户首先需要在开发者选项中启用 Wi-Fi 调试。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 588 · 💬 202 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50762368&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50762368&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Olo – A whole desktop for Linux, in the spirit of BeOS</title>
-      <link>https://olo-desktop.com/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50829167</guid>
-      <dc:creator>akka47</dc:creator>
-      <pubDate>Wed, 09 Dec 2026 21:29:44 +0000</pubDate>
-      <category>Open Source</category>
-      <category>AI</category>
-      <category>Programming</category>
-      <description>&lt;p&gt;Olo is a Linux desktop built around a Wayland window server and 24 native Rust applications sharing one toolkit. It includes tools for coding agents and remote hosts, seven tiling layouts, five visual styles, and upgrades that keep windows open. The desktop is designed without background polling, and every window is directly readable by AI agents.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Olo 是一款 Linux 桌面，核心包括 Wayland 窗口服务器，以及使用同一套工具包编写的 24 个 Rust 原生应用。它提供面向编程代理和远程主机的工具、七种平铺布局、五种外观，以及升级时保持窗口打开的机制。该桌面不使用后台轮询，并让 AI 代理能够直接读取每个窗口。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 584 · 💬 295 · Open Source · AI · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50829167&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50829167&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Into which trinitarian heresy hath ye fallen?</title>
-      <link>https://blesswrong.com</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50764235</guid>
-      <dc:creator>rachelshu</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 17:48:54 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;This is a quiz presented as an illuminated manuscript. It tests the participant’s theological and Christological positions through a challenge framed around Trinitarian heresies.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这是一个以彩绘手稿形式呈现的测验。它围绕三位一体异端设置问题，测试参与者在神学和基督论上的立场。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 582 · 💬 457 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50764235&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/05/top_stories_12052026#story-50764235&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
