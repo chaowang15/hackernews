@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 02:06:37 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 16:05:38 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -98,33 +98,6 @@
 &lt;p&gt;&lt;em&gt;六年前，一条 Hacker News 评论启发作者通过开放大学的一门课程开始学习数学。尽管作者当时全职工作，并已离开正规教育 15 年，仍不断完成后续课程，并于今年早些时候以优异成绩获得数学硕士学位。作者在相关文章中回顾了这段经历和所学主题。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1254 · 💬 158 · Education&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50798828&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50798828&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Your Attention Costs $100k</title>
-      <link>https://tornikeo.com/your-attention-costs-100k/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50772169</guid>
-      <dc:creator>tornikeo</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 10:41:53 +0000</pubDate>
-      <category>AI</category>
-      <category>Startups</category>
-      <description>&lt;p&gt;AI startups are paying agencies such as Doomers AI to orchestrate viral product launches on X. Four launches listed on Doomers AI's homepage as client work appeared to spread organically, but each was reportedly organized for $100,000, now increased to $200,000. The examples include screenshots, Hacker News threads, and published pricing, showing how paid promotion can resemble spontaneous virality.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;AI 初创公司正付费给 Doomers AI 等机构，在 X 上策划病毒式产品发布。Doomers AI 主页列出的四个客户发布项目看似自然走红，但据称每个项目都曾以 10 万美元的价格策划，如今价格已涨至 20 万美元。相关案例包含发布截图、Hacker News 讨论串和公开报价，展示了付费推广如何伪装成自然传播。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1237 · 💬 490 · AI · Startups&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50772169&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50772169&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
-      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50775641</guid>
-      <dc:creator>aghuang</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
-      <category>Security</category>
-      <category>Science</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Anthropic and OpenAI have issued a joint statement on recent advances in cryptography. The available material does not provide further details about the advances or the statement's conclusions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anthropic 和 OpenAI 就密码学领域的近期进展发表了联合声明。现有信息未提供这些进展或声明结论的更多细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1221 · 💬 816 · Security · Science · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50775641&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50775641&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Is your son an open source AI hacker?</title>
@@ -309,17 +282,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50854703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50854703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Google Play Integrity locks out alternative operating systems</title>
-      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50770970</guid>
-      <dc:creator>DeepLogin</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 06:44:19 +0000</pubDate>
-      <category>Security</category>
-      <category>Privacy</category>
-      <description>&lt;p&gt;Google deprecated the SafetyNet Attestation API in 2022 and fully shut it down in January 2025, replacing it with the Play Integrity API. Because Play Integrity relies on Google to certify devices, applications requiring MEETS_DEVICE_INTEGRITY or MEETS_STRONG_INTEGRITY are limited to operating systems Google permits. Those integrity tiers are also available only on devices running Android 13 or later.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 于 2022 年宣布弃用 SafetyNet Attestation API，并在 2025 年 1 月将其完全关闭，改用 Play Integrity API。由于 Play Integrity 依赖 Google 对设备进行认证，要求 MEETS_DEVICE_INTEGRITY 或 MEETS_STRONG_INTEGRITY 的应用只能运行在 Google 允许的操作系统上。这些完整性等级也仅适用于运行 Android 13 或更高版本的设备。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 867 · 💬 471 · Security · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50770970&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50770970&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>How Diplomats See the World</title>
+      <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
+      <dc:creator>jdjxicndkso</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 01:09:04 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Foreign Service. One example describes a colleague leaking a false claim to the press because it supported a narrative favored by influential political leaders. The account suggests that saying what powerful people want to hear can help an aspiring official gain access to partisan Washington.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章考察了美国外交部门内部刻意保持乏味的事实核查机制。文中举例称，一名同事向媒体泄露了虚假说法，因为该说法符合有影响力政治人物偏好的叙事。这个案例表明，迎合权势人物的说法可能帮助有志进入政界的人获得进入党派化华盛顿圈子的机会。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 820 · 💬 195 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50861500&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50861500&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Attention really is all you need</title>
@@ -435,18 +407,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50828982&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50828982&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Intellectual Debt After Generative AI</title>
-      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50757517</guid>
-      <dc:creator>theanonymousone</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 07:24:44 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;The essay asks who bears the cost when people and institutions stop cultivating genuine expertise. It uses Ward Cunningham’s 1992 analogy between shipping first-time code and going into technical debt as a starting point for considering the consequences of outsourcing intellectual work.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章追问，当个人和机构不再培养真正的专业能力时，代价将由谁承担。它以 Ward Cunningham 在 1992 年将首次交付代码比作陷入“技术债务”的类比为起点，思考将智力工作外包出去的后果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 716 · 💬 485 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50757517&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50757517&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Search smuggling: AI rigs its research to prove its point</title>
       <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50863065</guid>
@@ -512,18 +472,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50797510&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50797510&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Diplomats See the World</title>
-      <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
-      <dc:creator>jdjxicndkso</dc:creator>
-      <pubDate>Sat, 12 Dec 2026 01:09:04 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Foreign Service. One example describes a colleague leaking a false claim to the press because it supported a narrative favored by influential political leaders. The account suggests that saying what powerful people want to hear can help an aspiring official gain access to partisan Washington.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章考察了美国外交部门内部刻意保持乏味的事实核查机制。文中举例称，一名同事向媒体泄露了虚假说法，因为该说法符合有影响力政治人物偏好的叙事。这个案例表明，迎合权势人物的说法可能帮助有志进入政界的人获得进入党派化华盛顿圈子的机会。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 659 · 💬 173 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50861500&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50861500&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Qwen-SVG</title>
       <link>https://github.com/QwenLM/Qwen-SVG</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50837516</guid>
@@ -575,17 +523,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50856761&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50856761&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenSSH: &quot;switch default key type generated to ECDSA NISTP384&quot;</title>
-      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50772977</guid>
-      <dc:creator>throw0101d</dc:creator>
-      <pubDate>Sat, 05 Dec 2026 12:51:07 +0000</pubDate>
+      <title>I found re-used images in Alzheimer's papers</title>
+      <link>https://science.caseyhandmer.com/alzheimers/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50870018</guid>
+      <dc:creator>momentmaker</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 21:44:48 +0000</pubDate>
       <category>Programming</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;OpenSSH has a change titled “switch default key type generated to ECDSA NISTP384.” The change concerns the key type generated by default. The supplied project information provides no further details about its rationale or release status.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;OpenSSH 有一项名为“将默认生成的密钥类型切换为 ECDSA NISTP384”的变更。该变更涉及默认生成的密钥类型。现有信息未说明其具体原因或发布状态。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 626 · 💬 335 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50772977&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50772977&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;A science error discovery engine was applied to Alzheimer’s research after previously being used for astrophysics literature. With less than $100 in token costs, it found apparent image recycling in 17 of the 200 most-cited research groups examined. The author compares this with known correction and retraction rates and estimates that roughly 90% of research errors remain undiscovered.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者此前主要审查天体物理学文献，随后将科学错误发现引擎用于阿尔茨海默病研究。系统花费不到 100 美元的模型调用费用，就在检查的 200 个高被引研究团队中，有 17 个发现了疑似图像重复使用。作者根据已知的勘误和撤稿率估计，约 90% 的研究错误仍未被发现。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 619 · 💬 277 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50870018&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50870018&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cracking the cryptogram in a Zürich law firm's window</title>
@@ -612,18 +559,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810899&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810899&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Owls in Towels</title>
-      <link>https://owlsintowels.org/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50761662</guid>
-      <dc:creator>jjgreen</dc:creator>
-      <pubDate>Fri, 04 Dec 2026 14:55:21 +0000</pubDate>
-      <category>Science</category>
-      <description>&lt;p&gt;Wildlife rehabilitators wrap owls in fabric so they can weigh, treat, and feed them safely. The practice has also produced a large collection of photographs tagged #owlsintowels.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;野生动物救助人员会用布包住猫头鹰，以便为它们称重、治疗和喂食。这种做法还催生了大量带有 #owlsintowels 标签的照片。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 601 · 💬 57 · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50761662&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/06/top_stories_12062026#story-50761662&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Theta – A foundation model trained on neural network weights directly</title>
       <link>https://weightspacelabs.ai/theta/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50823377</guid>
@@ -648,6 +583,69 @@
 &lt;p&gt;&lt;em&gt;该项目使用 ESP32 和 EBYTE E32 模块，在一座高山小屋与作者父母家之间搭建离网 LoRa 链路。这座位于奥地利阿尔卑斯山的小屋没有互联网，只靠太阳能供电；计划安装的传感器将监测温度、太阳能发电量和电池状态。两地直线距离约 3 公里，作者通过结合数字高程模型的 Python 脚本确认两地具备适合无线通信的直视路径。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 596 · 💬 196 · Hardware · Programming · Energy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The abc conjecture [pdf]</title>
+      <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50867875</guid>
+      <dc:creator>asdfologist</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 18:11:14 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;A PDF preprint titled “The abc conjecture” is listed in OpenAI’s math repository. The supplied page provides no details about the proof or its verification.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenAI 的数学代码库中列出了一份题为《abc 猜想》的 PDF 预印本。现有页面没有提供该证明或其验证过程的细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 589 · 💬 552 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50867875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50867875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Bring back netbooks please</title>
+      <link>https://jetgirl.art/bring-back-netbooks-please/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50844197</guid>
+      <dc:creator>speckx</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 20:48:43 +0000</pubDate>
+      <category>Hardware</category>
+      <description>&lt;p&gt;The author argues that tablets and lightweight laptops displaced small netbooks, but left a niche unmet. They want a truly tiny laptop that fits in a purse or bag while providing a proper keyboard and a couple of USB ports. An iPad with a detachable keyboard is not considered an adequate substitute.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者认为，平板电脑和轻薄笔记本取代了小型上网本，却留下了一个尚未满足的细分需求。他希望有一台真正小巧、能放进手提包或背包，同时配备正规键盘和几个 USB 接口的笔记本。带可拆键盘的 iPad 并不能满足这一需求。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 587 · 💬 562 · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50844197&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50844197&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Olo – A whole desktop for Linux, in the spirit of BeOS</title>
+      <link>https://olo-desktop.com/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50829167</guid>
+      <dc:creator>akka47</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 21:29:44 +0000</pubDate>
+      <category>Open Source</category>
+      <category>AI</category>
+      <category>Programming</category>
+      <description>&lt;p&gt;Olo is a Linux desktop built around a Wayland window server and 24 native Rust applications sharing one toolkit. It includes tools for coding agents and remote hosts, seven tiling layouts, five visual styles, and upgrades that keep windows open. The desktop is designed without background polling, and every window is directly readable by AI agents.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Olo 是一款 Linux 桌面，核心包括 Wayland 窗口服务器，以及使用同一套工具包编写的 24 个 Rust 原生应用。它提供面向编程代理和远程主机的工具、七种平铺布局、五种外观，以及升级时保持窗口打开的机制。该桌面不使用后台轮询，并让 AI 代理能够直接读取每个窗口。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 584 · 💬 295 · Open Source · AI · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50829167&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50829167&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gemini Transcribe 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50841026</guid>
+      <dc:creator>acossta</dc:creator>
+      <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1 for long-form batch audio and real-time speech streaming. The models support dozens of languages, background noise on phone calls, and up to 1,000 custom terms for specialized vocabulary. Developers and businesses can access them through Google AI Studio and the Gemini API.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Google 发布了 Gemini Transcribe 1 和 Gemini Transcribe Live 1，分别面向长音频批量转写和实时语音流。两款模型支持数十种语言、电话中的背景噪声处理，以及最多 1,000 个自定义术语。开发者和企业可通过 Google AI Studio 与 Gemini API 使用它们。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 581 · 💬 294 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50841026&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50841026&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
+      <link>https://twitter.com/game00dev/status/2129709935953076495</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50788769</guid>
+      <dc:creator>bennydog224</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 22:53:09 +0000</pubDate>
+      <category>AI</category>
+      <description>&lt;p&gt;Claude Code reportedly prepares unsolicited feedback drafts for Anthropic by consuming the user’s own tokens. The behavior is described as occurring by default.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据称，Claude Code 默认会消耗用户自己的令牌，在未经提示的情况下为 Anthropic 准备反馈草稿。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 578 · 💬 162 · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50788769&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/07/top_stories_12072026#story-50788769&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
