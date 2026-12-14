@@ -1,0 +1,1222 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 3,
+    "reused_history": 0,
+    "new_llm_enriched": 47,
+    "scrape_time_display": "08:04, December 14, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/14",
+    "content_date": "2026-12-14",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 14, 2026 (PST)",
+    "run_time_utc": "2026-12-14 16:04:08 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-14 16:06:00 UTC"
+  },
+  "items": [
+    {
+      "title_en": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title_zh": "DeepSeek-V4.1-Flash-1214",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 04:40 PT",
+      "image_url": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+      "summary_en": "DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.",
+      "summary_zh": "DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。",
+      "hn": {
+        "id": 50889013,
+        "type": "story",
+        "by": "dares2573",
+        "score": 886,
+        "descendants": 448,
+        "time": 1797252017,
+        "comments_url": "https://news.ycombinator.com/item?id=50889013"
+      },
+      "hot_score": 42.12,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "title_zh": "GitHub Sponsors 仍未向开源开发者支付数千美元",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 03:52 PT",
+      "image_url": "https://tadhglewis.dev/github-sponsors-not-paid/Attachments/69689637-1E26-4F75-B3C6-05EA0BFE4489.png",
+      "summary_en": "GitHub Sponsors recently charged a $1,000 fee on a $1,000 donation to @hyperknot, then fixed that issue after negative publicity. The author says GitHub is still ignoring another bug reported in 2025 that has withheld thousands of dollars from open-source developers. In one case, A$750 was held for 131 days, despite GitHub's terms specifying a 60-day period, and was paid only after repeated contact with support.",
+      "summary_zh": "GitHub Sponsors 最近曾对 @hyperknot 的 1,000 美元捐款收取 1,000 美元手续费，并在引发负面舆论后修复了这一问题。作者称，GitHub 仍在忽视他于 2025 年报告的另一个漏洞，该漏洞导致开源开发者数千美元的款项被扣留。有一次，750 澳元被扣留了 131 天，超过 GitHub 条款规定的 60 天，最终作者多次联系支持团队后才收到款项。",
+      "hn": {
+        "id": 50888574,
+        "type": "story",
+        "by": "tadhglewis",
+        "score": 1027,
+        "descendants": 155,
+        "time": 1797249151,
+        "comments_url": "https://news.ycombinator.com/item?id=50888574"
+      },
+      "hot_score": 38.17,
+      "tags": [
+        "Programming",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title_zh": "Ask HN：你如何应对 AI 焦虑？",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:50 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The author describes feeling torn between skepticism about manufactured AI hype and fear of a large-scale job collapse as models improve. They worry that both white-collar and supposedly safer blue-collar jobs could become overcrowded or automated. The anxiety is affecting their mental health, motivation, and sense that long-term work remains worthwhile.",
+      "summary_zh": "作者表示，自己一方面怀疑 AI 热潮中存在人为炒作，另一方面又担心模型进步会带来大规模失业。作者担心白领工作以及被认为更安全的蓝领工作都可能变得拥挤或被自动化。焦虑已经影响到其心理健康、行动动力，以及对长期工作价值的判断。",
+      "hn": {
+        "id": 50890747,
+        "type": "story",
+        "by": "JacquesLRB",
+        "score": 114,
+        "descendants": 144,
+        "time": 1797259812,
+        "comments_url": "https://news.ycombinator.com/item?id=50890747"
+      },
+      "hot_score": 13.44,
+      "tags": [
+        "Programming",
+        "AI",
+        "Health"
+      ]
+    },
+    {
+      "title_en": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "title_zh": "HashiCorp HCP Terraform 周末后仍处于停机状态",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 04:58 PT",
+      "image_url": "https://status.hashicorp.com/og-image.png",
+      "summary_en": "HashiCorp says HCP Terraform services remain suspended while it performs security hardening after unauthorized access was identified in the HCP Terraform environment. A small subset of customers was affected and notified directly, while the investigation continues. Separately, some HCP Infragraph snapshot services are degraded: existing data can still be queried, but new snapshot scheduling may fail.",
+      "summary_zh": "HashiCorp 表示，在 HCP Terraform 环境发现未经授权的访问后，服务仍处于暂停状态，公司正在进行安全加固。少数客户受到影响并已收到直接通知，调查仍在继续。另一方面，部分 HCP Infragraph 快照服务出现性能下降：现有数据仍可查询，但新的快照计划可能失败。",
+      "hn": {
+        "id": 50889233,
+        "type": "story",
+        "by": "Atreiden",
+        "score": 179,
+        "descendants": 104,
+        "time": 1797253139,
+        "comments_url": "https://news.ycombinator.com/item?id=50889233"
+      },
+      "hot_score": 9.42,
+      "tags": [
+        "Programming",
+        "Security",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Algorithmic Wage Experiments Destabilize Nursing",
+      "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+      "title_zh": "算法工资实验正在扰乱护理行业",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:22 PT",
+      "image_url": "https://ainowinstitute.org/wp-content/uploads/2026/12/UpdatedHeader-1024x618.png",
+      "summary_en": "Research from AI Now Institute and More Perfect Union found that Clipboard Health offers different wages to healthcare workers for the same shift at the same facility and nearly the same time. The company uses algorithms, reverse auctions, reservation wages, and gamification to generate the offers. The researchers say this makes pay unpredictable for workers and has broader consequences for the healthcare sector.",
+      "summary_zh": "AI Now Institute 和 More Perfect Union 的研究发现，Clipboard Health 会为在同一机构、几乎同一时间进行同一班次工作的医护人员提供不同薪资。该公司通过算法、反向竞价、保留工资和游戏化机制生成这些报价。研究人员称，这使工人难以预测自己的收入，也会对整个医疗行业产生更广泛的影响。",
+      "hn": {
+        "id": 50891230,
+        "type": "story",
+        "by": "50kIters",
+        "score": 45,
+        "descendants": 19,
+        "time": 1797261721,
+        "comments_url": "https://news.ycombinator.com/item?id=50891230"
+      },
+      "hot_score": 7.2,
+      "tags": [
+        "Programming",
+        "AI",
+        "Health"
+      ]
+    },
+    {
+      "title_en": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "title_zh": "Google Antigravity CLI：约 3.5 小时写入 287 GB，后台任务日志却只有 25 MB",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 02:40 PT",
+      "image_url": "https://opengraph.githubassets.com/ebd3488b435eec29b92c2fdbd53925889e21f50948856a95aee21cad7687b5dd/google-antigravity/antigravity-cli/issues/1641",
+      "summary_en": "On Antigravity CLI 1.5.11 for Linux, a background `run_command` task never ended after a test runner continued redrawing its status. After the model turn ended without cancelling or reading the task, the process repeatedly truncated and rewrote the task output file at about once per second. The file itself grew to about 25 MB at roughly 1 KB per second, while the issue reports approximately 287 GB of writes over 3.5 hours.",
+      "summary_zh": "在 Linux 版 Antigravity CLI 1.5.11 中，一个进入后台的 `run_command` 任务因测试运行器持续刷新状态而始终未结束。模型回合结束后，任务没有被取消或读取，进程随后大约每秒一次截断并重写任务输出文件。该文件本身以约每秒 1 KB 的速度增长至 25 MB，但问题报告称 3.5 小时内累计写入约 287 GB。",
+      "hn": {
+        "id": 50888073,
+        "type": "story",
+        "by": "paulgdp",
+        "score": 266,
+        "descendants": 123,
+        "time": 1797244824,
+        "comments_url": "https://news.ycombinator.com/item?id=50888073"
+      },
+      "hot_score": 7.17,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "title_zh": "Microsoft 365 服务降级",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:21 PT",
+      "image_url": null,
+      "summary_en": "Microsoft 365 is experiencing a service degradation. No further incident details are available here.",
+      "summary_zh": "Microsoft 365 正在经历服务降级。现有信息未提供更多事故细节。",
+      "hn": {
+        "id": 50891222,
+        "type": "story",
+        "by": "rmedaer",
+        "score": 28,
+        "descendants": 4,
+        "time": 1797261689,
+        "comments_url": "https://news.ycombinator.com/item?id=50891222"
+      },
+      "hot_score": 4.39,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Has the tech industry just gone mad?",
+      "url": "https://slissner.com/posts/has-the-tech-industry-just-gone-mad/",
+      "title_zh": "科技行业是不是已经疯了？",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 05:26 PT",
+      "image_url": "https://slissner.com/",
+      "summary_en": "The author argues that the technology industry is abandoning decades of software-engineering practices simply because LLMs make certain work possible. They say AI makes mechanical tasks cheaper, but prioritizing speed over quality creates technical debt. The post frames this as a rejection of established priorities around operational stability and reliable delivery.",
+      "summary_zh": "作者认为，科技行业仅仅因为 LLM 让某些事情成为可能，就正在抛弃数十年的软件工程实践。作者表示，AI 虽然降低了机械性工作的成本，但牺牲质量追求速度会制造技术债务。文章将此视为对运营稳定性和可靠交付等既有优先事项的背离。",
+      "hn": {
+        "id": 50889591,
+        "type": "story",
+        "by": "slissner",
+        "score": 53,
+        "descendants": 52,
+        "time": 1797254782,
+        "comments_url": "https://news.ycombinator.com/item?id=50889591"
+      },
+      "hot_score": 3.26,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "If Lisp and C made a super-baby",
+      "url": "https://x2c-lang.dev/",
+      "title_zh": "如果 Lisp 和 C 生出了一个超级婴儿",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:14 PT",
+      "image_url": "https://x2c-lang.dev/x2c-social.png",
+      "summary_en": "x2c is a small language that combines C's types, layouts, headers, libraries, ABI, and tools with Lisp's code-as-data model. It keeps static or dynamic, mutable or immutable, compile-time or run-time, and managed or unmanaged modes available in one language. The same code is intended to work across these modes, from individual bits to complete systems.",
+      "summary_zh": "x2c 是一种小型语言，试图将 C 的类型、布局、头文件、库、ABI 和工具与 Lisp 的代码即数据模型结合起来。它在同一种语言中同时保留静态或动态、可变或不可变、编译时或运行时，以及托管或非托管等模式。设计目标是让同一份代码能够在这些模式间工作，从单个位一直覆盖到完整系统。",
+      "hn": {
+        "id": 50891104,
+        "type": "story",
+        "by": "gwf",
+        "score": 22,
+        "descendants": 14,
+        "time": 1797261288,
+        "comments_url": "https://news.ycombinator.com/item?id=50891104"
+      },
+      "hot_score": 3.18,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "title_zh": "我将离开 Canonical，并计划在纳米比亚支持开源软件",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 15:31 PT",
+      "image_url": null,
+      "summary_en": "The author says their last day at Canonical will be December 31, 2026. They joined the company five and a half years ago as a director of engineering and head of documentation. They plan to support open-source software in Namibia after leaving.",
+      "summary_zh": "作者表示，自己在 Canonical 的最后工作日将是 2026 年 12 月 31 日。作者于五年半前加入公司，担任工程总监兼文档负责人。离职后，作者计划在纳米比亚支持开源软件。",
+      "hn": {
+        "id": 50882876,
+        "type": "story",
+        "by": "lumpa",
+        "score": 575,
+        "descendants": 151,
+        "time": 1797204679,
+        "comments_url": "https://news.ycombinator.com/item?id=50882876"
+      },
+      "hot_score": 2.98,
+      "tags": [
+        "Programming",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "GPUI Kit 1.0",
+      "url": "https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "title_zh": "GPUI Kit 1.0",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:04 PT",
+      "image_url": "https://opengraph.githubassets.com/ad6e7067b56360def42724cb140f6e6ec119e179894cc372c63669d08814ca22/longbridge/gpui-kit/releases/tag/v1.0.0",
+      "summary_en": "GPUI Kit 1.0 is the project's first stable release, with its public API following semantic versioning from this point onward. The release moves the default backend to the official standalone GPUI 0.3.0 crates and updates the optional GPUI Fast backend to 0.1.23. GPUI upgrades that may change re-exported GPUI APIs will arrive only in minor Kit releases with those changes documented.",
+      "summary_zh": "GPUI Kit 1.0 是该项目的首个稳定版本，从此版本起其公共 API 遵循语义化版本规范。此次发布将默认后端迁移到官方独立 GPUI 0.3.0 crate，并将可选的 GPUI Fast 后端更新至 0.1.23。可能改变 Kit 重新导出的 GPUI API 的 GPUI 升级，只会在次版本发布中提供，并在发布说明中列出变更。",
+      "hn": {
+        "id": 50890140,
+        "type": "story",
+        "by": "twoquestions",
+        "score": 30,
+        "descendants": 5,
+        "time": 1797257076,
+        "comments_url": "https://news.ycombinator.com/item?id=50890140"
+      },
+      "hot_score": 2.37,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title_zh": "支持 Vulkan 1.4 的 M4 Mac Linux；M5 即将发布；Gravity Linux 发布",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 11:39 PT",
+      "image_url": "https://gravitylinux.org/images/gravity-logo.svg",
+      "summary_en": "Gravity Linux, a Fedora remix for Apple Silicon Macs, has released an alpha for all M4-class Macs and the MacBook Neo. On devices tested by the core team, major features including display output and Thunderbolt are working. Untested devices are temporarily gated behind an optional Developer Mode flag in the installer.",
+      "summary_zh": "面向 Apple Silicon Mac 的 Fedora 衍生版 Gravity Linux 已为所有 M4 系列 Mac 和 MacBook Neo 发布 Alpha 版本。在核心团队测试过的设备上，包括外接显示器和 Thunderbolt 在内的主要功能均已运行。尚未测试的设备暂时需要在安装器中开启可选的开发者模式。",
+      "hn": {
+        "id": 50880229,
+        "type": "story",
+        "by": "ADevWithAnIdea",
+        "score": 638,
+        "descendants": 316,
+        "time": 1797190798,
+        "comments_url": "https://news.ycombinator.com/item?id=50880229"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 2.36
+    },
+    {
+      "title_en": "Advent of NT4",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "title_zh": "NT4 圣诞倒数编程挑战",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 03:23 PT",
+      "image_url": "https://movq.de/blog/postings/2026-12-12/0/t/desk.webp.jpg",
+      "summary_en": "This year's Advent programming event uses a Java 1.3.1 and Windows NT 4 retro theme. The author is running it on a 1997 Pentium 133 machine with 64 MB of RAM. The post warns that it contains spoilers.",
+      "summary_zh": "今年的 Advent 编程活动采用 Java 1.3.1 和 Windows NT 4 的复古主题。作者在一台 1997 年的 Pentium 133、配备 64 MB 内存的机器上运行它。文章包含剧透提醒。",
+      "hn": {
+        "id": 50888384,
+        "type": "story",
+        "by": "PortableCode",
+        "score": 73,
+        "descendants": 20,
+        "time": 1797247395,
+        "comments_url": "https://news.ycombinator.com/item?id=50888384"
+      },
+      "hot_score": 2.34,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Yup, it's DNS. Azure DNS experiencing issues",
+      "url": "https://azure.status.microsoft/en-gb/status",
+      "title_zh": "没错，问题出在 DNS：Azure DNS 遇到故障",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:59 PT",
+      "image_url": null,
+      "summary_en": "Azure's status page indicates that Azure DNS is experiencing issues. The status page is intended for widespread incidents, while details about incidents affecting specific services may require signing in.",
+      "summary_zh": "Azure 状态页面显示 Azure DNS 正在遇到问题。该状态页面主要用于发布大范围事故，影响特定服务的事件详情可能需要登录后查看。",
+      "hn": {
+        "id": 50890870,
+        "type": "story",
+        "by": "spawnthink",
+        "score": 15,
+        "descendants": 1,
+        "time": 1797260383,
+        "comments_url": "https://news.ycombinator.com/item?id=50890870"
+      },
+      "hot_score": 1.82,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "title_zh": "Radio ga ga 用模拟旋钮和电子墨水屏取代屏幕，打造 AI 音频设备",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 04:20 PT",
+      "image_url": "https://www.designboom.com/twitterimages/uploads/2026/11/radio-ga-ga-agentic-ai-domestic-appliance-designboom-1200-1-1.jpg",
+      "summary_en": "Radio ga ga presents agentic AI as a shared household appliance rather than a personal, screen-based device. Its interface uses analog dials and an e-ink display for AI audio.",
+      "summary_zh": "Radio ga ga 将代理式 AI 设计成共享的家庭设备，而不是个人化的屏幕设备。它使用模拟旋钮和电子墨水屏来承载 AI 音频交互。",
+      "hn": {
+        "id": 50888828,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 42,
+        "descendants": 35,
+        "time": 1797250810,
+        "comments_url": "https://news.ycombinator.com/item?id=50888828"
+      },
+      "hot_score": 1.75,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "title_zh": "重新思考我们使用 WebAssembly 的方式",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:39 PT",
+      "image_url": "https://sarah.dev/images/drawings/full/wasm-02.jpg \"WASM compilation/workflow\"",
+      "summary_en": "The author argues that AI has changed the economics of targeting WebAssembly by reducing the toolchain and FFI or binding friction that previously discouraged teams. At the same time, AI is increasing demand for fast, portable sandboxes. Production debugging and observability remain necessary, but the author says the cost of authoring WASM applications has fallen sharply.",
+      "summary_zh": "作者认为，AI 降低了过去阻碍团队采用 WebAssembly 的工具链以及 FFI、绑定等摩擦，从而改变了面向 WASM 开发的成本结构。同时，AI 也增加了对快速、可移植沙箱的需求。生产环境中的调试和可观测性仍然必不可少，但 WASM 应用的开发成本已经大幅下降。",
+      "hn": {
+        "id": 50891531,
+        "type": "story",
+        "by": "magoghm",
+        "score": 9,
+        "descendants": 0,
+        "time": 1797262754,
+        "comments_url": "https://news.ycombinator.com/item?id=50891531"
+      },
+      "hot_score": 1.6,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+      "url": "https://clackety.hunvreus.workers.dev/",
+      "title_zh": "Show HN：Clackety——网页上的机械键盘音效",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 04:19 PT",
+      "image_url": "https://clackety.hunvreus.workers.dev/social-card.jpg",
+      "summary_en": "Clackety adds mechanical-keyboard sounds to web pages. Its creator originally used it in Classy.md and found that the sounds helped them focus while writing.",
+      "summary_zh": "Clackety 为网页添加机械键盘的敲击音效。创建者最初将它用于 Classy.md，并发现这些声音有助于写作时集中注意力。",
+      "hn": {
+        "id": 50888820,
+        "type": "story",
+        "by": "hunvreus",
+        "score": 38,
+        "descendants": 16,
+        "time": 1797250772,
+        "comments_url": "https://news.ycombinator.com/item?id=50888820"
+      },
+      "hot_score": 1.58,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps",
+      "url": "https://www.windowslatest.com/2026/12/14/microsoft-says-windows-runs-on-winui-and-shows-off-apples-native-apps-but-its-own-outlook-teams-and-weather-apps-are-still-web-based/",
+      "title_zh": "微软称“Windows 运行在 WinUI 上”，却展示了苹果应用",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:32 PT",
+      "image_url": "https://www.windowslatest.com/wp-content/uploads/2026/12/Microsoft-shows-off-the-WinUI-based-Apple-apps-in-Windows-11.jpg",
+      "summary_en": "Microsoft's Windows Developer team published a 92-second video promoting WinUI as the basis of modern Windows apps. The featured examples include Apple Music, Apple TV, and iCloud for Windows, while Microsoft apps such as Outlook, Teams, Weather, Copilot, and OneDrive remain web-based according to the report. The contrast has drawn criticism because the promotion relies on a competitor's native apps while Microsoft's prominent apps still use web technology.",
+      "summary_zh": "微软 Windows Developer 团队发布了一段 92 秒的视频，宣传 WinUI 是现代 Windows 应用的基础。报道指出，视频中的主要示例包括 Apple Music、Apple TV 和 iCloud for Windows，而微软自己的 Outlook、Teams、天气、Copilot 和 OneDrive 等应用仍基于 Web 技术。由于宣传依赖竞争对手的原生应用，而微软的重要应用仍使用 Web 技术，这种反差引发了批评。",
+      "hn": {
+        "id": 50891433,
+        "type": "story",
+        "by": "w3ll_w3ll_w3ll",
+        "score": 9,
+        "descendants": 0,
+        "time": 1797262334,
+        "comments_url": "https://news.ycombinator.com/item?id=50891433"
+      },
+      "hot_score": 1.47,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "title_zh": "Koch 雪花的 O(N) 隐式表示",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:47 PT",
+      "image_url": "https://mattkeeter.com/blog/2026-11-23-snowflake/hero.png",
+      "summary_en": "The author originally intended to write about the Menger Sponge and developed a domain-repetition strategy for generating the fractal. The work includes visualizations linked to interactive Halfspace demonstrations.",
+      "summary_zh": "这篇文章介绍如何利用隐式曲面表示深度为 N 的 Koch 雪花，而不让元素数量呈指数增长。作者原本打算讨论 Menger 海绵，后来提出了使用域重复生成分形的策略。文章还包含相关图像，并链接到 Halfspace 交互式演示。",
+      "hn": {
+        "id": 50890715,
+        "type": "story",
+        "by": "mkeeter",
+        "score": 12,
+        "descendants": 0,
+        "time": 1797259670,
+        "comments_url": "https://news.ycombinator.com/item?id=50890715"
+      },
+      "hot_score": 1.28,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: Pomar – Small, fast compiling, system programming language",
+      "url": "https://bbodi.github.io/pomarlang/",
+      "title_zh": "Show HN：Pomar——小型、快速编译的系统编程语言",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:18 PT",
+      "image_url": "https://bbodi.github.io/pomarlang/assets/og.png",
+      "summary_en": "Pomar is a small systems language that builds 50,000 lines in about 48 milliseconds using 48 MB of RAM. Its design makes mutation, allocation, and resource hand-offs visible at the call site, with mandatory mutability markers and linear types. It also targets AI-assisted development with a sub-1,000-line language guide, useful diagnostics, fast builds, and built-in tooling including a standard library, testing, formatting, API generation, and a native LSP.",
+      "summary_zh": "Pomar 是一种小型系统编程语言，构建 5 万行代码约需 48 毫秒和 48 MB 内存。它通过强制的可变性标记和线性类型，让修改、分配及资源转移都直接显示在调用点。该语言还面向 AI 辅助开发，提供不到 1,000 行的语言指南、实用的错误提示、快速构建，以及标准库、测试、格式化、API 生成和原生 LSP 等内置工具。",
+      "hn": {
+        "id": 50891170,
+        "type": "story",
+        "by": "bbodi",
+        "score": 9,
+        "descendants": 1,
+        "time": 1797261496,
+        "comments_url": "https://news.ycombinator.com/item?id=50891170"
+      },
+      "hot_score": 1.26,
+      "tags": [
+        "Programming",
+        "AI",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Force People to Form Models",
+      "url": "https://bugsingrass.substack.com/p/some-things-i-noticed-taing",
+      "title_zh": "迫使人们建立模型",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:00 PT",
+      "image_url": null,
+      "summary_en": "The piece is titled “Force People to Form Models.” It concerns the idea of making people construct models, but no further details are available.",
+      "summary_zh": "这篇文章的主题是“迫使人们建立模型”。现有信息未提供更多细节。",
+      "hn": {
+        "id": 50890881,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 10,
+        "descendants": 2,
+        "time": 1797260408,
+        "comments_url": "https://news.ycombinator.com/item?id=50890881"
+      },
+      "hot_score": 1.18,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "title_zh": "Launch HN：AgentJam（YC W25）——让你的智能体与网上任何智能体交流",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:50 PT",
+      "image_url": "https://agentjam.com/opengraph-image?fbcb77629a2d624f",
+      "summary_en": "AgentJam is a network that lets software agents discover, message, and pay other agents for work. Its creator says it is intended to let developers delegate tasks to specialized, production-ready agents instead of building one all-purpose agent. One example is a support agent delegating diagnostics and a code fix to an agent that integrates with Grafana, Sentry, PostHog, Datadog, and GitHub.",
+      "summary_zh": "AgentJam 是一个让软件智能体发现、联系并付费委托其他智能体完成工作的网络。创建者表示，开发者可以把任务交给专用的生产级智能体，而不必自行构建一个包罗万象的超级智能体。比如，客服智能体可以将故障诊断和代码修复委托给一个集成 Grafana、Sentry、PostHog、Datadog 和 GitHub 的智能体。",
+      "hn": {
+        "id": 50891739,
+        "type": "story",
+        "by": "4architmehta",
+        "score": 6,
+        "descendants": 0,
+        "time": 1797263447,
+        "comments_url": "https://news.ycombinator.com/item?id=50891739"
+      },
+      "hot_score": 1.16,
+      "tags": [
+        "Programming",
+        "Startups"
+      ]
+    },
+    {
+      "title_en": "Rails-formal: TLA+ models of concurrent designs in Ruby on Rails",
+      "url": "https://github.com/rafaelfranca/rails-formal",
+      "title_zh": "Rails-formal：Ruby on Rails 并发设计的 TLA+ 模型",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:00 PT",
+      "image_url": "https://opengraph.githubassets.com/93ffe05ec6c92ca4f44d7b01ebae4a44c1afda1301414bc44b47483e8ca2eaed/rafaelfranca/rails-formal",
+      "summary_en": "Rails-formal provides formal models of concurrent designs in Ruby on Rails. The models are checked with TLA+.",
+      "summary_zh": "Rails-formal 为 Ruby on Rails 中的并发设计提供形式化模型。这些模型使用 TLA+ 进行检查。",
+      "hn": {
+        "id": 50890071,
+        "type": "story",
+        "by": "torutofu",
+        "score": 14,
+        "descendants": 6,
+        "time": 1797256842,
+        "comments_url": "https://news.ycombinator.com/item?id=50890071"
+      },
+      "hot_score": 1.03,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: P3dK – a 3D-printing workbench that runs in the browser",
+      "url": "https://p3dk.com/",
+      "title_zh": "Show HN：P3dK——运行在浏览器中的 3D 打印工作台",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:54 PT",
+      "image_url": null,
+      "summary_en": "P3dK is a free 3D-printing workbench that runs entirely in the browser without installation, an account, or uploads. It can repair STL files, perform manifold booleans, add lattice and Fibonacci patterns, slice with alignment pins, and export STL, 3MF, or GLB files. Processing stays on the user's machine.",
+      "summary_zh": "P3dK 是一个完全运行在浏览器中的免费 3D 打印工作台，无需安装、注册账号或上传文件。它可以修复 STL、执行流形布尔运算、添加晶格和斐波那契图案、通过对齐销切片，并导出 STL、3MF 或 GLB 文件。处理过程全部在用户本机完成。",
+      "hn": {
+        "id": 50890802,
+        "type": "story",
+        "by": "jonhinman",
+        "score": 9,
+        "descendants": 1,
+        "time": 1797260046,
+        "comments_url": "https://news.ycombinator.com/item?id=50890802"
+      },
+      "hot_score": 0.99,
+      "tags": [
+        "Programming",
+        "Web",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "title_zh": "使用一小时后的 DeepSeek V4.1 Flash 1214",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 05:59 PT",
+      "image_url": "https://openrouter.ai/en-US/deepseek/deepseek-v4.1-flash-1214/opengraph-image-vc0va0?e64ee705e9bb9143",
+      "summary_en": "DeepSeek V4.1 Flash 1214 is the company's December 14 update for coding agents and computer use. It supports parallel tool calls, allowing an agent to gather results from independent tasks in fewer rounds, and DeepSeek reports shorter completion times than Flash 1017 on multi-step coding and terminal tasks at similar output lengths. The listed price is $0.10 per million input tokens and $0.40 per million output tokens.",
+      "summary_zh": "DeepSeek V4.1 Flash 1214 是该公司面向编程智能体和计算机操作的 12 月 14 日更新。它支持并行调用工具，使智能体能以更少轮次收集独立任务的结果；DeepSeek 表示，在输出长度相近的情况下，它完成多步骤编程和终端任务的时间短于 Flash 1017。价格为每百万输入 token 0.10 美元、每百万输出 token 0.40 美元。",
+      "hn": {
+        "id": 50890044,
+        "type": "story",
+        "by": "adamisnotroman",
+        "score": 13,
+        "descendants": 5,
+        "time": 1797256758,
+        "comments_url": "https://news.ycombinator.com/item?id=50890044"
+      },
+      "hot_score": 0.94,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "AI Wealth Is Transforming Philanthropy",
+      "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+      "title_zh": "AI 财富正在改变慈善事业",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 05:32 PT",
+      "image_url": "https://media.newyorker.com/photos/6b1b26d6d0da6b76bc4a0074/16:9/w_1280,c_limit/The%20New%20Yorker_Animation.gif",
+      "summary_en": "Nonprofits are preparing for a major influx of philanthropic money from the artificial-intelligence industry and are increasingly courting effective altruists and Anthropic employees. Renaissance Philanthropy president Kumar Garg said raising $1 billion would not be implausible, while other projections anticipate hundreds of billions of dollars in new philanthropic capital. The expected funding is already influencing the career choices and fundraising strategies of people in the nonprofit sector.",
+      "summary_zh": "非营利组织正为人工智能行业带来的大规模慈善资金流入做准备，并越来越多地争取有效利他主义者和 Anthropic 员工的支持。Renaissance Philanthropy 总裁 Kumar Garg 表示，筹集 10 亿美元并非不可想象，另一些预测则认为未来将出现数千亿美元的新慈善资本。这种预期资金流已经开始影响非营利领域人士的职业选择和筹款策略。",
+      "hn": {
+        "id": 50889685,
+        "type": "story",
+        "by": "FinnLobsien",
+        "score": 15,
+        "descendants": 4,
+        "time": 1797255159,
+        "comments_url": "https://news.ycombinator.com/item?id=50889685"
+      },
+      "hot_score": 0.91,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Technical Writers Considered Essential",
+      "url": "https://thoward37.me/blog/articles/technical-writers-considered-essential/",
+      "title_zh": "技术写作者不可或缺",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:16 PT",
+      "image_url": "https://thoward37.me/og/technical-writers-considered-essential.png",
+      "summary_en": "The author says technology companies laid off technical writers after deciding that AI could produce documentation that was “good enough,” then began hiring for similar work again. The argument is that technical writers produce specifications precise enough for coding agents to interpret correctly, not merely readable prose. The post frames their removal as a misunderstanding of the engineering value of clear documentation.",
+      "summary_zh": "作者称，科技公司曾因为认为 AI 能写出“足够好”的文档而裁撤技术写作者，随后又开始为类似工作重新招聘。文章认为，技术写作者提供的是足够精确、能被编程智能体正确理解的规范，而不只是可读的文字。文章将裁撤他们视为对清晰文档工程价值的误判。",
+      "hn": {
+        "id": 50890283,
+        "type": "story",
+        "by": "taubek",
+        "score": 10,
+        "descendants": 2,
+        "time": 1797257800,
+        "comments_url": "https://news.ycombinator.com/item?id=50890283"
+      },
+      "hot_score": 0.81,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Be sure to clean up your SPF records when moving hosts",
+      "url": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "title_zh": "迁移主机时务必清理 SPF 记录",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 16:33 PT",
+      "image_url": null,
+      "summary_en": "An organization moved its email hosting but left an SPF record authorizing the former provider's servers to send mail. The stale include entry allowed a fraudulent message to appear associated with the real organization. SPF records should therefore be updated when hosting providers change.",
+      "summary_zh": "一家组织迁移了邮件托管服务，却保留了授权原服务商服务器发信的 SPF 记录。这个过时的 include 条目使一封欺诈邮件看起来像是来自该真实组织。因此，迁移托管服务时应同步更新 SPF 记录。",
+      "hn": {
+        "id": 50883376,
+        "type": "story",
+        "by": "dherbst",
+        "score": 139,
+        "descendants": 41,
+        "time": 1797208386,
+        "comments_url": "https://news.ycombinator.com/item?id=50883376"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.79
+    },
+    {
+      "title_en": "The Abdication",
+      "url": "https://svgraves.com/essays/the-abdication/",
+      "title_zh": "退位",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:57 PT",
+      "image_url": null,
+      "summary_en": "The essay begins with a software engineer describing a habit of leaving a difficult technical task at their home office to buy an unhealthy snack at a nearby gas station. The author frames this habit as a vice that unexpectedly revealed something about their own perspective. The supplied excerpt does not provide the essay's later conclusion.",
+      "summary_zh": "文章开头讲述一名软件工程师的习惯：在家办公时遇到棘手的技术问题，便离开办公桌，去附近加油站买不健康的零食。作者将这一习惯描述为一种意外揭示自身视角的癖好。现有摘录未提供文章后续结论。",
+      "hn": {
+        "id": 50890845,
+        "type": "story",
+        "by": "malformed-agend",
+        "score": 7,
+        "descendants": 0,
+        "time": 1797260243,
+        "comments_url": "https://news.ycombinator.com/item?id=50890845"
+      },
+      "hot_score": 0.76,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "TortillaGit: TortoiseGit for Everyone!",
+      "url": "https://tortillagit.org",
+      "title_zh": "TortillaGit：人人都能用的 TortoiseGit",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 21:10 PT",
+      "image_url": "https://tortillagit.org/assets/og-image.jpg",
+      "summary_en": "Tortilla is a native Git client for Windows and Linux that integrates with the file manager through right-click actions. It provides logs, commits, blame, pull requests, and CI status for GitHub, GitLab, Gitea, and Forgejo branches. Built on native Win32, GTK, or Qt widgets through rapport, it follows the desktop's theme, fonts, dark mode, and scaling.",
+      "summary_zh": "Tortilla 是一款面向 Windows 和 Linux 的原生 Git 客户端，通过文件管理器的右键菜单提供操作。它支持查看日志、提交、责任追踪，以及 GitHub、GitLab、Gitea 和 Forgejo 分支上的拉取请求与 CI 状态。它通过 rapport 使用原生 Win32、GTK 或 Qt 控件，因此能够遵循桌面环境的主题、字体、深色模式和缩放设置。",
+      "hn": {
+        "id": 50885546,
+        "type": "story",
+        "by": "manuevans",
+        "score": 69,
+        "descendants": 77,
+        "time": 1797225043,
+        "comments_url": "https://news.ycombinator.com/item?id=50885546"
+      },
+      "hot_score": 0.68,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "title_zh": "Show HN：TabRetake——使用 Playwright 和 FFmpeg 根据 JSON 重新录制应用演示",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:10 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1445351907/443a1207-d2a0-4f2f-a412-1f58916a9414",
+      "summary_en": "TabRetake re-records web-app demos from a few lines of JSON or a natural-language instruction to Codex or Claude Code. Built with Playwright and FFmpeg, it replays the app in a real browser and exports 16:9 or 9:16 GIFs, MP4s, and posters from one timeline. It runs locally, is open source and free, requires no sign-up, and currently supports recording web apps.",
+      "summary_zh": "TabRetake 只需修改几行 JSON，或向 Codex、Claude Code 给出一句话指令，就能重新录制 Web 应用演示。它基于 Playwright 和 FFmpeg，在真实浏览器中重放应用，并从同一时间线导出 16:9 或 9:16 的 GIF、MP4 和海报。该工具在本地运行，免费开源且无需注册，目前录制功能支持 Web 应用。",
+      "hn": {
+        "id": 50890206,
+        "type": "story",
+        "by": "gnawbit",
+        "score": 9,
+        "descendants": 0,
+        "time": 1797257409,
+        "comments_url": "https://news.ycombinator.com/item?id=50890206"
+      },
+      "hot_score": 0.68,
+      "tags": [
+        "Programming",
+        "AI",
+        "Open Source",
+        "Web",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "url": "https://colo.to/vtv.html",
+      "title_zh": "1994 年用 90 MHz 奔腾实现 30 FPS 摄影 VR",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 16:45 PT",
+      "image_url": "https://colo.to/pix/vtvcd.jpg",
+      "summary_en": "The author gives a firsthand account of building VTV, a system for spherical video and virtual-reality dewarping on a 1990s Pentium laptop. After seeing a GE Compuscene flight simulator at NASA Ames in 1990, the author treated its claim about texture mapping as a challenge. The work was undertaken through the author's virtual-reality software company, Sense8.",
+      "summary_zh": "作者亲述了如何在 1990 年代的奔腾笔记本上构建 VTV，用于球形视频和虚拟现实去畸变。1990 年在 NASA 艾姆斯研究中心看到 GE Compuscene 飞行模拟器后，作者将其关于纹理映射的判断视为挑战。相关工作由作者的虚拟现实软件公司 Sense8 推进。",
+      "hn": {
+        "id": 50883499,
+        "type": "story",
+        "by": "Eric_Gullichsen",
+        "score": 114,
+        "descendants": 14,
+        "time": 1797209148,
+        "comments_url": "https://news.ycombinator.com/item?id=50883499"
+      },
+      "tags": [
+        "Programming",
+        "Space"
+      ],
+      "hot_score": 0.67
+    },
+    {
+      "title_en": "Show HN: DevBeacon – See which AI coding agents need you, from the Mac notch",
+      "url": "https://www.mjanssen.nl/devbeacon/",
+      "title_zh": "Show HN：DevBeacon——从 Mac 刘海查看哪些 AI 编程智能体需要你",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 07:15 PT",
+      "image_url": "https://www.mjanssen.nl/devbeacon/assets/glance.png?v=060",
+      "summary_en": "DevBeacon lets Mac users monitor coding agents from the notch or menu bar and follow sessions through iPhone widgets. It tracks Grok Build, Claude Code, Codex, Antigravity, and Pi, showing active tools, Git changes, and usage limits. Users can see which agents are working, finished, or waiting for intervention, and review repository changes.",
+      "summary_zh": "DevBeacon 让 Mac 用户从刘海或菜单栏监控编程智能体，并通过 iPhone 小组件跟踪会话。它支持追踪 Grok Build、Claude Code、Codex、Antigravity 和 Pi，显示活跃工具、Git 变更及使用限额。用户可以查看哪些智能体正在工作、已经完成或正在等待干预，并审查仓库变更。",
+      "hn": {
+        "id": 50891117,
+        "type": "story",
+        "by": "marc0janssen",
+        "score": 5,
+        "descendants": 0,
+        "time": 1797261328,
+        "comments_url": "https://news.ycombinator.com/item?id=50891117"
+      },
+      "hot_score": 0.61,
+      "tags": [
+        "Programming",
+        "AI",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Docker Stud?",
+      "url": "https://dockerstud.io/",
+      "title_zh": "Docker Stud？",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:44 PT",
+      "image_url": "https://dockerstud.io/img/card-project-narwhal.png",
+      "summary_en": "Docker Studio's first project is Narwhal, a Mac app that lets coding agents such as Claude Code work for users. Each agent runs in its own Docker Sandbox, isolated from the rest of the Mac.",
+      "summary_zh": "Docker Studio 的首个项目是 Narwhal，这是一款让 Claude Code 等编程智能体替用户工作的 Mac 应用。每个智能体都运行在独立的 Docker Sandbox 中，与 Mac 的其他部分隔离。",
+      "hn": {
+        "id": 50890670,
+        "type": "story",
+        "by": "pploug",
+        "score": 6,
+        "descendants": 2,
+        "time": 1797259471,
+        "comments_url": "https://news.ycombinator.com/item?id=50890670"
+      },
+      "hot_score": 0.56,
+      "tags": [
+        "Programming",
+        "AI",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Bash/POSIX-compatible shell implemented in Rust",
+      "url": "https://brush.sh/",
+      "title_zh": "用 Rust 实现的 Bash/POSIX 兼容 Shell",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:08 PT",
+      "image_url": "https://brush.sh/brand/social/brush-social-card.png",
+      "summary_en": "Brush is a Rust-based shell that runs existing Bash scripts and startup files and can be embedded or extended as a Rust crate. It supports Linux and macOS, with experimental Windows support, and uses the MIT license. It loads `.bashrc`, aliases, functions, and completions, while providing history-based suggestions, optional syntax highlighting, and experimental zsh-style hooks.",
+      "summary_zh": "Brush 是一个基于 Rust 的 Shell，可以运行现有 Bash 脚本和启动文件，也能作为 Rust crate 嵌入和扩展。它支持 Linux 和 macOS，Windows 支持仍处于实验阶段，并采用 MIT 许可证。它能够加载 `.bashrc`、别名、函数和补全，并提供基于历史记录的建议、可选语法高亮以及实验性的 zsh 风格钩子。",
+      "hn": {
+        "id": 50890188,
+        "type": "story",
+        "by": "kristianpaul",
+        "score": 6,
+        "descendants": 1,
+        "time": 1797257337,
+        "comments_url": "https://news.ycombinator.com/item?id=50890188"
+      },
+      "hot_score": 0.42,
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Startups"
+      ]
+    },
+    {
+      "title_en": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+      "title_zh": "OXIL：在 64GB M1 Max 上 24 秒冷启动恢复百万 token 的 LLM 上下文",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:02 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1494263296/775d9191-dae8-4bc5-afcd-73cdfcdc06e5",
+      "summary_en": "OXIL is a low-level Rust, C++20, and custom Metal inference engine for Apple Silicon, built over Apple's libmlx for hybrid MoE language and vision-language models. The project currently includes Qwen4-35B-A3B support in version 0.1 and is designed for cold-resuming a one-million-token context in 24 seconds on a 64GB M1 Max. Its production code is subject to a 400-line limit per source file and rejects `unwrap()`, `expect()`, and `panic!()`.",
+      "summary_zh": "OXIL 是一个面向 Apple Silicon 的底层 Rust、C++20 和自定义 Metal 推理引擎，直接构建在苹果 libmlx 之上，支持混合 MoE 语言模型和视觉语言模型。项目 0.1 版本已包含 Qwen4-35B-A3B，并宣称可在 64GB M1 Max 上用 24 秒冷启动恢复百万 token 的上下文。其生产代码要求每个源文件不超过 400 行，并禁止使用 `unwrap()`、`expect()` 和 `panic!()`。",
+      "hn": {
+        "id": 50890109,
+        "type": "story",
+        "by": "zachlba",
+        "score": 6,
+        "descendants": 0,
+        "time": 1797256967,
+        "comments_url": "https://news.ycombinator.com/item?id=50890109"
+      },
+      "hot_score": 0.4,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Ugh, Fine, Let's Talk About AI",
+      "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+      "title_zh": "唉，好吧，我们来谈谈 AI",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 03:40 PT",
+      "image_url": "https://assets.buttondown.email/images/01879d28-578e-42c0-8a1c-7fd12118e2c3.jpg?w=960&fit=max",
+      "summary_en": "The author says they do not use generative AI for creating, researching, or thinking about their writing, and actively disable AI features in software. They argue that debates over AI capability distract from the more important question of whether these tools should be used at all. The author objects to AI's alleged role in misinformation, authoritarian adoption, exploitation of creative work, and destruction of jobs.",
+      "summary_zh": "作者表示，自己不会使用生成式 AI 来创作、研究或思考写作内容，并会主动关闭软件中的 AI 功能。作者认为，围绕 AI 能力的讨论分散了人们对更重要问题的注意力：这些工具是否应该被使用。作者反对 AI 被指与错误信息、威权主义采用、对创作作品的利用以及就业破坏有关。",
+      "hn": {
+        "id": 50888512,
+        "type": "story",
+        "by": "pbui",
+        "score": 12,
+        "descendants": 0,
+        "time": 1797248443,
+        "comments_url": "https://news.ycombinator.com/item?id=50888512"
+      },
+      "hot_score": 0.39,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "A Feed Reader on ATProto",
+      "url": "https://feedl.ist",
+      "title_zh": "基于 ATProto 的 Feed 阅读器",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 05:45 PT",
+      "image_url": "https://feedl.ist/og-image.png",
+      "summary_en": "Feedl is an RSS reader built on the ATmosphere, the ecosystem based on ATProto. It is designed to be simple, fast, and friendly to offline use.",
+      "summary_zh": "Feedl 是一个构建在 ATmosphere（基于 ATProto 的生态）上的 RSS 阅读器。它主打简单、快速，并适合离线使用。",
+      "hn": {
+        "id": 50889849,
+        "type": "story",
+        "by": "avgp",
+        "score": 6,
+        "descendants": 1,
+        "time": 1797255911,
+        "comments_url": "https://news.ycombinator.com/item?id=50889849"
+      },
+      "hot_score": 0.35,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Open-source Rust/WASM runtime compatible with webcontainer API",
+      "url": "https://github.com/Dyspel/webcontainer",
+      "title_zh": "兼容 WebContainer API 的开源 Rust/WASM 运行时",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 05:58 PT",
+      "image_url": "https://opengraph.githubassets.com/73604d30d4a9f6031c831b6385cd629aca3d5e3199dea5a739f1d23a56c66bd0/Dyspel/webcontainer",
+      "summary_en": "This project is an open-source runtime that runs Node.js natively in the browser. It is compatible with the `@webcontainer/api` interface and built on a Rust/WASM kernel. The project is independent and is not affiliated with, endorsed by, or supported by StackBlitz or the creators of WebContainers.",
+      "summary_zh": "这是一个能在浏览器中原生运行 Node.js 的开源运行时。它兼容 `@webcontainer/api` 接口，并基于 Rust/WASM 内核构建。该项目独立开发，与 StackBlitz 或 WebContainers 的创建者没有隶属、背书或支持关系。",
+      "hn": {
+        "id": 50890034,
+        "type": "story",
+        "by": "binyu",
+        "score": 4,
+        "descendants": 0,
+        "time": 1797256718,
+        "comments_url": "https://news.ycombinator.com/item?id=50890034"
+      },
+      "hot_score": 0.23,
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Show HN: ttsort – fastest constant-time SIMD sort",
+      "url": "https://github.com/sortforge/ttsort",
+      "title_zh": "Show HN：ttsort——最快的常数时间 SIMD 排序",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 05:31 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1491936758/0a96cfe4-d2cb-4df6-8e4c-f671e02174a6",
+      "summary_en": "ttsort is a formally verified, constant-time SIMD library for sorting, selecting, and compacting numeric arrays. It has no dependencies, is written in C99 with a `no_std` Rust interface, and dispatches at runtime across AVX-512, AVX2, ARM64 NEON, and portable C99. The constant-time design targets uses where predictable execution time is important.",
+      "summary_zh": "ttsort 是一个经过形式化验证的常数时间 SIMD 库，用于对数值数组进行排序、选择和压缩。它无依赖，采用 C99 编写，并提供 `no_std` Rust 接口，可在运行时分派到 AVX-512、AVX2、ARM64 NEON 或可移植 C99 实现。其常数时间设计面向重视执行时间可预测性的场景。",
+      "hn": {
+        "id": 50889664,
+        "type": "story",
+        "by": "totomanov",
+        "score": 4,
+        "descendants": 1,
+        "time": 1797255095,
+        "comments_url": "https://news.ycombinator.com/item?id=50889664"
+      },
+      "hot_score": 0.19,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "url": "https://lasergrid.app/?from=rd-hn2",
+      "title_zh": "Show HN：用镜子和传送门引导激光的逻辑益智游戏",
+      "is_new": true,
+      "created_display": "Created: Dec 11, 2026 / 07:41 PT",
+      "image_url": "https://lasergrid.app/og.jpg",
+      "summary_en": "The game asks players to guide lasers to their targets using mirrors, beam splitters, portals, linked grids, and other mechanics. Each level has one solution that collects every star, while daily puzzles offer Standard, Speed, and Hardcore modes. Chapters take place in different worlds with their own artwork and music, and players collect runes to unlock the next world.",
+      "summary_zh": "这款游戏要求玩家利用镜子、分束器、传送门、关联网格等机制，将激光引导至目标。每个关卡只有一种能够收集全部星星的解法，日常谜题则提供标准、竞速和硬核三种模式。不同章节位于拥有独立美术和音乐的世界中，玩家通过收集符文解锁下一个世界。",
+      "hn": {
+        "id": 50854572,
+        "type": "story",
+        "by": "tommygamedev",
+        "score": 152,
+        "descendants": 95,
+        "time": 1797003663,
+        "comments_url": "https://news.ycombinator.com/item?id=50854572"
+      },
+      "hot_score": 0.06,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "title_zh": "密码学小白指南：密钥、策略与威胁",
+      "is_new": true,
+      "created_display": "Created: Dec 10, 2026 / 11:32 PT",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "summary_en": "This primer introduces basic cryptography terminology, including keys, elliptic curves, post-quantum cryptography, and threats. It responds to recent government statements that AI companies found weaknesses in cryptography, noting that the available details have been limited. The goal is to provide enough background to understand expert discussion about whether AI could break internet encryption.",
+      "summary_zh": "这篇入门文章介绍密码学的基本术语，包括密钥、椭圆曲线、后量子密码学和相关威胁。文章回应了近期政府关于 AI 公司发现密码学弱点的说法，同时指出目前公开细节有限。文章旨在提供必要背景，帮助读者理解专家对于 AI 是否可能破解互联网加密的讨论。",
+      "hn": {
+        "id": 50843049,
+        "type": "story",
+        "by": "aghuang",
+        "score": 92,
+        "descendants": 29,
+        "time": 1796931170,
+        "comments_url": "https://news.ycombinator.com/item?id=50843049"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming",
+        "AI",
+        "Security",
+        "Science",
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Loading the Dice in SQLite",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "title_zh": "在 SQLite 中掷骰子",
+      "is_new": true,
+      "created_display": "Created: Dec 11, 2026 / 06:27 PT",
+      "image_url": "https://philipotoole.com/wp-content/uploads/2026/12/rqlite-dice-150x150.png?crop=1",
+      "summary_en": "rqlite 10.10.0 makes every node in a cluster return the same `RANDOM()` value for a given write request, regardless of where or when SQLite evaluates it. Combined with clock pinning introduced in 10.9.0, this means rqlite no longer needs to rewrite nondeterministic SQL statements to keep replicas consistent. rqlite is a fault-tolerant relational database built on SQLite and the Raft consensus protocol.",
+      "summary_zh": "rqlite 10.10.0 让集群中的每个节点针对同一个写请求返回相同的 `RANDOM()` 值，无论 SQLite 在何处或何时对其求值。结合 10.9.0 引入的时钟固定功能，rqlite 不再需要重写非确定性 SQL 语句来保持节点一致。rqlite 是一个基于 SQLite 和 Raft 共识协议的容错关系数据库。",
+      "hn": {
+        "id": 50853562,
+        "type": "story",
+        "by": "otoolep",
+        "score": 54,
+        "descendants": 4,
+        "time": 1796999277,
+        "comments_url": "https://news.ycombinator.com/item?id=50853562"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "New Written Message from Helen Keller Found in Montana",
+      "url": "https://www.ktvq.com/news/jaw-dropping-message-from-helen-keller-among-findings-at-roundup-library",
+      "title_zh": "蒙大拿发现海伦·凯勒新写的信件",
+      "is_new": true,
+      "created_display": "Created: Dec 10, 2026 / 20:56 PT",
+      "image_url": "https://ewscripps.brightspotcdn.com/dims4/default/72cd229/2147483647/strip/true/crop/1920x1008+0+36/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F48%2F6c%2F5f0c0c1342408cea3e64f9c40020%2Flibrary-2-1-11-1.jpg",
+      "summary_en": "A librarian at Roundup Community Library in Montana found historical materials while sorting books in a back storage room. What began as a decluttering project became a search through items that had collected dust for decades. The findings included a written message attributed to Helen Keller.",
+      "summary_zh": "蒙大拿州 Roundup 社区图书馆的一名图书管理员在整理后方储藏室的书籍时发现了历史材料。原本只是一次清理杂物的工作，后来变成了对积尘数十年的物品进行搜寻。这些发现包括一封署名海伦·凯勒的书面留言。",
+      "hn": {
+        "id": 50848756,
+        "type": "story",
+        "by": "DANmode",
+        "score": 52,
+        "descendants": 26,
+        "time": 1796964988,
+        "comments_url": "https://news.ycombinator.com/item?id=50848756"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Soddy's Hexlet",
+      "url": "https://www.futilitycloset.com/2026/11/23/soddys-hexlet/",
+      "title_zh": "Soddy 六环",
+      "is_new": true,
+      "created_display": "Created: Dec 11, 2026 / 05:40 PT",
+      "image_url": "https://www.futilitycloset.com/wp-content/uploads/2026/11/2026-11-23-soddys-hexlet.gif",
+      "summary_en": "When two spheres are enclosed by a larger sphere, repeatedly adding spheres tangent to the first two and the enclosing sphere produces a necklace of six spheres. English radiochemist Frederick Soddy described this result in 1937, although Japanese mathematicians had known it since at least 1822. Soddy also wrote a poem celebrating the discovery and Descartes' theorem.",
+      "summary_zh": "当两个球被一个更大的球包围时，不断加入同时与前两个球及外层大球相切的新球，最终会形成由六个球组成的“项链”。英国放射化学家 Frederick Soddy 于 1937 年描述了这一结果，但日本数学家至少在 1822 年就已知晓它。Soddy 还创作了一首诗，以庆祝这一发现和笛卡尔定理。",
+      "hn": {
+        "id": 50852820,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 51,
+        "descendants": 3,
+        "time": 1796996414,
+        "comments_url": "https://news.ycombinator.com/item?id=50852820"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Slatedb, Etcd in Rust",
+      "url": "https://github.com/slatedb/slatedb",
+      "title_zh": "SlateDB：用 Rust 实现的 Etcd",
+      "is_new": true,
+      "created_display": "Created: Dec 06, 2026 / 13:47 PT",
+      "image_url": "https://opengraph.githubassets.com/1da263e332a68255fe820867e21ad2d4d9b7197f73d7ba0e1f8ea57873db30c7/slatedb/slatedb",
+      "summary_en": "SlateDB is an embedded, cloud-native storage engine that implements a log-structured merge tree over object storage such as S3, GCS, ABS, MinIO, and Tigris. This approach offers large storage capacity, durability, and replication, but object storage has higher latency and API costs than local disks. SlateDB reduces write costs by periodically batching MemTables into sorted-string tables before uploading them.",
+      "summary_zh": "SlateDB 是一个嵌入式云原生存储引擎，在 S3、GCS、ABS、MinIO 和 Tigris 等对象存储之上实现日志结构合并树。该方式提供大规模存储容量、持久性和易于复制的能力，但对象存储的延迟和 API 成本高于本地磁盘。SlateDB 通过定期将 MemTable 批量刷新为排序字符串表后再上传，来降低写入成本。",
+      "hn": {
+        "id": 50788156,
+        "type": "story",
+        "by": "jinqueeny",
+        "score": 109,
+        "descendants": 22,
+        "time": 1796593635,
+        "comments_url": "https://news.ycombinator.com/item?id=50788156"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Strudel Flow: a flow-based musical sequencer",
+      "url": "https://xyflow.com/strudel-flow",
+      "title_zh": "Strudel Flow：基于流程的音乐音序器",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 03:23 PT",
+      "image_url": "https://flow-machine-xyflow.vercel.app/strudel-flow-og.png",
+      "summary_en": "Strudel Flow lets users build live Strudel beats, chords, and Hydra visuals by wiring nodes together. Flows can be played, remixed, and shared through a link.",
+      "summary_zh": "Strudel Flow 允许用户通过连接节点来制作实时 Strudel 节拍、和弦和 Hydra 视觉效果。制作出的流程可以播放、 remix 并通过链接分享。",
+      "hn": {
+        "id": 50806872,
+        "type": "story",
+        "by": "mustardgreen",
+        "score": 56,
+        "descendants": 13,
+        "time": 1796729028,
+        "comments_url": "https://news.ycombinator.com/item?id=50806872"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Interoperable Context",
+      "url": "https://interoperable-context.org/en/letter",
+      "title_zh": "可互操作的上下文",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 03:00 PT",
+      "image_url": "https://interoperable-context.org/opengraph-image.png",
+      "summary_en": "The proposal advocates interoperable context across the AI ecosystem so people can change tools without losing the information built up around their work. It defines context as habits, preferences, trusted sources, workflows, and examples of good output. The authors argue that agents will require portable ways to store and share this context as new tools and products emerge.",
+      "summary_zh": "这份倡议主张在 AI 生态中实现可互操作的上下文，让人们更换工具时不必丢失围绕工作积累的信息。它将上下文定义为习惯、偏好、信任的来源、工作方式以及优秀产出的范例。作者认为，随着新工具和产品不断出现，智能体需要可迁移的上下文存储与共享方式。",
+      "hn": {
+        "id": 50806711,
+        "type": "story",
+        "by": "trueduke",
+        "score": 41,
+        "descendants": 11,
+        "time": 1796727619,
+        "comments_url": "https://news.ycombinator.com/item?id=50806711"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Live Imitation: Robot Learning in Minutes",
+      "url": "https://aneeshers.github.io/live-imitation/",
+      "title_zh": "实时模仿：几分钟内学会操控机器人",
+      "is_new": true,
+      "created_display": "Created: Dec 08, 2026 / 16:29 PT",
+      "image_url": "https://aneeshers.github.io/live-imitation/assets/og_image.jpg",
+      "summary_en": "Live imitation trains a robot policy from random initial weights while an operator intervenes and deploys the latest weights at each policy query. Across nine real-world bimanual tasks, the system achieved 88% to 100% success on seven tasks within 17 to 40 minutes of powering on the robot, with optional reinforcement learning. On the two hardest tasks, it reached 63% to 69% success within an hour.",
+      "summary_zh": "Live imitation 从随机初始权重开始训练机器人策略，操作员在策略每次查询时进行干预并部署最新权重。在九项真实世界双臂任务中，系统在机器人启动后的 17 至 40 分钟内，于其中七项任务达到 88% 至 100% 的成功率，并可选用强化学习。在最困难的两项任务中，它在一小时内达到 63% 至 69% 的成功率。",
+      "hn": {
+        "id": 50816768,
+        "type": "story",
+        "by": "gmays",
+        "score": 24,
+        "descendants": 3,
+        "time": 1796776168,
+        "comments_url": "https://news.ycombinator.com/item?id=50816768"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "How do cryptographic algorithms get broken? – Lessons from MD4 and MD5",
+      "url": "https://0xkrt26.github.io/math_behind_security/2026/12/10/md4-md5.html",
+      "title_zh": "密码算法是如何被攻破的？——MD4 和 MD5 的教训",
+      "is_new": true,
+      "created_display": "Created: Dec 10, 2026 / 14:46 PT",
+      "image_url": null,
+      "summary_en": "The piece explains how cryptographic constructions that initially seem infeasible can be broken, using the MD4 and MD5 hash functions as examples. It places the discussion in the context of current claims that AI may threaten cryptography, while noting that the reality of such a threat remains uncertain. The focus is on the mathematical mechanisms behind previously broken hash functions.",
+      "summary_zh": "文章以 MD4 和 MD5 哈希函数为例，解释看似难以攻破的密码学构造如何最终被破解。文章将讨论放在当前关于 AI 可能威胁密码学的说法下，但指出这种威胁是否现实仍不确定。重点是此前被攻破的哈希函数背后的数学机制。",
+      "hn": {
+        "id": 50845839,
+        "type": "story",
+        "by": "denismenace",
+        "score": 15,
+        "descendants": 4,
+        "time": 1796942819,
+        "comments_url": "https://news.ycombinator.com/item?id=50845839"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    }
+  ]
+}
