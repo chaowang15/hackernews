@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:06:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 02:07:20 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -36,6 +36,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852005&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50852005&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>DeepSeek-v4.1-Flash-1214</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50889013</guid>
+      <dc:creator>dares2573</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1887 · 💬 818 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889013&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50889013&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>GPT-6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857431</guid>
@@ -47,6 +59,19 @@
 &lt;p&gt;&lt;em&gt;GPT-6.3 Astra 被介绍为 OpenAI 的新模型。现有报道没有提供其能力、定价或发布时间的可靠细节。仅凭这些信息无法判断其具体影响。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1745 · 💬 995 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50857431&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50857431&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
+      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50888574</guid>
+      <dc:creator>tadhglewis</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 11:52:31 +0000</pubDate>
+      <category>Programming</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;GitHub Sponsors recently charged a $1,000 fee on a $1,000 donation to @hyperknot, then fixed that issue after negative publicity. The author says GitHub is still ignoring another bug reported in 2025 that has withheld thousands of dollars from open-source developers. In one case, A$750 was held for 131 days, despite GitHub's terms specifying a 60-day period, and was paid only after repeated contact with support.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;GitHub Sponsors 最近曾对 @hyperknot 的 1,000 美元捐款收取 1,000 美元手续费，并在引发负面舆论后修复了这一问题。作者称，GitHub 仍在忽视他于 2025 年报告的另一个漏洞，该漏洞导致开源开发者数千美元的款项被扣留。有一次，750 澳元被扣留了 131 天，超过 GitHub 条款规定的 60 天，最终作者多次联系支持团队后才收到款项。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1664 · 💬 261 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50888574&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50888574&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Ten years ago I asked HN for help</title>
@@ -164,6 +189,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50809071&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50809071&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Skydive</title>
+      <link>https://openai.com/index/meet-skydive/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50895017</guid>
+      <dc:creator>amima</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 19:02:44 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;OpenAI's Skydive lets ChatGPT see and operate a Mac in real time from the macOS desktop app. Users can give typed or voice instructions and watch the system carry them out, with claimed speeds of more than 10 times those of ChatGPT's existing computer-use capabilities. It presents natural-language commands as a direct interface for controlling a computer.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenAI 的 Skydive 可通过 macOS 桌面应用让 ChatGPT 实时查看并操作 Mac。用户可以用文字或语音下达指令，并观看系统执行；其速度据称超过 ChatGPT 现有电脑操作能力的 10 倍。它把自然语言指令变成了控制电脑的直接界面。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1067 · 💬 981 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50895017&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50895017&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Evangelion UI</title>
       <link>https://www.ff.bio/ui/evangelion</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50842081</guid>
@@ -189,19 +227,6 @@
 &lt;p&gt;&lt;em&gt;评论称，布鲁塞尔正试图将 Chat Control 永久写入法律。文章将这项措施描述为允许大规模扫描公民私人通信，并称社交媒体消息在输入时就已经受到扫描。文章认为，该提案将大幅扩大通信监控范围。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1044 · 💬 455 · Politics · Privacy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810882&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810882&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
-      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50888574</guid>
-      <dc:creator>tadhglewis</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 11:52:31 +0000</pubDate>
-      <category>Programming</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;GitHub Sponsors recently charged a $1,000 fee on a $1,000 donation to @hyperknot, then fixed that issue after negative publicity. The author says GitHub is still ignoring another bug reported in 2025 that has withheld thousands of dollars from open-source developers. In one case, A$750 was held for 131 days, despite GitHub's terms specifying a 60-day period, and was paid only after repeated contact with support.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;GitHub Sponsors 最近曾对 @hyperknot 的 1,000 美元捐款收取 1,000 美元手续费，并在引发负面舆论后修复了这一问题。作者称，GitHub 仍在忽视他于 2025 年报告的另一个漏洞，该漏洞导致开源开发者数千美元的款项被扣留。有一次，750 澳元被扣留了 131 天，超过 GitHub 条款规定的 60 天，最终作者多次联系支持团队后才收到款项。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1027 · 💬 155 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50888574&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50888574&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Stop the STOP CSAM Act</title>
@@ -256,6 +281,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50797973&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50797973&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>How Diplomats See the World</title>
+      <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
+      <dc:creator>jdjxicndkso</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 01:09:04 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Foreign Service. One example describes a colleague leaking a false claim to the press because it supported a narrative favored by influential political leaders. The account suggests that saying what powerful people want to hear can help an aspiring official gain access to partisan Washington.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;文章考察了美国外交部门内部刻意保持乏味的事实核查机制。文中举例称，一名同事向媒体泄露了虚假说法，因为该说法符合有影响力政治人物偏好的叙事。这个案例表明，迎合权势人物的说法可能帮助有志进入政界的人获得进入党派化华盛顿圈子的机会。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 944 · 💬 215 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50861500&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50861500&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847856</guid>
@@ -267,30 +304,6 @@
 &lt;p&gt;&lt;em&gt;一则消息称，有传言指美国政府和前沿 AI 实验室正计划终结开放权重 AI 模型。消息没有提供这一计划的确凿证据，只提到越来越多用户采用强大的开放权重模型可能是原因之一。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 930 · 💬 481 · AI · Politics&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50847856&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50847856&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How Diplomats See the World</title>
-      <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
-      <dc:creator>jdjxicndkso</dc:creator>
-      <pubDate>Sat, 12 Dec 2026 01:09:04 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Foreign Service. One example describes a colleague leaking a false claim to the press because it supported a narrative favored by influential political leaders. The account suggests that saying what powerful people want to hear can help an aspiring official gain access to partisan Washington.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章考察了美国外交部门内部刻意保持乏味的事实核查机制。文中举例称，一名同事向媒体泄露了虚假说法，因为该说法符合有影响力政治人物偏好的叙事。这个案例表明，迎合权势人物的说法可能帮助有志进入政界的人获得进入党派化华盛顿圈子的机会。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 897 · 💬 207 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50861500&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50861500&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>DeepSeek-v4.1-Flash-1214</title>
-      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50889013</guid>
-      <dc:creator>dares2573</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 886 · 💬 448 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889013&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50889013&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Attention really is all you need</title>
@@ -418,6 +431,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50870018&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50870018&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Permission received from Arm to keep running this site</title>
+      <link>https://arm.jonpalmisc.com/?date=20261214</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50894458</guid>
+      <dc:creator>tech234a</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 18:28:49 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A community site documenting the Armv8-A and Armv9-A architectures has received permission from Arm to remain online. The operator says a large community response to a takedown notice helped establish contact with the appropriate people at Arm. The site will continue providing independent architecture documentation.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一个记录 Armv8-A 和 Armv9-A 架构的社区网站获得了 Arm 的许可，可以继续运行。运营者表示，社区对下架通知的大规模回应帮助其联系到了 Arm 的相关人员。该网站将继续提供独立的架构文档。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 699 · 💬 80 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50894458&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50894458&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>They are vibecoding in the field</title>
       <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50797510</guid>
@@ -441,6 +466,18 @@
 &lt;p&gt;&lt;em&gt;Qwen-SVG 提出了一种完全以代码书写的统一表示，用于生成视觉、语言和音频内容。它试图让多模态表示变得明确、统一且可解释，而不是停留在隐含的潜在空间中。该项目针对的是符号、像素与音频波形之间的语义鸿沟。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 658 · 💬 91 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50837516&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50837516&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</title>
+      <link>https://gravitylinux.org/blog/m4-release/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50880229</guid>
+      <dc:creator>ADevWithAnIdea</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 19:39:58 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Gravity Linux, a Fedora remix for Apple Silicon Macs, has released an alpha for all M4-class Macs and the MacBook Neo. On devices tested by the core team, major features including display output and Thunderbolt are working. Untested devices are temporarily gated behind an optional Developer Mode flag in the installer.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;面向 Apple Silicon Mac 的 Fedora 衍生版 Gravity Linux 已为所有 M4 系列 Mac 和 MacBook Neo 发布 Alpha 版本。在核心团队测试过的设备上，包括外接显示器和 Thunderbolt 在内的主要功能均已运行。尚未测试的设备暂时需要在安装器中开启可选的开发者模式。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 654 · 💬 340 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50880229&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50880229&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>So all software is free as in money now?</title>
@@ -467,18 +504,6 @@
 &lt;p&gt;&lt;em&gt;随着欧洲对数字主权的关注升温，开源办公套件 LibreOffice 的下载量和捐款均大幅增长。文档基金会成员 Italo Vignoli 表示，原本长期稳定的增长在地缘政治担忧加剧的背景下意外提速。他将这一增长与人们对开源软件、开放标准和数字主权的兴趣上升联系起来。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 646 · 💬 275 · Open Source · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50827884&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50827884&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</title>
-      <link>https://gravitylinux.org/blog/m4-release/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50880229</guid>
-      <dc:creator>ADevWithAnIdea</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 19:39:58 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Gravity Linux, a Fedora remix for Apple Silicon Macs, has released an alpha for all M4-class Macs and the MacBook Neo. On devices tested by the core team, major features including display output and Thunderbolt are working. Untested devices are temporarily gated behind an optional Developer Mode flag in the installer.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;面向 Apple Silicon Mac 的 Fedora 衍生版 Gravity Linux 已为所有 M4 系列 Mac 和 MacBook Neo 发布 Alpha 版本。在核心团队测试过的设备上，包括外接显示器和 Thunderbolt 在内的主要功能均已运行。尚未测试的设备暂时需要在安装器中开启可选的开发者模式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 638 · 💬 316 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50880229&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50880229&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</title>
@@ -529,6 +554,19 @@
 &lt;p&gt;&lt;em&gt;这项研究分析了 3.1 千万亿个 token，以考察今年全球如何使用人工智能。其可视化图表按模型作者汇总 token 活动，每个点约代表 1.4 万亿个 token。报告将 token 使用量作为衡量 2026 年 AI 活动规模的指标。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 610 · 💬 196 · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810899&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810899&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I’m leaving Canonical and planning to support open source software in Namibia</title>
+      <link>https://vurt.org/articles/leaving-canonical/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50882876</guid>
+      <dc:creator>lumpa</dc:creator>
+      <pubDate>Sun, 13 Dec 2026 23:31:19 +0000</pubDate>
+      <category>Programming</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The author says their last day at Canonical will be December 31, 2026. They joined the company five and a half years ago as a director of engineering and head of documentation. They plan to support open-source software in Namibia after leaving.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者表示，自己在 Canonical 的最后工作日将是 2026 年 12 月 31 日。作者于五年半前加入公司，担任工程总监兼文档负责人。离职后，作者计划在纳米比亚支持开源软件。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 596 · 💬 162 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50882876&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50882876&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Theta – A foundation model trained on neural network weights directly</title>
@@ -595,19 +633,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50841026&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50841026&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>I’m leaving Canonical and planning to support open source software in Namibia</title>
-      <link>https://vurt.org/articles/leaving-canonical/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50882876</guid>
-      <dc:creator>lumpa</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 23:31:19 +0000</pubDate>
-      <category>Programming</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The author says their last day at Canonical will be December 31, 2026. They joined the company five and a half years ago as a director of engineering and head of documentation. They plan to support open-source software in Namibia after leaving.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者表示，自己在 Canonical 的最后工作日将是 2026 年 12 月 31 日。作者于五年半前加入公司，担任工程总监兼文档负责人。离职后，作者计划在纳米比亚支持开源软件。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 575 · 💬 151 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50882876&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50882876&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Critical Vulnerability Chain in TeamViewer Clients</title>
       <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50793983</guid>
@@ -618,32 +643,6 @@
 &lt;p&gt;&lt;em&gt;TeamViewer 客户端受到一条严重漏洞链的影响。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 574 · 💬 160 · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50793983&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/08/top_stories_12082026#story-50793983&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Statement from Cryptography Researchers</title>
-      <link>https://cryptography-letter.ai</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50852427</guid>
-      <dc:creator>johnwards</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 13:13:34 +0000</pubDate>
-      <category>AI</category>
-      <category>Science</category>
-      <category>Security</category>
-      <description>&lt;p&gt;The statement calls on Anthropic and OpenAI to provide the cryptography community with access to state-of-the-art models under narrow safeguards against misuse. It says the companies have introduced restrictions on using their models to investigate widely used cryptography after advances in AI exposed weaknesses in some cryptographic systems. The researchers argue that vulnerability research is essential to designing secure cryptography and protecting dependent systems.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这份声明呼吁 Anthropic 和 OpenAI 在采取严格防滥用措施的前提下，向密码学界提供先进模型的使用权限。声明称，人工智能进展暴露出部分密码系统的弱点后，两家公司限制了模型用于研究广泛使用的密码学技术。研究人员认为，寻找漏洞对于设计安全密码系统和保护相关系统都至关重要。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 566 · 💬 169 · AI · Science · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852427&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50852427&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Worst Car Rental Ever</title>
-      <link>http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843242</guid>
-      <dc:creator>lisper</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 19:44:36 +0000</pubDate>
-      <category>Business</category>
-      <description>&lt;p&gt;The author recounts renting a red 2024 Dodge Hornet plug-in hybrid from Avis in Seattle for a trip to Portland. The car had 47,208 miles and initially showed no mechanical problems. During a later drive near Timberline Lodge in Oregon, a serious incident occurred, though the supplied excerpt ends before describing it.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者讲述了从西雅图 Avis 租用一辆红色 2024 款 Dodge Hornet 插电式混合动力车前往波特兰的经历。这辆车当时行驶里程为 47,208 英里，起初没有表现出机械故障。后来在俄勒冈州 Timberline Lodge 附近驾车时发生了严重事件，但所提供的内容在描述该事件前结束。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 565 · 💬 330 · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843242&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50843242&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
