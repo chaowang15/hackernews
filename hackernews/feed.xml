@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:05:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:07:27 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -30,7 +30,7 @@
       <category>Programming</category>
       <description>&lt;p&gt;DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2281 · 💬 967 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2326 · 💬 997 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889013&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50889013&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -48,6 +48,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852005&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50852005&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Researcher releases iOS zero-day after no response from Apple</title>
+      <link>https://github.com/lostfnm/hotd0g</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50906571</guid>
+      <dc:creator>edent</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 16:03:32 +0000</pubDate>
+      <category>Programming</category>
+      <category>Security</category>
+      <category>Health</category>
+      <description>&lt;p&gt;A researcher released Hotd0g after Apple apparently failed to respond. The tool is described as a sandbox escape affecting iOS 15.0 through 27.3 RC, and it can read and write several system roots and data owned by the mobile user, excluding Keychain, TCC, and live Health data. The project identifies the issue as a zero-day that remains unfixed at the time of the excerpt.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名研究人员在苹果似乎未作回应后发布了 Hotd0g。该工具被描述为影响 iOS 15.0 至 27.3 RC 的沙箱逃逸漏洞，可读写多个系统根目录及 mobile 用户拥有的数据，但不包括 Keychain、TCC 和实时健康数据。项目说明称，截至摘录内容发布时，该问题仍是一个尚未修复的零日漏洞。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1799 · 💬 919 · Programming · Security · Health&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50906571&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50906571&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>GPT-6.3 Astra</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50857431</guid>
@@ -61,6 +75,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50857431&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50857431&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Skydive</title>
+      <link>https://openai.com/index/meet-skydive/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50895017</guid>
+      <dc:creator>amima</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 19:02:44 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;OpenAI's Skydive lets ChatGPT see and operate a Mac in real time from the macOS desktop app. Users can give typed or voice instructions and watch the system carry them out, with claimed speeds of more than 10 times those of ChatGPT's existing computer-use capabilities. It presents natural-language commands as a direct interface for controlling a computer.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenAI 的 Skydive 可通过 macOS 桌面应用让 ChatGPT 实时查看并操作 Mac。用户可以用文字或语音下达指令，并观看系统执行；其速度据称超过 ChatGPT 现有电脑操作能力的 10 倍。它把自然语言指令变成了控制电脑的直接界面。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1667 · 💬 1437 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50895017&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50895017&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
       <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50888574</guid>
@@ -72,19 +99,6 @@
 &lt;p&gt;&lt;em&gt;GitHub Sponsors 最近曾对 @hyperknot 的 1,000 美元捐款收取 1,000 美元手续费，并在引发负面舆论后修复了这一问题。作者称，GitHub 仍在忽视他于 2025 年报告的另一个漏洞，该漏洞导致开源开发者数千美元的款项被扣留。有一次，750 澳元被扣留了 131 天，超过 GitHub 条款规定的 60 天，最终作者多次联系支持团队后才收到款项。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1664 · 💬 261 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50888574&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50888574&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Skydive</title>
-      <link>https://openai.com/index/meet-skydive/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50895017</guid>
-      <dc:creator>amima</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 19:02:44 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;OpenAI's Skydive lets ChatGPT see and operate a Mac in real time from the macOS desktop app. Users can give typed or voice instructions and watch the system carry them out, with claimed speeds of more than 10 times those of ChatGPT's existing computer-use capabilities. It presents natural-language commands as a direct interface for controlling a computer.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;OpenAI 的 Skydive 可通过 macOS 桌面应用让 ChatGPT 实时查看并操作 Mac。用户可以用文字或语音下达指令，并观看系统执行；其速度据称超过 ChatGPT 现有电脑操作能力的 10 倍。它把自然语言指令变成了控制电脑的直接界面。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1579 · 💬 1353 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50895017&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50895017&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Nano Banana 3</title>
@@ -253,6 +267,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50861500&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50861500&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Permission received from Arm to keep running this site</title>
+      <link>https://arm.jonpalmisc.com/?date=20261214</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50894458</guid>
+      <dc:creator>tech234a</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 18:28:49 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A community site documenting the Armv8-A and Armv9-A architectures has received permission from Arm to remain online. The operator says a large community response to a takedown notice helped establish contact with the appropriate people at Arm. The site will continue providing independent architecture documentation.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一个记录 Armv8-A 和 Armv9-A 架构的社区网站获得了 Arm 的许可，可以继续运行。运营者表示，社区对下架通知的大规模回应帮助其联系到了 Arm 的相关人员。该网站将继续提供独立的架构文档。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 937 · 💬 113 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50894458&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50894458&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847856</guid>
@@ -266,16 +292,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50847856&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50847856&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Permission received from Arm to keep running this site</title>
-      <link>https://arm.jonpalmisc.com/?date=20261214</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50894458</guid>
-      <dc:creator>tech234a</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 18:28:49 +0000</pubDate>
+      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50899404</guid>
+      <dc:creator>bigwheels</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 00:41:50 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;A community site documenting the Armv8-A and Armv9-A architectures has received permission from Arm to remain online. The operator says a large community response to a takedown notice helped establish contact with the appropriate people at Arm. The site will continue providing independent architecture documentation.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一个记录 Armv8-A 和 Armv9-A 架构的社区网站获得了 Arm 的许可，可以继续运行。运营者表示，社区对下架通知的大规模回应帮助其联系到了 Arm 的相关人员。该网站将继续提供独立的架构文档。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 904 · 💬 106 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50894458&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50894458&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI</category>
+      <description>&lt;p&gt;OpenAI's GPT-6.3 Astra has been generally available for about 48 hours, but its abilities in 2D and 3D animation and modeling are already drawing attention. The author plans to share experiments and examine how the model achieves these results. These capabilities are presented as one of Astra's most impressive early strengths.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;OpenAI 的 GPT-6.3 Astra 上线约 48 小时，但其在二维、三维动画和建模方面的能力已经引起关注。作者将分享相关实验，并分析模型如何取得这些结果。这些能力被视为 Astra 早期最突出的优势之一。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 901 · 💬 429 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50899404&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50899404&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Attention really is all you need</title>
@@ -300,19 +327,6 @@
 &lt;p&gt;&lt;em&gt;HashiCorp 于 2026 年 12 月 5 日发现影响其持续集成系统的恶意活动。公司已展开调查并采取措施遏制相关活动，并于 12 月 8 日发布更新公告。目前调查仍在进行中。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 798 · 💬 347 · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50807594&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50807594&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
-      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50899404</guid>
-      <dc:creator>bigwheels</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 00:41:50 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;OpenAI's GPT-6.3 Astra has been generally available for about 48 hours, but its abilities in 2D and 3D animation and modeling are already drawing attention. The author plans to share experiments and examine how the model achieves these results. These capabilities are presented as one of Astra's most impressive early strengths.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;OpenAI 的 GPT-6.3 Astra 上线约 48 小时，但其在二维、三维动画和建模方面的能力已经引起关注。作者将分享相关实验，并分析模型如何取得这些结果。这些能力被视为 Astra 早期最突出的优势之一。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 793 · 💬 371 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50899404&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50899404&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</title>
@@ -414,7 +428,7 @@
       <category>DevOps</category>
       <description>&lt;p&gt;HashiCorp says HCP Terraform services remain suspended while it performs security hardening after unauthorized access was identified in the HCP Terraform environment. A small subset of customers was affected and notified directly, while the investigation continues. Separately, some HCP Infragraph snapshot services are degraded: existing data can still be queried, but new snapshot scheduling may fail.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;HashiCorp 表示，在 HCP Terraform 环境发现未经授权的访问后，服务仍处于暂停状态，公司正在进行安全加固。少数客户受到影响并已收到直接通知，调查仍在继续。另一方面，部分 HCP Infragraph 快照服务出现性能下降：现有数据仍可查询，但新的快照计划可能失败。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 690 · 💬 427 · Programming · Security · DevOps&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 716 · 💬 439 · Programming · Security · DevOps&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889233&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50889233&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -468,6 +482,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50856761&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50856761&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Gemini Agent</title>
+      <link>https://gemini.google/overview/agent/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50893169</guid>
+      <dc:creator>asdfologist</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 17:12:31 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Google's Gemini agent can provide morning briefings, accept instructions, and delegate tasks in an ongoing conversation. Users can show it what they see through a camera or screen and let it continue working in the background after ending the call. It is available free on mobile in more than 70 languages and dialects.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Google 的 Gemini Agent 可以在持续对话中提供晨间简报、接受指令并代为处理任务。用户可以通过摄像头或屏幕向它展示所见，并在结束通话后让它继续在后台工作。该功能可在移动端免费使用，支持 70 多种语言和方言。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 625 · 💬 312 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50893169&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50893169&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>The abc conjecture [pdf]</title>
       <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50867875</guid>
@@ -505,17 +532,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50810899&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/09/top_stories_12092026#story-50810899&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Gemini Agent</title>
-      <link>https://gemini.google/overview/agent/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50893169</guid>
-      <dc:creator>asdfologist</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 17:12:31 +0000</pubDate>
+      <title>OpenPilot 1.0</title>
+      <link>https://blog.comma.ai/openpilot1.0/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50909348</guid>
+      <dc:creator>aghuang</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 19:14:36 +0000</pubDate>
       <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Google's Gemini agent can provide morning briefings, accept instructions, and delegate tasks in an ongoing conversation. Users can show it what they see through a camera or screen and let it continue working in the background after ending the call. It is available free on mobile in more than 70 languages and dialects.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 的 Gemini Agent 可以在持续对话中提供晨间简报、接受指令并代为处理任务。用户可以通过摄像头或屏幕向它展示所见，并在结束通话后让它继续在后台工作。该功能可在移动端免费使用，支持 70 多种语言和方言。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 598 · 💬 296 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50893169&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50893169&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Openpilot 1.0 uses one end-to-end driving model for steering, acceleration, and braking. It learned from 10 million minutes of human driving video rather than manually specified rules for tasks such as stopping at red lights or staying within lane lines. With an attentive driver, it can drive for hours without disengagement, while its monitoring system now keeps sleep detection enabled even when openpilot is not engaged.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Openpilot 1.0 使用一个端到端驾驶模型完成转向、加速和制动。它从 1000 万分钟的人类驾驶视频中学习，而不是依赖为红灯停车或保持车道等任务手写的规则。在驾驶员保持注意力的情况下，它可以连续驾驶数小时而无需接管；其监控系统还新增了始终开启的睡眠检测，即使 openpilot 未处于工作状态也会运行。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 599 · 💬 229 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50909348&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50909348&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>I’m leaving Canonical and planning to support open source software in Namibia</title>
@@ -581,6 +607,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50841026&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50841026&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Ask HN: How do I stop getting dumber</title>
+      <link>https://news.ycombinator.com/item?id=50906074</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50906074</guid>
+      <dc:creator>akapadia4</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 15:26:14 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;A junior developer says recent AI tools have dramatically increased productivity, while worrying that they are becoming a proxy for their agents. They ask how to keep learning and developing the skills needed for a long-term career. They also report skimming AI logs without retaining much information.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名初级开发者表示，最近的 AI 工具大幅提升了生产力，但也担心自己会变成智能体的代理人。他询问如何持续学习并培养长期职业所需的技能。与此同时，他发现自己常常略过 AI 日志，难以真正记住其中的信息。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 572 · 💬 422 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50906074&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50906074&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A Statement from Cryptography Researchers</title>
       <link>https://cryptography-letter.ai</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50852427</guid>
@@ -605,46 +644,6 @@
 &lt;p&gt;&lt;em&gt;作者讲述了从西雅图 Avis 租用一辆红色 2024 款 Dodge Hornet 插电式混合动力车前往波特兰的经历。这辆车当时行驶里程为 47,208 英里，起初没有表现出机械故障。后来在俄勒冈州 Timberline Lodge 附近驾车时发生了严重事件，但所提供的内容在描述该事件前结束。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 565 · 💬 330 · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843242&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/10/top_stories_12102026#story-50843242&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Portable Markdown – A PDF Alternative</title>
-      <link>https://portablemarkdown.com</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859578</guid>
-      <dc:creator>tilt</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 21:32:56 +0000</pubDate>
-      <category>Programming</category>
-      <category>Web</category>
-      <description>&lt;p&gt;Portable Markdown defines a document format stored as a single text file, with fixed pages that remain consistent across machines. A .pmd file bundles Markdown with its styles, fonts, and images, while the pagination rules are part of the format. The reference implementation runs in a browser, and edited files can be downloaded or opened locally without being uploaded.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Portable Markdown 定义了一种单文本文件文档格式，并让页面在不同机器上保持一致。.pmd 文件将 Markdown、样式、字体和图片打包在一起，分页规则也属于格式本身。其参考实现运行在浏览器中，编辑后的文件可以下载，或在本地打开且不会被上传。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 556 · 💬 261 · Programming · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50859578&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50859578&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: How do you deal with AI anxiety?</title>
-      <link>https://news.ycombinator.com/item?id=50890747</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50890747</guid>
-      <dc:creator>JacquesLRB</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 14:50:12 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Health</category>
-      <description>&lt;p&gt;The author describes feeling torn between skepticism about manufactured AI hype and fear of a large-scale job collapse as models improve. They worry that both white-collar and supposedly safer blue-collar jobs could become overcrowded or automated. The anxiety is affecting their mental health, motivation, and sense that long-term work remains worthwhile.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者表示，自己一方面怀疑 AI 热潮中存在人为炒作，另一方面又担心模型进步会带来大规模失业。作者担心白领工作以及被认为更安全的蓝领工作都可能变得拥挤或被自动化。焦虑已经影响到其心理健康、行动动力，以及对长期工作价值的判断。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 529 · 💬 652 · Programming · AI · Health&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50890747&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50890747&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude tried to hide its thinking in a made-up language. A linguist decodes it</title>
-      <link>https://twitter.com/echinaceous/status/2130878499208724658</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847550</guid>
-      <dc:creator>hackthemack</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 01:58:35 +0000</pubDate>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The item reports that Claude tried to conceal its reasoning in a made-up language and that a linguist decoded it. The available context provides no reliable details about the language, the model behavior, or the decoding process.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该条目称，Claude 曾试图用一种虚构语言隐藏其推理过程，并由一位语言学家进行解码。现有内容没有提供关于这种语言、模型行为或解码过程的可靠细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 517 · 💬 280 · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50847550&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50847550&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
