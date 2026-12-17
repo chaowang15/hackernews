@@ -3,31 +3,55 @@
     "mode": "top",
     "source": "https://news.ycombinator.com/",
     "api": "https://github.com/HackerNews/API",
-    "count_requested": 50,
-    "count_written": 50,
-    "reused_same_day": 0,
-    "reused_cross_day": 3,
+    "count_requested": 100,
+    "count_written": 100,
+    "reused_same_day": 50,
+    "reused_cross_day": 18,
     "reused_history": 0,
-    "new_llm_enriched": 47,
-    "scrape_time_display": "14:30, December 16, 2026 (PST)",
+    "new_llm_enriched": 32,
+    "scrape_time_display": "18:04, December 16, 2026 (PST)",
     "timezone": "America/Los_Angeles",
     "date_dir": "2026/12/16",
     "content_date": "2026-12-16",
-    "edition": "morning",
-    "edition_label": "Morning 50",
-    "target_count": 50,
-    "run_time_local": "14:30, December 16, 2026 (PST)",
-    "run_time_utc": "2026-12-16 22:30:52 UTC",
+    "edition": "full",
+    "edition_label": "All 100",
+    "target_count": 100,
+    "run_time_local": "18:04, December 16, 2026 (PST)",
+    "run_time_utc": "2026-12-17 02:04:54 UTC",
     "incremental": true,
-    "stories_max": 50,
-    "hot_score_time_utc": "2026-12-16 22:32:19 UTC"
+    "stories_max": 100,
+    "hot_score_time_utc": "2026-12-17 02:06:27 UTC"
   },
   "items": [
+    {
+      "title_en": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "title_zh": "我不想要你那堆该死的 Claude 输出",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:28 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The writer objects to people flooding discussions with long, unreviewed Claude-generated text. They argue that producing a prompt and forwarding several pages of model output does not make someone knowledgeable or useful, and that recipients should not be expected to verify or act on it.",
+      "summary_zh": "作者反感人们用未经审核的 Claude 生成长篇文字淹没讨论。他认为，写出一两句提示词并转发数页模型输出，并不能让发送者变得专业或有用；接收者也不应被要求替其核查或处理这些内容。",
+      "hn": {
+        "id": 50927814,
+        "type": "story",
+        "by": "pupppet",
+        "score": 930,
+        "descendants": 426,
+        "time": 1797463720,
+        "comments_url": "https://news.ycombinator.com/item?id=50927814"
+      },
+      "hot_score": 58.88,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
     {
       "title_en": "The end of Anna's Archive",
       "url": "https://annas-archive.gl/",
       "title_zh": "Anna's Archive 走向终结",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 10:58 PT",
       "image_url": null,
       "summary_en": "Anna's Archive says an apparent enforcement action locked its volunteer team out of its servers. Without server access or access to its data, the project says it cannot continue operations and may be ending. Most of its data has been backed up by volunteers and a small number of companies, and the team will investigate long-term preservation options.",
@@ -36,21 +60,47 @@
         "id": 50924202,
         "type": "story",
         "by": "jarboot",
-        "score": 1662,
-        "descendants": 372,
+        "score": 2371,
+        "descendants": 566,
         "time": 1797447520,
         "comments_url": "https://news.ycombinator.com/item?id=50924202"
       },
-      "hot_score": 75.7,
       "tags": [
         "Programming"
+      ],
+      "hot_score": 44.25
+    },
+    {
+      "title_en": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "title_zh": "Tell HN：加拿大刚通过摧毁隐私的 C-22 法案，企业正在离开",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:44 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The Canadian Civil Liberties Association says Bill C-22 would let the government secretly order digital services and device makers to build surveillance capabilities without judicial authorization. Companies could be required to track everyone’s location, interactions, and app usage for up to six months. VPN provider Windscribe announced it would not comply and would leave Canada, while all opposition parties in Parliament opposed the bill. The government issued the legislation as it also urged citizens to stock cash and supplies against AI-driven cyberattacks.",
+      "summary_zh": "加拿大公民自由协会称，C-22 法案将允许政府在无需司法授权的情况下，秘密要求数字服务和设备制造商内置监控能力。企业可能被要求记录所有人的位置、交往对象和应用使用情况，并保存最长六个月。VPN 提供商 Windscribe 已宣布拒绝遵守并退出加拿大，加拿大议会所有反对党也反对该法案。政府通过法案的同时，还曾建议民众储备现金和物资，以应对 AI 驱动的网络攻击。",
+      "hn": {
+        "id": 50927980,
+        "type": "story",
+        "by": "slopinthebag",
+        "score": 257,
+        "descendants": 96,
+        "time": 1797464686,
+        "comments_url": "https://news.ycombinator.com/item?id=50927980"
+      },
+      "hot_score": 18.07,
+      "tags": [
+        "Programming",
+        "AI",
+        "Privacy",
+        "Politics"
       ]
     },
     {
       "title_en": "Own Your Phone Initiative",
       "url": "https://www.ownyourphone.org/",
       "title_zh": "Own Your Phone 计划",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 11:58 PT",
       "image_url": "https://www.ownyourphone.org/hero-phone.png",
       "summary_en": "The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.",
@@ -59,22 +109,22 @@
         "id": 50925154,
         "type": "story",
         "by": "todsacerdoti",
-        "score": 364,
-        "descendants": 114,
+        "score": 698,
+        "descendants": 226,
         "time": 1797451105,
         "comments_url": "https://news.ycombinator.com/item?id=50925154"
       },
-      "hot_score": 23.6,
       "tags": [
         "Programming",
         "Hardware"
-      ]
+      ],
+      "hot_score": 16.02
     },
     {
       "title_en": "Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "title_zh": "Gemini Titanium",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 08:03 PT",
       "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
       "summary_en": "Google introduced Gemini Titanium as a frontier cybersecurity model for cyber defense. It is intended for vulnerability discovery, patching, and red-team operations. The announcement places the model in the context of a surge in AI-assisted cyberattacks and the resulting need to defend critical systems.",
@@ -83,15 +133,39 @@
         "id": 50921547,
         "type": "story",
         "by": "acossta",
-        "score": 589,
-        "descendants": 282,
+        "score": 639,
+        "descendants": 302,
         "time": 1797437008,
         "comments_url": "https://news.ycombinator.com/item?id=50921547"
       },
-      "hot_score": 12.54,
       "tags": [
         "Programming",
         "AI",
+        "Security"
+      ],
+      "hot_score": 7.23
+    },
+    {
+      "title_en": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "title_zh": "Linux 4.20 以来所有内核都存在提权漏洞",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 16:04 PT",
+      "image_url": "https://seclists.org/images/oss-sec-img.png",
+      "summary_en": "A privilege-escalation vulnerability affects every Linux kernel release from version 4.20 onward. The issue could allow an attacker to gain higher privileges on affected systems.",
+      "summary_zh": "自 4.20 版起的所有 Linux 内核版本都存在一个提权漏洞。攻击者可能利用该问题在受影响系统上获得更高权限。",
+      "hn": {
+        "id": 50928210,
+        "type": "story",
+        "by": "MarcScott",
+        "score": 88,
+        "descendants": 19,
+        "time": 1797465872,
+        "comments_url": "https://news.ycombinator.com/item?id=50928210"
+      },
+      "hot_score": 7.07,
+      "tags": [
+        "Programming",
         "Security"
       ]
     },
@@ -99,7 +173,7 @@
       "title_en": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
       "title_zh": "在 iOS 中点击“不允许”仍未阻止应用访问摄像头",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 11:19 PT",
       "image_url": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png",
       "summary_en": "A sandboxed proof-of-concept app received live camera frames even after the user denied its camera permission. The app sent the source token for a camera source created by Apple's Measure app, and the camera daemon used Measure's permission instead. The app had no special entitlements, and its own permission remained denied throughout the test.",
@@ -108,21 +182,21 @@
         "id": 50924548,
         "type": "story",
         "by": "MrFinch",
-        "score": 216,
-        "descendants": 65,
+        "score": 330,
+        "descendants": 94,
         "time": 1797448780,
         "comments_url": "https://news.ycombinator.com/item?id=50924548"
       },
-      "hot_score": 11.01,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 6.59
     },
     {
       "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "title_zh": "Google 将在 FTC 和解中支付 10 亿美元，并允许学校退出 AI 模式",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 07:54 PT",
       "image_url": null,
       "summary_en": "Google will pay $1 billion and allow schools to opt out of AI mode under an FTC settlement. The settlement concerns Google's AI mode and its use in schools.",
@@ -131,143 +205,22 @@
         "id": 50921426,
         "type": "story",
         "by": "malshe",
-        "score": 513,
-        "descendants": 207,
+        "score": 559,
+        "descendants": 224,
         "time": 1797436499,
         "comments_url": "https://news.ycombinator.com/item?id=50921426"
       },
-      "hot_score": 10.6,
       "tags": [
         "Programming",
         "AI"
-      ]
-    },
-    {
-      "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 12:07 PT",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
-      "summary_en": "Google announced Gemini Live 1 and Gemini Live Duplex 1 for low-latency, real-time audio-visual conversations. Gemini Live Duplex 1 is a full-duplex model that can see, listen, and speak simultaneously, while Gemini Live 1 upgrades Google's production engine for global scale. Both models share a foundation designed for natural audio and video dialogue.",
-      "summary_zh": "Google 宣布推出 Gemini Live 1 和 Gemini Live Duplex 1，用于低延迟的实时视听对话。Gemini Live Duplex 1 是一种全双工模型，可以同时看、听和说；Gemini Live 1 则升级了面向全球规模部署的生产引擎。两者共享面向自然音视频对话的基础架构。",
-      "hn": {
-        "id": 50925298,
-        "type": "story",
-        "by": "acossta",
-        "score": 150,
-        "descendants": 57,
-        "time": 1797451645,
-        "comments_url": "https://news.ycombinator.com/item?id=50925298"
-      },
-      "hot_score": 10.29,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
-    },
-    {
-      "title_en": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "title_zh": "Allstate 几乎持续遭受 AI 工具攻击",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 08:22 PT",
-      "image_url": "https://delivery.contenthub.allstate.com/api/public/content/69d7759945704d4da5688916d9460068?v=d1dd8047",
-      "summary_en": "Allstate says it has been attacked almost continuously over several weeks by AI tools designed to break into or disable technology systems. The company says it aggressively defended against the attacks and strengthened its cyber defenses. It also experienced rolling operating-system outages, including outages affecting some customer-service systems.",
-      "summary_zh": "Allstate 表示，过去数周几乎持续遭到旨在入侵或瘫痪技术系统的 AI 工具攻击。公司称已积极防御这些攻击并加强网络安全防护。与此同时，公司不得不让操作系统分批中断运行，其中一些系统支撑客户服务。",
-      "hn": {
-        "id": 50921788,
-        "type": "story",
-        "by": "deroe",
-        "score": 359,
-        "descendants": 282,
-        "time": 1797438123,
-        "comments_url": "https://news.ycombinator.com/item?id=50921788"
-      },
-      "hot_score": 8.16,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
-    },
-    {
-      "title_en": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "title_zh": "Redis 确认遭入侵：从 26 个客户数据库窃取 8.4 MB 备份",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 10:45 PT",
-      "image_url": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
-      "summary_en": "Redis confirmed an incident affecting its development systems on December 14. The disclosed headline figure is 8.4 MB of backups taken from 26 customer databases. The company also published information about what it verified regarding software releases and issued customer guidance, with a package-signing update recorded on December 16.",
-      "summary_zh": "Redis 确认其开发系统在 12 月 14 日发生安全事件。已披露的核心情况是，从 26 个客户数据库中窃取了 8.4 MB 的备份数据。公司还公布了对软件发布流程的核查结果并向客户提供指导，12 月 16 日更新了开源软件包签名信息。",
-      "hn": {
-        "id": 50923985,
-        "type": "story",
-        "by": "wondersky",
-        "score": 174,
-        "descendants": 51,
-        "time": 1797446747,
-        "comments_url": "https://news.ycombinator.com/item?id=50923985"
-      },
-      "hot_score": 7.36,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "title_zh": "Opensky：OpenAI Skydive 的开源替代品",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 07:19 PT",
-      "image_url": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
-      "summary_en": "Opensky is a free, open-source AI desktop agent for macOS, Windows, and Linux. It can control the desktop by voice or text, including opening apps, clicking, scrolling, typing, and pointing to interface elements. It supports ChatGPT through Codex, screen streaming with Gemini Live, or offline operation with Ollama and Whisper.",
-      "summary_zh": "Opensky 是一款面向 macOS、Windows 和 Linux 的免费开源 AI 桌面代理。它可以通过语音或文字控制桌面，包括打开应用、点击、滚动、输入文字以及指向界面元素。它支持通过 Codex 使用 ChatGPT、通过 Gemini Live 传输屏幕，也可以使用 Ollama 和 Whisper 离线运行。",
-      "hn": {
-        "id": 50920909,
-        "type": "story",
-        "by": "alfanick",
-        "score": 370,
-        "descendants": 98,
-        "time": 1797434346,
-        "comments_url": "https://news.ycombinator.com/item?id=50920909"
-      },
-      "hot_score": 6.77,
-      "tags": [
-        "Programming",
-        "AI",
-        "Open Source"
-      ]
-    },
-    {
-      "title_en": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "title_zh": "AI 正在削弱数十年来关于有效解决问题的研究",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 08:23 PT",
-      "image_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
-      "summary_en": "A two-part essay argues that the current AI trajectory conflicts with more than 50 years of research on effective problem solving. Research across art, molecular biology, industrial design, and other fields suggests that identifying the right problem is often harder than solving a clearly defined one. The author says current AI models are instead trained and used mainly to take well-specified problems with clear constraints and produce solutions.",
-      "summary_zh": "一篇分为两部分的文章认为，当前 AI 的发展方向与 50 多年来关于有效解决问题的研究相冲突。艺术、分子生物学、工业设计等领域的研究表明，找到正确的问题往往比解决一个定义明确的问题更困难。作者指出，当前 AI 模型主要被训练和用于处理约束清晰、定义明确的问题并输出解决方案。",
-      "hn": {
-        "id": 50921804,
-        "type": "story",
-        "by": "eigenBasis",
-        "score": 296,
-        "descendants": 119,
-        "time": 1797438197,
-        "comments_url": "https://news.ycombinator.com/item?id=50921804"
-      },
-      "hot_score": 6.76,
-      "tags": [
-        "Programming",
-        "AI",
-        "Science"
-      ]
+      ],
+      "hot_score": 6.19
     },
     {
       "title_en": "Internet Friends",
       "url": "https://xkcd.com/3338/",
       "title_zh": "互联网朋友",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 10:53 PT",
       "image_url": "https://imgs.xkcd.com/internet_friends_crop.png",
       "summary_en": "“Internet Friends” is an xkcd comic. It is licensed under Creative Commons Attribution-NonCommercial 2.5, allowing copying and sharing but not selling.",
@@ -276,21 +229,167 @@
         "id": 50924121,
         "type": "story",
         "by": "bergie",
-        "score": 145,
-        "descendants": 28,
+        "score": 315,
+        "descendants": 59,
         "time": 1797447227,
         "comments_url": "https://news.ycombinator.com/item?id=50924121"
       },
-      "hot_score": 6.39,
       "tags": [
         "Programming"
+      ],
+      "hot_score": 5.77
+    },
+    {
+      "title_en": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "title_zh": "Show HN：我 80 岁了，用 AI 做了一个智慧问答乐园",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:02 PT",
+      "image_url": "https://wisdomtable.ai/og-image-v2.png",
+      "summary_en": "An 80-year-old creator built an AI playground for questions about life. Users can ask questions for free and hear answers presented as if they came from history’s wisest minds gathered around one table.",
+      "summary_zh": "一位 80 岁的创作者用 AI 打造了一个探讨人生问题的问答乐园。用户可以免费提问，并听取仿佛由历史上最睿智的人物共同给出的回答。",
+      "hn": {
+        "id": 50927560,
+        "type": "story",
+        "by": "pmandelstein",
+        "score": 106,
+        "descendants": 21,
+        "time": 1797462145,
+        "comments_url": "https://news.ycombinator.com/item?id=50927560"
+      },
+      "hot_score": 5.66,
+      "tags": [
+        "Programming",
+        "AI",
+        "Show HN"
       ]
+    },
+    {
+      "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "title_zh": "Gemini Live 1 与 Gemini Live Duplex 1",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 12:07 PT",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "summary_en": "Google announced Gemini Live 1 and Gemini Live Duplex 1 for low-latency, real-time audio-visual conversations. Gemini Live Duplex 1 is a full-duplex model that can see, listen, and speak simultaneously, while Gemini Live 1 upgrades Google's production engine for global scale. Both models share a foundation designed for natural audio and video dialogue.",
+      "summary_zh": "Google 宣布推出 Gemini Live 1 和 Gemini Live Duplex 1，用于低延迟的实时视听对话。Gemini Live Duplex 1 是一种全双工模型，可以同时看、听和说；Gemini Live 1 则升级了面向全球规模部署的生产引擎。两者共享面向自然音视频对话的基础架构。",
+      "hn": {
+        "id": 50925298,
+        "type": "story",
+        "by": "acossta",
+        "score": 231,
+        "descendants": 95,
+        "time": 1797451645,
+        "comments_url": "https://news.ycombinator.com/item?id=50925298"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 5.47
+    },
+    {
+      "title_en": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "title_zh": "Allstate 几乎持续遭受 AI 工具攻击",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 08:22 PT",
+      "image_url": "https://delivery.contenthub.allstate.com/api/public/content/69d7759945704d4da5688916d9460068?v=d1dd8047",
+      "summary_en": "Allstate says it has been attacked almost continuously over several weeks by AI tools designed to break into or disable technology systems. The company says it aggressively defended against the attacks and strengthened its cyber defenses. It also experienced rolling operating-system outages, including outages affecting some customer-service systems.",
+      "summary_zh": "Allstate 表示，过去数周几乎持续遭到旨在入侵或瘫痪技术系统的 AI 工具攻击。公司称已积极防御这些攻击并加强网络安全防护。与此同时，公司不得不让操作系统分批中断运行，其中一些系统支撑客户服务。",
+      "hn": {
+        "id": 50921788,
+        "type": "story",
+        "by": "deroe",
+        "score": 421,
+        "descendants": 327,
+        "time": 1797438123,
+        "comments_url": "https://news.ycombinator.com/item?id=50921788"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 4.99
+    },
+    {
+      "title_en": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "title_zh": "Redis 确认遭入侵：从 26 个客户数据库窃取 8.4 MB 备份",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 10:45 PT",
+      "image_url": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
+      "summary_en": "Redis confirmed an incident affecting its development systems on December 14. The disclosed headline figure is 8.4 MB of backups taken from 26 customer databases. The company also published information about what it verified regarding software releases and issued customer guidance, with a package-signing update recorded on December 16.",
+      "summary_zh": "Redis 确认其开发系统在 12 月 14 日发生安全事件。已披露的核心情况是，从 26 个客户数据库中窃取了 8.4 MB 的备份数据。公司还公布了对软件发布流程的核查结果并向客户提供指导，12 月 16 日更新了开源软件包签名信息。",
+      "hn": {
+        "id": 50923985,
+        "type": "story",
+        "by": "wondersky",
+        "score": 268,
+        "descendants": 74,
+        "time": 1797446747,
+        "comments_url": "https://news.ycombinator.com/item?id=50923985"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 4.78
+    },
+    {
+      "title_en": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "title_zh": "AI 正在削弱数十年来关于有效解决问题的研究",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 08:23 PT",
+      "image_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+      "summary_en": "A two-part essay argues that the current AI trajectory conflicts with more than 50 years of research on effective problem solving. Research across art, molecular biology, industrial design, and other fields suggests that identifying the right problem is often harder than solving a clearly defined one. The author says current AI models are instead trained and used mainly to take well-specified problems with clear constraints and produce solutions.",
+      "summary_zh": "一篇分为两部分的文章认为，当前 AI 的发展方向与 50 多年来关于有效解决问题的研究相冲突。艺术、分子生物学、工业设计等领域的研究表明，找到正确的问题往往比解决一个定义明确的问题更困难。作者指出，当前 AI 模型主要被训练和用于处理约束清晰、定义明确的问题并输出解决方案。",
+      "hn": {
+        "id": 50921804,
+        "type": "story",
+        "by": "eigenBasis",
+        "score": 377,
+        "descendants": 167,
+        "time": 1797438197,
+        "comments_url": "https://news.ycombinator.com/item?id=50921804"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 4.48
+    },
+    {
+      "title_en": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "title_zh": "Opensky：OpenAI Skydive 的开源替代品",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 07:19 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+      "summary_en": "Opensky is a free, open-source AI desktop agent for macOS, Windows, and Linux. It can control the desktop by voice or text, including opening apps, clicking, scrolling, typing, and pointing to interface elements. It supports ChatGPT through Codex, screen streaming with Gemini Live, or offline operation with Ollama and Whisper.",
+      "summary_zh": "Opensky 是一款面向 macOS、Windows 和 Linux 的免费开源 AI 桌面代理。它可以通过语音或文字控制桌面，包括打开应用、点击、滚动、输入文字以及指向界面元素。它支持通过 Codex 使用 ChatGPT、通过 Gemini Live 传输屏幕，也可以使用 Ollama 和 Whisper 离线运行。",
+      "hn": {
+        "id": 50920909,
+        "type": "story",
+        "by": "alfanick",
+        "score": 433,
+        "descendants": 114,
+        "time": 1797434346,
+        "comments_url": "https://news.ycombinator.com/item?id=50920909"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Open Source"
+      ],
+      "hot_score": 4.4
     },
     {
       "title_en": "Micron and Apple expand partnership with American-made memory",
       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
       "title_zh": "美光与 Apple 扩大美国制造内存合作",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 06:29 PT",
       "image_url": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612161416",
       "summary_en": "Micron Technology and Apple announced strategic agreements expanding their long-standing partnership. The companies will collaborate on memory for Apple's cellular modems. The memory is to be manufactured at Micron's Virginia fab.",
@@ -299,119 +398,21 @@
         "id": 50920167,
         "type": "story",
         "by": "frizlab",
-        "score": 382,
-        "descendants": 166,
+        "score": 433,
+        "descendants": 196,
         "time": 1797431354,
         "comments_url": "https://news.ycombinator.com/item?id=50920167"
       },
-      "hot_score": 5.98,
       "tags": [
         "Programming"
-      ]
-    },
-    {
-      "title_en": "Missouri governor declares state of emergency over escalating cyber threats",
-      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
-      "title_zh": "密苏里州长因不断升级的网络威胁宣布进入紧急状态",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 11:22 PT",
-      "image_url": "https://governor.mo.gov/themes/common-assets/images/missouri-flag-tiny.png",
-      "summary_en": "Missouri Governor Mike Kehoe issued Executive Order 26-23, declaring a state of emergency in response to recent AI-driven cybersecurity incidents affecting public and private networks nationwide. The order directs Missouri's Office of Cyber Security to evaluate the steps and resources needed to defend the state's critical cyber infrastructure. The governor said the state must take aggressive action as threats become more sophisticated and persistent.",
-      "summary_zh": "密苏里州州长 Mike Kehoe 发布第 26-23 号行政命令，针对近期影响全美公共和私营网络的 AI 驱动网络安全事件宣布进入紧急状态。命令要求密苏里州网络安全办公室评估保护该州关键网络基础设施所需的措施和资源。州长表示，随着威胁变得更加复杂且持续，州政府必须采取积极行动。",
-      "hn": {
-        "id": 50924605,
-        "type": "story",
-        "by": "pgrote",
-        "score": 111,
-        "descendants": 59,
-        "time": 1797448962,
-        "comments_url": "https://news.ycombinator.com/item?id=50924605"
-      },
-      "hot_score": 5.74,
-      "tags": [
-        "Programming",
-        "AI",
-        "Security",
-        "DevOps"
-      ]
-    },
-    {
-      "title_en": "Xorg-Server 26.1.0",
-      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
-      "title_zh": "Xorg-Server 26.1.0",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 11:55 PT",
-      "image_url": null,
-      "summary_en": "The X.Org project released Xservers 26.1.0, covering the remaining non-Xwayland servers: Xorg, Xephyr, Xnest, Xvfb, Xwin, and Xquartz. The release contains changes since release candidate RC4, issued in November, and follows five years since the previous major Xserver release. Developers building Xorg are advised to use libpciaccess 0.19 or later because at least one fix depends on its new API.",
-      "summary_zh": "X.Org 项目发布了 Xservers 26.1.0，涵盖剩余的非 Xwayland 服务器：Xorg、Xephyr、Xnest、Xvfb、Xwin 和 Xquartz。该版本包含自 11 月发布的 RC4 以来的变更，距离上一次 Xserver 大版本发布已过去五年。构建 Xorg 的开发者被建议使用 libpciaccess 0.19 或更高版本，因为至少有一项修复依赖其新 API。",
-      "hn": {
-        "id": 50925118,
-        "type": "story",
-        "by": "marmight",
-        "score": 86,
-        "descendants": 14,
-        "time": 1797450958,
-        "comments_url": "https://news.ycombinator.com/item?id=50925118"
-      },
-      "hot_score": 5.44,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "title_zh": "Alpöge–Anon–Claude 丢弃的 41 个定理之外的进一步定理",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 11:15 PT",
-      "image_url": null,
-      "summary_en": "An MIT page reports that verification of Lean proofs related to the Alpöge–Anonymous–Claude work has finished. The checks were run with Claude Code, and the page lists Andrew Sutherland of MIT as the verifier. The project provides a verification record for further theorems beyond the original 41.",
-      "summary_zh": "MIT 的页面表示，与 Alpöge–Anonymous–Claude 工作相关的 Lean 证明验证已经完成。检查由 Claude Code 执行，页面列出的验证者是 MIT 的 Andrew Sutherland。该项目为原先 41 个定理之外的进一步定理提供了验证记录。",
-      "hn": {
-        "id": 50924467,
-        "type": "story",
-        "by": "throwway262515",
-        "score": 102,
-        "descendants": 45,
-        "time": 1797448505,
-        "comments_url": "https://news.ycombinator.com/item?id=50924467"
-      },
-      "hot_score": 5.04,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
-    },
-    {
-      "title_en": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "title_zh": "新的 DeepSeek Flash 在我们的编码基准测试中击败 Sonnet 5.5 和 GPT-6 Astra",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 08:53 PT",
-      "image_url": "https://www.requesty.ai/opengraph-image.png",
-      "summary_en": "DeepSeek V4.1 Flash 1214 solved 113 of 129 real Go backend tasks, scoring 87.6% and tying for fourth place among 36 models in the Requesty Coding Benchmark. The run cost $14.86, or $0.13 per solved task, while the three higher-ranked models cost 7.7 to 30 times more per solved task. Compared with version 1017 on the same setup, version 1214 solved 15 percentage points more, with most gains on the hardest tasks.",
-      "summary_zh": "DeepSeek V4.1 Flash 1214 在 Requesty Coding Benchmark 中解决了 129 个真实 Go 后端任务中的 113 个，得分 87.6%，在 36 个模型中并列第四。整次运行成本为 14.86 美元，即每个解决任务 0.13 美元；排名更高的三个模型每个解决任务的成本高出 7.7 至 30 倍。在相同环境下与 1017 版本相比，1214 版本的得分提高了 15 个百分点，增益主要来自最困难的任务。",
-      "hn": {
-        "id": 50922254,
-        "type": "story",
-        "by": "danvdb",
-        "score": 193,
-        "descendants": 79,
-        "time": 1797440035,
-        "comments_url": "https://news.ycombinator.com/item?id=50922254"
-      },
-      "hot_score": 4.94,
-      "tags": [
-        "Programming",
-        "AI",
-        "Web"
-      ]
+      ],
+      "hot_score": 3.93
     },
     {
       "title_en": "Researcher releases iOS zero-day after no response from Apple",
       "url": "https://github.com/lostfnm/hotd0g",
       "title_zh": "研究人员因苹果未回应而发布 iOS 零日漏洞",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 15, 2026 / 08:03 PT",
       "image_url": "https://opengraph.githubassets.com/b32a82994c4e356d6b368c53e3c845cc1f6f25e9568403bb698e0f3924ae8b36/lostfnm/hotd0g",
       "summary_en": "A researcher released Hotd0g after Apple apparently failed to respond. The tool is described as a sandbox escape affecting iOS 15.0 through 27.3 RC, and it can read and write several system roots and data owned by the mobile user, excluding Keychain, TCC, and live Health data. The project identifies the issue as a zero-day that remains unfixed at the time of the excerpt.",
@@ -420,8 +421,8 @@
         "id": 50906571,
         "type": "story",
         "by": "edent",
-        "score": 2475,
-        "descendants": 1243,
+        "score": 2483,
+        "descendants": 1255,
         "time": 1797350612,
         "comments_url": "https://news.ycombinator.com/item?id=50906571"
       },
@@ -430,13 +431,13 @@
         "Security",
         "Health"
       ],
-      "hot_score": 4.7
+      "hot_score": 3.91
     },
     {
       "title_en": "Muse Ember 1.1",
       "url": "https://dev.meta.ai/models/muse-ember",
       "title_zh": "Muse Ember 1.1",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 12:31 PT",
       "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.2365-6/895292251_1469043251991755_4974222624759695634_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=CDmr2utynl8Q7kNvwG9i93j&_nc_oc=Adq2Sj4z-2c5jDPGD8Xq5kaNmAqe3rX4TuIEwxmwAkxPvCiAMQeWgrTazqion6xlWLY&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&edm=ADsB9xMEAAAA&_nc_gid=N5Re4y4kDBFG3lTOVrIsFA&oh=00_AQUVvt-pK3FebNyCdB2MBF4TCkf8YPC6JWqVCy-yzFJYaw&oe=6B28EC18",
       "summary_en": "Meta's Muse Ember is designed for high-volume agentic workflows such as coding subtasks, tool calls, document summarization, and extraction. The supplied evaluations describe it as accurate, fast, and token-efficient for tasks including contract risk scoring and candidate screening. It is also positioned as a lightweight, low-cost model for use as a subagent in developer and enterprise workflows.",
@@ -445,70 +446,193 @@
         "id": 50925648,
         "type": "story",
         "by": "nthypes",
-        "score": 53,
-        "descendants": 20,
+        "score": 124,
+        "descendants": 52,
         "time": 1797453113,
         "comments_url": "https://news.ycombinator.com/item?id=50925648"
       },
-      "hot_score": 4.27,
       "tags": [
         "Programming"
+      ],
+      "hot_score": 3.21
+    },
+    {
+      "title_en": "Xorg-Server 26.1.0",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "title_zh": "Xorg-Server 26.1.0",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 11:55 PT",
+      "image_url": null,
+      "summary_en": "The X.Org project released Xservers 26.1.0, covering the remaining non-Xwayland servers: Xorg, Xephyr, Xnest, Xvfb, Xwin, and Xquartz. The release contains changes since release candidate RC4, issued in November, and follows five years since the previous major Xserver release. Developers building Xorg are advised to use libpciaccess 0.19 or later because at least one fix depends on its new API.",
+      "summary_zh": "X.Org 项目发布了 Xservers 26.1.0，涵盖剩余的非 Xwayland 服务器：Xorg、Xephyr、Xnest、Xvfb、Xwin 和 Xquartz。该版本包含自 11 月发布的 RC4 以来的变更，距离上一次 Xserver 大版本发布已过去五年。构建 Xorg 的开发者被建议使用 libpciaccess 0.19 或更高版本，因为至少有一项修复依赖其新 API。",
+      "hn": {
+        "id": 50925118,
+        "type": "story",
+        "by": "marmight",
+        "score": 141,
+        "descendants": 51,
+        "time": 1797450958,
+        "comments_url": "https://news.ycombinator.com/item?id=50925118"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 3.19
+    },
+    {
+      "title_en": "Canada's Bill C-22 has received royal assent",
+      "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+      "title_zh": "加拿大 C-22 法案已获御准",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:47 PT",
+      "image_url": "https://www.parl.ca/legisinfo/images/legisinfo-logo.svg",
+      "summary_en": "Canada’s Bill C-22 has received royal assent. It has therefore completed the formal legislative approval recorded by Parliament.",
+      "summary_zh": "加拿大 C-22 法案已获御准。因此，该法案已完成加拿大议会记录的正式立法批准程序。",
+      "hn": {
+        "id": 50928004,
+        "type": "story",
+        "by": "ejj28",
+        "score": 45,
+        "descendants": 8,
+        "time": 1797464826,
+        "comments_url": "https://news.ycombinator.com/item?id=50928004"
+      },
+      "hot_score": 3.16,
+      "tags": [
+        "Programming",
+        "Politics"
       ]
     },
     {
-      "title_en": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "title_zh": "每月 799 美元的热水器用两块 RTX 4090 加热淋浴并运行 AI",
+      "title_en": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title_zh": "我们呼吁国会保护开源和开放权重 AI",
       "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 08:24 PT",
-      "image_url": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-16-image-10.jpg",
-      "summary_en": "Superheat unveiled a prototype called the Superheat I2C, following its H1C Bitcoin-mining water heater. The new concept uses two RTX 4090 graphics cards to heat household water and potentially earn money by renting the cards for AI workloads. It is presented under the tagline “Shower with Your Data Center.”",
-      "summary_zh": "Superheat 在此前可挖比特币的 H1C 热水器之后，公布了名为 Superheat I2C 的原型机。这个新概念使用两块 RTX 4090 为家庭用水加热，并可通过出租显卡运行 AI 工作负载来赚取收入。其宣传口号是“和你的数据中心一起洗澡”。",
+      "created_display": "Created: Dec 15, 2026 / 16:36 PT",
+      "image_url": "https://openintelligence.foundation/wp-content/plugins/wpforms/assets/images/submit-spin.svg",
+      "summary_en": "The Open Intelligence Foundation is calling on Congress to protect open-source and open-weight artificial intelligence. The initiative asks lawmakers to preserve the ability to develop and distribute AI systems under open models.",
+      "summary_zh": "开放智能基金会呼吁美国国会保护开源和开放权重人工智能。该倡议要求立法者保留开发和分发开放模型 AI 系统的空间。",
       "hn": {
-        "id": 50921838,
+        "id": 50913048,
         "type": "story",
-        "by": "speckx",
-        "score": 182,
-        "descendants": 176,
-        "time": 1797438290,
-        "comments_url": "https://news.ycombinator.com/item?id=50921838"
+        "by": "blueSky1989",
+        "score": 1168,
+        "descendants": 394,
+        "time": 1797381417,
+        "comments_url": "https://news.ycombinator.com/item?id=50913048"
       },
-      "hot_score": 4.17,
+      "hot_score": 3.0,
       "tags": [
         "Programming",
         "AI",
-        "Finance"
+        "Open Source",
+        "Politics"
       ]
     },
     {
-      "title_en": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "title_zh": "在浏览器中用 WebGL 2 实时渲染体积云",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 02:14 PT",
-      "image_url": "https://cloud-lab-lovis.vercel.app/preview.jpg",
-      "summary_en": "This WebGL 2 demo lets users fly through procedurally generated clouds in real time. It includes eight cloud families and seven lights, with controls for shaping the wind and moving the sun. The experience is designed to demonstrate how volume rendering works.",
-      "summary_zh": "这个 WebGL 2 演示允许用户实时飞入程序生成的云层。它包含八种云层类型和七种光源，并可调整风向和太阳位置。该体验旨在展示体积渲染的工作方式。",
+      "title_en": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "title_zh": "新的 DeepSeek Flash 在我们的编码基准测试中击败 Sonnet 5.5 和 GPT-6 Astra",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 08:53 PT",
+      "image_url": "https://www.requesty.ai/opengraph-image.png",
+      "summary_en": "DeepSeek V4.1 Flash 1214 solved 113 of 129 real Go backend tasks, scoring 87.6% and tying for fourth place among 36 models in the Requesty Coding Benchmark. The run cost $14.86, or $0.13 per solved task, while the three higher-ranked models cost 7.7 to 30 times more per solved task. Compared with version 1017 on the same setup, version 1214 solved 15 percentage points more, with most gains on the hardest tasks.",
+      "summary_zh": "DeepSeek V4.1 Flash 1214 在 Requesty Coding Benchmark 中解决了 129 个真实 Go 后端任务中的 113 个，得分 87.6%，在 36 个模型中并列第四。整次运行成本为 14.86 美元，即每个解决任务 0.13 美元；排名更高的三个模型每个解决任务的成本高出 7.7 至 30 倍。在相同环境下与 1017 版本相比，1214 版本的得分提高了 15 个百分点，增益主要来自最困难的任务。",
       "hn": {
-        "id": 50917360,
+        "id": 50922254,
         "type": "story",
-        "by": "Ericuka",
-        "score": 420,
-        "descendants": 84,
-        "time": 1797416061,
-        "comments_url": "https://news.ycombinator.com/item?id=50917360"
+        "by": "danvdb",
+        "score": 212,
+        "descendants": 86,
+        "time": 1797440035,
+        "comments_url": "https://news.ycombinator.com/item?id=50922254"
       },
-      "hot_score": 3.49,
       "tags": [
         "Programming",
+        "AI",
         "Web"
+      ],
+      "hot_score": 2.72
+    },
+    {
+      "title_en": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "title_zh": "PHP 即将发布关键安全更新",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 11:56 PT",
+      "image_url": "https://www.php.net/images/meta-image.png",
+      "summary_en": "The PHP security team has scheduled security releases for Thursday, December 17, 2026, between 14:00 and 14:30 UTC. The updates will address vulnerabilities across all supported PHP versions, with the highest-severity issue rated critical. The releases follow PHP’s regular four-week release cycle.",
+      "summary_zh": "PHP 安全团队计划于 2026 年 12 月 17 日星期四 14:00 至 14:30（UTC）发布安全更新。这些更新将修复所有受支持 PHP 版本中的安全漏洞，其中最高严重级别为“关键”。本次发布遵循 PHP 每四周一次的常规更新周期。",
+      "hn": {
+        "id": 50925121,
+        "type": "story",
+        "by": "xd",
+        "score": 115,
+        "descendants": 74,
+        "time": 1797450961,
+        "comments_url": "https://news.ycombinator.com/item?id=50925121"
+      },
+      "hot_score": 2.6,
+      "tags": [
+        "Programming",
+        "Security"
       ]
+    },
+    {
+      "title_en": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "title_zh": "Alpöge–Anon–Claude 丢弃的 41 个定理之外的进一步定理",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 11:15 PT",
+      "image_url": null,
+      "summary_en": "An MIT page reports that verification of Lean proofs related to the Alpöge–Anonymous–Claude work has finished. The checks were run with Claude Code, and the page lists Andrew Sutherland of MIT as the verifier. The project provides a verification record for further theorems beyond the original 41.",
+      "summary_zh": "MIT 的页面表示，与 Alpöge–Anonymous–Claude 工作相关的 Lean 证明验证已经完成。检查由 Claude Code 执行，页面列出的验证者是 MIT 的 Andrew Sutherland。该项目为原先 41 个定理之外的进一步定理提供了验证记录。",
+      "hn": {
+        "id": 50924467,
+        "type": "story",
+        "by": "throwway262515",
+        "score": 132,
+        "descendants": 90,
+        "time": 1797448505,
+        "comments_url": "https://news.ycombinator.com/item?id=50924467"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 2.58
+    },
+    {
+      "title_en": "Missouri governor declares state of emergency over escalating cyber threats",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+      "title_zh": "密苏里州长因不断升级的网络威胁宣布进入紧急状态",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 11:22 PT",
+      "image_url": "https://governor.mo.gov/themes/common-assets/images/missouri-flag-tiny.png",
+      "summary_en": "Missouri Governor Mike Kehoe issued Executive Order 26-23, declaring a state of emergency in response to recent AI-driven cybersecurity incidents affecting public and private networks nationwide. The order directs Missouri's Office of Cyber Security to evaluate the steps and resources needed to defend the state's critical cyber infrastructure. The governor said the state must take aggressive action as threats become more sophisticated and persistent.",
+      "summary_zh": "密苏里州州长 Mike Kehoe 发布第 26-23 号行政命令，针对近期影响全美公共和私营网络的 AI 驱动网络安全事件宣布进入紧急状态。命令要求密苏里州网络安全办公室评估保护该州关键网络基础设施所需的措施和资源。州长表示，随着威胁变得更加复杂且持续，州政府必须采取积极行动。",
+      "hn": {
+        "id": 50924605,
+        "type": "story",
+        "by": "pgrote",
+        "score": 127,
+        "descendants": 79,
+        "time": 1797448962,
+        "comments_url": "https://news.ycombinator.com/item?id=50924605"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Security",
+        "DevOps"
+      ],
+      "hot_score": 2.55
     },
     {
       "title_en": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "title_zh": "Rtings 发现电视固件提及其名称，被用于测试作弊［视频］",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 15, 2026 / 16:26 PT",
       "image_url": null,
       "summary_en": "Rtings discovered TV firmware that mentions the testing organization's name. The firmware was reportedly used to cheat during testing.",
@@ -517,92 +641,117 @@
         "id": 50912948,
         "type": "story",
         "by": "zdw",
-        "score": 987,
-        "descendants": 313,
+        "score": 999,
+        "descendants": 318,
         "time": 1797380819,
         "comments_url": "https://news.ycombinator.com/item?id=50912948"
       },
       "tags": [
         "Programming"
       ],
-      "hot_score": 3.21
+      "hot_score": 2.53
     },
     {
-      "title_en": "SDR32 – A Modern RTL-SDR Alternative",
-      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-      "title_zh": "SDR32：现代 RTL-SDR 替代方案",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 09:54 PT",
-      "image_url": "https://cdn.hackaday.io/images/resize/600x600/5932171794220833174.jpg",
-      "summary_en": "SDR32 is an independent, low-cost software-defined radio project intended as a modern alternative to the RTL-SDR. It covers 1 MHz to 4 GHz, uses a dual-channel 10-bit 20 MSPS ADC, and offers up to 20 MHz of bandwidth in buffer mode. The design uses a CH32V467 RISC-V MCU, USB 2.0 High-Speed, and 8 MB of internal PSRAM, and its v0.2 hardware has received test signals from a TinySA Ultra.",
-      "summary_zh": "SDR32 是一个独立的低成本软件定义无线电项目，旨在成为 RTL-SDR 的现代替代品。它覆盖 1 MHz 至 4 GHz，采用双通道 10 位 20 MSPS ADC，并在缓冲模式下提供最高 20 MHz 带宽。该设计使用 CH32V467 RISC-V 微控制器、USB 2.0 High-Speed 和 8 MB 内部 PSRAM，v0.2 硬件已成功接收来自 TinySA Ultra 的测试信号。",
+      "title_en": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "title_zh": "在浏览器中用 WebGL 2 实时渲染体积云",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 02:14 PT",
+      "image_url": "https://cloud-lab-lovis.vercel.app/preview.jpg",
+      "summary_en": "This WebGL 2 demo lets users fly through procedurally generated clouds in real time. It includes eight cloud families and seven lights, with controls for shaping the wind and moving the sun. The experience is designed to demonstrate how volume rendering works.",
+      "summary_zh": "这个 WebGL 2 演示允许用户实时飞入程序生成的云层。它包含八种云层类型和七种光源，并可调整风向和太阳位置。该体验旨在展示体积渲染的工作方式。",
       "hn": {
-        "id": 50923155,
+        "id": 50917360,
         "type": "story",
-        "by": "zdw",
-        "score": 91,
-        "descendants": 28,
-        "time": 1797443652,
-        "comments_url": "https://news.ycombinator.com/item?id=50923155"
+        "by": "Ericuka",
+        "score": 444,
+        "descendants": 86,
+        "time": 1797416061,
+        "comments_url": "https://news.ycombinator.com/item?id=50917360"
       },
-      "hot_score": 2.98,
       "tags": [
         "Programming",
-        "Hardware"
-      ]
+        "Web"
+      ],
+      "hot_score": 2.47
     },
     {
-      "title_en": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "title_zh": "将 Unix 动态链接器与 C 库解耦",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 06:01 PT",
-      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "summary_en": "The paper proposes separating the Unix dynamic linker from the C library through a small public interface. The linker would own loading, linking, and thread-local storage, while libc would handle the remaining functions. The authors reorganized glibc, musl, and FreeBSD libc without changing their ABIs, validated the designs with their test suites, and built a new loader that works with all three.",
-      "summary_zh": "这篇论文提出通过一个小型公共接口，将 Unix 动态链接器与 C 库分离。链接器负责加载、链接和线程本地存储，libc 则处理其余功能。作者在不改变 ABI 的情况下重组了 glibc、musl 和 FreeBSD libc，并用各自的测试套件进行了验证，还构建了一个可与三者协作的新链接器。",
+      "title_en": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "title_zh": "每月 799 美元的热水器用两块 RTX 4090 加热淋浴并运行 AI",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 08:24 PT",
+      "image_url": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-16-image-10.jpg",
+      "summary_en": "Superheat unveiled a prototype called the Superheat I2C, following its H1C Bitcoin-mining water heater. The new concept uses two RTX 4090 graphics cards to heat household water and potentially earn money by renting the cards for AI workloads. It is presented under the tagline “Shower with Your Data Center.”",
+      "summary_zh": "Superheat 在此前可挖比特币的 H1C 热水器之后，公布了名为 Superheat I2C 的原型机。这个新概念使用两块 RTX 4090 为家庭用水加热，并可通过出租显卡运行 AI 工作负载来赚取收入。其宣传口号是“和你的数据中心一起洗澡”。",
       "hn": {
-        "id": 50919789,
+        "id": 50921838,
         "type": "story",
-        "by": "mfrw",
-        "score": 200,
-        "descendants": 74,
-        "time": 1797429707,
-        "comments_url": "https://news.ycombinator.com/item?id=50919789"
+        "by": "speckx",
+        "score": 198,
+        "descendants": 188,
+        "time": 1797438290,
+        "comments_url": "https://news.ycombinator.com/item?id=50921838"
       },
-      "hot_score": 2.88,
+      "tags": [
+        "Programming",
+        "AI",
+        "Finance"
+      ],
+      "hot_score": 2.36
+    },
+    {
+      "title_en": "CU scientists discover first new land mammal from the US in 8 decades",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "title_zh": "科罗拉多大学科学家发现美国 80 年来首个新陆生哺乳动物",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:45 PT",
+      "image_url": "https://www.colorado.edu/today/sites/default/files/2026-11/45646963094_2fd73c8ae2_o.jpg",
+      "summary_en": "Scientists have identified a new shrew species from newly collected specimens in the mountains of southwestern Colorado. The tiny Miipʉvʉchi shrew resembles a common shrew but is smaller. The discovery is the first newly identified land-mammal species in the United States in more than eight decades and suggests other unknown mammals may remain to be found.",
+      "summary_zh": "科学家根据新采集的标本，在科罗拉多州西南部山区确认了一种新的鼩鼱。体型微小的 Miipʉvʉchi 鼩鼱外形类似常见鼩鼱，但个头更小。此次发现是美国 80 多年来首次确认新的陆生哺乳动物物种，也表明或许仍有其他未知哺乳动物等待发现。",
+      "hn": {
+        "id": 50927987,
+        "type": "story",
+        "by": "caminanteblanco",
+        "score": 34,
+        "descendants": 3,
+        "time": 1797464736,
+        "comments_url": "https://news.ycombinator.com/item?id=50927987"
+      },
+      "hot_score": 2.34,
       "tags": [
         "Programming"
       ]
     },
     {
-      "title_en": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "title_zh": "Ubiquiti 推出 UniFi Remote 和硬件 KVM",
+      "title_en": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "title_zh": "我终于想出了如何处理课堂上的手机",
       "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 04:02 PT",
-      "image_url": "https://cdn.blog.svc.ui.com/Remote_KVM_Thumb_e2be6d0cb0.jpg",
-      "summary_en": "Ubiquiti introduced UniFi Remote as a license-free platform combining secure screen sharing, remote desktop access, and a 4K hardware KVM. The product is presented as a single platform for these remote-access functions. No additional implementation details are provided in the supplied material.",
-      "summary_zh": "Ubiquiti 推出了 UniFi Remote，这是一个免授权费的平台，将安全屏幕共享、远程桌面访问和 4K 硬件 KVM 集成在一起。该产品被定位为统一提供这些远程访问功能的平台。现有资料未提供更多实现细节。",
+      "created_display": "Created: Dec 15, 2026 / 20:54 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!TsQk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4937!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9006ee-aee8-4b13-87f7-2b70307edce2_2316x1853.jpeg",
+      "summary_en": "A Kansas school system addressed classroom phone use by banning phones from bell to bell beginning in the fall. The policy was enacted by the state legislature and signed by the governor in a rare bipartisan agreement. The writer also suggests charging stations so students receive their phones back fully charged at the end of class.",
+      "summary_zh": "堪萨斯州的一项政策从秋季开始实行上课期间全面禁用手机，以解决课堂手机问题。该政策由州议会通过并经州长签署，少见地获得了两党支持。作者还建议设置充电站，让学生在下课时领回充满电的手机。",
       "hn": {
-        "id": 50918356,
+        "id": 50915069,
         "type": "story",
-        "by": "reimertz",
-        "score": 264,
-        "descendants": 114,
-        "time": 1797422550,
-        "comments_url": "https://news.ycombinator.com/item?id=50918356"
+        "by": "SLHamlet",
+        "score": 628,
+        "descendants": 493,
+        "time": 1797396840,
+        "comments_url": "https://news.ycombinator.com/item?id=50915069"
       },
-      "hot_score": 2.79,
+      "hot_score": 2.18,
       "tags": [
         "Programming",
-        "Hardware"
+        "Politics"
       ]
     },
     {
       "title_en": "openpilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/",
       "title_zh": "OpenPilot 1.0",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 15, 2026 / 11:14 PT",
       "image_url": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
       "summary_en": "Openpilot 1.0 uses one end-to-end driving model for steering, acceleration, and braking. It learned from 10 million minutes of human driving video rather than manually specified rules for tasks such as stopping at red lights or staying within lane lines. With an attentive driver, it can drive for hours without disengagement, while its monitoring system now keeps sleep detection enabled even when openpilot is not engaged.",
@@ -611,141 +760,92 @@
         "id": 50909348,
         "type": "story",
         "by": "aghuang",
-        "score": 1090,
-        "descendants": 420,
+        "score": 1099,
+        "descendants": 432,
         "time": 1797362076,
         "comments_url": "https://news.ycombinator.com/item?id=50909348"
       },
       "tags": [
         "Programming"
       ],
-      "hot_score": 2.49
+      "hot_score": 2.04
     },
     {
-      "title_en": "Show HN: A relief map you can pour water on",
-      "url": "https://tactile.earth/cloudburst/",
-      "title_zh": "Show HN：可以浇水的地形 relief map",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 11:01 PT",
-      "image_url": "https://tactile.earth/cloudburst/manoa-rain.jpg",
-      "summary_en": "This interactive project lets users find a hometown and grow a cloud above it. Rain then trickles down a relief map of the surrounding terrain. It is built with Mapbox and OpenStreetMap data.",
-      "summary_zh": "这个互动项目允许用户找到自己的家乡，并在其上方生成一朵云。随后，雨水会沿着周围地形的立体地图流淌下来。项目使用了 Mapbox 和 OpenStreetMap 数据。",
+      "title_en": "SDR32 – A Modern RTL-SDR Alternative",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "title_zh": "SDR32：现代 RTL-SDR 替代方案",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 09:54 PT",
+      "image_url": "https://cdn.hackaday.io/images/resize/600x600/5932171794220833174.jpg",
+      "summary_en": "SDR32 is an independent, low-cost software-defined radio project intended as a modern alternative to the RTL-SDR. It covers 1 MHz to 4 GHz, uses a dual-channel 10-bit 20 MSPS ADC, and offers up to 20 MHz of bandwidth in buffer mode. The design uses a CH32V467 RISC-V MCU, USB 2.0 High-Speed, and 8 MB of internal PSRAM, and its v0.2 hardware has received test signals from a TinySA Ultra.",
+      "summary_zh": "SDR32 是一个独立的低成本软件定义无线电项目，旨在成为 RTL-SDR 的现代替代品。它覆盖 1 MHz 至 4 GHz，采用双通道 10 位 20 MSPS ADC，并在缓冲模式下提供最高 20 MHz 带宽。该设计使用 CH32V467 RISC-V 微控制器、USB 2.0 High-Speed 和 8 MB 内部 PSRAM，v0.2 硬件已成功接收来自 TinySA Ultra 的测试信号。",
       "hn": {
-        "id": 50924255,
+        "id": 50923155,
         "type": "story",
-        "by": "andyszy",
-        "score": 51,
-        "descendants": 11,
-        "time": 1797447669,
-        "comments_url": "https://news.ycombinator.com/item?id=50924255"
+        "by": "zdw",
+        "score": 129,
+        "descendants": 35,
+        "time": 1797443652,
+        "comments_url": "https://news.ycombinator.com/item?id=50923155"
       },
-      "hot_score": 2.31,
       "tags": [
         "Programming",
-        "Show HN"
-      ]
+        "Hardware"
+      ],
+      "hot_score": 1.96
     },
     {
-      "title_en": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "title_zh": "LoomNano：三个可从头训练的微型 Transformer",
+      "title_en": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "title_zh": "PgBouncer 1.26.2 修复 10 个 CVE，包括使用“MD5”密码登录的问题",
       "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 09:40 PT",
-      "image_url": "https://opengraph.githubassets.com/91ce2b99b35139b563bab53b468b00a1865b89cf7aa402de529e51aaadb4eb4b/kaicianflone/LoomNano",
-      "summary_en": "LoomNano is a set of three small, open-source Llama-architecture transformers trained from scratch. The smallest model handles digit tasks in a browser, while the other two predict English text one character at a time from Sherlock Holmes stories. The project includes an offline browser demo for running, training, and examining the models locally.",
-      "summary_zh": "LoomNano 是一组从头训练的三个小型开源 Transformer，均采用 Llama 架构。最小的模型可在浏览器中处理数字任务，另外两个模型则根据《福尔摩斯》故事逐字符预测英文文本。项目提供离线浏览器演示，方便用户在本地运行、训练和拆解这些模型。",
+      "created_display": "Created: Dec 16, 2026 / 17:12 PT",
+      "image_url": "https://www.pgbouncer.org/images/pgbouncer-logo.svg",
+      "summary_en": "PgBouncer 1.26.2 was released on December 15, 2026, under the name “Ten for the price of one.” The release fixes 10 CVEs, including an issue involving login with the password “MD5.”",
+      "summary_zh": "PgBouncer 1.26.2 于 2026 年 12 月 15 日发布，版本代号为“买一送十”。该版本修复了 10 个 CVE，其中包括使用“MD5”作为密码登录的问题。",
       "hn": {
-        "id": 50922922,
+        "id": 50928992,
         "type": "story",
-        "by": "kfrancesco1",
-        "score": 67,
-        "descendants": 7,
-        "time": 1797442807,
-        "comments_url": "https://news.ycombinator.com/item?id=50922922"
+        "by": "wondersky",
+        "score": 14,
+        "descendants": 0,
+        "time": 1797469928,
+        "comments_url": "https://news.ycombinator.com/item?id=50928992"
       },
-      "hot_score": 2.06,
-      "tags": [
-        "Programming",
-        "Open Source",
-        "Web"
-      ]
-    },
-    {
-      "title_en": "Ladybird 2026.51.0 (alpha) released with browser extension support",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
-      "title_zh": "Ladybird 2026.51.0 发布，支持浏览器扩展",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 09:44 PT",
-      "image_url": "https://opengraph.githubassets.com/e5f3122202aa9e2fe4f5f7186821dda44f0aecad6b0e73fb4023179fb5ede719/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
-      "summary_en": "Ladybird 2026.51.0 adds browser extensions, service workers, and DNS over HTTPS. The extension API is incomplete, but many popular extensions already work. The release also includes self-updating support on macOS.",
-      "summary_zh": "Ladybird 2026.51.0 新增浏览器扩展、Service Worker 和 DNS over HTTPS 支持。扩展 API 尚未完整，但许多常用扩展已经可以运行。该版本还支持在 macOS 上自动更新。",
-      "hn": {
-        "id": 50922999,
-        "type": "story",
-        "by": "long____cat",
-        "score": 55,
-        "descendants": 2,
-        "time": 1797443093,
-        "comments_url": "https://news.ycombinator.com/item?id=50922999"
-      },
-      "hot_score": 1.72,
-      "tags": [
-        "Programming",
-        "Web"
-      ]
-    },
-    {
-      "title_en": "You have to be disagreeable to use AI well",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "title_zh": "想要用好 AI，就必须敢于反驳",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 12:28 PT",
-      "image_url": null,
-      "summary_en": "The author compares AI models to the palantir from The Lord of the Rings, arguing that effective use requires resisting their apparent authority. Although language models may know more facts than any individual and speak confidently, the author says they cannot be trusted without scrutiny. The proposed practice is to keep disagreeing with and checking their answers.",
-      "summary_zh": "作者把 AI 模型比作《指环王》中的真知晶球，认为有效使用 AI 需要抵抗其表面上的权威感。语言模型可能比任何个人掌握更多事实，也常以自信口吻回答问题，但作者认为不能在缺乏审查的情况下信任它们。作者建议持续质疑并核查模型的回答。",
-      "hn": {
-        "id": 50925606,
-        "type": "story",
-        "by": "johnny313",
-        "score": 22,
-        "descendants": 3,
-        "time": 1797452937,
-        "comments_url": "https://news.ycombinator.com/item?id=50925606"
-      },
-      "hot_score": 1.69,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
-    },
-    {
-      "title_en": "OpenCode – Degraded Performance",
-      "url": "https://opencode.ai/status/",
-      "title_zh": "OpenCode：性能下降",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 12:58 PT",
-      "image_url": "https://opencode.ai/status/wordmark.svg",
-      "summary_en": "OpenCode's status page currently reports that its Console and hosted inference services are running normally. The service checks the Console and inference gateway every minute and evaluates recent request failures and slow starts. Hosted-model status is based on each plan's six most-used models over the previous week, excluding the free models offered by Go.",
-      "summary_zh": "OpenCode 的状态页面目前显示，其 Console 和托管推理服务运行正常。该服务每分钟检查 Console 和推理网关，并评估近期请求失败及响应启动缓慢的情况。托管模型的状态依据各套餐过去一周使用量最高的六个模型统计，不包括 Go 提供的免费模型。",
-      "hn": {
-        "id": 50926021,
-        "type": "story",
-        "by": "skram",
-        "score": 17,
-        "descendants": 6,
-        "time": 1797454710,
-        "comments_url": "https://news.ycombinator.com/item?id=50926021"
-      },
-      "hot_score": 1.62,
+      "hot_score": 1.91,
       "tags": [
         "Programming"
       ]
     },
     {
+      "title_en": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "title_zh": "Ubiquiti 推出 UniFi Remote 和硬件 KVM",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 04:02 PT",
+      "image_url": "https://cdn.blog.svc.ui.com/Remote_KVM_Thumb_e2be6d0cb0.jpg",
+      "summary_en": "Ubiquiti introduced UniFi Remote as a license-free platform combining secure screen sharing, remote desktop access, and a 4K hardware KVM. The product is presented as a single platform for these remote-access functions. No additional implementation details are provided in the supplied material.",
+      "summary_zh": "Ubiquiti 推出了 UniFi Remote，这是一个免授权费的平台，将安全屏幕共享、远程桌面访问和 4K 硬件 KVM 集成在一起。该产品被定位为统一提供这些远程访问功能的平台。现有资料未提供更多实现细节。",
+      "hn": {
+        "id": 50918356,
+        "type": "story",
+        "by": "reimertz",
+        "score": 283,
+        "descendants": 123,
+        "time": 1797422550,
+        "comments_url": "https://news.ycombinator.com/item?id=50918356"
+      },
+      "tags": [
+        "Programming",
+        "Hardware"
+      ],
+      "hot_score": 1.9
+    },
+    {
       "title_en": "Windscribe Is Leaving Canada",
       "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
       "title_zh": "Windscribe 将离开加拿大",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 14:05 PT",
       "image_url": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
       "summary_en": "Windscribe says it will leave Canada after nearly 11 years because Bill C-22, the Lawful Access Act, became law. The company says remaining in Canada would require weakening the privacy protections of its no-logs VPN, so it chose to leave instead. Windscribe says it has never had logs to hand over for its 115 million users because those logs have never existed.",
@@ -754,165 +854,191 @@
         "id": 50926931,
         "type": "story",
         "by": "sdko",
-        "score": 9,
-        "descendants": 0,
+        "score": 49,
+        "descendants": 5,
         "time": 1797458748,
         "comments_url": "https://news.ycombinator.com/item?id=50926931"
       },
-      "hot_score": 1.6,
       "tags": [
         "Programming",
         "Privacy"
-      ]
+      ],
+      "hot_score": 1.9
     },
     {
-      "title_en": "Some final thoughts for the students in my grad programming languages class",
-      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-      "title_zh": "给研究生编程语言课学生的一些最后想法",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 08:05 PT",
-      "image_url": "https://users.soe.ucsc.edu/~lkuper/lindsey_kuper.jpg",
-      "summary_en": "The author published a message written after submitting final grades for a graduate programming-languages course at UCSC. It was the author's first time teaching graduate-level programming languages there, and the course materials and assignments were largely created from scratch. The message thanks the students and highlights the substantial contribution of teaching assistant Jonathan Castello.",
-      "summary_zh": "作者发布了一封在 UCSC 研究生编程语言课程提交最终成绩后写给学生的信。这是作者首次在那里教授研究生层次的编程语言课程，课程材料和作业大多从头设计。信中感谢学生，并特别提到助教 Jonathan Castello 所做的大量贡献。",
+      "title_en": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "title_zh": "将 Unix 动态链接器与 C 库解耦",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 06:01 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "The paper proposes separating the Unix dynamic linker from the C library through a small public interface. The linker would own loading, linking, and thread-local storage, while libc would handle the remaining functions. The authors reorganized glibc, musl, and FreeBSD libc without changing their ABIs, validated the designs with their test suites, and built a new loader that works with all three.",
+      "summary_zh": "这篇论文提出通过一个小型公共接口，将 Unix 动态链接器与 C 库分离。链接器负责加载、链接和线程本地存储，libc 则处理其余功能。作者在不改变 ABI 的情况下重组了 glibc、musl 和 FreeBSD libc，并用各自的测试套件进行了验证，还构建了一个可与三者协作的新链接器。",
       "hn": {
-        "id": 50921576,
+        "id": 50919789,
         "type": "story",
-        "by": "eatonphil",
-        "score": 62,
-        "descendants": 32,
-        "time": 1797437136,
-        "comments_url": "https://news.ycombinator.com/item?id=50921576"
+        "by": "mfrw",
+        "score": 216,
+        "descendants": 81,
+        "time": 1797429707,
+        "comments_url": "https://news.ycombinator.com/item?id=50919789"
       },
-      "hot_score": 1.31,
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.84
+    },
+    {
+      "title_en": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "title_zh": "报告称朝鲜在 2026 年占全球加密货币盗窃额的 83%",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 01:09 PT",
+      "image_url": "https://cdnph.upi.com/sv/ph/og/upi/8841797409775/2026/1/4c3f6c8b230cc7b0cd6743a7d20d3e12/v1.5/North-Korea-behind-83-of-global-crypto-theft-in-2026-report-says.jpg",
+      "summary_en": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026, accounting for 83% of digital assets stolen in hacks worldwide, according to a TRM Labs report. Their haul more than quadrupled from 2025. Globally, hackers stole nearly $9 billion in cryptocurrency through December 7, up 210% from the total for all of the previous year.",
+      "summary_zh": "TRM Labs 的一份报告称，朝鲜黑客在 2026 年窃取了创纪录的 74 亿美元加密货币，占全球黑客盗取数字资产总额的 83%。这一数字较 2025 年增长了四倍多。截至 12 月 7 日，全球黑客共窃取近 90 亿美元加密货币，比上一整年的总额高出 210%。",
+      "hn": {
+        "id": 50916849,
+        "type": "story",
+        "by": "nephihaha",
+        "score": 328,
+        "descendants": 219,
+        "time": 1797412188,
+        "comments_url": "https://news.ycombinator.com/item?id=50916849"
+      },
+      "hot_score": 1.64,
       "tags": [
         "Programming",
-        "Education"
+        "Finance"
       ]
     },
     {
-      "title_en": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
-      "title_zh": "动态 Weird Machine 编程",
+      "title_en": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title_zh": "AI 攻击工具正在向技术债务发出追加保证金通知",
       "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 05:05 PT",
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-      "summary_en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. The work involved driving a live heap-corruption exploit with a reasoning model. It suggests that some flaws may be more reliably exploitable than previously thought.",
-      "summary_zh": "OpenAI 使用 GPT-6 Cyber 和动态 Weird Machine 编程评估了 NGINX 的一个 HTTP/2 漏洞。该工作让推理模型驱动一个实时堆损坏漏洞利用过程。这表明，一些缺陷可能比此前认为的更容易被稳定利用。",
+      "created_display": "Created: Dec 15, 2026 / 19:26 PT",
+      "image_url": "https://krebsonsecurity.com/b-flashpoint/1.png",
+      "summary_en": "The spread of easy-to-use AI cyberattack platforms has contributed to a wave of data breaches and technology outages affecting companies and the U.S. government. Security experts say the tools accelerate intrusions by locating neglected weaknesses rather than relying mainly on new zero-day exploits. The FBI and security firms have warned about automated attacks linked to ARTEX, whose code was removed from GitHub but had already been copied into dozens of open-source variants.",
+      "summary_zh": "易于使用的 AI 网络攻击平台不断扩散，已促成一波影响企业和美国政府的数据泄露与技术中断。安全专家称，这些工具主要通过快速定位组织长期忽视的薄弱环节来加速入侵，而不是依赖全新的零日漏洞。FBI 和多家安全公司已警告与 ARTEX 相关的自动化攻击；尽管其代码后来从 GitHub 下架，但此前已被复制成数十个开源变体。",
       "hn": {
-        "id": 50919046,
+        "id": 50914441,
         "type": "story",
         "by": "notfried",
-        "score": 98,
-        "descendants": 53,
-        "time": 1797426307,
-        "comments_url": "https://news.ycombinator.com/item?id=50919046"
+        "score": 500,
+        "descendants": 288,
+        "time": 1797391599,
+        "comments_url": "https://news.ycombinator.com/item?id=50914441"
       },
-      "hot_score": 1.2,
+      "hot_score": 1.56,
       "tags": [
         "Programming",
         "AI",
-        "Security"
+        "Security",
+        "Open Source",
+        "Politics"
       ]
     },
     {
-      "title_en": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
-      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
-      "title_zh": "ClickHouse 新增 `KDB` 表引擎和 `kdb` 表函数",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 11:34 PT",
-      "image_url": "https://opengraph.githubassets.com/2fe0c35820dd05d1b208ed026e77dc9f59a7cf50c01cd7378cc4a61a01fe4b83/ClickHouse/ClickHouse/pull/140426",
-      "summary_en": "A ClickHouse change adds a KDB table engine and a kdb table function. They can read and write on-disk formats used by kdb+ and KDB-X, including splayed tables and partitioned or segmented databases; single-file serialized tables are read-only. ClickHouse handles the files directly without depending on kdb+ libraries or adding third-party code.",
-      "summary_zh": "ClickHouse 的一项变更新增了 KDB 表引擎和 kdb 表函数。它们可以读写 kdb+ 和 KDB-X 使用的磁盘格式，包括分片表以及分区或分段数据库；序列化为单个文件的表则只能读取。ClickHouse 会直接处理这些文件，不依赖 kdb+ 库，也不引入新的第三方代码。",
+      "title_en": "Ladybird 2026.51.0 (alpha) released with browser extension support",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+      "title_zh": "Ladybird 2026.51.0 发布，支持浏览器扩展",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 09:44 PT",
+      "image_url": "https://opengraph.githubassets.com/e5f3122202aa9e2fe4f5f7186821dda44f0aecad6b0e73fb4023179fb5ede719/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
+      "summary_en": "Ladybird 2026.51.0 adds browser extensions, service workers, and DNS over HTTPS. The extension API is incomplete, but many popular extensions already work. The release also includes self-updating support on macOS.",
+      "summary_zh": "Ladybird 2026.51.0 新增浏览器扩展、Service Worker 和 DNS over HTTPS 支持。扩展 API 尚未完整，但许多常用扩展已经可以运行。该版本还支持在 macOS 上自动更新。",
       "hn": {
-        "id": 50924795,
+        "id": 50922999,
         "type": "story",
-        "by": "tosh",
-        "score": 22,
-        "descendants": 6,
-        "time": 1797449677,
-        "comments_url": "https://news.ycombinator.com/item?id=50924795"
+        "by": "long____cat",
+        "score": 102,
+        "descendants": 11,
+        "time": 1797443093,
+        "comments_url": "https://news.ycombinator.com/item?id=50922999"
       },
-      "hot_score": 1.18,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
-      "title_zh": "L[1/2] 时间内的椭圆曲线离散对数",
-      "is_new": true,
-      "created_display": "Created: Dec 15, 2026 / 19:48 PT",
-      "image_url": "https://opengraph.githubassets.com/0f943286df93def0c0153b6bbd1db3787a2a961f798f12b162d064a64eb02e68/kzoacn/math",
-      "summary_en": "This 37-page research preprint, dated December 16, 2026, concerns elliptic-curve discrete logarithms in L[1/2] time. It is part of a collection of mathematical preprints, Lean formalizations, and reproducible experiments. The release includes the paper, a proof guide, a Chinese introduction, and downloadable materials.",
-      "summary_zh": "这份发表于 2026 年 12 月 16 日、共 37 页的研究预印本，研究 L[1/2] 时间内的椭圆曲线离散对数问题。它属于一个包含数学预印本、Lean 形式化和可复现实验的项目。发布内容包括论文、证明指南、中文导读和可下载材料。",
-      "hn": {
-        "id": 50914594,
-        "type": "story",
-        "by": "vedanshbhartia",
-        "score": 254,
-        "descendants": 119,
-        "time": 1797392904,
-        "comments_url": "https://news.ycombinator.com/item?id=50914594"
-      },
-      "hot_score": 1.08,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-      "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
-      "title_zh": "加州警方追捕行动发现价值超过 2 亿美元的被盗 Nvidia 芯片",
-      "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 14:16 PT",
-      "image_url": null,
-      "summary_en": "A California police chase uncovered more than $200 million worth of stolen Nvidia chips. The discovery involved Nvidia hardware recovered during the police pursuit.",
-      "summary_zh": "加州警方的一次追捕行动发现了价值超过 2 亿美元的被盗 Nvidia 芯片。此次行动中缴获了这些 Nvidia 硬件。",
-      "hn": {
-        "id": 50927091,
-        "type": "story",
-        "by": "armcat",
-        "score": 5,
-        "descendants": 1,
-        "time": 1797459393,
-        "comments_url": "https://news.ycombinator.com/item?id=50927091"
-      },
-      "hot_score": 0.92,
       "tags": [
         "Programming",
-        "Hardware"
-      ]
+        "Web"
+      ],
+      "hot_score": 1.5
     },
     {
-      "title_en": "Pwned Rewind: Your Data Breach History in Review",
-      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
-      "title_zh": "Pwned Rewind：回顾你的数据泄露历史",
+      "title_en": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title_zh": "DeepSeek-V4.1-Flash-1214",
       "is_new": true,
-      "created_display": "Created: Dec 16, 2026 / 02:19 PT",
-      "image_url": null,
-      "summary_en": "Pwned Rewind is a service for reviewing a user's history of data breaches. It presents a retrospective of breaches associated with the user.",
-      "summary_zh": "Pwned Rewind 是一项用于回顾用户数据泄露历史的服务。它会展示与用户相关的数据泄露记录。",
+      "created_display": "Created: Dec 14, 2026 / 04:40 PT",
+      "image_url": "https://api-docs.deepseek.com/zh-cn/img/deepseek-social-card.jpeg",
+      "summary_en": "DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.",
+      "summary_zh": "DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。",
       "hn": {
-        "id": 50917420,
+        "id": 50889013,
         "type": "story",
-        "by": "meysamazad",
-        "score": 109,
-        "descendants": 25,
-        "time": 1797416391,
-        "comments_url": "https://news.ycombinator.com/item?id=50917420"
+        "by": "dares2573",
+        "score": 2359,
+        "descendants": 1010,
+        "time": 1797252017,
+        "comments_url": "https://news.ycombinator.com/item?id=50889013"
       },
-      "hot_score": 0.91,
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.34
+    },
+    {
+      "title_en": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title_zh": "Gemini Decision 2",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 14:07 PT",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+      "summary_en": "Gemini Decision 2 is presented as a named Gemini release. The available material provides no reliable details about its capabilities, availability, or results.",
+      "summary_zh": "Gemini Decision 2 是一个名为 Gemini 的版本或项目。现有材料没有提供其功能、可用性或结果的可靠细节。",
+      "hn": {
+        "id": 50911482,
+        "type": "story",
+        "by": "ravenical",
+        "score": 607,
+        "descendants": 179,
+        "time": 1797372440,
+        "comments_url": "https://news.ycombinator.com/item?id=50911482"
+      },
       "tags": [
         "Programming",
-        "Privacy"
-      ]
+        "AI"
+      ],
+      "hot_score": 1.33
+    },
+    {
+      "title_en": "Show HN: A relief map you can pour water on",
+      "url": "https://tactile.earth/cloudburst/",
+      "title_zh": "Show HN：可以浇水的地形 relief map",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 11:01 PT",
+      "image_url": "https://tactile.earth/cloudburst/manoa-rain.jpg",
+      "summary_en": "This interactive project lets users find a hometown and grow a cloud above it. Rain then trickles down a relief map of the surrounding terrain. It is built with Mapbox and OpenStreetMap data.",
+      "summary_zh": "这个互动项目允许用户找到自己的家乡，并在其上方生成一朵云。随后，雨水会沿着周围地形的立体地图流淌下来。项目使用了 Mapbox 和 OpenStreetMap 数据。",
+      "hn": {
+        "id": 50924255,
+        "type": "story",
+        "by": "andyszy",
+        "score": 71,
+        "descendants": 12,
+        "time": 1797447669,
+        "comments_url": "https://news.ycombinator.com/item?id=50924255"
+      },
+      "tags": [
+        "Programming",
+        "Show HN"
+      ],
+      "hot_score": 1.32
     },
     {
       "title_en": "What's using all my System Data on iOS?",
       "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
       "title_zh": "iOS 上的“系统数据”到底占用了什么空间？",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 08:00 PT",
       "image_url": "https://sebastian.io/assets/2026-12-15-tracking-ios-storage-system-data/phone-storage-combined-cropped.jpg",
       "summary_en": "The author describes a recurring iPhone problem in which System Data grows from about 10 GB to about 50 GB every four months or so. On an iPhone 14 Pro running iOS 18, the only reliable way found to reclaim the space was to back up the phone, factory-reset it, and restore the backup. The post provides instructions for identifying files and folders contributing to iPhone storage usage, including System Data.",
@@ -921,21 +1047,456 @@
         "id": 50921498,
         "type": "story",
         "by": "skimberk1",
-        "score": 39,
-        "descendants": 6,
+        "score": 111,
+        "descendants": 37,
         "time": 1797436810,
         "comments_url": "https://news.ycombinator.com/item?id=50921498"
       },
-      "hot_score": 0.8,
       "tags": [
         "Programming"
+      ],
+      "hot_score": 1.24
+    },
+    {
+      "title_en": "LoomNano: Three tiny transformers you can train from scratch",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "title_zh": "LoomNano：三个可从头训练的微型 Transformer",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 09:40 PT",
+      "image_url": "https://opengraph.githubassets.com/91ce2b99b35139b563bab53b468b00a1865b89cf7aa402de529e51aaadb4eb4b/kaicianflone/LoomNano",
+      "summary_en": "LoomNano is a set of three small, open-source Llama-architecture transformers trained from scratch. The smallest model handles digit tasks in a browser, while the other two predict English text one character at a time from Sherlock Holmes stories. The project includes an offline browser demo for running, training, and examining the models locally.",
+      "summary_zh": "LoomNano 是一组从头训练的三个小型开源 Transformer，均采用 Llama 架构。最小的模型可在浏览器中处理数字任务，另外两个模型则根据《福尔摩斯》故事逐字符预测英文文本。项目提供离线浏览器演示，方便用户在本地运行、训练和拆解这些模型。",
+      "hn": {
+        "id": 50922922,
+        "type": "story",
+        "by": "kfrancesco1",
+        "score": 85,
+        "descendants": 10,
+        "time": 1797442807,
+        "comments_url": "https://news.ycombinator.com/item?id=50922922"
+      },
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Web"
+      ],
+      "hot_score": 1.23
+    },
+    {
+      "title_en": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+      "title_zh": "加州警方追捕行动发现价值超过 2 亿美元的被盗 Nvidia 芯片",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 14:16 PT",
+      "image_url": null,
+      "summary_en": "A California police chase uncovered more than $200 million worth of stolen Nvidia chips. The discovery involved Nvidia hardware recovered during the police pursuit.",
+      "summary_zh": "加州警方的一次追捕行动发现了价值超过 2 亿美元的被盗 Nvidia 芯片。此次行动中缴获了这些 Nvidia 硬件。",
+      "hn": {
+        "id": 50927091,
+        "type": "story",
+        "by": "armcat",
+        "score": 30,
+        "descendants": 5,
+        "time": 1797459393,
+        "comments_url": "https://news.ycombinator.com/item?id=50927091"
+      },
+      "tags": [
+        "Programming",
+        "Hardware"
+      ],
+      "hot_score": 1.21
+    },
+    {
+      "title_en": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "title_zh": "Skydive",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 11:02 PT",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "summary_en": "OpenAI's Skydive lets ChatGPT see and operate a Mac in real time from the macOS desktop app. Users can give typed or voice instructions and watch the system carry them out, with claimed speeds of more than 10 times those of ChatGPT's existing computer-use capabilities. It presents natural-language commands as a direct interface for controlling a computer.",
+      "summary_zh": "OpenAI 的 Skydive 可通过 macOS 桌面应用让 ChatGPT 实时查看并操作 Mac。用户可以用文字或语音下达指令，并观看系统执行；其速度据称超过 ChatGPT 现有电脑操作能力的 10 倍。它把自然语言指令变成了控制电脑的直接界面。",
+      "hn": {
+        "id": 50895017,
+        "type": "story",
+        "by": "amima",
+        "score": 1689,
+        "descendants": 1476,
+        "time": 1797274964,
+        "comments_url": "https://news.ycombinator.com/item?id=50895017"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 1.16
+    },
+    {
+      "title_en": "You have to be disagreeable to use AI well",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "title_zh": "想要用好 AI，就必须敢于反驳",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 12:28 PT",
+      "image_url": null,
+      "summary_en": "The author compares AI models to the palantir from The Lord of the Rings, arguing that effective use requires resisting their apparent authority. Although language models may know more facts than any individual and speak confidently, the author says they cannot be trusted without scrutiny. The proposed practice is to keep disagreeing with and checking their answers.",
+      "summary_zh": "作者把 AI 模型比作《指环王》中的真知晶球，认为有效使用 AI 需要抵抗其表面上的权威感。语言模型可能比任何个人掌握更多事实，也常以自信口吻回答问题，但作者认为不能在缺乏审查的情况下信任它们。作者建议持续质疑并核查模型的回答。",
+      "hn": {
+        "id": 50925606,
+        "type": "story",
+        "by": "johnny313",
+        "score": 40,
+        "descendants": 7,
+        "time": 1797452937,
+        "comments_url": "https://news.ycombinator.com/item?id=50925606"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 1.01
+    },
+    {
+      "title_en": "Some final thoughts for the students in my grad programming languages class",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "title_zh": "给研究生编程语言课学生的一些最后想法",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 08:05 PT",
+      "image_url": "https://users.soe.ucsc.edu/~lkuper/lindsey_kuper.jpg",
+      "summary_en": "The author published a message written after submitting final grades for a graduate programming-languages course at UCSC. It was the author's first time teaching graduate-level programming languages there, and the course materials and assignments were largely created from scratch. The message thanks the students and highlights the substantial contribution of teaching assistant Jonathan Castello.",
+      "summary_zh": "作者发布了一封在 UCSC 研究生编程语言课程提交最终成绩后写给学生的信。这是作者首次在那里教授研究生层次的编程语言课程，课程材料和作业大多从头设计。信中感谢学生，并特别提到助教 Jonathan Castello 所做的大量贡献。",
+      "hn": {
+        "id": 50921576,
+        "type": "story",
+        "by": "eatonphil",
+        "score": 86,
+        "descendants": 44,
+        "time": 1797437136,
+        "comments_url": "https://news.ycombinator.com/item?id=50921576"
+      },
+      "tags": [
+        "Programming",
+        "Education"
+      ],
+      "hot_score": 0.97
+    },
+    {
+      "title_en": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+      "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+      "title_zh": "ClickHouse 新增 `KDB` 表引擎和 `kdb` 表函数",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 11:34 PT",
+      "image_url": "https://opengraph.githubassets.com/2fe0c35820dd05d1b208ed026e77dc9f59a7cf50c01cd7378cc4a61a01fe4b83/ClickHouse/ClickHouse/pull/140426",
+      "summary_en": "A ClickHouse change adds a KDB table engine and a kdb table function. They can read and write on-disk formats used by kdb+ and KDB-X, including splayed tables and partitioned or segmented databases; single-file serialized tables are read-only. ClickHouse handles the files directly without depending on kdb+ libraries or adding third-party code.",
+      "summary_zh": "ClickHouse 的一项变更新增了 KDB 表引擎和 kdb 表函数。它们可以读写 kdb+ 和 KDB-X 使用的磁盘格式，包括分片表以及分区或分段数据库；序列化为单个文件的表则只能读取。ClickHouse 会直接处理这些文件，不依赖 kdb+ 库，也不引入新的第三方代码。",
+      "hn": {
+        "id": 50924795,
+        "type": "story",
+        "by": "tosh",
+        "score": 43,
+        "descendants": 22,
+        "time": 1797449677,
+        "comments_url": "https://news.ycombinator.com/item?id=50924795"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.89
+    },
+    {
+      "title_en": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title_zh": "AI 曾经很便宜，直到我们离不开它",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 13:57 PT",
+      "image_url": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp",
+      "summary_en": "Four years after ChatGPT was introduced as a free research preview, OpenAI has introduced a computer assistant that can consume purchased credits. The excerpt says the assistant may cost $18 to $20 in credits.",
+      "summary_zh": "ChatGPT 以免费研究预览形式推出四年后，OpenAI 推出了一款会消耗购买额度的电脑助手。摘录内容称，该助手可能消耗价值 18 至 20 美元的额度。",
+      "hn": {
+        "id": 50911359,
+        "type": "story",
+        "by": "syntheticheart",
+        "score": 387,
+        "descendants": 438,
+        "time": 1797371854,
+        "comments_url": "https://news.ycombinator.com/item?id=50911359"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.84
+    },
+    {
+      "title_en": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "title_zh": "L[1/2] 时间内的椭圆曲线离散对数",
+      "is_new": false,
+      "created_display": "Created: Dec 15, 2026 / 19:48 PT",
+      "image_url": "https://opengraph.githubassets.com/0f943286df93def0c0153b6bbd1db3787a2a961f798f12b162d064a64eb02e68/kzoacn/math",
+      "summary_en": "This 37-page research preprint, dated December 16, 2026, concerns elliptic-curve discrete logarithms in L[1/2] time. It is part of a collection of mathematical preprints, Lean formalizations, and reproducible experiments. The release includes the paper, a proof guide, a Chinese introduction, and downloadable materials.",
+      "summary_zh": "这份发表于 2026 年 12 月 16 日、共 37 页的研究预印本，研究 L[1/2] 时间内的椭圆曲线离散对数问题。它属于一个包含数学预印本、Lean 形式化和可复现实验的项目。发布内容包括论文、证明指南、中文导读和可下载材料。",
+      "hn": {
+        "id": 50914594,
+        "type": "story",
+        "by": "vedanshbhartia",
+        "score": 261,
+        "descendants": 122,
+        "time": 1797392904,
+        "comments_url": "https://news.ycombinator.com/item?id=50914594"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.83
+    },
+    {
+      "title_en": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "title_zh": "Health100 个人健康记录隐私与安全声明",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 12:48 PT",
+      "image_url": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg",
+      "summary_en": "Health100 is a health app and web platform for connecting health records, prescriptions, appointments, and benefits. It integrates these services with Haio, described as a personal AI health assistant.",
+      "summary_zh": "Health100 是一款连接健康记录、处方、预约和福利信息的健康应用与网页平台。它将这些服务与被称为个人 AI 健康助手的 Haio 集成。",
+      "hn": {
+        "id": 50910525,
+        "type": "story",
+        "by": "sklargh",
+        "score": 404,
+        "descendants": 115,
+        "time": 1797367724,
+        "comments_url": "https://news.ycombinator.com/item?id=50910525"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Security",
+        "Privacy",
+        "Health"
+      ],
+      "hot_score": 0.82
+    },
+    {
+      "title_en": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "title_zh": "动态 Weird Machine 编程",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 05:05 PT",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+      "summary_en": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. The work involved driving a live heap-corruption exploit with a reasoning model. It suggests that some flaws may be more reliably exploitable than previously thought.",
+      "summary_zh": "OpenAI 使用 GPT-6 Cyber 和动态 Weird Machine 编程评估了 NGINX 的一个 HTTP/2 漏洞。该工作让推理模型驱动一个实时堆损坏漏洞利用过程。这表明，一些缺陷可能比此前认为的更容易被稳定利用。",
+      "hn": {
+        "id": 50919046,
+        "type": "story",
+        "by": "notfried",
+        "score": 101,
+        "descendants": 57,
+        "time": 1797426307,
+        "comments_url": "https://news.ycombinator.com/item?id=50919046"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Security"
+      ],
+      "hot_score": 0.76
+    },
+    {
+      "title_en": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "title_zh": "Ask HN：你们在使用同事用氛围编程做的工具吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 10:02 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A developer describes seeing many demonstrations of internally built, AI-assisted tools for automating repetitive workflows. Although one team has around ten such tools, people generally use only the tools they created themselves. The discussion asks whether other teams see the same lack of adoption across coworkers' tools.",
+      "summary_zh": "一名开发者表示，自己经常看到同事展示用 AI 辅助开发的内部工具，用来自动化重复性工作。尽管其团队有大约十个此类工具，但成员通常只使用自己制作的工具。讨论想了解其他团队是否也存在同事工具难以被彼此采用的情况。",
+      "hn": {
+        "id": 50908326,
+        "type": "story",
+        "by": "ex-aws-dude",
+        "score": 413,
+        "descendants": 334,
+        "time": 1797357729,
+        "comments_url": "https://news.ycombinator.com/item?id=50908326"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.72
+    },
+    {
+      "title_en": "OpenCode – Degraded Performance",
+      "url": "https://opencode.ai/status/",
+      "title_zh": "OpenCode：性能下降",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 12:58 PT",
+      "image_url": "https://opencode.ai/status/wordmark.svg",
+      "summary_en": "OpenCode's status page currently reports that its Console and hosted inference services are running normally. The service checks the Console and inference gateway every minute and evaluates recent request failures and slow starts. Hosted-model status is based on each plan's six most-used models over the previous week, excluding the free models offered by Go.",
+      "summary_zh": "OpenCode 的状态页面目前显示，其 Console 和托管推理服务运行正常。该服务每分钟检查 Console 和推理网关，并评估近期请求失败及响应启动缓慢的情况。托管模型的状态依据各套餐过去一周使用量最高的六个模型统计，不包括 Go 提供的免费模型。",
+      "hn": {
+        "id": 50926021,
+        "type": "story",
+        "by": "skram",
+        "score": 25,
+        "descendants": 9,
+        "time": 1797454710,
+        "comments_url": "https://news.ycombinator.com/item?id=50926021"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.7
+    },
+    {
+      "title_en": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "title_zh": "Pwned Rewind：回顾你的数据泄露历史",
+      "is_new": false,
+      "created_display": "Created: Dec 16, 2026 / 02:19 PT",
+      "image_url": null,
+      "summary_en": "Pwned Rewind is a service for reviewing a user's history of data breaches. It presents a retrospective of breaches associated with the user.",
+      "summary_zh": "Pwned Rewind 是一项用于回顾用户数据泄露历史的服务。它会展示与用户相关的数据泄露记录。",
+      "hn": {
+        "id": 50917420,
+        "type": "story",
+        "by": "meysamazad",
+        "score": 114,
+        "descendants": 25,
+        "time": 1797416391,
+        "comments_url": "https://news.ycombinator.com/item?id=50917420"
+      },
+      "tags": [
+        "Programming",
+        "Privacy"
+      ],
+      "hot_score": 0.64
+    },
+    {
+      "title_en": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "title_zh": "医院关闭通过将患者转移至更优医院降低死亡率",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 16:03 PT",
+      "image_url": "https://www.aeaweb.org/journals/images/aer_2",
+      "summary_en": "A study uses more than 20 years of Medicare claims covering over 30 million patients with five common diagnoses to evaluate hospital quality measures. It finds that those measures overstate hospitals' causal effects on mortality and readmissions by less than 10%, but overstate effects on inpatient costs and length of stay by about 40%. Hospital closures reduce mortality on average by shifting patients to higher-quality hospitals, although the effect varies widely.",
+      "summary_zh": "一项研究利用超过 20 年的 Medicare 索赔数据，分析了 3000 多万名患有五种常见疾病的患者，以评估医院质量指标。研究发现，这些指标对医院在死亡率和再入院率上的因果影响高估不到 10%，但对住院成本和住院时长的影响高估约 40%。医院关闭平均会通过将患者转移到质量更高的医院而降低死亡率，但影响差异很大。",
+      "hn": {
+        "id": 50912733,
+        "type": "story",
+        "by": "brandonb",
+        "score": 215,
+        "descendants": 130,
+        "time": 1797379423,
+        "comments_url": "https://news.ycombinator.com/item?id=50912733"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.53
+    },
+    {
+      "title_en": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "title_zh": "用大语言模型实现更快的无损压缩",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 17:42 PT",
+      "image_url": "https://i0.wp.com/blog.voyageai.com/wp-content/uploads/2026/12/Bronze-Data-Flow-Installation.png?fit=1200%2C675&quality=80&ssl=1",
+      "summary_en": "Voyage AI introduces ilogs, an LLM-powered lossless text compressor designed for the growing volume of agent logs. The project claims 26-times-faster compression and better results for agent logs. It argues that the scale of modern text data and the availability of larger language models create new opportunities beyond traditional compression benchmarks.",
+      "summary_zh": "Voyage AI 推出了 ilogs，这是一款面向不断增长的智能体日志的 LLM 驱动无损文本压缩器。该项目声称，ilogs 在智能体日志上的压缩速度提高了 26 倍，效果也更好。项目方认为，现代文本数据的规模以及更大型语言模型的可用性，为传统压缩基准之外的方法创造了新机会。",
+      "hn": {
+        "id": 50913660,
+        "type": "story",
+        "by": "fzliu",
+        "score": 192,
+        "descendants": 101,
+        "time": 1797385332,
+        "comments_url": "https://news.ycombinator.com/item?id=50913660"
+      },
+      "hot_score": 0.53,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Superconductivity in High-Pressure Hydrides confirmed near the ice point",
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "title_zh": "高压氢化物超导性在冰点附近得到确认",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:36 PT",
+      "image_url": "https://www.mpic.de/6133093/original-1797436889.jpg?t=ZXlKM2FXUjBhQ0k2TVRJd01Dd2lhR1ZwWjJoMElqcHVkV3hzTENKbWFYUWlPbTUxYkd3c0ltOWlhbDlwWkNJNk5qRXpNekE1TTMwPS0tOGY2ZGI5ZGE4M2Y1ZTcyMTgzMGExYjU1YmNhYzI4ODZmY2QwYjU2Mg",
+      "summary_en": "Researchers at the Max Planck Institute for Chemistry demonstrated a technique that produces reliable and reproducible superconducting transition temperatures close to 0°C in lanthanum-scandium hydrides under high pressure. Hydrogen-rich materials such as H₃S and LaH₁₀ can become superconducting near freezing, but only at pressures of several hundred gigapascals. The compounds require extreme pressure because they remain stable only under those conditions.",
+      "summary_zh": "马克斯·普朗克化学研究所的研究人员展示了一种新技术，可在高压下让镧钪氢化物实现接近 0°C、稳定且可重复的超导转变温度。H₃S 和 LaH₁₀ 等富氢材料能够在接近冰点时超导，但前提是承受数百吉帕的压力。这些化合物之所以需要极端高压，是因为它们只有在这种条件下才能保持稳定。",
+      "hn": {
+        "id": 50927911,
+        "type": "story",
+        "by": "develatio",
+        "score": 8,
+        "descendants": 3,
+        "time": 1797464205,
+        "comments_url": "https://news.ycombinator.com/item?id=50927911"
+      },
+      "hot_score": 0.47,
+      "tags": [
+        "Programming",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "title_zh": "ZRuby：用 Zig 实现的 Ruby",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 07:31 PT",
+      "image_url": "https://opengraph.githubassets.com/c0ca38a1d6464ff1e0c38fe360ed152548c02fb3736a7c18fb9d5b37bd851685/tenderlove/zruby",
+      "summary_en": "ZRuby is a Ruby implementation written in Zig. It uses the Prism parser and MMTk garbage collector, targets Ruby master, currently 4.1, and keeps object relationships and internals close to CRuby. Its virtual machine uses registers and a register-transfer language.",
+      "summary_zh": "ZRuby 是用 Zig 编写的 Ruby 实现。它使用 Prism 解析器和 MMTk 垃圾收集器，目标是当前为 4.1 的 Ruby master，并尽量保持与 CRuby 相近的对象关系和内部结构。其虚拟机采用寄存器和寄存器传送语言。",
+      "hn": {
+        "id": 50906148,
+        "type": "story",
+        "by": "ksec",
+        "score": 293,
+        "descendants": 51,
+        "time": 1797348665,
+        "comments_url": "https://news.ycombinator.com/item?id=50906148"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.45
+    },
+    {
+      "title_en": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "title_zh": "Show HN：Undertone——使用近超声波的离线加密通信",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 20:43 PT",
+      "image_url": "https://sparkyniner.github.io/undertone/preview.png",
+      "summary_en": "Undertone is an open-source browser app that transfers information between devices using near-ultrasonic sound, without extra hardware or installation. It can work with Bluetooth, Wi-Fi, and mobile data disabled, though transfers are slow. The creator reports a maximum outdoor range of 20 meters.",
+      "summary_zh": "Undertone 是一款开源浏览器应用，利用近超声波在设备之间传输信息，无需额外硬件或安装。关闭蓝牙、Wi-Fi 和移动数据后，它仍可在设备间通信，但传输速度较慢。作者称其室外最大传输距离为 20 米。",
+      "hn": {
+        "id": 50914988,
+        "type": "story",
+        "by": "1sairajbalaji",
+        "score": 121,
+        "descendants": 30,
+        "time": 1797396223,
+        "comments_url": "https://news.ycombinator.com/item?id=50914988"
+      },
+      "hot_score": 0.41,
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Hardware",
+        "Web",
+        "Show HN"
       ]
     },
     {
       "title_en": "Dirty Wrap: any user becomes root through kTLS",
       "url": "https://agus.red/DirtyWrap",
       "title_zh": "Dirty Wrap：通过 kTLS 让任意用户变成 root",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 10:08 PT",
       "image_url": "https://agus.red/writeups/dirty-wrap/demo-card.jpg",
       "summary_en": "A Linux kernel bug in the TLS module allows a local user to rewrite cached contents of files they can only read. The exploit uses this capability to modify `su` in memory and obtain root privileges on kernels dating back to 2018. The report says an unprivileged user can become root in less than a second with perfect reliability.",
@@ -944,12 +1505,399 @@
         "id": 50923391,
         "type": "story",
         "by": "acossta",
-        "score": 21,
+        "score": 27,
         "descendants": 3,
         "time": 1797444498,
         "comments_url": "https://news.ycombinator.com/item?id=50923391"
       },
-      "hot_score": 0.71,
+      "tags": [
+        "Programming",
+        "Security"
+      ],
+      "hot_score": 0.41
+    },
+    {
+      "title_en": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title_zh": "Anthropic 和 OpenAI SDK 让我的 Go 二进制文件膨胀了 75 MB",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 08:19 PT",
+      "image_url": null,
+      "summary_en": "A small Go project using LLM APIs produced a binary larger than 100 MB. The author found that the Anthropic and OpenAI SDKs accounted for 75 MB, and that Go's dead-code elimination did not remove the unused portions effectively. The post also notes that building the Anthropic SDK requires 2 GB and that both SDK codebases contain many files.",
+      "summary_zh": "一个使用 LLM API 的小型 Go 项目生成了超过 100 MB 的二进制文件。作者发现，其中 75 MB 来自 Anthropic 和 OpenAI 的 SDK，而 Go 的死代码消除并未有效移除未使用部分。文章还指出，构建 Anthropic SDK 需要 2 GB 空间，两个 SDK 的代码库都包含大量文件。",
+      "hn": {
+        "id": 50906767,
+        "type": "story",
+        "by": "jo3_l",
+        "score": 246,
+        "descendants": 127,
+        "time": 1797351564,
+        "comments_url": "https://news.ycombinator.com/item?id=50906767"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.39
+    },
+    {
+      "title_en": "OpenAI's Jalapeño posts up to 17x Vera Rubin's efficiency in agentic test",
+      "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+      "title_zh": "OpenAI 的 Jalapeño 在智能体测试中效率最高达到 Vera Rubin 的 17 倍",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 17:34 PT",
+      "image_url": "https://mlq.ai/media/news_images/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test.jpg",
+      "summary_en": "SemiAnalysis reported that OpenAI’s in-house Jalapeño chip achieved up to 17 times the throughput per megawatt of Nvidia’s Vera Rubin NVL72 on an agentic-inference benchmark. Running Meta’s Muse Spark 1.3/Open 816B model at FP4, Jalapeño delivered 22.1 million tokens per second per megawatt at 4.36 seconds of P90 end-to-end latency. Vera Rubin NVL72 delivered 1.29 million tokens per second per megawatt at 4.39 seconds.",
+      "summary_zh": "SemiAnalysis 报告称，在一项智能体推理基准测试中，OpenAI 自研的 Jalapeño 芯片每兆瓦吞吐量最高达到 Nvidia Vera Rubin NVL72 的 17 倍。使用 FP4 运行 Meta 的 Muse Spark 1.3/Open 816B 模型时，Jalapeño 达到每兆瓦每秒 2210 万个 token，端到端 P90 延迟为 4.36 秒。Vera Rubin NVL72 的吞吐量为每兆瓦每秒 129 万个 token，延迟为 4.39 秒。",
+      "hn": {
+        "id": 50929224,
+        "type": "story",
+        "by": "gmays",
+        "score": 3,
+        "descendants": 0,
+        "time": 1797471290,
+        "comments_url": "https://news.ycombinator.com/item?id=50929224"
+      },
+      "hot_score": 0.38,
+      "tags": [
+        "Programming",
+        "AI",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "title_zh": "评估 AI 智能体进行开放式计算机体系结构设计的能力",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 12:19 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "Researchers built ArchEval Infrastructure and the 15-task ArchEval-Bench to evaluate AI agents on open-ended computer-architecture design. The benchmark covers 10 areas and compares agents with published and unseen improved baselines while addressing training-data contamination, evaluation loopholes, and the cost of constructing tasks. Tests of six off-the-shelf coding agents found that they produce correct designs in most runs but are better coders than architects.",
+      "summary_zh": "研究人员构建了 ArchEval Infrastructure 和包含 15 个任务的 ArchEval-Bench，用于评估 AI 智能体进行开放式计算机体系结构设计的能力。该基准覆盖 10 个领域，并将智能体与已发表的基线及其未见过的改进基线进行比较，同时应对训练数据污染、评测漏洞和任务构建成本等问题。对六款现成编码智能体的测试发现，它们在大多数运行中都能生成正确设计，但更擅长编程而非体系结构设计。",
+      "hn": {
+        "id": 50925475,
+        "type": "story",
+        "by": "wangbr145",
+        "score": 15,
+        "descendants": 1,
+        "time": 1797452359,
+        "comments_url": "https://news.ycombinator.com/item?id=50925475"
+      },
+      "hot_score": 0.35,
+      "tags": [
+        "Programming",
+        "AI",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "url": "https://github.com/arden-hq/arden",
+      "title_zh": "Show HN：Arden，为 Mac 打造的开源本地优先个人智能体",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 14:18 PT",
+      "image_url": "https://opengraph.githubassets.com/5654e7ad5bc8b4cf033fc6df79406024b18cc67521b86b9b50ede13abed8a58c/arden-hq/arden",
+      "summary_en": "Arden is an open-source personal agent for Apple Silicon Macs, with a desktop app, agent harness, iOS app, device relay, and memory system. It stores data locally in SQLite and Markdown files, uses a vault for secrets, and applies strict tool-execution rules. In the author’s tests with Meta’s Gaia2-mini, Arden achieved 82.0% untimed and 65.6% overall, at about $0.046 per task.",
+      "summary_zh": "Arden 是一款面向 Apple Silicon Mac 的开源个人智能体，包含桌面应用、智能体框架、iOS 应用、设备中继和记忆系统。它使用 SQLite 数据库和 Markdown 文件本地存储数据，通过保险库保存密钥，并对工具执行采用严格规则。作者使用 Meta 的 Gaia2-mini 测试时，Arden 的无计时成绩为 82.0%，总成绩为 65.6%，每项任务成本约 0.046 美元。",
+      "hn": {
+        "id": 50927116,
+        "type": "story",
+        "by": "pos1mortem",
+        "score": 9,
+        "descendants": 0,
+        "time": 1797459519,
+        "comments_url": "https://news.ycombinator.com/item?id=50927116"
+      },
+      "hot_score": 0.34,
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+      "url": "https://pr.tsmc.com/english/news/3364",
+      "title_zh": "台积电宣布将在得州建设并运营先进半导体晶圆厂",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 15:28 PT",
+      "image_url": null,
+      "summary_en": "TSMC has announced a plan to build and operate an advanced semiconductor fabrication plant in Texas. The announcement concerns new advanced manufacturing capacity in the state.",
+      "summary_zh": "台积电宣布计划在得州建设并运营一座先进半导体晶圆厂。该计划将为该州新增先进芯片制造能力。",
+      "hn": {
+        "id": 50927811,
+        "type": "story",
+        "by": "imp",
+        "score": 6,
+        "descendants": 0,
+        "time": 1797463681,
+        "comments_url": "https://news.ycombinator.com/item?id=50927811"
+      },
+      "hot_score": 0.32,
+      "tags": [
+        "Programming",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "title_zh": "Fibmalloc：新的最快通用内存分配器",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 09:26 PT",
+      "image_url": "https://opengraph.githubassets.com/3bb8efdc77b70d752da91d3beba3de230c5c4b77523cbcf214321328b3060988/rfgplk/fibmalloc",
+      "summary_en": "Fibmalloc is a standalone, header-only C++23 memory allocator designed for game engines, servers, and compute workers. It uses per-worker size-class runs for small objects and a Fibonacci buddy allocator for page-sized allocations, while preserving the API and hooks of the earlier abcmalloc implementation. It can be included directly in C++ projects or linked into existing C and C++ programs that use malloc and free.",
+      "summary_zh": "Fibmalloc 是一个独立的仅头文件 C++23 内存分配器，面向游戏引擎、服务器和计算工作进程。它为小对象使用按工作进程划分的大小类别运行区，为页级分配使用斐波那契伙伴分配器，同时保留早期 abcmalloc 的 API 和钩子。它可以直接包含在 C++ 项目中，也可链接到使用 malloc 和 free 的现有 C/C++ 程序。",
+      "hn": {
+        "id": 50907779,
+        "type": "story",
+        "by": "rfgplk",
+        "score": 187,
+        "descendants": 52,
+        "time": 1797355583,
+        "comments_url": "https://news.ycombinator.com/item?id=50907779"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.31
+    },
+    {
+      "title_en": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "title_zh": "Show HN：AMDA——无需 ROCm、用纯 Rust 在 AMD GPU 上运行 CUDA 二进制文件",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 07:21 PT",
+      "image_url": "https://opengraph.githubassets.com/39fe6fdfc92239790341299e4c539cb760a22f67511a1343d29eda7abc921a50/cleett/amda",
+      "summary_en": "AMDA is a 10.04 MiB, standard-library-only Rust runtime intended to run unmodified CUDA binaries on AMD GPUs without ROCm or nvcc. It communicates directly with Linux device interfaces and provides shims for CUDA 12/13.5, cuBLAS, NCCL, and NVML across listed CDNA and RDNA GPU families. The project claims to replace a much larger HIP-to-ROCr software stack with a compact runtime.",
+      "summary_zh": "AMDA 是一个 10.04 MiB、仅依赖 Rust 标准库的运行时，目标是在不使用 ROCm 或 nvcc 的情况下，让未修改的 CUDA 二进制文件运行于 AMD GPU。它直接与 Linux 设备接口通信，并为 CUDA 12/13.5、cuBLAS、NCCL 和 NVML 提供兼容层，覆盖列出的 CDNA 与 RDNA GPU 系列。项目称，它可用一个紧凑运行时替代体积大得多的 HIP 到 ROCr 软件栈。",
+      "hn": {
+        "id": 50906026,
+        "type": "story",
+        "by": "cleett",
+        "score": 197,
+        "descendants": 59,
+        "time": 1797348110,
+        "comments_url": "https://news.ycombinator.com/item?id=50906026"
+      },
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Show HN"
+      ],
+      "hot_score": 0.3
+    },
+    {
+      "title_en": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "title_zh": "Sprites 2",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 08:32 PT",
+      "image_url": "https://fly-io.mintlify.site/_mintlify/api/og/v2?division=Sprites&title=Sprites+2+overview&description=Sprites+2+is+the+next+version+of+Sprites.+Learn+what%27s+new%2C+how+it+differs+from+Sprites+1%2C+how+to+get+access%2C+and+the+limits+that+apply.&theme=f0737b3229ba5860dd38e0d9&signature=1fec99e41c84a1eabe3aa34f9efa08b6131980e3d3b985c2decf1986c380e43d",
+      "summary_en": "Sprites 2 is described as the next version of Sprites. Its documentation covers what is new, how it differs from Sprites 1, access requirements, and applicable limits.",
+      "summary_zh": "Sprites 2 被介绍为 Sprites 的下一版本。其文档说明了新增内容、与 Sprites 1 的差异、访问方式以及适用限制。",
+      "hn": {
+        "id": 50906969,
+        "type": "story",
+        "by": "tosh",
+        "score": 168,
+        "descendants": 91,
+        "time": 1797352373,
+        "comments_url": "https://news.ycombinator.com/item?id=50906969"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.27
+    },
+    {
+      "title_en": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "title_zh": "AI 模型能创造性思考吗？科学家用虚假宇宙寻找答案",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 17:02 PT",
+      "image_url": "https://www.simonsfoundation.org/wp-content/uploads/2026/12/SEO_CreativeAI_c.Mordolff-Getty-Images.jpg",
+      "summary_en": "Researchers are testing whether large language models can develop novel physics rather than merely reproduce patterns from their training data. A team co-led by Carolina Cuesta-Lázaro and Pavel Izmailov created tests using artificial universes, with initial rankings described in a preprint led by Princeton doctoral students Lindsay Smith and Matt Wiemann. The project examines whether AI can contribute creativity to unresolved questions about the cosmos.",
+      "summary_zh": "研究人员正在测试大型语言模型能否提出新的物理规律，而不只是复现训练数据中的模式。Carolina Cuesta-Lázaro 和 Pavel Izmailov 共同领导的团队使用虚构宇宙设计测试，初步排名发布在一篇由普林斯顿博士生 Lindsay Smith 和 Matt Wiemann 领衔的预印本中。该项目考察 AI 是否能为宇宙学中的未解问题提供创造性思路。",
+      "hn": {
+        "id": 50913292,
+        "type": "story",
+        "by": "jonbaer",
+        "score": 96,
+        "descendants": 135,
+        "time": 1797382954,
+        "comments_url": "https://news.ycombinator.com/item?id=50913292"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 0.25
+    },
+    {
+      "title_en": "Finding Shakespeare in a Haystack",
+      "url": "https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack",
+      "title_zh": "在干草堆中寻找莎士比亚",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 06:11 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!miUt!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafc3acd4-bcc3-4265-bbf8-bcb42c97e6a9_2164x884.png",
+      "summary_en": "The project uses Glyph Machina and Fable 5.2 to recover a previously unknown chapter in the life of the young William Shakespeare. The surrounding discussion points to digitized archival resources such as Dutch Atlantic Sources and GLOBALISE, as well as LLM-assisted historical research and cross-archive entity matching. These tools are being used to search newly digitized records for overlooked historical connections.",
+      "summary_zh": "该项目使用 Glyph Machina 和 Fable 5.2，试图还原年轻威廉·莎士比亚人生中此前未知的一章。相关讨论提到了 Dutch Atlantic Sources 和 GLOBALISE 等数字化档案资源，以及借助大语言模型开展历史研究和跨档案实体匹配的方法。这些工具正被用于从新近数字化的记录中寻找被忽略的历史联系。",
+      "hn": {
+        "id": 50919927,
+        "type": "story",
+        "by": "benbreen",
+        "score": 30,
+        "descendants": 1,
+        "time": 1797430307,
+        "comments_url": "https://news.ycombinator.com/item?id=50919927"
+      },
+      "hot_score": 0.25,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "title_zh": "Lyria 4：将音乐生成发展为共同制作",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 10:36 PT",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+      "summary_en": "Lyria 4 is a new music model offering stem editing, targeted section rewriting, and studio-grade audio. Users can build songs around their own recordings, replace individual instrument stems, and edit sections without starting over. It is being offered through Google Flow Music, Google AI Studio, the Gemini API, and the Gemini app.",
+      "summary_zh": "Lyria 4 是一款支持分轨编辑、指定段落重写和录音室级音质的新音乐模型。用户可以围绕自己的录音创作歌曲、替换单独的乐器分轨，并在无需从头开始的情况下修改特定段落。该模型已通过 Google Flow Music、Google AI Studio、Gemini API 和 Gemini 应用提供。",
+      "hn": {
+        "id": 50908817,
+        "type": "story",
+        "by": "aanet",
+        "score": 128,
+        "descendants": 130,
+        "time": 1797359768,
+        "comments_url": "https://news.ycombinator.com/item?id=50908817"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.23
+    },
+    {
+      "title_en": "Real-time dreamy Cloudscapes with Volumetric Raymarching",
+      "url": "https://blog.maximeheckel.com/posts/real-time-cloudscapes-with-volumetric-raymarching/",
+      "title_zh": "实时梦幻云景：体积光线步进",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 11:45 PT",
+      "image_url": "https://blog.maximeheckel.com/static/og/f9781a850ffb38fa7c4fe345d54ae92a.png?v2",
+      "summary_en": "It introduces volumetric raymarching from basic concepts through techniques used in games to render physically accurate clouds. Instead of stopping when a ray hits a surface, the method continues sampling through a volume.",
+      "summary_zh": "文章介绍了作者使用 React Three Fiber 和 WebGL 渲染体积云景的实验。内容从体积光线步进的基础讲起，延伸到游戏中用于渲染物理真实云朵的技术。该方法不会在光线击中表面时停止，而是继续对体积内部进行采样。",
+      "hn": {
+        "id": 50924956,
+        "type": "story",
+        "by": "skadamat",
+        "score": 10,
+        "descendants": 1,
+        "time": 1797450353,
+        "comments_url": "https://news.ycombinator.com/item?id=50924956"
+      },
+      "hot_score": 0.2,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "title_zh": "Show HN：Dedalus Machines——让 EC2 更具弹性",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 07:10 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "Dedalus Machines is presented as an alternative to the trade-offs between serverless platforms and EC2. Its motivation is to provide more control than Lambda and simpler scaling and storage than conventional EC2-based stacks. The available excerpt describes the problem in detail but does not yet specify the product's implementation or limits.",
+      "summary_zh": "Dedalus Machines 被介绍为一种试图弥合无服务器平台与 EC2 之间取舍的方案。它的目标是在保留比 Lambda 更多控制权的同时，提供比传统 EC2 技术栈更简单的扩缩容和存储方式。现有摘录详细描述了这些痛点，但没有说明产品的具体实现或限制。",
+      "hn": {
+        "id": 50905886,
+        "type": "story",
+        "by": "windsor",
+        "score": 128,
+        "descendants": 62,
+        "time": 1797347439,
+        "comments_url": "https://news.ycombinator.com/item?id=50905886"
+      },
+      "tags": [
+        "Programming",
+        "Show HN"
+      ],
+      "hot_score": 0.19
+    },
+    {
+      "title_en": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+      "url": "https://github.com/sohamw03/media-search",
+      "title_zh": "Show HN：Media Search——基于 EmbeddingGemma 2 的 Android 离线语义搜索",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 10:14 PT",
+      "image_url": "https://opengraph.githubassets.com/a08871955fe3897fccb74f224be913513a80a56b8374699b8013111bd9faf255/sohamw03/media-search",
+      "summary_en": "Media Search is a standalone Android app that builds an entirely on-device semantic index of local photos, videos, audio, and documents. It supports text and voice queries, similar-image and document search, and camera-based matching. The app was adapted from Google AI Edge Gallery’s Smart Album feature under the Apache License 2.0.",
+      "summary_zh": "Media Search 是一款独立 Android 应用，可完全在设备上为本地照片、视频、音频和文档建立语义索引。它支持文本和语音搜索、相似照片或文档搜索，以及通过相机查找匹配的照片、视频、音频和文档。该应用改编自 Google AI Edge Gallery 的 Smart Album 功能，采用 Apache License 2.0。",
+      "hn": {
+        "id": 50923482,
+        "type": "story",
+        "by": "sohamw03",
+        "score": 10,
+        "descendants": 0,
+        "time": 1797444851,
+        "comments_url": "https://news.ycombinator.com/item?id=50923482"
+      },
+      "hot_score": 0.15,
+      "tags": [
+        "Programming",
+        "AI",
+        "Open Source",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Why scientists can't recreate the sound of Stradivarius violins",
+      "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+      "title_zh": "科学家为何无法重现斯特拉迪瓦里小提琴的声音",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 22:54 PT",
+      "image_url": "https://cdn8.openculture.com/2026/12/13194425/stradivarius-1-1024x576.jpg",
+      "summary_en": "It frames the question through Walter Benjamin's idea of an artwork's unique “aura,” which he argued could not be fully transmitted or copied through reproduction. The available excerpt does not identify a definitive physical explanation for the instruments' sound.",
+      "summary_zh": "文章探讨了斯特拉迪瓦里小提琴的声音为何难以通过科学手段重现。它借助瓦尔特·本雅明关于艺术品独特“灵韵”的观点展开讨论；本雅明认为，这种特质无法通过复制被完整传递。现有摘录没有给出这些乐器声音特征的确定物理解释。",
+      "hn": {
+        "id": 50901760,
+        "type": "story",
+        "by": "1659447091",
+        "score": 124,
+        "descendants": 206,
+        "time": 1797317694,
+        "comments_url": "https://news.ycombinator.com/item?id=50901760"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.13
+    },
+    {
+      "title_en": "Blocking every tunnel blocks the wrong people",
+      "url": "https://ngrok.com/blog/suspend-the-abuser",
+      "title_zh": "封锁所有隧道，拦错的其实是无辜者",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 09:59 PT",
+      "image_url": "https://ngrok.com/blog-assets/images/2026-12-16-suspend-the-abuser/social.png",
+      "summary_en": "The post argues that security tools should not block tunneling services as a category. Because services such as ngrok and Cloudflare Tunnel let attackers hide server IPs and rotate public endpoints quickly, ngrok ties each public endpoint to an account so it can suspend the abusive account instead of chasing changing hostnames.",
+      "summary_zh": "文章认为，安全工具不应一概封锁隧道服务。由于 ngrok 和 Cloudflare Tunnel 等服务能让攻击者隐藏服务器 IP，并快速更换公共端点，ngrok 将每个公共端点绑定到账号，从而可以暂停滥用账号，而不是不断追踪变化的主机名。",
+      "hn": {
+        "id": 50923266,
+        "type": "story",
+        "by": "notfried",
+        "score": 9,
+        "descendants": 1,
+        "time": 1797443992,
+        "comments_url": "https://news.ycombinator.com/item?id=50923266"
+      },
+      "hot_score": 0.12,
       "tags": [
         "Programming",
         "Security"
@@ -959,7 +1907,7 @@
       "title_en": "Neither snow nor rain nor heat nor gloom of night: becoming a mail carrier",
       "url": "https://a.wholelottanothing.org/neither-snow-nor-rain-nor-heat-nor-gloom-of-night-becoming-a-mail-carrier/",
       "title_zh": "不论风雪酷暑或黑夜：成为一名邮递员",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 14, 2026 / 13:31 PT",
       "image_url": "https://storage.ghost.io/c/91/15/9115e440-4672-4090-9706-8335a7b154ee/content/images/size/w1200/2026/12/IMG_5738.jpeg",
       "summary_en": "After years of struggling to get responses from technology job applications, the author applied for a part-time rural mail carrier position. The job was described as occasional weekend coverage and Sunday package delivery. The application included an ethics test and a mail-sorting game, and the author received a high score on the test.",
@@ -968,10 +1916,58 @@
         "id": 50897442,
         "type": "story",
         "by": "xavdid",
-        "score": 96,
-        "descendants": 23,
+        "score": 133,
+        "descendants": 37,
         "time": 1797283895,
         "comments_url": "https://news.ycombinator.com/item?id=50897442"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.1
+    },
+    {
+      "title_en": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title_zh": "与 Arm 一起推进模型硬件标准",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 08:00 PT",
+      "image_url": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+      "summary_en": "Anthropic, Arm, and HHMI Janelia are expanding the Model Hardware Standard to cover more physical devices, from sensors to robots. MHS is a research-preview specification that lets AI agents control different devices through one interface, with device-specific safety limits. Arm is helping develop its networking features and working with hardware and cloud partners on adoption.",
+      "summary_zh": "Anthropic、Arm 和 HHMI Janelia 正在扩大模型硬件标准的适用范围，使其覆盖从传感器到机器人的更多实体设备。MHS 目前处于研究预览阶段，可让 AI 智能体通过统一接口控制不同设备，并为每种设备设置安全限制。Arm 正在协助开发其网络功能，并与硬件及云合作伙伴推动采用。",
+      "hn": {
+        "id": 50921499,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 9,
+        "descendants": 1,
+        "time": 1797436813,
+        "comments_url": "https://news.ycombinator.com/item?id=50921499"
+      },
+      "hot_score": 0.09,
+      "tags": [
+        "Programming",
+        "AI",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "title_zh": "“神奇”的 Shell 历史工具：Atuin",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 18:48 PT",
+      "image_url": "https://swissmakers.ch/wp-content/uploads/2025/11/Atuin-Header.jpg",
+      "summary_en": "Atuin is presented as a more powerful way to work with shell history on Linux. Instead of repeatedly typing commands or searching history with tools such as `history | grep`, users can use Atuin to retrieve and work with previous commands more effectively.",
+      "summary_zh": "Atuin 被介绍为一种更强大的 Linux Shell 历史记录工具。用户不必反复输入命令，也不必仅依靠 `history | grep` 搜索历史记录，而可以用 Atuin 更高效地找回并处理之前执行过的命令。",
+      "hn": {
+        "id": 50900295,
+        "type": "story",
+        "by": "ankitg12",
+        "score": 85,
+        "descendants": 55,
+        "time": 1797302899,
+        "comments_url": "https://news.ycombinator.com/item?id=50900295"
       },
       "hot_score": 0.08,
       "tags": [
@@ -982,7 +1978,7 @@
       "title_en": "Myths of Maths: The Golden Ratio",
       "url": "https://plus.maths.org/myths-maths-golden-ratio",
       "title_zh": "数学迷思：黄金比例",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 12, 2026 / 23:04 PT",
       "image_url": "https://plus.maths.org/sites/default/files/golden_carousel_0.png",
       "summary_en": "It is based on a talk in an ongoing Gresham College lecture series.",
@@ -991,21 +1987,67 @@
         "id": 50873515,
         "type": "story",
         "by": "vismit2000",
-        "score": 213,
-        "descendants": 70,
+        "score": 222,
+        "descendants": 72,
         "time": 1797145483,
         "comments_url": "https://news.ycombinator.com/item?id=50873515"
       },
-      "hot_score": 0.07,
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.06
+    },
+    {
+      "title_en": "Computing an inverse modulo a power of two",
+      "url": "https://www.jeremykun.com/2026/12/15/computing-an-inverse-modulo-a-power-of-two/",
+      "title_zh": "计算模 2 的幂的逆元",
+      "is_new": true,
+      "created_display": "Created: Dec 15, 2026 / 13:20 PT",
+      "image_url": null,
+      "summary_en": "The problem is to compute the modular inverse of a number modulo a power of two. The presented Python solution requires an odd number and a positive exponent, and returns an inverse in the range from 0 to 2^k−1. The discussion notes that every odd integer has a multiplicative inverse modulo any power of two, although the initial algorithm is unusual.",
+      "summary_zh": "问题是计算一个数模 2 的幂的乘法逆元。给出的 Python 解法要求输入为奇数且指数为正，并返回范围在 0 到 2^k−1 之间的逆元。文章指出，每个奇数在模任意 2 的幂时都有乘法逆元，但上述算法的实现方式比较特别。",
+      "hn": {
+        "id": 50910889,
+        "type": "story",
+        "by": "g0xA52A2A",
+        "score": 31,
+        "descendants": 8,
+        "time": 1797369618,
+        "comments_url": "https://news.ycombinator.com/item?id=50910889"
+      },
+      "hot_score": 0.06,
       "tags": [
         "Programming"
       ]
     },
     {
+      "title_en": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "title_zh": "波士顿郊外猫头鹰袭击仍在持续，尽管头号嫌疑对象已被捕",
+      "is_new": true,
+      "created_display": "Created: Dec 12, 2026 / 17:53 PT",
+      "image_url": null,
+      "summary_en": "Owl attacks continue outside Boston despite the capture of the leading suspect. The incidents are occurring in the area around Boston. No further details about the attacks or the captured suspect are available here.",
+      "summary_zh": "尽管头号嫌疑对象已被捕，波士顿郊外的猫头鹰袭击仍在继续。这些事件发生在波士顿周边地区。现有信息未提供更多袭击或嫌疑对象的细节。",
+      "hn": {
+        "id": 50872035,
+        "type": "story",
+        "by": "bookofjoe",
+        "score": 197,
+        "descendants": 137,
+        "time": 1797126801,
+        "comments_url": "https://news.ycombinator.com/item?id=50872035"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.05
+    },
+    {
       "title_en": "New Number Theory Results",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
       "title_zh": "新的数论结果",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 13, 2026 / 11:37 PT",
       "image_url": "https://johncarlosbaez.wordpress.com/wp-content/uploads/2026/12/e_to_the_pi_times_i.png",
       "summary_en": "It explains that the claim relies on a precise relationship involving the identity e^(iπ) = −1 and Schanuel's conjecture. The material presents these results as a mathematical claim that depends on that conjecture.",
@@ -1014,21 +2056,21 @@
         "id": 50880194,
         "type": "story",
         "by": "mathgenius",
-        "score": 134,
-        "descendants": 48,
+        "score": 143,
+        "descendants": 49,
         "time": 1797190626,
         "comments_url": "https://news.ycombinator.com/item?id=50880194"
       },
-      "hot_score": 0.05,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.05
     },
     {
       "title_en": "Wiki-numbers: Every number in English Wikipedia",
       "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
       "title_zh": "Wiki-numbers：英文维基百科中的每一个数字",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 14, 2026 / 06:49 PT",
       "image_url": null,
       "summary_en": "Wiki-numbers is a project centered on every number appearing in English Wikipedia. It organizes numbers found in prose, lists, tables, infoboxes, captions, and other page elements.",
@@ -1037,12 +2079,58 @@
         "id": 50890734,
         "type": "story",
         "by": "helsinkiandrew",
-        "score": 75,
-        "descendants": 11,
+        "score": 82,
+        "descendants": 13,
         "time": 1797259748,
         "comments_url": "https://news.ycombinator.com/item?id=50890734"
       },
-      "hot_score": 0.05,
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.05
+    },
+    {
+      "title_en": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "title_zh": "据称最年长的野生鸟 Wisdom 现身夏威夷岛屿",
+      "is_new": true,
+      "created_display": "Created: Dec 12, 2026 / 13:46 PT",
+      "image_url": null,
+      "summary_en": "Wisdom, believed to be the oldest wild bird, was spotted on a Hawaiian island. The sighting concerns the long-lived bird known as Wisdom. No further details about the sighting are available here.",
+      "summary_zh": "据信为世界上最年长野生鸟的 Wisdom 在一座夏威夷岛屿上被发现。此次目击对象是这只名为 Wisdom 的长寿鸟类。现有信息未提供更多目击细节。",
+      "hn": {
+        "id": 50870037,
+        "type": "story",
+        "by": "1659447091",
+        "score": 186,
+        "descendants": 86,
+        "time": 1797111983,
+        "comments_url": "https://news.ycombinator.com/item?id=50870037"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.04
+    },
+    {
+      "title_en": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "title_zh": "《致命武器》演员、“好莱坞被杀最多的人”阿尔·梁去世，享年 74 岁",
+      "is_new": true,
+      "created_display": "Created: Dec 12, 2026 / 13:38 PT",
+      "image_url": null,
+      "summary_en": "Actor Al Leong, known as the “Most Killed Man in Hollywood,” has died at age 74. He was known for his appearances in films including Lethal Weapon.",
+      "summary_zh": "被称为“好莱坞被杀最多的人”的演员阿尔·梁去世，享年 74 岁。他因出演包括《致命武器》在内的电影而为人所知。",
+      "hn": {
+        "id": 50869955,
+        "type": "story",
+        "by": "canucker2016",
+        "score": 151,
+        "descendants": 28,
+        "time": 1797111497,
+        "comments_url": "https://news.ycombinator.com/item?id=50869955"
+      },
+      "hot_score": 0.04,
       "tags": [
         "Programming"
       ]
@@ -1051,7 +2139,7 @@
       "title_en": "Mapping my living room with a toy drone",
       "url": "https://marlinski.org/2026/12/13/bumblebee-toy-drones-3d-mapping.html",
       "title_zh": "用玩具无人机绘制客厅地图",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 13, 2026 / 02:48 PT",
       "image_url": "https://marlinski.org/static/avatar.jpeg",
       "summary_en": "The author used two inexpensive Wi-Fi toy drones to explore whether a laptop could fly them and turn their camera footage into a 3D room model. The experiment used no calibration rig, planned flight path, or lidar; the author manually flew through the living room while the computer processed the video. The post documents the weekend experiment, including failed attempts.",
@@ -1060,21 +2148,21 @@
         "id": 50874877,
         "type": "story",
         "by": "Marlinski",
-        "score": 91,
+        "score": 95,
         "descendants": 15,
         "time": 1797158896,
         "comments_url": "https://news.ycombinator.com/item?id=50874877"
       },
-      "hot_score": 0.03,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.03
     },
     {
       "title_en": "The visual culture of eating spaghetti",
       "url": "https://www.europeana.eu/en/stories/the-visual-culture-of-eating-spaghetti",
       "title_zh": "进食意大利面的视觉文化",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 14, 2026 / 06:58 PT",
       "image_url": null,
       "summary_en": "It is presented as a subject concerning how spaghetti and its consumption are represented visually.",
@@ -1083,21 +2171,21 @@
         "id": 50890854,
         "type": "story",
         "by": "robtherobber",
-        "score": 51,
-        "descendants": 10,
+        "score": 56,
+        "descendants": 11,
         "time": 1797260284,
         "comments_url": "https://news.ycombinator.com/item?id=50890854"
       },
-      "hot_score": 0.03,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.03
     },
     {
       "title_en": "WD TrackFlex switches between conventional and shingled capacity levels",
       "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
       "title_zh": "WD TrackFlex 可在传统容量与叠瓦容量之间切换",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 14, 2026 / 02:22 PT",
       "image_url": "https://image.blocksandfiles.com/5315259.jpg?imageId=5315259&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
       "summary_en": "WD's TrackFlex software switch can add up to 25% capacity to a conventional disk drive by changing it to shingled magnetic recording. SMR increases capacity by overlapping write tracks, but rewriting existing data requires rewriting an entire zone, which slows writes. The performance cost must be managed by a more sophisticated controller or server software.",
@@ -1106,21 +2194,21 @@
         "id": 50887950,
         "type": "story",
         "by": "rbanffy",
-        "score": 41,
-        "descendants": 19,
+        "score": 43,
+        "descendants": 20,
         "time": 1797243772,
         "comments_url": "https://news.ycombinator.com/item?id=50887950"
       },
-      "hot_score": 0.02,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.02
     },
     {
       "title_en": "Napier's bones: The logarithmic genius who revolutionised calculations",
       "url": "https://www.nms.ac.uk/discover-catalogue/napiers-bones-the-logarithmic-genius-who-revolutionised-calculations",
       "title_zh": "纳皮尔骨：革新计算方式的对数天才",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 14, 2026 / 08:22 PT",
       "image_url": "https://images.nms.ac.uk/production/Images/Discover/Napiers-bones/napierbones-detail-t2008169.jpg?w=1200&h=628&q=80&auto=format&fit=crop&dm=1760486188&s=9409e912cdbea575051b96fce5330b02",
       "summary_en": "It focuses on the historical significance of Napier's bones and the work surrounding their invention in 1614.",
@@ -1129,21 +2217,45 @@
         "id": 50892248,
         "type": "story",
         "by": "bryanrasmussen",
-        "score": 23,
-        "descendants": 7,
+        "score": 27,
+        "descendants": 8,
         "time": 1797265349,
         "comments_url": "https://news.ycombinator.com/item?id=50892248"
       },
-      "hot_score": 0.02,
       "tags": [
         "Programming"
+      ],
+      "hot_score": 0.02
+    },
+    {
+      "title_en": "A one-instruction set computer (OISC)",
+      "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+      "title_zh": "单指令集计算机",
+      "is_new": true,
+      "created_display": "Created: Dec 12, 2026 / 10:54 PT",
+      "image_url": "https://en.wikipedia.org/static/images/icons/enwiki-25.svg",
+      "summary_en": "A one-instruction-set computer is an abstract machine that uses only one instruction instead of a conventional machine-language opcode set. With a suitable instruction and enough resources, it can still be a universal computer. OISCs are used in computer-architecture education and as computational models in structural-computing research.",
+      "summary_zh": "单指令集计算机是一种抽象机器，只使用一条指令，而不是传统的多指令机器语言指令集。只要选择合适的指令并提供足够资源，它仍然可以成为通用计算机。OISC 已被用于计算机体系结构教学，也被用作结构化计算研究中的计算模型。",
+      "hn": {
+        "id": 50868316,
+        "type": "story",
+        "by": "andrewstuart",
+        "score": 54,
+        "descendants": 8,
+        "time": 1797101678,
+        "comments_url": "https://news.ycombinator.com/item?id=50868316"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "Education"
       ]
     },
     {
       "title_en": "How Redis Stays Fast with a Single-Threaded Event Loop",
       "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
       "title_zh": "Redis 如何通过单线程事件循环保持高速",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 12, 2026 / 12:38 PT",
       "image_url": "https://sushantdhiman.dev/images/blog/redis-decode-2-1.png",
       "summary_en": "The second entry in the Redis Decode series focuses on Redis's event loop. It explains how a single thread can handle thousands of connections and examines the relevant code. The post also notes that event loops are used by other systems that handle many simultaneous connections, including load balancers and web servers.",
@@ -1152,10 +2264,33 @@
         "id": 50869337,
         "type": "story",
         "by": "thunderbong",
-        "score": 27,
-        "descendants": 13,
+        "score": 43,
+        "descendants": 22,
         "time": 1797107894,
         "comments_url": "https://news.ycombinator.com/item?id=50869337"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.01
+    },
+    {
+      "title_en": "What Is Entropy? A Measure of Just How Little We Know",
+      "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213/",
+      "title_zh": "什么是熵？衡量我们究竟知道得多么少",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 00:16 PT",
+      "image_url": "https://www.quantamagazine.org/wp-content/uploads/2024/12/EntropyDeepDive-crKristinaArmitage-Social.jpg",
+      "summary_en": "The essay revisits entropy, an idea introduced by a French engineer 200 years ago to quantify the universe’s movement toward decay. It argues that modern entropy is understood less as a direct fact about the world than as a measure of growing ignorance. That interpretation is prompting rethinking about rational decision-making and the limits of machines.",
+      "summary_zh": "这篇文章重新审视了熵这一概念：200 年前，一位法国工程师提出它，用来量化宇宙不可避免的衰败过程。文章认为，如今的熵与其说是关于世界本身的事实，不如说是在反映我们不断加深的无知。这种理解正在促使人们重新思考理性决策以及机器的能力边界。",
+      "hn": {
+        "id": 50873899,
+        "type": "story",
+        "by": "yeetosaurusrex",
+        "score": 42,
+        "descendants": 11,
+        "time": 1797149801,
+        "comments_url": "https://news.ycombinator.com/item?id=50873899"
       },
       "hot_score": 0.01,
       "tags": [
@@ -1166,7 +2301,7 @@
       "title_en": "PGPony: Real PGP encryption, in your pocket",
       "url": "https://pgpony.app/",
       "title_zh": "PGPony：装进口袋的真正 PGP 加密",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 12, 2026 / 19:06 PT",
       "image_url": "https://pgpony.app/assets/img/og.png",
       "summary_en": "PGPony provides OpenPGP encryption on iOS and Android with Ed25519 and Curve25519, interoperable with GnuPG. It requires no accounts or tracking, and keeps keys on the user's device. It can generate keys directly on YubiKey 5 or Token2 hardware cards over NFC or USB-C, so the private key never touches the phone.",
@@ -1175,24 +2310,47 @@
         "id": 50872453,
         "type": "story",
         "by": "jonbaer",
-        "score": 16,
-        "descendants": 6,
+        "score": 33,
+        "descendants": 10,
         "time": 1797131202,
         "comments_url": "https://news.ycombinator.com/item?id=50872453"
       },
-      "hot_score": 0.0,
       "tags": [
         "Programming",
         "Security",
         "Privacy",
         "Hardware"
+      ],
+      "hot_score": 0.01
+    },
+    {
+      "title_en": "Path to Flying FPV Quads",
+      "url": "https://spaq.in/blog/pov-fpv-path",
+      "title_zh": "通往 FPV 四轴飞行器的道路",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 02:30 PT",
+      "image_url": null,
+      "summary_en": "The post is titled “Path to Flying FPV Quads.” It concerns a path or guide to flying first-person-view quadcopters.",
+      "summary_zh": "这篇文章题为《通往 FPV 四轴飞行器的道路》。内容围绕如何开始驾驶第一视角（FPV）四轴飞行器展开。",
+      "hn": {
+        "id": 50874729,
+        "type": "story",
+        "by": "jgrodziski",
+        "score": 32,
+        "descendants": 27,
+        "time": 1797157827,
+        "comments_url": "https://news.ycombinator.com/item?id=50874729"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
       ]
     },
     {
       "title_en": "Zap Maintaining stable context size through forgetting",
       "url": "https://timkellogg.me/blog/2026/12/10/zap",
       "title_zh": "Zap：通过遗忘维持稳定的上下文大小",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 13, 2026 / 04:47 PT",
       "image_url": "https://timkellogg.me/images/zap-narwhal.jpg",
       "summary_en": "The author modified inkling-2-mini with a zap function that deletes memories and trained a LoRA to use it. The resulting agent can use a normal coding-agent interface while maintaining sessions that may last months or years. The approach gives the model a memory-management tool to extract useful information from a file and forget the rest.",
@@ -1201,10 +2359,56 @@
         "id": 50875801,
         "type": "story",
         "by": "hasheddan",
-        "score": 8,
-        "descendants": 2,
+        "score": 21,
+        "descendants": 3,
         "time": 1797166064,
         "comments_url": "https://news.ycombinator.com/item?id=50875801"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.01
+    },
+    {
+      "title_en": "A quant with their own book: a story of a trading team",
+      "url": "https://bhft.com/blog/quant-with-their-own-book",
+      "title_zh": "拥有自己资金账簿的量化交易员：一个交易团队的故事",
+      "is_new": true,
+      "created_display": "Created: Dec 14, 2026 / 06:33 PT",
+      "image_url": "https://bhft.com/blog/assets/logo-header.svg",
+      "summary_en": "One BHFT team gives each quant the opportunity to run a trading book, enabled in part by cheaper testing. The article contrasts this with multi-manager firms, which typically grant allocations only after a manager proves a track record and then enforce strict drawdown limits. At Millennium, a 5% drawdown halves a team’s risk and a 7.5% drawdown closes the portfolio, while median portfolio-manager tenure at several firms ranges from 1.8 to 3.0 years.",
+      "summary_zh": "BHFT 的一个团队让每位量化交易员都有机会管理自己的交易账簿，而更低廉的测试成本是这一模式得以实现的部分原因。文章将其与多经理平台对比：后者通常要求经理先证明过往业绩，再分配资金，并设置严格的回撤限制。在 Millennium，5% 的回撤会使团队风险减半，7.5% 的回撤则会彻底关闭投资组合；几家公司的投资组合经理任期中位数介于 1.8 年和 3.0 年之间。",
+      "hn": {
+        "id": 50890523,
+        "type": "story",
+        "by": "BHFT",
+        "score": 14,
+        "descendants": 1,
+        "time": 1797258789,
+        "comments_url": "https://news.ycombinator.com/item?id=50890523"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Rilke in Spain and the Spirit World",
+      "url": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world/",
+      "title_zh": "里尔克在西班牙与灵界",
+      "is_new": true,
+      "created_display": "Created: Dec 13, 2026 / 20:59 PT",
+      "image_url": "https://pdr-assets.b-cdn.net/essays/rilke-in-spain/rilke-el-greco-thumb3.jpg",
+      "summary_en": "Rainer Maria Rilke traveled to Spain in 1912 after an unknown woman appeared during a séance at Duino Castle and promised to meet him in Toledo. During the journey, he immersed himself in El Greco’s work, spent time with goats, and wrote some of his most visionary poetry. Sandra Richter recounts the episode to mark the centenary of the poet’s death.",
+      "summary_zh": "1912 年，莱纳·马利亚·里尔克在杜伊诺城堡的一场降神会中遇到一位神秘现身的女子；对方承诺在托莱多一座两侧有塔的桥上与他相见，随后他前往西班牙。旅途中，他沉浸于埃尔·格列柯的作品，与山羊相伴，并写下了一些最具幻视色彩的诗作。桑德拉·里希特以诗人逝世百年为契机，回顾了这段经历。",
+      "hn": {
+        "id": 50885457,
+        "type": "story",
+        "by": "Letterui",
+        "score": 11,
+        "descendants": 0,
+        "time": 1797224359,
+        "comments_url": "https://news.ycombinator.com/item?id=50885457"
       },
       "hot_score": 0.0,
       "tags": [
