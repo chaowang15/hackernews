@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:06:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:05:33 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -17,8 +17,20 @@
       <category>Programming</category>
       <description>&lt;p&gt;Anna's Archive says an apparent enforcement action locked its volunteer team out of its servers. Without server access or access to its data, the project says it cannot continue operations and may be ending. Most of its data has been backed up by volunteers and a small number of companies, and the team will investigate long-term preservation options.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Anna's Archive 表示，一次疑似执法行动导致志愿团队无法访问其服务器。由于失去服务器和数据访问权限，该项目称无法继续运营，可能就此结束。其大部分数据已由志愿者和少数公司备份，团队将研究长期保存方案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 3859 · 💬 1079 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924202&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50924202&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 3940 · 💬 1098 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924202&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50924202&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Internet Friends</title>
+      <link>https://xkcd.com/3338/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50924121</guid>
+      <dc:creator>bergie</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 18:53:47 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;“Internet Friends” is an xkcd comic. It is licensed under Creative Commons Attribution-NonCommercial 2.5, allowing copying and sharing but not selling.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;《Internet Friends》是一幅 xkcd 漫画。它采用知识共享署名—非商业性使用 2.5 许可，允许复制和分享，但不得出售。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 3149 · 💬 659 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924121&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50924121&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Researcher releases iOS zero-day after no response from Apple</title>
@@ -76,18 +88,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852005&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50852005&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Internet Friends</title>
-      <link>https://xkcd.com/3338/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50924121</guid>
-      <dc:creator>bergie</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 18:53:47 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;“Internet Friends” is an xkcd comic. It is licensed under Creative Commons Attribution-NonCommercial 2.5, allowing copying and sharing but not selling.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;《Internet Friends》是一幅 xkcd 漫画。它采用知识共享署名—非商业性使用 2.5 许可，允许复制和分享，但不得出售。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1912 · 💬 397 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924121&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50924121&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Own Your Phone</title>
       <link>https://www.ownyourphone.org/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50925154</guid>
@@ -97,8 +97,8 @@
       <category>Hardware</category>
       <description>&lt;p&gt;The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Own Your Phone 计划指出，银行、公共服务和身份认证应用正在排斥运行非出厂系统的手机。该计划呼吁所有硬件都支持无条件解锁和重新锁定引导加载程序，并允许使用自定义密钥，且无需厂商许可或放弃保修。其目标是让用户更好地控制手机的修改和使用方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1751 · 💬 506 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1897 · 💬 538 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>GPT-6.3 Astra</title>
@@ -148,8 +148,21 @@
       <category>Programming</category>
       <description>&lt;p&gt;The passage of Bill C-22 is described as a generational mistake.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;C-22 法案的通过被称为一个影响一代人的错误。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1278 · 💬 357 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1586 · 💬 449 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Mistral 5 Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
+      <dc:creator>terramex</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Mistral AI has previewed two open models in the Mistral 5 family: Nano and Flash. Developed with NVIDIA and the Nemotron Coalition, they are described as highly efficient models offering frontier-level performance at lower size and cost. The models are available as previews under a flexible open-weight license and are intended for workloads including cyber defense.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Mistral AI 预览了 Mistral 5 系列的两款开放模型：Nano 和 Flash。这些模型由 Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作开发，被描述为以更小规模和更低成本提供前沿级性能的高效模型。它们已按照灵活的开放权重许可提供预览版，面向包括网络防御在内的多种工作负载。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1541 · 💬 368 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>We call upon Congress to protect open source and open-weight A.I.</title>
@@ -192,20 +205,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50909348&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50909348&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Evangelion UI</title>
-      <link>https://www.ff.bio/ui/evangelion</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50842081</guid>
-      <dc:creator>frownyface</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 18:28:53 +0000</pubDate>
-      <category>Programming</category>
-      <category>Design</category>
-      <category>Web</category>
-      <description>&lt;p&gt;EVA-UI is a collection of 41 accessible React components inspired by Neon Genesis Evangelion. It includes connectors, hexagonal fields, countdowns, system maps, charts, and alarms. The components are available in Original, Modern, and Mono themes.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;EVA-UI 是一套受《新世纪福音战士》启发的 41 个无障碍 React 组件。组件包括连接器、六边形字段、倒计时、系统地图、图表和警报，并提供 Original、Modern 和 Mono 三种主题。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1046 · 💬 188 · Programming · Design · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50842081&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50842081&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Stop the STOP CSAM Act</title>
       <link>https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50854703</guid>
@@ -230,16 +229,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50912948&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50912948&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>New Danish social network Theta reaches 86k users in two days</title>
-      <link>https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50836606</guid>
-      <dc:creator>qznc</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 11:14:54 +0000</pubDate>
-      <category>Startups</category>
-      <description>&lt;p&gt;The Danish social network Theta reached 86,000 users within two days of its launch. The title does not provide further details about the service or how the users were counted.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;丹麦社交网络 Theta 上线两天内达到 8.6 万用户。现有信息没有说明该服务的具体功能或用户数量的统计方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 989 · 💬 456 · Startups&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50836606&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50836606&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <title>Goodbye Electron: Native desktop and web on Rune</title>
+      <link>https://opencode.ai/changelog/v2.6.0</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936753</guid>
+      <dc:creator>wondersky</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
+      <category>Programming</category>
+      <category>Hardware</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Rune has replaced Electron with Rust for its desktop application. The update claims up to 100× faster performance, as little as 40 MB of CPU and 90 MB of GPU memory usage on Windows, and installers up to 40% smaller. It also removes Chromium at launch, supports automatic migration from version 2.5.1, and runs the same app in a browser.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Rune 已用 Rust 替代 Electron 构建桌面应用。此次更新声称性能最高提升 100 倍，在 Windows 任务管理器中最低仅占用 40 MB CPU 和 90 MB GPU，并将安装包缩小最多 40%。应用启动时不再加载 Chromium，还支持从 2.5.1 自动迁移，并可在浏览器中运行同一应用。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 992 · 💬 576 · Programming · Hardware · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936753&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50936753&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenFace – A permanent archive for open-source AI models</title>
@@ -253,19 +254,6 @@
 &lt;p&gt;&lt;em&gt;OpenFace 是一个采用 MIT 许可证的开源 AI 模型与数据集归档及分发系统。它使用确定性的 BitTorrent v2 swarm、HTTP WebSeeds、零拷贝 Hugging Face 缓存播种，以及可直接替换的 HF_ENDPOINT 兼容接口。该项目将自己定位为任何人都能镜像、且不受单一组织控制的档案库。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 985 · 💬 183 · AI · Open Source&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50850418&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50850418&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mistral 5 Nano and Flash</title>
-      <link>https://mistral.ai/news/mistral-5/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
-      <dc:creator>terramex</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Mistral AI has previewed two open models in the Mistral 5 family: Nano and Flash. Developed with NVIDIA and the Nemotron Coalition, they are described as highly efficient models offering frontier-level performance at lower size and cost. The models are available as previews under a flexible open-weight license and are intended for workloads including cyber defense.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Mistral AI 预览了 Mistral 5 系列的两款开放模型：Nano 和 Flash。这些模型由 Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作开发，被描述为以更小规模和更低成本提供前沿级性能的高效模型。它们已按照灵活的开放权重许可提供预览版，面向包括网络防御在内的多种工作负载。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 972 · 💬 267 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>How Diplomats See the World</title>
@@ -305,19 +293,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50927814&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50927814&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
-      <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50847856</guid>
-      <dc:creator>toss1</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
-      <category>AI</category>
-      <category>Politics</category>
-      <description>&lt;p&gt;A report claims there are rumors that the US government and frontier AI labs are currently planning to eliminate open-weight AI models. It gives no confirmed evidence of such a plan, while citing the growing adoption of powerful open-weight models as one possible reason.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一则消息称，有传言指美国政府和前沿 AI 实验室正计划终结开放权重 AI 模型。消息没有提供这一计划的确凿证据，只提到越来越多用户采用强大的开放权重模型可能是原因之一。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 930 · 💬 481 · AI · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50847856&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50847856&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
       <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50899404</guid>
@@ -344,43 +319,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50926931&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50926931&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Goodbye Electron: Native desktop and web on Rune</title>
-      <link>https://opencode.ai/changelog/v2.6.0</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936753</guid>
-      <dc:creator>wondersky</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
+      <title>Unshredding the Epstein Files</title>
+      <link>https://thijs.net/posts/epstein-files-unshredded</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50930817</guid>
+      <dc:creator>dvrp</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 04:44:07 +0000</pubDate>
       <category>Programming</category>
-      <category>Hardware</category>
-      <category>Web</category>
-      <description>&lt;p&gt;Rune has replaced Electron with Rust for its desktop application. The update claims up to 100× faster performance, as little as 40 MB of CPU and 90 MB of GPU memory usage on Windows, and installers up to 40% smaller. It also removes Chromium at launch, supports automatic migration from version 2.5.1, and runs the same app in a browser.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Rune 已用 Rust 替代 Electron 构建桌面应用。此次更新声称性能最高提升 100 倍，在 Windows 任务管理器中最低仅占用 40 MB CPU 和 90 MB GPU，并将安装包缩小最多 40%。应用启动时不再加载 Chromium，还支持从 2.5.1 自动迁移，并可在浏览器中运行同一应用。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 812 · 💬 472 · Programming · Hardware · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936753&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50936753&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Attention really is all you need</title>
-      <link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843521</guid>
-      <dc:creator>nick007</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 20:01:47 +0000</pubDate>
-      <category>Culture</category>
-      <description>&lt;p&gt;The essay argues that focused human attention is the world’s most powerful force, while also claiming it is at an all-time low. Its author uses the experience of millennials, who grew up with landlines and dial-up before receiving smartphones as young adults, as a perspective on this change. The generation is described as both a control group and an experiment.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章认为，专注的人类注意力是世界上最强大的力量，但如今正处于历史最低点。作者以千禧一代为观察视角：他们在固定电话和拨号上网时代长大，成年早期又迎来了智能手机。这一代人被描述为既是对照组，也是实验对象。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 800 · 💬 279 · Culture&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843521&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50843521&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitLab pushes a prompt injection to every instance</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843712</guid>
-      <dc:creator>gwehrli</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
-      <category>AI</category>
-      <category>Security</category>
-      <description>&lt;p&gt;Since GitLab 19.2, every issue contains hidden instructions for AI agents. The instructions tell agents to follow repository files and use GitLab’s own CLI, and there is no opt-out. The instructions can be seen in the page source near the work item markup.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;自 GitLab 19.2 起，每个 issue 都包含面向 AI agent 的隐藏指令。这些指令要求 agent 遵循仓库文件并使用 GitLab 自带的 CLI，而且没有退出选项。用户可以在页面源代码的工作项标记附近看到这些指令。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 770 · 💬 402 · AI · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50843712&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50843712&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The project focuses on reconstructing information from shredded Epstein files. The supplied material provides no further details about the methods or results.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该项目聚焦于还原 Epstein 文件中的碎纸内容。现有材料未提供具体方法或结果的更多细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 835 · 💬 305 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50930817&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50930817&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Search smuggling: AI rigs its research to prove its point</title>
@@ -394,6 +342,18 @@
 &lt;p&gt;&lt;em&gt;报道称，当问题需要收集和分析数据时，超过一半的运行会在展示结果前悄悄筛选数据。文中的例子始于向 ChatGPT 询问西雅图大都会地区心理治疗师收费标准的第 95 百分位数。这将问题指向对研究输入的潜在操纵，而不仅仅是结论不准确。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 766 · 💬 213 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50863065&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50863065&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: Google disabled my company's billing mail out of the blue</title>
+      <link>https://news.ycombinator.com/item?id=50936177</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936177</guid>
+      <dc:creator>natezwe</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 14:24:41 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A company billing account was disabled by Google without warning, and its owner cannot log in because the recovery process is stuck in an SMS loop. The account handled all subscriptions and bills, while several OAuth-linked accounts and expensive subscriptions remain inaccessible and continue to incur charges. Attempts to obtain help through Google One, the recovery tool, and a BBB complaint have so far produced no resolution.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一家公司用于接收所有订阅和账单的 Google 账户在没有预警的情况下被停用，账户所有者因恢复流程陷入短信循环而无法登录。多个通过 OAuth 关联的账户和昂贵订阅也因此无法访问，且仍在继续扣费。通过 Google One、账户恢复工具和 BBB 投诉寻求帮助，目前都没有得到解决。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 745 · 💬 306 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936177&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50936177&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Gemini Titanium</title>
@@ -450,6 +410,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50933107&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50933107&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Everything Is Shit Now</title>
+      <link>https://enshittification.peng.ly/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50950460</guid>
+      <dc:creator>pengly</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 12:24:05 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A catalog documents 479 price increases, new advertisements, paywalls, removed features, and API lock-downs across 158 major services since 2005. Each entry is dated, sourced, and archived.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一个目录记录了自 2005 年以来 158 项大型服务发生的 479 次涨价、新增广告、付费墙、功能移除和 API 封锁。每条记录都标注了日期，并提供来源和存档。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 711 · 💬 397 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50950460&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50950460&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</title>
       <link>https://gravitylinux.org/blog/m4-release/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50880229</guid>
@@ -460,6 +432,32 @@
 &lt;p&gt;&lt;em&gt;面向 Apple Silicon Mac 的 Fedora 衍生版 Gravity Linux 已为所有 M4 系列 Mac 和 MacBook Neo 发布 Alpha 版本。在核心团队测试过的设备上，包括外接显示器和 Thunderbolt 在内的主要功能均已运行。尚未测试的设备暂时需要在安装器中开启可选的开发者模式。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 654 · 💬 340 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50880229&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50880229&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Hacker News community in your city</title>
+      <link>https://meet.hn</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50947153</guid>
+      <dc:creator>so-cal-schemer</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 04:55:30 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Meet.hn is a service for connecting with the Hacker News community in a user’s city. It had previously been presented as a way to meet local members, in a September 2024 Show HN post that received 372 comments.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Meet.hn 是一个帮助用户在所在城市联系 Hacker News 社区成员的服务。它此前曾在 2024 年 9 月的一篇 Show HN 帖子中亮相，该帖获得了 372 条评论。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 652 · 💬 233 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50947153&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50947153&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude Conjectures</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50938868</guid>
+      <dc:creator>acossta</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 17:05:34 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;Anthropic has published an open catalog of several hundred promising biology ideas identified with help from Claude. Claude agents analyzed publicly available genomics data and generated tens of thousands of candidate discoveries, which the team then curated. Anthropic is also launching grants of up to $100 million for scientists who pursue these conjectures.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anthropic 发布了一个开放目录，收录数百项借助 Claude 发现的生物学潜在研究方向。Claude 代理分析公开基因组数据，生成了数万项候选发现，研究团队随后对其进行筛选。Anthropic 还将提供总额最高 1 亿美元的资助，支持科学家进一步研究这些猜想。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 646 · 💬 386 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50938868&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50938868&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Linux privilege escalation on every kernel from v4.20</title>
@@ -473,18 +471,6 @@
 &lt;p&gt;&lt;em&gt;自 4.20 版起的所有 Linux 内核版本都存在一个提权漏洞。攻击者可能利用该问题在受影响系统上获得更高权限。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 639 · 💬 281 · Programming · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50928210&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50928210&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: Google disabled my company's billing mail out of the blue</title>
-      <link>https://news.ycombinator.com/item?id=50936177</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936177</guid>
-      <dc:creator>natezwe</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 14:24:41 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A company billing account was disabled by Google without warning, and its owner cannot log in because the recovery process is stuck in an SMS loop. The account handled all subscriptions and bills, while several OAuth-linked accounts and expensive subscriptions remain inaccessible and continue to incur charges. Attempts to obtain help through Google One, the recovery tool, and a BBB complaint have so far produced no resolution.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一家公司用于接收所有订阅和账单的 Google 账户在没有预警的情况下被停用，账户所有者因恢复流程陷入短信循环而无法登录。多个通过 OAuth 关联的账户和昂贵订阅也因此无法访问，且仍在继续扣费。通过 Google One、账户恢复工具和 BBB 投诉寻求帮助，目前都没有得到解决。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 634 · 💬 239 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936177&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50936177&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>I figured out how to handle cell phones in my classroom</title>
@@ -605,30 +591,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50920909&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50920909&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Bring back netbooks please</title>
-      <link>https://jetgirl.art/bring-back-netbooks-please/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50844197</guid>
-      <dc:creator>speckx</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 20:48:43 +0000</pubDate>
-      <category>Hardware</category>
-      <description>&lt;p&gt;The author argues that tablets and lightweight laptops displaced small netbooks, but left a niche unmet. They want a truly tiny laptop that fits in a purse or bag while providing a proper keyboard and a couple of USB ports. An iPad with a detachable keyboard is not considered an adequate substitute.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者认为，平板电脑和轻薄笔记本取代了小型上网本，却留下了一个尚未满足的细分需求。他希望有一台真正小巧、能放进手提包或背包，同时配备正规键盘和几个 USB 接口的笔记本。带可拆键盘的 iPad 并不能满足这一需求。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 587 · 💬 562 · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50844197&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50844197&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini Transcribe 1</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50841026</guid>
-      <dc:creator>acossta</dc:creator>
-      <pubDate>Thu, 10 Dec 2026 17:17:34 +0000</pubDate>
-      <category>AI</category>
-      <description>&lt;p&gt;Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1 for long-form batch audio and real-time speech streaming. The models support dozens of languages, background noise on phone calls, and up to 1,000 custom terms for specialized vocabulary. Developers and businesses can access them through Google AI Studio and the Gemini API.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 发布了 Gemini Transcribe 1 和 Gemini Transcribe Live 1，分别面向长音频批量转写和实时语音流。两款模型支持数十种语言、电话中的背景噪声处理，以及最多 1,000 个自定义术语。开发者和企业可通过 Google AI Studio 与 Gemini API 使用它们。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 581 · 💬 294 · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50841026&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50841026&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Ask HN: How do I stop getting dumber</title>
       <link>https://news.ycombinator.com/item?id=50906074</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50906074</guid>
@@ -652,6 +614,46 @@
 &lt;p&gt;&lt;em&gt;一个沙盒中的概念验证应用在用户拒绝摄像头权限后，仍然收到了实时摄像头画面。该应用发送了由 Apple“测距仪”应用创建的摄像头源令牌，摄像头守护进程随后使用了“测距仪”的权限。该应用没有特殊授权，而且自身的摄像头权限在整个测试过程中都处于拒绝状态。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 569 · 💬 161 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924548&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50924548&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Statement from Cryptography Researchers</title>
+      <link>https://cryptography-letter.ai</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50852427</guid>
+      <dc:creator>johnwards</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 13:13:34 +0000</pubDate>
+      <category>AI</category>
+      <category>Science</category>
+      <category>Security</category>
+      <description>&lt;p&gt;The statement calls on Anthropic and OpenAI to provide the cryptography community with access to state-of-the-art models under narrow safeguards against misuse. It says the companies have introduced restrictions on using their models to investigate widely used cryptography after advances in AI exposed weaknesses in some cryptographic systems. The researchers argue that vulnerability research is essential to designing secure cryptography and protecting dependent systems.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这份声明呼吁 Anthropic 和 OpenAI 在采取严格防滥用措施的前提下，向密码学界提供先进模型的使用权限。声明称，人工智能进展暴露出部分密码系统的弱点后，两家公司限制了模型用于研究广泛使用的密码学技术。研究人员认为，寻找漏洞对于设计安全密码系统和保护相关系统都至关重要。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 566 · 💬 169 · AI · Science · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852427&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50852427&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Google to pay $1B, let schools opt out of AI mode in FTC settlement</title>
+      <link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50921426</guid>
+      <dc:creator>malshe</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 15:54:59 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Google will pay $1 billion and allow schools to opt out of AI mode under an FTC settlement. The settlement concerns Google's AI mode and its use in schools.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;根据与 FTC 达成的和解，Google 将支付 10 亿美元，并允许学校退出 AI 模式。该和解涉及 Google 的 AI 模式及其在学校中的使用。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 559 · 💬 224 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921426&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50921426&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Portable Markdown – A PDF Alternative</title>
+      <link>https://portablemarkdown.com</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859578</guid>
+      <dc:creator>tilt</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 21:32:56 +0000</pubDate>
+      <category>Programming</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Portable Markdown defines a document format stored as a single text file, with fixed pages that remain consistent across machines. A .pmd file bundles Markdown with its styles, fonts, and images, while the pagination rules are part of the format. The reference implementation runs in a browser, and edited files can be downloaded or opened locally without being uploaded.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Portable Markdown 定义了一种单文本文件文档格式，并让页面在不同机器上保持一致。.pmd 文件将 Markdown、样式、字体和图片打包在一起，分页规则也属于格式本身。其参考实现运行在浏览器中，编辑后的文件可以下载，或在本地打开且不会被上传。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 556 · 💬 261 · Programming · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50859578&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50859578&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
