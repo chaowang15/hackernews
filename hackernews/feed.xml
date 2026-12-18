@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:05:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:06:54 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -17,7 +17,7 @@
       <category>Programming</category>
       <description>&lt;p&gt;Anna's Archive says an apparent enforcement action locked its volunteer team out of its servers. Without server access or access to its data, the project says it cannot continue operations and may be ending. Most of its data has been backed up by volunteers and a small number of companies, and the team will investigate long-term preservation options.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Anna's Archive 表示，一次疑似执法行动导致志愿团队无法访问其服务器。由于失去服务器和数据访问权限，该项目称无法继续运营，可能就此结束。其大部分数据已由志愿者和少数公司备份，团队将研究长期保存方案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 3646 · 💬 950 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 3859 · 💬 1079 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924202&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50924202&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -35,18 +35,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50906571&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50906571&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>DeepSeek-v4.1-Flash-1214</title>
-      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50889013</guid>
-      <dc:creator>dares2573</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2359 · 💬 1010 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889013&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50889013&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
       <link>https://news.ycombinator.com/item?id=50927980</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50927980</guid>
@@ -58,8 +46,20 @@
       <category>Politics</category>
       <description>&lt;p&gt;The Canadian Civil Liberties Association says Bill C-22 would let the government secretly order digital services and device makers to build surveillance capabilities without judicial authorization. Companies could be required to track everyone’s location, interactions, and app usage for up to six months. VPN provider Windscribe announced it would not comply and would leave Canada, while all opposition parties in Parliament opposed the bill. The government issued the legislation as it also urged citizens to stock cash and supplies against AI-driven cyberattacks.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;加拿大公民自由协会称，C-22 法案将允许政府在无需司法授权的情况下，秘密要求数字服务和设备制造商内置监控能力。企业可能被要求记录所有人的位置、交往对象和应用使用情况，并保存最长六个月。VPN 提供商 Windscribe 已宣布拒绝遵守并退出加拿大，加拿大议会所有反对党也反对该法案。政府通过法案的同时，还曾建议民众储备现金和物资，以应对 AI 驱动的网络攻击。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2250 · 💬 901 · Programming · AI · Privacy · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2435 · 💬 1021 · Programming · AI · Privacy · Politics&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50927980&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50927980&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>DeepSeek-v4.1-Flash-1214</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50889013</guid>
+      <dc:creator>dares2573</dc:creator>
+      <pubDate>Mon, 14 Dec 2026 12:40:17 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;DeepSeek has updated its V4.1 Flash model to DeepSeek-V4.1-Flash-1214 after joint training on Nvidia and Ascend 950DT GPUs. The web version, app, and API now use the new model, while the API method and pricing remain unchanged; the `deepseek-flash` identifier still accesses it. DeepSeek says the release delivers significant improvements over DeepSeek-V4.1-Flash-1017 on its benchmarks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;DeepSeek 在英伟达和昇腾 950DT GPU 上联合训练后，将 V4.1 Flash 更新为 DeepSeek-V4.1-Flash-1214。网页端、App 和 API 已切换到新模型，但 API 调用方式和价格均未改变，仍可通过 `deepseek-flash` 访问。DeepSeek 表示，新版本在各项基准测试中相比 DeepSeek-V4.1-Flash-1017 有显著提升。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2359 · 💬 1010 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889013&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50889013&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
@@ -74,6 +74,31 @@
 &lt;p&gt;&lt;em&gt;该条目提出疑问：Anthropic CEO Dario Amodei 是否想通过 TRACE 法案摧毁开放权重大语言模型。标题无法证明这一计划确实存在，也没有说明该法案的具体条款。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2078 · 💬 1005 · AI · Politics · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852005&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50852005&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Internet Friends</title>
+      <link>https://xkcd.com/3338/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50924121</guid>
+      <dc:creator>bergie</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 18:53:47 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;“Internet Friends” is an xkcd comic. It is licensed under Creative Commons Attribution-NonCommercial 2.5, allowing copying and sharing but not selling.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;《Internet Friends》是一幅 xkcd 漫画。它采用知识共享署名—非商业性使用 2.5 许可，允许复制和分享，但不得出售。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1912 · 💬 397 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924121&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50924121&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Own Your Phone</title>
+      <link>https://www.ownyourphone.org/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50925154</guid>
+      <dc:creator>todsacerdoti</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 19:58:25 +0000</pubDate>
+      <category>Programming</category>
+      <category>Hardware</category>
+      <description>&lt;p&gt;The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Own Your Phone 计划指出，银行、公共服务和身份认证应用正在排斥运行非出厂系统的手机。该计划呼吁所有硬件都支持无条件解锁和重新锁定引导加载程序，并允许使用自定义密钥，且无需厂商许可或放弃保修。其目标是让用户更好地控制手机的修改和使用方式。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1751 · 💬 506 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>GPT-6.3 Astra</title>
@@ -115,17 +140,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50888574&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50888574&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Own Your Phone</title>
-      <link>https://www.ownyourphone.org/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50925154</guid>
-      <dc:creator>todsacerdoti</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 19:58:25 +0000</pubDate>
+      <title>Bill C-22's passage is a generational mistake</title>
+      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936183</guid>
+      <dc:creator>laurex</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate>
       <category>Programming</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Own Your Phone 计划指出，银行、公共服务和身份认证应用正在排斥运行非出厂系统的手机。该计划呼吁所有硬件都支持无条件解锁和重新锁定引导加载程序，并允许使用自定义密钥，且无需厂商许可或放弃保修。其目标是让用户更好地控制手机的修改和使用方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1563 · 💬 439 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The passage of Bill C-22 is described as a generational mistake.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;C-22 法案的通过被称为一个影响一代人的错误。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1278 · 💬 357 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>We call upon Congress to protect open source and open-weight A.I.</title>
@@ -231,6 +255,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50850418&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50850418&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Mistral 5 Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
+      <dc:creator>terramex</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Mistral AI has previewed two open models in the Mistral 5 family: Nano and Flash. Developed with NVIDIA and the Nemotron Coalition, they are described as highly efficient models offering frontier-level performance at lower size and cost. The models are available as previews under a flexible open-weight license and are intended for workloads including cyber defense.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Mistral AI 预览了 Mistral 5 系列的两款开放模型：Nano 和 Flash。这些模型由 Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作开发，被描述为以更小规模和更低成本提供前沿级性能的高效模型。它们已按照灵活的开放权重许可提供预览版，面向包括网络防御在内的多种工作负载。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 972 · 💬 267 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>How Diplomats See the World</title>
       <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
@@ -294,6 +331,33 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50899404&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50899404&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Windscribe Is Leaving Canada</title>
+      <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50926931</guid>
+      <dc:creator>sdko</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 22:05:48 +0000</pubDate>
+      <category>Programming</category>
+      <category>Privacy</category>
+      <description>&lt;p&gt;Windscribe says it will leave Canada after nearly 11 years because Bill C-22, the Lawful Access Act, became law. The company says remaining in Canada would require weakening the privacy protections of its no-logs VPN, so it chose to leave instead. Windscribe says it has never had logs to hand over for its 115 million users because those logs have never existed.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Windscribe 表示，在加拿大运营近 11 年后将离开该国，原因是《C-22 法案》（《合法访问法》）已经成为法律。公司称，继续留在加拿大将迫使其削弱无日志 VPN 的隐私保护，因此选择离开。Windscribe 表示，其 1.15 亿用户从未有可提交的日志，因为这些日志从未存在过。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 858 · 💬 179 · Programming · Privacy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50926931&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50926931&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Goodbye Electron: Native desktop and web on Rune</title>
+      <link>https://opencode.ai/changelog/v2.6.0</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936753</guid>
+      <dc:creator>wondersky</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 15:01:06 +0000</pubDate>
+      <category>Programming</category>
+      <category>Hardware</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Rune has replaced Electron with Rust for its desktop application. The update claims up to 100× faster performance, as little as 40 MB of CPU and 90 MB of GPU memory usage on Windows, and installers up to 40% smaller. It also removes Chromium at launch, supports automatic migration from version 2.5.1, and runs the same app in a browser.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Rune 已用 Rust 替代 Electron 构建桌面应用。此次更新声称性能最高提升 100 倍，在 Windows 任务管理器中最低仅占用 40 MB CPU 和 90 MB GPU，并将安装包缩小最多 40%。应用启动时不再加载 Chromium，还支持从 2.5.1 自动迁移，并可在浏览器中运行同一应用。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 812 · 💬 472 · Programming · Hardware · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936753&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50936753&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Attention really is all you need</title>
       <link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50843521</guid>
@@ -342,7 +406,7 @@
       <category>Security</category>
       <description>&lt;p&gt;Google introduced Gemini Titanium as a frontier cybersecurity model for cyber defense. It is intended for vulnerability discovery, patching, and red-team operations. The announcement places the model in the context of a surge in AI-assisted cyberattacks and the resulting need to defend critical systems.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Google 推出了 Gemini Titanium，将其定位为面向网络防御的前沿网络安全模型。该模型用于漏洞发现、打补丁和红队行动。发布信息将其置于 AI 辅助网络攻击增加、关键系统防御需求上升的背景下。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 732 · 💬 331 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 737 · 💬 337 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921547&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921547&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -356,19 +420,6 @@
 &lt;p&gt;&lt;em&gt;作者此前主要审查天体物理学文献，随后将科学错误发现引擎用于阿尔茨海默病研究。系统花费不到 100 美元的模型调用费用，就在检查的 200 个高被引研究团队中，有 17 个发现了疑似图像重复使用。作者根据已知的勘误和撤稿率估计，约 90% 的研究错误仍未被发现。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 724 · 💬 318 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50870018&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50870018&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Windscribe Is Leaving Canada</title>
-      <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50926931</guid>
-      <dc:creator>sdko</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 22:05:48 +0000</pubDate>
-      <category>Programming</category>
-      <category>Privacy</category>
-      <description>&lt;p&gt;Windscribe says it will leave Canada after nearly 11 years because Bill C-22, the Lawful Access Act, became law. The company says remaining in Canada would require weakening the privacy protections of its no-logs VPN, so it chose to leave instead. Windscribe says it has never had logs to hand over for its 115 million users because those logs have never existed.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Windscribe 表示，在加拿大运营近 11 年后将离开该国，原因是《C-22 法案》（《合法访问法》）已经成为法律。公司称，继续留在加拿大将迫使其削弱无日志 VPN 的隐私保护，因此选择离开。Windscribe 表示，其 1.15 亿用户从未有可提交的日志，因为这些日志从未存在过。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 721 · 💬 152 · Programming · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50926931&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50926931&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>HashiCorp HCP Terraform is still down after the weekend</title>
@@ -385,6 +436,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889233&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50889233&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models</title>
+      <link>https://news.ycombinator.com/item?id=50933107</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50933107</guid>
+      <dc:creator>busssard</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 09:18:12 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Hardware</category>
+      <description>&lt;p&gt;A user says a prompt about using two Huawei Atlas 300i GPUs to run local models was flagged by Opus 5.5. The prompt asked about Linux drivers, required hardware, expected speeds, and the newer Atlas 350. The system reportedly classified the request as involving “Frontier AI” and redirected the user to Opus 5.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名用户称，自己询问如何用两块华为 Atlas 300i GPU 运行本地模型时，触发了 Opus 5.5 的安全机制。问题涉及 Linux 驱动、所需硬件、预期速度以及更新的 Atlas 350。系统据称将该请求归类为涉及“前沿 AI”，并把用户转到了 Opus 5。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 713 · 💬 326 · Programming · AI · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50933107&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50933107&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</title>
       <link>https://gravitylinux.org/blog/m4-release/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50880229</guid>
@@ -395,6 +460,31 @@
 &lt;p&gt;&lt;em&gt;面向 Apple Silicon Mac 的 Fedora 衍生版 Gravity Linux 已为所有 M4 系列 Mac 和 MacBook Neo 发布 Alpha 版本。在核心团队测试过的设备上，包括外接显示器和 Thunderbolt 在内的主要功能均已运行。尚未测试的设备暂时需要在安装器中开启可选的开发者模式。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 654 · 💬 340 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50880229&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50880229&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux privilege escalation on every kernel from v4.20</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50928210</guid>
+      <dc:creator>MarcScott</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
+      <category>Programming</category>
+      <category>Security</category>
+      <description>&lt;p&gt;A privilege-escalation vulnerability affects every Linux kernel release from version 4.20 onward. The issue could allow an attacker to gain higher privileges on affected systems.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;自 4.20 版起的所有 Linux 内核版本都存在一个提权漏洞。攻击者可能利用该问题在受影响系统上获得更高权限。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 639 · 💬 281 · Programming · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50928210&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50928210&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: Google disabled my company's billing mail out of the blue</title>
+      <link>https://news.ycombinator.com/item?id=50936177</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936177</guid>
+      <dc:creator>natezwe</dc:creator>
+      <pubDate>Thu, 17 Dec 2026 14:24:41 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A company billing account was disabled by Google without warning, and its owner cannot log in because the recovery process is stuck in an SMS loop. The account handled all subscriptions and bills, while several OAuth-linked accounts and expensive subscriptions remain inaccessible and continue to incur charges. Attempts to obtain help through Google One, the recovery tool, and a BBB complaint have so far produced no resolution.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一家公司用于接收所有订阅和账单的 Google 账户在没有预警的情况下被停用，账户所有者因恢复流程陷入短信循环而无法登录。多个通过 OAuth 关联的账户和昂贵订阅也因此无法访问，且仍在继续扣费。通过 Google One、账户恢复工具和 BBB 投诉寻求帮助，目前都没有得到解决。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 634 · 💬 239 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936177&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50936177&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>I figured out how to handle cell phones in my classroom</title>
@@ -449,6 +539,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50867875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50867875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>AI undermines decades of research on effective problem solving</title>
+      <link>https://www.fast.ai/posts/2026-12-09-problem-finding/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50921804</guid>
+      <dc:creator>eigenBasis</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 16:23:17 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;A two-part essay argues that the current AI trajectory conflicts with more than 50 years of research on effective problem solving. Research across art, molecular biology, industrial design, and other fields suggests that identifying the right problem is often harder than solving a clearly defined one. The author says current AI models are instead trained and used mainly to take well-specified problems with clear constraints and produce solutions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一篇分为两部分的文章认为，当前 AI 的发展方向与 50 多年来关于有效解决问题的研究相冲突。艺术、分子生物学、工业设计等领域的研究表明，找到正确的问题往往比解决一个定义明确的问题更困难。作者指出，当前 AI 模型主要被训练和用于处理约束清晰、定义明确的问题并输出解决方案。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 613 · 💬 260 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921804&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921804&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Ask HN: What are you optimistic about?</title>
       <link>https://news.ycombinator.com/item?id=50872798</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50872798</guid>
@@ -487,6 +591,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50882876&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50882876&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Opensky – Open-source alternative to OpenAI Skydive</title>
+      <link>https://github.com/saadkamal/opensky</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50920909</guid>
+      <dc:creator>alfanick</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 15:19:06 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;Opensky is a free, open-source AI desktop agent for macOS, Windows, and Linux. It can control the desktop by voice or text, including opening apps, clicking, scrolling, typing, and pointing to interface elements. It supports ChatGPT through Codex, screen streaming with Gemini Live, or offline operation with Ollama and Whisper.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Opensky 是一款面向 macOS、Windows 和 Linux 的免费开源 AI 桌面代理。它可以通过语音或文字控制桌面，包括打开应用、点击、滚动、输入文字以及指向界面元素。它支持通过 Codex 使用 ChatGPT、通过 Gemini Live 传输屏幕，也可以使用 Ollama 和 Whisper 离线运行。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 591 · 💬 154 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50920909&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50920909&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Bring back netbooks please</title>
       <link>https://jetgirl.art/bring-back-netbooks-please/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50844197</guid>
@@ -511,34 +629,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50841026&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/11/top_stories_12112026#story-50841026&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI undermines decades of research on effective problem solving</title>
-      <link>https://www.fast.ai/posts/2026-12-09-problem-finding/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50921804</guid>
-      <dc:creator>eigenBasis</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 16:23:17 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;A two-part essay argues that the current AI trajectory conflicts with more than 50 years of research on effective problem solving. Research across art, molecular biology, industrial design, and other fields suggests that identifying the right problem is often harder than solving a clearly defined one. The author says current AI models are instead trained and used mainly to take well-specified problems with clear constraints and produce solutions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一篇分为两部分的文章认为，当前 AI 的发展方向与 50 多年来关于有效解决问题的研究相冲突。艺术、分子生物学、工业设计等领域的研究表明，找到正确的问题往往比解决一个定义明确的问题更困难。作者指出，当前 AI 模型主要被训练和用于处理约束清晰、定义明确的问题并输出解决方案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 580 · 💬 247 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921804&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921804&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Opensky – Open-source alternative to OpenAI Skydive</title>
-      <link>https://github.com/saadkamal/opensky</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50920909</guid>
-      <dc:creator>alfanick</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 15:19:06 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;Opensky is a free, open-source AI desktop agent for macOS, Windows, and Linux. It can control the desktop by voice or text, including opening apps, clicking, scrolling, typing, and pointing to interface elements. It supports ChatGPT through Codex, screen streaming with Gemini Live, or offline operation with Ollama and Whisper.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Opensky 是一款面向 macOS、Windows 和 Linux 的免费开源 AI 桌面代理。它可以通过语音或文字控制桌面，包括打开应用、点击、滚动、输入文字以及指向界面元素。它支持通过 Codex 使用 ChatGPT、通过 Gemini Live 传输屏幕，也可以使用 Ollama 和 Whisper 离线运行。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 579 · 💬 150 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50920909&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50920909&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Ask HN: How do I stop getting dumber</title>
       <link>https://news.ycombinator.com/item?id=50906074</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50906074</guid>
@@ -552,59 +642,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50906074&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50906074&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>A Statement from Cryptography Researchers</title>
-      <link>https://cryptography-letter.ai</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50852427</guid>
-      <dc:creator>johnwards</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 13:13:34 +0000</pubDate>
-      <category>AI</category>
-      <category>Science</category>
-      <category>Security</category>
-      <description>&lt;p&gt;The statement calls on Anthropic and OpenAI to provide the cryptography community with access to state-of-the-art models under narrow safeguards against misuse. It says the companies have introduced restrictions on using their models to investigate widely used cryptography after advances in AI exposed weaknesses in some cryptographic systems. The researchers argue that vulnerability research is essential to designing secure cryptography and protecting dependent systems.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这份声明呼吁 Anthropic 和 OpenAI 在采取严格防滥用措施的前提下，向密码学界提供先进模型的使用权限。声明称，人工智能进展暴露出部分密码系统的弱点后，两家公司限制了模型用于研究广泛使用的密码学技术。研究人员认为，寻找漏洞对于设计安全密码系统和保护相关系统都至关重要。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 566 · 💬 169 · AI · Science · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50852427&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50852427&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Linux privilege escalation on every kernel from v4.20</title>
-      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50928210</guid>
-      <dc:creator>MarcScott</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 00:04:32 +0000</pubDate>
-      <category>Programming</category>
-      <category>Security</category>
-      <description>&lt;p&gt;A privilege-escalation vulnerability affects every Linux kernel release from version 4.20 onward. The issue could allow an attacker to gain higher privileges on affected systems.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;自 4.20 版起的所有 Linux 内核版本都存在一个提权漏洞。攻击者可能利用该问题在受影响系统上获得更高权限。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 564 · 💬 242 · Programming · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50928210&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50928210&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google to pay $1B, let schools opt out of AI mode in FTC settlement</title>
-      <link>https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50921426</guid>
-      <dc:creator>malshe</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 15:54:59 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Google will pay $1 billion and allow schools to opt out of AI mode under an FTC settlement. The settlement concerns Google's AI mode and its use in schools.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;根据与 FTC 达成的和解，Google 将支付 10 亿美元，并允许学校退出 AI 模式。该和解涉及 Google 的 AI 模式及其在学校中的使用。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 559 · 💬 224 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921426&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50921426&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Portable Markdown – A PDF Alternative</title>
-      <link>https://portablemarkdown.com</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50859578</guid>
-      <dc:creator>tilt</dc:creator>
-      <pubDate>Fri, 11 Dec 2026 21:32:56 +0000</pubDate>
-      <category>Programming</category>
-      <category>Web</category>
-      <description>&lt;p&gt;Portable Markdown defines a document format stored as a single text file, with fixed pages that remain consistent across machines. A .pmd file bundles Markdown with its styles, fonts, and images, while the pagination rules are part of the format. The reference implementation runs in a browser, and edited files can be downloaded or opened locally without being uploaded.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Portable Markdown 定义了一种单文本文件文档格式，并让页面在不同机器上保持一致。.pmd 文件将 Markdown、样式、字体和图片打包在一起，分页规则也属于格式本身。其参考实现运行在浏览器中，编辑后的文件可以下载，或在本地打开且不会被上传。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 556 · 💬 261 · Programming · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50859578&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/12/top_stories_12122026#story-50859578&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Tapping Don't Allow did not stop an app from accessing camera in iOS</title>
       <link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50924548</guid>
@@ -613,46 +650,8 @@
       <category>Programming</category>
       <description>&lt;p&gt;A sandboxed proof-of-concept app received live camera frames even after the user denied its camera permission. The app sent the source token for a camera source created by Apple's Measure app, and the camera daemon used Measure's permission instead. The app had no special entitlements, and its own permission remained denied throughout the test.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;一个沙盒中的概念验证应用在用户拒绝摄像头权限后，仍然收到了实时摄像头画面。该应用发送了由 Apple“测距仪”应用创建的摄像头源令牌，摄像头守护进程随后使用了“测距仪”的权限。该应用没有特殊授权，而且自身的摄像头权限在整个测试过程中都处于拒绝状态。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 544 · 💬 147 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 569 · 💬 161 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924548&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50924548&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Allstate has been attacked almost continuously by AI tools</title>
-      <link>https://www.allstate.com/serviceupdate</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50921788</guid>
-      <dc:creator>deroe</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 16:22:03 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Allstate says it has been attacked almost continuously over several weeks by AI tools designed to break into or disable technology systems. The company says it aggressively defended against the attacks and strengthened its cyber defenses. It also experienced rolling operating-system outages, including outages affecting some customer-service systems.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Allstate 表示，过去数周几乎持续遭到旨在入侵或瘫痪技术系统的 AI 工具攻击。公司称已积极防御这些攻击并加强网络安全防护。与此同时，公司不得不让操作系统分批中断运行，其中一些系统支撑客户服务。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 540 · 💬 391 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921788&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921788&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>No home</title>
-      <link>https://ethanmarcotte.com/wrote/no-home/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50894248</guid>
-      <dc:creator>mikhael</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 18:15:13 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A designer was working on a client's website when a small window suddenly appeared over the design work. The project had already gone through broad exploration and was in a productive feedback stage. The incident interrupts that otherwise routine computer-based work.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名设计师正在为客户的网站进行设计时，一个小窗口突然覆盖在设计工作之上。这个项目此前已经完成了大范围的探索，正处于推进反馈修改的阶段。这一事件打断了原本正常进行的电脑工作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 540 · 💬 219 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50894248&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50894248&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Principles of Loop Engineering</title>
-      <link>https://jonathannen.com/principles-of-loop-engineering/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50903585</guid>
-      <dc:creator>goatley</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 11:35:41 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The piece presents nine principles for building and testing agent loops that continually improve. Loop Engineering aims to let AI work autonomously, evaluate its results, and apply corrections repeatedly. It identifies a clear, measurable or observable goal as the first requirement for effective iteration.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章提出了构建和测试智能体循环的九条原则，使其能够持续改进。循环工程旨在让 AI 自主工作、评估结果并反复进行修正。有效迭代的首要要求，是明确一个可直接或间接衡量、观察的目标。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 530 · 💬 348 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50903585&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50903585&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
