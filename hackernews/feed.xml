@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 16:05:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:06:57 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -29,7 +29,7 @@
       <category>Programming</category>
       <description>&lt;p&gt;“Internet Friends” is an xkcd comic. It is licensed under Creative Commons Attribution-NonCommercial 2.5, allowing copying and sharing but not selling.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;《Internet Friends》是一幅 xkcd 漫画。它采用知识共享署名—非商业性使用 2.5 许可，允许复制和分享，但不得出售。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 3306 · 💬 688 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 3338 · 💬 694 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924121&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50924121&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -74,6 +74,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50889013&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50889013&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
+      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50965083</guid>
+      <dc:creator>fauigerzigerk</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 14:06:24 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;The claim is that Anthropic is becoming one of the greatest threats to scientific freedom.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该说法认为，Anthropic 正逐渐成为科学自由最大的威胁之一。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2036 · 💬 713 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50965083&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50965083&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Own Your Phone</title>
       <link>https://www.ownyourphone.org/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50925154</guid>
@@ -83,7 +97,7 @@
       <category>Hardware</category>
       <description>&lt;p&gt;The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Own Your Phone 计划指出，银行、公共服务和身份认证应用正在排斥运行非出厂系统的手机。该计划呼吁所有硬件都支持无条件解锁和重新锁定引导加载程序，并允许使用自定义密钥，且无需厂商许可或放弃保修。其目标是让用户更好地控制手机的修改和使用方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1990 · 💬 550 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2005 · 💬 552 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -113,6 +127,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50895017&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50895017&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50966598</guid>
+      <dc:creator>grej</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 16:14:51 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;MITNC-1.0 grants broad MIT-style permissions to most users, including rights to copy, modify, distribute, and sell the covered work. It explicitly excludes Anthropic, its affiliates, personnel, crawlers, training and evaluation pipelines, products, and internal research models from those rights. The license also reserves text-and-data-mining rights.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;MITNC-1.0 向大多数用户授予宽泛的 MIT 风格权限，包括复制、修改、分发和销售相关作品。许可证明确将 Anthropic、其关联方、代表其行事的人员、爬虫、训练与评估管线、产品及内部研究模型排除在这些权利之外。许可证还保留了文本与数据挖掘权利。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1688 · 💬 410 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50966598&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50966598&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Mistral 5 Nano and Flash</title>
       <link>https://mistral.ai/news/mistral-5/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
@@ -122,7 +149,7 @@
       <category>AI</category>
       <description>&lt;p&gt;Mistral AI has previewed two open models in the Mistral 5 family: Nano and Flash. Developed with NVIDIA and the Nemotron Coalition, they are described as highly efficient models offering frontier-level performance at lower size and cost. The models are available as previews under a flexible open-weight license and are intended for workloads including cyber defense.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Mistral AI 预览了 Mistral 5 系列的两款开放模型：Nano 和 Flash。这些模型由 Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作开发，被描述为以更小规模和更低成本提供前沿级性能的高效模型。它们已按照灵活的开放权重许可提供预览版，面向包括网络防御在内的多种工作负载。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1665 · 💬 392 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1680 · 💬 392 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -147,8 +174,8 @@
       <category>Programming</category>
       <description>&lt;p&gt;The passage of Bill C-22 is described as a generational mistake.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;C-22 法案的通过被称为一个影响一代人的错误。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1620 · 💬 464 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1645 · 💬 476 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anna's Archive Torrent Swarm Triage</title>
@@ -159,7 +186,7 @@
       <category>Programming</category>
       <description>&lt;p&gt;The project maintains a JSON list of critical torrents from Anna's Archive. Contributors can refresh the data by cloning the repository, running `python3 scrape_swarm.py`, and submitting a pull request. Available storage determines which torrents are selected.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;该项目维护一份 Anna's Archive 关键种子的 JSON 列表。贡献者可以克隆仓库、运行 `python3 scrape_swarm.py` 刷新数据，然后提交拉取请求。可提供的存储空间将决定最终选择哪些种子。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1350 · 💬 352 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1437 · 💬 381 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -213,6 +240,32 @@
 &lt;p&gt;&lt;em&gt;Openpilot 1.0 使用一个端到端驾驶模型完成转向、加速和制动。它从 1000 万分钟的人类驾驶视频中学习，而不是依赖为红灯停车或保持车道等任务手写的规则。在驾驶员保持注意力的情况下，它可以连续驾驶数小时而无需接管；其监控系统还新增了始终开启的睡眠检测，即使 openpilot 未处于工作状态也会运行。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1099 · 💬 432 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50909348&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50909348&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
+      <link>https://news.ycombinator.com/item?id=50968353</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
+      <dc:creator>f6v</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;A biomedical researcher says Claude Opus 5.5 began refusing code related to human blood-cell analysis after working well for about two months. The model flagged sessions involving deep-learning work on healthy-donor data and even rejected research for a generic bioinformatics grant proposal. The researcher says another model, Fable 5.2, continued to work at the time of writing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名生物医学研究人员称，Claude Opus 5.5 在正常工作约两个月后，开始拒绝处理与人体血细胞分析有关的代码。模型将基于健康捐献者数据的深度学习工作标记为受限内容，甚至拒绝协助研究一份通用生物信息学工具的资助申请。该研究人员表示，截至发文时，另一款模型 Fable 5.2 仍能正常工作。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1094 · 💬 364 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968353&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50968353&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
+      <link>https://news.ycombinator.com/item?id=50962809</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50962809</guid>
+      <dc:creator>0-day</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 08:04:59 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A domain owner says Wix refunded a transfer, locked the only account involved, and refused to provide the domain's Auth Code even after receiving identity and bank-card photos. Wix allegedly requested those documents through an insecure email channel and later claimed that the refunded transaction meant the domain no longer belonged to the customer. An ICANN complaint has produced slow responses and repeated requests for additional evidence.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名域名所有者称，Wix 退还了域名转移款、锁定了唯一涉及该交易的账户，并在收到身份证件和银行卡照片后仍拒绝提供域名授权码。Wix 据称通过不安全的电子邮件渠道索取这些资料，之后又声称交易已退款，因此域名不再属于客户。该用户提交了 ICANN 投诉，但得到的回复缓慢，并被反复要求提供额外证据。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1093 · 💬 333 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50962809&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50962809&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Stop the STOP CSAM Act</title>
@@ -340,6 +393,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50947153&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50947153&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Gemini Helium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953587</guid>
+      <dc:creator>_hmj</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Google introduces Gemini Helium for high-volume workflows, coding tasks, parallel subagents, and everyday work. It is positioned around intelligence, speed, and efficiency, with lower latency and costs for high-volume workloads. The model is intended to support demanding workloads while reducing operating overhead.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Google 推出了面向高吞吐工作流、编码任务、并行子代理和日常工作的 Gemini Helium。该模型主打智能、速度和效率，旨在降低高负载场景的延迟与成本。它面向需要较高处理量、同时希望减少运行开销的工作负载。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 810 · 💬 660 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953587&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953587&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Everything Is Shit Now</title>
       <link>https://enshittification.peng.ly/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50950460</guid>
@@ -352,17 +418,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50950460&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50950460&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Gemini Helium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953587</guid>
-      <dc:creator>_hmj</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
+      <title>Anthropic's Rattle Language</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953345</guid>
+      <dc:creator>guybedo</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
       <category>Programming</category>
       <category>AI</category>
-      <description>&lt;p&gt;Google introduces Gemini Helium for high-volume workflows, coding tasks, parallel subagents, and everyday work. It is positioned around intelligence, speed, and efficiency, with lower latency and costs for high-volume workloads. The model is intended to support demanding workloads while reducing operating overhead.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 推出了面向高吞吐工作流、编码任务、并行子代理和日常工作的 Gemini Helium。该模型主打智能、速度和效率，旨在降低高负载场景的延迟与成本。它面向需要较高处理量、同时希望减少运行开销的工作负载。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 769 · 💬 624 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953587&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953587&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Security</category>
+      <description>&lt;p&gt;Rattle is presented as a research preview and is not maintained or accepting contributions. It has not undergone a security audit and should not be used to deploy or verify untrusted or malicious code.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Rattle 被定位为研究预览项目，目前不维护，也不接受贡献。它尚未经过安全审计，不应被用于部署或验证不受信任的恶意代码。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 798 · 💬 442 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Search smuggling: AI rigs its research to prove its point</title>
@@ -390,18 +457,29 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936177&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50936177&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anthropic's Rattle Language</title>
-      <link>https://github.com/anthropics/rattle</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953345</guid>
-      <dc:creator>guybedo</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960304</guid>
+      <dc:creator>surprisetalk</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 01:45:19 +0000</pubDate>
       <category>Programming</category>
       <category>AI</category>
-      <category>Security</category>
-      <description>&lt;p&gt;Rattle is presented as a research preview and is not maintained or accepting contributions. It has not undergone a security audit and should not be used to deploy or verify untrusted or malicious code.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Rattle 被定位为研究预览项目，目前不维护，也不接受贡献。它尚未经过安全审计，不应被用于部署或验证不受信任的恶意代码。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 743 · 💬 412 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Anthropic says its next Opus model will block pretraining research, the first stage of building large language models. It has also made targeted changes to the training of publicly released models to slow their improvement in AI research and development. The company says both measures are intended to keep these models from advancing substantially beyond Claude Opus 5.5 in that area.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anthropic 表示，其下一款 Opus 模型将禁止预训练研究，即构建大型语言模型的第一阶段。公司还对公开发布模型的训练方式进行了针对性调整，以减缓模型在 AI 研究与开发方面的进步速度。Anthropic 称，这两项措施旨在避免这些模型在该领域的能力大幅超越 Claude Opus 5.5。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 760 · 💬 773 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50960304&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50960304&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5</title>
+      <link>https://dev.meta.ai/models/muse-glimmer</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957517</guid>
+      <dc:creator>giancarlostoro</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Muse Glimmer 1.5 is identified as a model hosted in the Muse model collection. The available reference points to a 30-billion-parameter image-text-to-text model.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Muse Glimmer 1.5 是 Muse 模型系列中的一个模型。现有信息显示，它是一款拥有 300 亿参数的图像文本到文本模型。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 743 · 💬 234 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957517&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50957517&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Gemini Titanium</title>
@@ -458,16 +536,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50933107&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50933107&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
-      <link>https://news.ycombinator.com/item?id=50962809</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50962809</guid>
-      <dc:creator>0-day</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 08:04:59 +0000</pubDate>
+      <title>GTA VI Now Playable at 30 FPS on Linux</title>
+      <link>https://portwatch-vi.xyz/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957790</guid>
+      <dc:creator>notfried</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 21:47:17 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;A domain owner says Wix refunded a transfer, locked the only account involved, and refused to provide the domain's Auth Code even after receiving identity and bank-card photos. Wix allegedly requested those documents through an insecure email channel and later claimed that the refunded transaction meant the domain no longer belonged to the customer. An ICANN complaint has produced slow responses and repeated requests for additional evidence.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名域名所有者称，Wix 退还了域名转移款、锁定了唯一涉及该交易的账户，并在收到身份证件和银行卡照片后仍拒绝提供域名授权码。Wix 据称通过不安全的电子邮件渠道索取这些资料，之后又声称交易已退款，因此域名不再属于客户。该用户提交了 ICANN 投诉，但得到的回复缓慢，并被反复要求提供额外证据。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 668 · 💬 204 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50962809&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50962809&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Gaming</category>
+      <description>&lt;p&gt;PortWatch tracks community efforts to recompile, emulate, or port the leaked Xbox Series build of GTA VI to PC. Projects are scored on a single scale ranging from initial groundwork to a game playable through to the end. The tracker is updated every three hours and reports community-tested progress.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;PortWatch 跟踪社区对泄露的 Xbox Series 版 GTA VI 进行重新编译、模拟或移植到 PC 的尝试。项目按照从基础工作到可完整通关的统一尺度评分。该追踪器每三小时更新一次，并记录经过社区测试的进展。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 688 · 💬 665 · Programming · Gaming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957790&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50957790&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</title>
@@ -481,18 +560,6 @@
 &lt;p&gt;&lt;em&gt;NoModem 将 ESP32-S3 的 Wi-Fi 射频用作软件定义的 LTE 手机，并通过 SoftSIM 支持真实 IP、UDP 和 TCP 套接字。项目还包含一个仅接收模式的蜂窝网络扫描器，理论上可运行在任何 ESP32-S3 开发板上。它展示了无需独立调制解调器芯片或实体 SIM 卡实现移动网络连接的方式。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 667 · 💬 178 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50947421&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50947421&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Muse Glimmer 1.5</title>
-      <link>https://dev.meta.ai/models/muse-glimmer</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957517</guid>
-      <dc:creator>giancarlostoro</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 21:24:54 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Muse Glimmer 1.5 is identified as a model hosted in the Muse model collection. The available reference points to a 30-billion-parameter image-text-to-text model.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Muse Glimmer 1.5 是 Muse 模型系列中的一个模型。现有信息显示，它是一款拥有 300 亿参数的图像文本到文本模型。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 664 · 💬 195 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957517&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50957517&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Claude Conjectures</title>
@@ -547,19 +614,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50915069&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50915069&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Expanding our safeguards on AI research</title>
-      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960304</guid>
-      <dc:creator>surprisetalk</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 01:45:19 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Anthropic says its next Opus model will block pretraining research, the first stage of building large language models. It has also made targeted changes to the training of publicly released models to slow their improvement in AI research and development. The company says both measures are intended to keep these models from advancing substantially beyond Claude Opus 5.5 in that area.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anthropic 表示，其下一款 Opus 模型将禁止预训练研究，即构建大型语言模型的第一阶段。公司还对公开发布模型的训练方式进行了针对性调整，以减缓模型在 AI 研究与开发方面的进步速度。Anthropic 称，这两项措施旨在避免这些模型在该领域的能力大幅超越 Claude Opus 5.5。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 627 · 💬 663 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50960304&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50960304&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Gemini Agent</title>
       <link>https://gemini.google/overview/agent/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50893169</guid>
@@ -598,57 +652,6 @@
 &lt;p&gt;&lt;em&gt;一篇分为两部分的文章认为，当前 AI 的发展方向与 50 多年来关于有效解决问题的研究相冲突。艺术、分子生物学、工业设计等领域的研究表明，找到正确的问题往往比解决一个定义明确的问题更困难。作者指出，当前 AI 模型主要被训练和用于处理约束清晰、定义明确的问题并输出解决方案。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 613 · 💬 260 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921804&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921804&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: What are you optimistic about?</title>
-      <link>https://news.ycombinator.com/item?id=50872798</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50872798</guid>
-      <dc:creator>joddystreet</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 04:16:47 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;An Ask HN thread is launching an annual question series modeled on Edge.org's annual questions. Its first question asks the Hacker News community what they are optimistic about.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一条 Ask HN 讨论发起了一个仿照 Edge.org 年度提问的年度问题系列。首个问题是邀请 Hacker News 社区分享自己对哪些事情感到乐观。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 610 · 💬 1174 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50872798&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/13/top_stories_12132026#story-50872798&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GTA VI Now Playable at 30 FPS on Linux</title>
-      <link>https://portwatch-vi.xyz/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957790</guid>
-      <dc:creator>notfried</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 21:47:17 +0000</pubDate>
-      <category>Programming</category>
-      <category>Gaming</category>
-      <description>&lt;p&gt;PortWatch tracks community efforts to recompile, emulate, or port the leaked Xbox Series build of GTA VI to PC. Projects are scored on a single scale ranging from initial groundwork to a game playable through to the end. The tracker is updated every three hours and reports community-tested progress.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;PortWatch 跟踪社区对泄露的 Xbox Series 版 GTA VI 进行重新编译、模拟或移植到 PC 的尝试。项目按照从基础工作到可完整通关的统一尺度评分。该追踪器每三小时更新一次，并记录经过社区测试的进展。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 609 · 💬 544 · Programming · Gaming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957790&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50957790&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini Decision 2</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50911482</guid>
-      <dc:creator>ravenical</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Gemini Decision 2 is presented as a named Gemini release. The available material provides no reliable details about its capabilities, availability, or results.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Gemini Decision 2 是一个名为 Gemini 的版本或项目。现有材料没有提供其功能、可用性或结果的可靠细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 607 · 💬 179 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50911482&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50911482&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>I’m leaving Canonical and planning to support open source software in Namibia</title>
-      <link>https://vurt.org/articles/leaving-canonical/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50882876</guid>
-      <dc:creator>lumpa</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 23:31:19 +0000</pubDate>
-      <category>Programming</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The author says their last day at Canonical will be December 31, 2026. They joined the company five and a half years ago as a director of engineering and head of documentation. They plan to support open-source software in Namibia after leaving.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者表示，自己在 Canonical 的最后工作日将是 2026 年 12 月 31 日。作者于五年半前加入公司，担任工程总监兼文档负责人。离职后，作者计划在纳米比亚支持开源软件。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 596 · 💬 162 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50882876&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50882876&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
