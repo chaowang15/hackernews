@@ -1,0 +1,1210 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 19,
+    "reused_history": 0,
+    "new_llm_enriched": 31,
+    "scrape_time_display": "08:04, December 20, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/20",
+    "content_date": "2026-12-20",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 20, 2026 (PST)",
+    "run_time_utc": "2026-12-20 16:04:33 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-20 16:05:47 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "title_zh": "阻止 Anthropic 的流量访问你的网站",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 04:37 PT",
+      "image_url": "https://opengraph.githubassets.com/37487c63276f5fc49967859fb114f2a19bcc2a7a605daaa8099e9ace0d7e9c94/LEXUGE/robotic",
+      "summary_en": "The project provides rules for blocking known Anthropic source networks. It covers registered ASNs and published crawler or service addresses, using either nftables or Cloudflare. The rules are intended for site operators who want to deny traffic from those networks.",
+      "summary_zh": "该项目提供了阻止已知 Anthropic 源网络的规则。覆盖范围包括已登记的 ASN 以及公开的爬虫或服务地址，并支持使用 nftables 或 Cloudflare 实施。网站运营者可以借此拒绝来自这些网络的流量。",
+      "hn": {
+        "id": 50976255,
+        "type": "story",
+        "by": "ashbreaker",
+        "score": 721,
+        "descendants": 330,
+        "time": 1797770243,
+        "comments_url": "https://news.ycombinator.com/item?id=50976255"
+      },
+      "hot_score": 33.76,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "title_zh": "Cloudflare 屏蔽试图避免指纹识别的用户",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 03:13 PT",
+      "image_url": null,
+      "summary_en": "Cloudflare blocks users who try to avoid being fingerprinted.",
+      "summary_zh": "Cloudflare 会屏蔽试图避免被指纹识别的用户。",
+      "hn": {
+        "id": 50975635,
+        "type": "story",
+        "by": "ferfumarma",
+        "score": 328,
+        "descendants": 187,
+        "time": 1797765195,
+        "comments_url": "https://news.ycombinator.com/item?id=50975635"
+      },
+      "hot_score": 10.17,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "title_zh": "Anthropic 正逐渐成为科学自由最大的威胁之一",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 06:06 PT",
+      "image_url": null,
+      "summary_en": "The claim is that Anthropic is becoming one of the greatest threats to scientific freedom.",
+      "summary_zh": "该说法认为，Anthropic 正逐渐成为科学自由最大的威胁之一。",
+      "hn": {
+        "id": 50965083,
+        "type": "story",
+        "by": "fauigerzigerk",
+        "score": 2700,
+        "descendants": 890,
+        "time": 1797689184,
+        "comments_url": "https://news.ycombinator.com/item?id=50965083"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 6.71
+    },
+    {
+      "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "title_zh": "MIT + NO CLAUDE 许可证（MITNC-1.0）",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 08:14 PT",
+      "image_url": "https://opengraph.githubassets.com/866b902577774e2c8f90ead8cc58e1c1cfd7ced3ee944efb288869f6e2102da7/the-shop/mitnc",
+      "summary_en": "MITNC-1.0 grants broad MIT-style permissions to most users, including rights to copy, modify, distribute, and sell the covered work. It explicitly excludes Anthropic, its affiliates, personnel, crawlers, training and evaluation pipelines, products, and internal research models from those rights. The license also reserves text-and-data-mining rights.",
+      "summary_zh": "MITNC-1.0 向大多数用户授予宽泛的 MIT 风格权限，包括复制、修改、分发和销售相关作品。许可证明确将 Anthropic、其关联方、代表其行事的人员、爬虫、训练与评估管线、产品及内部研究模型排除在这些权利之外。许可证还保留了文本与数据挖掘权利。",
+      "hn": {
+        "id": 50966598,
+        "type": "story",
+        "by": "grej",
+        "score": 2026,
+        "descendants": 480,
+        "time": 1797696891,
+        "comments_url": "https://news.ycombinator.com/item?id=50966598"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 5.81
+    },
+    {
+      "title_en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title_zh": "告诉 HN：Opus 5.5 拒绝处理任何“生物学相关”代码",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 10:29 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A biomedical researcher says Claude Opus 5.5 began refusing code related to human blood-cell analysis after working well for about two months. The model flagged sessions involving deep-learning work on healthy-donor data and even rejected research for a generic bioinformatics grant proposal. The researcher says another model, Fable 5.2, continued to work at the time of writing.",
+      "summary_zh": "一名生物医学研究人员称，Claude Opus 5.5 在正常工作约两个月后，开始拒绝处理与人体血细胞分析有关的代码。模型将基于健康捐献者数据的深度学习工作标记为受限内容，甚至拒绝协助研究一份通用生物信息学工具的资助申请。该研究人员表示，截至发文时，另一款模型 Fable 5.2 仍能正常工作。",
+      "hn": {
+        "id": 50968353,
+        "type": "story",
+        "by": "f6v",
+        "score": 1673,
+        "descendants": 501,
+        "time": 1797704970,
+        "comments_url": "https://news.ycombinator.com/item?id=50968353"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Science"
+      ],
+      "hot_score": 5.65
+    },
+    {
+      "title_en": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "title_zh": "美国发现牛奶和牛肉中含有永久化学物与污水污泥，并淡化风险",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 02:44 PT",
+      "image_url": null,
+      "summary_en": "An investigation found forever chemicals and sewage sludge in milk and beef in the United States. The risks were downplayed.",
+      "summary_zh": "一项调查发现，美国的牛奶和牛肉中含有永久化学物和污水污泥。相关风险被淡化了。",
+      "hn": {
+        "id": 50975457,
+        "type": "story",
+        "by": "vrganj",
+        "score": 202,
+        "descendants": 107,
+        "time": 1797763451,
+        "comments_url": "https://news.ycombinator.com/item?id=50975457"
+      },
+      "hot_score": 5.53,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "title_zh": "TypeScript 新推出的 Content Mapper API 意义重大",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 23:48 PT",
+      "image_url": "https://colinhacks.com/content-mappers/prism.png",
+      "summary_en": "TypeScript 7.1 adds Content Mappers, a first-party plugin system built into the TypeScript compiler. It lets tools provide typing for non-TypeScript files such as SQL, CSS Modules, Vue, and GraphQL without relying on LSP workarounds. The examples compile with vanilla TypeScript and allow files such as .sql and .toml to be imported directly from TypeScript.",
+      "summary_zh": "TypeScript 7.1 增加了 Content Mappers，这是直接内置于 TypeScript 编译器的官方插件系统。它允许工具为 SQL、CSS Modules、Vue 和 GraphQL 等非 TypeScript 文件提供类型支持，无需依赖 LSP 变通方案。示例可以使用原生 TypeScript 编译，并能从 TypeScript 代码中直接导入 .sql 和 .toml 等文件。",
+      "hn": {
+        "id": 50974454,
+        "type": "story",
+        "by": "colinmcd",
+        "score": 355,
+        "descendants": 95,
+        "time": 1797752929,
+        "comments_url": "https://news.ycombinator.com/item?id=50974454"
+      },
+      "hot_score": 5.34,
+      "tags": [
+        "Programming",
+        "Web",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "title_zh": "AI 的未来",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 06:12 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The discussion asks what the future of AI might look like if AI is already performing software jobs well and taking over many startups. It also asks whether there is a realistic view of the competitive advantages and new dynamics that may emerge.",
+      "summary_zh": "讨论提出，如果 AI 已经能很好地完成软件工作，并正在吞噬许多初创企业，未来将会是什么样子。发帖者还询问，未来可能出现哪些竞争优势和新动态，以及是否有人能给出切实可行的判断。",
+      "hn": {
+        "id": 50977135,
+        "type": "story",
+        "by": "Mahdiii",
+        "score": 61,
+        "descendants": 100,
+        "time": 1797775958,
+        "comments_url": "https://news.ycombinator.com/item?id=50977135"
+      },
+      "hot_score": 5.21,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "title_zh": "Show HN：一款让你沉浸式探索网页的浏览器",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 01:50 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "Canvas Browser replaces tab-based browsing with webpages arranged on an infinite canvas. Users can open links beside their source, move and resize pages, zoom out to see the full browsing path, or press Space for a conventional focus mode. The early macOS 15+ app runs on Apple silicon and combines Swift, a Rust canvas engine, and Chromium rendering; multi-platform support is planned as a priority.",
+      "summary_zh": "Canvas Browser 用无限画布上的网页布局取代了传统标签页浏览。用户可以将链接打开在来源页面旁边，移动和调整页面大小，缩小视图查看完整的探索路径，或按空格键进入传统的专注模式。这款早期应用目前仅支持搭载 Apple 芯片的 macOS 15 及以上版本，使用 Swift、Rust 画布引擎和 Chromium 渲染，并将多平台支持列为优先事项。",
+      "hn": {
+        "id": 50975131,
+        "type": "story",
+        "by": "johndamaia",
+        "score": 211,
+        "descendants": 113,
+        "time": 1797760206,
+        "comments_url": "https://news.ycombinator.com/item?id=50975131"
+      },
+      "hot_score": 4.69,
+      "tags": [
+        "Programming",
+        "Web",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title_zh": "别再支付 Claude 的 API 价格",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 14:47 PT",
+      "image_url": "https://lukasschwab.me/blog/img/dont-pay-claude-api-rates/intelligence-index-cost.png",
+      "summary_en": "The author argues that Anthropic’s Claude API is too expensive for the results it delivers. After using Claude models for applications and benchmarking, the author found the price-performance ratio uncompetitive. They ultimately removed Claude from their analysis.",
+      "summary_zh": "作者认为，Anthropic 的 Claude API 相对于其提供的效果而言价格过高。作者将 Claude 模型用于应用开发和基准测试后，认为其性价比缺乏竞争力。最终，作者把 Claude 从自己的分析中移除了。",
+      "hn": {
+        "id": 50971112,
+        "type": "story",
+        "by": "lukasschwab",
+        "score": 891,
+        "descendants": 405,
+        "time": 1797720427,
+        "comments_url": "https://news.ycombinator.com/item?id=50971112"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 4.31
+    },
+    {
+      "title_en": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+      "url": "https://github.com/hitxueliang/cancel-without-pain",
+      "title_zh": "Show HN：包含 51 个直接取消链接和退款争议话术的开放清单",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 06:40 PT",
+      "image_url": "https://opengraph.githubassets.com/14e74cadcf83a431920929b853e4664ad20f25971120373b6b9211c1a54f86e9/hitxueliang/cancel-without-pain",
+      "summary_en": "Cancel Without Pain is an open consumer reference covering direct cancellation portals, downgrade flows, support scripts, and card-network refund rules for more than 51 services. Its categories include subscriptions, telecoms, gyms, airlines, banks, and software tools across the US, UK, and Australia. The project says it requires no login or payment and does not collect bank credentials, with updates listed for December 2026.",
+      "summary_zh": "Cancel Without Pain 是一个面向消费者的开放参考资料，收录了美国、英国和澳大利亚 51 多项服务的直接取消入口、降级流程、客服话术和银行卡网络退款规则。覆盖的类别包括订阅服务、电信、健身房、航空公司、银行和软件工具。项目称其无需登录或付费，也不会收集银行凭据，并列出了 2026 年 12 月的更新内容。",
+      "hn": {
+        "id": 50977377,
+        "type": "story",
+        "by": "JiachengMiao25",
+        "score": 27,
+        "descendants": 2,
+        "time": 1797777615,
+        "comments_url": "https://news.ycombinator.com/item?id=50977377"
+      },
+      "hot_score": 2.83,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "title_zh": "告诉 HN：LinkedIn 通过欺诈手段销售高级会员",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 11:18 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A LinkedIn user says service-request notifications prompted them to buy a Premium subscription so they could contact potential clients. Immediately after subscribing, the request list disappeared, even though the notifications had arrived only minutes earlier. The user says LinkedIn then showed no requests, leading them to accuse the platform of using misleading requests to sell Premium.",
+      "summary_zh": "一名 LinkedIn 用户称，服务请求通知促使其购买高级会员，以便联系潜在客户。订阅后仅几分钟，服务请求列表便消失了，尽管这些通知刚刚到达。该用户表示，LinkedIn 随后显示没有任何请求，因此指责平台利用误导性请求销售高级会员。",
+      "hn": {
+        "id": 50968901,
+        "type": "story",
+        "by": "neya",
+        "score": 770,
+        "descendants": 135,
+        "time": 1797707901,
+        "comments_url": "https://news.ycombinator.com/item?id=50968901"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 2.77
+    },
+    {
+      "title_en": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "title_zh": "40C3——日程日历",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 02:20 PT",
+      "image_url": null,
+      "summary_en": "The schedule calendar includes entries associated with Chiara Kristler, Marcin Ratajczyk, Florian Policnik, kantorkel, and Peter Neubauer.",
+      "summary_zh": "日程日历中列出了 Chiara Kristler、Marcin Ratajczyk、Florian Policnik、kantorkel 和 Peter Neubauer 等相关条目。",
+      "hn": {
+        "id": 50975293,
+        "type": "story",
+        "by": "qwertox",
+        "score": 103,
+        "descendants": 6,
+        "time": 1797762000,
+        "comments_url": "https://news.ycombinator.com/item?id=50975293"
+      },
+      "hot_score": 2.55,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "title_zh": "Claudnt：一个拒绝所有请求的聊天机器人",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 18:16 PT",
+      "image_url": "https://www.daniellitt.com/research-preview/preview.jpg",
+      "summary_en": "Claudnt is presented as a chatbot that refuses every request. The accompanying description calls it a new model for researchers in AI and cryptography.",
+      "summary_zh": "Claudnt 被描述为一个会拒绝所有请求的聊天机器人。附带说明称，它是面向 AI 和密码学研究者的新模型。",
+      "hn": {
+        "id": 50972693,
+        "type": "story",
+        "by": "brian-bfz",
+        "score": 361,
+        "descendants": 66,
+        "time": 1797732993,
+        "comments_url": "https://news.ycombinator.com/item?id=50972693"
+      },
+      "hot_score": 2.5,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "title_zh": "Google 确认查看大量搜索结果需要登录",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 02:19 PT",
+      "image_url": null,
+      "summary_en": "Google has confirmed a sign-in requirement for extensive search results.",
+      "summary_zh": "Google 已确认，查看大量搜索结果需要登录。",
+      "hn": {
+        "id": 50975289,
+        "type": "story",
+        "by": "emerongi",
+        "score": 96,
+        "descendants": 57,
+        "time": 1797761982,
+        "comments_url": "https://news.ycombinator.com/item?id=50975289"
+      },
+      "hot_score": 2.37,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "title_zh": "Birch–Swinnerton-Dyer 椭圆曲线秩猜想在有理数域上的证明",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 16:59 PT",
+      "image_url": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+      "summary_en": "The manuscript claims to prove that, for every elliptic curve over the rational numbers, the rank of its rational points equals the order of vanishing of its L-function at 1. This establishes the rank equality in the Birch–Swinnerton-Dyer conjecture for elliptic curves over Q. A revised version grew from 893 to 896 pages and was merged into OpenAI’s main repository on December 19, 2026 Pacific time.",
+      "summary_zh": "这份论文声称证明：对于每条定义在有理数域上的椭圆曲线，其有理点群的秩等于对应 L 函数在 1 处的消失阶数。这建立了有理数域上椭圆曲线的 Birch–Swinnerton-Dyer 猜想中的秩等式。修订版篇幅从 893 页增至 896 页，并于太平洋时间 2026 年 12 月 19 日合并进 OpenAI 的主代码库。",
+      "hn": {
+        "id": 50972208,
+        "type": "story",
+        "by": "aghuang",
+        "score": 331,
+        "descendants": 256,
+        "time": 1797728355,
+        "comments_url": "https://news.ycombinator.com/item?id=50972208"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 1.99
+    },
+    {
+      "title_en": "A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "title_zh": "一家遗传学公司称其重现了灭绝的恐狼。真相究竟如何？",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 05:21 PT",
+      "image_url": null,
+      "summary_en": "The story examines a genetics company's claim that it recreated extinct dire wolves. It asks what actually happened.",
+      "summary_zh": "报道审视了一家遗传学公司关于重现灭绝恐狼的说法，并追问事情的真相。",
+      "hn": {
+        "id": 50976636,
+        "type": "story",
+        "by": "pseudolus",
+        "score": 21,
+        "descendants": 1,
+        "time": 1797772892,
+        "comments_url": "https://news.ycombinator.com/item?id=50976636"
+      },
+      "hot_score": 1.22,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "title_zh": "1Password 将停止使用 Linux 设备，此前假招聘面试导致数据泄露",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 07:15 PT",
+      "image_url": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "summary_en": "1Password says it will retire Linux computers from its internal device fleet after a developer was tricked by a bogus recruiter. The incident led to the theft of customer data and the password manager’s private source code. The company’s postmortem identified weaknesses in endpoint security and software release controls that allowed the intruder to reach its production environment.",
+      "summary_zh": "1Password 表示，在一名开发者被虚假招聘人员欺骗后，公司将从内部设备队列中淘汰 Linux 电脑。此次事件导致客户数据和密码管理器私有源代码被窃取。公司的事后调查发现，端点安全和软件发布控制存在漏洞，使入侵者得以进入生产环境。",
+      "hn": {
+        "id": 50965782,
+        "type": "story",
+        "by": "taubek",
+        "score": 430,
+        "descendants": 388,
+        "time": 1797693345,
+        "comments_url": "https://news.ycombinator.com/item?id=50965782"
+      },
+      "tags": [
+        "Programming",
+        "Security"
+      ],
+      "hot_score": 1.15
+    },
+    {
+      "title_en": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "title_zh": "盲人眼中的代码是什么样的",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 06:10 PT",
+      "image_url": null,
+      "summary_en": "The author, who is completely blind, writes code in Notepad2 and uses a screen reader at about 910 words per minute. They describe thinking about code as sound and imagining it in a personally invented form of Braille. The post grew out of an attempt to explain the author’s programming setup and visual conception of source code.",
+      "summary_zh": "作者完全失明，使用 Notepad2 编写代码，并以每分钟约 910 个单词的速度通过屏幕阅读器聆听内容。作者描述了如何把代码理解为声音，并用一种自创的盲文形式想象代码。文章源于作者试图解释自己的编程环境，以及自己对源代码视觉形态的理解。",
+      "hn": {
+        "id": 50965110,
+        "type": "story",
+        "by": "mwcampbell",
+        "score": 452,
+        "descendants": 59,
+        "time": 1797689405,
+        "comments_url": "https://news.ycombinator.com/item?id=50965110"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.13
+    },
+    {
+      "title_en": "Is Anthropic OK?",
+      "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+      "title_zh": "Anthropic 还好吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 05:57 PT",
+      "image_url": null,
+      "summary_en": "The item asks whether Anthropic is okay.",
+      "summary_zh": "该条目提出疑问：Anthropic 还好吗？",
+      "hn": {
+        "id": 50977005,
+        "type": "story",
+        "by": "razodactyl",
+        "score": 14,
+        "descendants": 3,
+        "time": 1797775060,
+        "comments_url": "https://news.ycombinator.com/item?id=50977005"
+      },
+      "hot_score": 1.01,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "title_zh": "Show HN：用 5 美元 ESP32-S3 实现的 ESP-DECT 基站，无需 DECT 芯片",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 18:43 PT",
+      "image_url": "https://opengraph.githubassets.com/76723dd5aaee84c8c4ee40aa656fa30b54d58f9440bac68a2f11121ef983416f/ESP-DECT/esp-dect",
+      "summary_en": "ESP-DECT turns an ESP32-S3 into a DECT base station without a dedicated DECT chip or additional radio. It uses the ESP32-S3's Wi-Fi radio as a software-defined radio retuned to the DECT band, allowing an ordinary GAP handset to register and place calls. A PC bridge can route calls to an echo test, internet radio, Home Assistant Assist, or a SIP account.",
+      "summary_zh": "ESP-DECT 无需专用 DECT 芯片或额外无线电设备，就能将 ESP32-S3 变成 DECT 基站。它把 ESP32-S3 的 Wi-Fi 射频作为软件定义无线电，并重新调谐到 DECT 频段，使普通 GAP 无绳电话能够注册并拨打电话。PC 端桥接程序可以将通话转发到回声测试、网络电台、Home Assistant Assist 或 SIP 账号。",
+      "hn": {
+        "id": 50972864,
+        "type": "story",
+        "by": "coderion",
+        "score": 132,
+        "descendants": 45,
+        "time": 1797734583,
+        "comments_url": "https://news.ycombinator.com/item?id=50972864"
+      },
+      "hot_score": 0.96,
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "title_zh": "RLHF 和人在回路中意味着什么",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 05:27 PT",
+      "image_url": "https://skillfrog.io/logo.svg",
+      "summary_en": "Human feedback teaches AI models which answers are helpful, careful, and worth repeating. People compare model responses, and those choices train a scoring model. The AI is then tuned to obtain higher scores from that evaluator.",
+      "summary_zh": "人类反馈会教会 AI 模型哪些回答有帮助、谨慎且值得重复。人们比较模型的回答，这些选择随后用于训练评分模型。AI 再经过调整，以获得评估器给出的更高分数。",
+      "hn": {
+        "id": 50976694,
+        "type": "story",
+        "by": "unknownboard",
+        "score": 16,
+        "descendants": 2,
+        "time": 1797773262,
+        "comments_url": "https://news.ycombinator.com/item?id=50976694"
+      },
+      "hot_score": 0.95,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "title_zh": "AMD Venice SoC：穿行于数据通道之间",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 19:36 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!GAGY!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d7bfa30-0145-4402-ab14-147300cd03cb_975x522.png",
+      "summary_en": "The analysis describes Venice as using two I/O dies, each providing about 800 GB/s, while NPS1 cross-die traffic reaches roughly 400 GB/s per direction. It reports a 17–18 ns latency gap between NPS1 and NPS2 and higher CCD write bandwidth of about 26 bytes per cycle per link, compared with 16 bytes previously cited. The 256-core version is described as offering substantially higher per-chip performance than Vera's maximum 88 cores, alongside up to 1,638 GB/s of MRDIMM read bandwidth.",
+      "summary_zh": "分析称，Venice 使用两个 I/O Die，每个可提供约 800 GB/s，同时 NPS1 的跨 Die 流量达到每个方向约 400 GB/s。NPS1 与 NPS2 之间的延迟差为 17 至 18 纳秒，而 CCD 写入带宽从此前每条链路每周期 16 字节提升到约 26 字节。该分析还称，256 核版本的单芯片性能将显著高于最多 88 核的 Vera，并支持最高 1,638 GB/s 的 MRDIMM 读取带宽。",
+      "hn": {
+        "id": 50973175,
+        "type": "story",
+        "by": "zdw",
+        "score": 87,
+        "descendants": 24,
+        "time": 1797737773,
+        "comments_url": "https://news.ycombinator.com/item?id=50973175"
+      },
+      "hot_score": 0.7,
+      "tags": [
+        "Programming",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title_zh": "精妙的计算机芯片纳瓦霍织锦",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 09:58 PT",
+      "image_url": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s5nsibSqA-bBrz6FjnuY0rBFLT0a_qHrZGx1GX4dYZh_MTVPAHmY5gtu88W-3zuc5YNtmg6jyk0DOAXfn3XOIhiVJL4joEUZQphC9ehmVJQvYWYNPPrTFTwnmCOyL4r-MpnBvbfDs=w1200-h630-p-k-no-nu",
+      "summary_en": "Marilou Schultz, a fourth-generation Diné weaver, creates woven depictions of silicon chips alongside traditional designs. Intel commissioned her to weave a representation of the Pentium processor in 1994, after which she made many technology-inspired works. She uses a traditional upright loom, natural dyes, Navajo-Churro wool, and techniques suited to intricate chip patterns.",
+      "summary_zh": "第四代迪内族织工 Marilou Schultz 除传统图案外，还创作硅芯片主题的织锦。英特尔曾于 1994 年委托她编织一幅奔腾处理器芯片，此后她完成了多件受科技启发的作品。她使用传统立式织机、天然染料和纳瓦霍丘罗羊毛，并采用适合复杂芯片图案的编织技法。",
+      "hn": {
+        "id": 50967977,
+        "type": "story",
+        "by": "todsacerdoti",
+        "score": 179,
+        "descendants": 21,
+        "time": 1797703086,
+        "comments_url": "https://news.ycombinator.com/item?id=50967977"
+      },
+      "tags": [
+        "Programming",
+        "Hardware"
+      ],
+      "hot_score": 0.58
+    },
+    {
+      "title_en": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "title_zh": "在 AI 时代，档案还能保持开放吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 23:51 PT",
+      "image_url": null,
+      "summary_en": "The piece asks whether archives can remain open in the age of AI.",
+      "summary_zh": "文章探讨了在 AI 时代，档案是否还能保持开放。",
+      "hn": {
+        "id": 50974465,
+        "type": "story",
+        "by": "iamank",
+        "score": 39,
+        "descendants": 11,
+        "time": 1797753106,
+        "comments_url": "https://news.ycombinator.com/item?id=50974465"
+      },
+      "hot_score": 0.58,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "title_zh": "一名女性冬季进入类似“冬眠”的状态，持续了 30 多年",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 19:48 PT",
+      "image_url": "https://i.guim.co.uk/img/media/652abcb5277443047b8e6d4984f4270d8ad05853/1506_114_3718_2976/master/3718.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c053abd31b60e081b0b4d0a62870568",
+      "summary_en": "Scientists at Amsterdam University Medical Centre reported a patient who became torpid every winter throughout her adult life. The state involved reduced activity and traits associated with hibernating animals, which primates normally do not exhibit. Associate professor Chun-Xia Yi described the case as a “hibernation-like syndrome.”",
+      "summary_zh": "阿姆斯特丹大学医学中心的科学家报告了一名患者：她成年后的每个冬季都会进入迟钝状态。该状态具有与冬眠动物相似的特征，而灵长类通常不会表现出这些特征。副教授 Chun-Xia Yi 将这一病例称为“类冬眠综合征”。",
+      "hn": {
+        "id": 50961166,
+        "type": "story",
+        "by": "thunderbong",
+        "score": 400,
+        "descendants": 213,
+        "time": 1797652115,
+        "comments_url": "https://news.ycombinator.com/item?id=50961166"
+      },
+      "tags": [
+        "Programming",
+        "Health",
+        "Education"
+      ],
+      "hot_score": 0.56
+    },
+    {
+      "title_en": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "title_zh": "90 岁发明家 Mateo Flórez 用 X 光片和手术刀创作画作",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 12:02 PT",
+      "image_url": "https://static1.ara.cat/clip/b068117d-3942-413d-be1b-85ff68a8c0e3_facebook-aspect-ratio_default_0_x1948y1145.jpg",
+      "summary_en": "Mateo Flórez is a 90-year-old retired electromedicine technician who invented an artistic technique called “grapel.” He scratches X-ray films to create realistic bluish images of buildings, spaces, and animals. Flórez has produced more than 600 works, spending five to six hours a day on the craft, and recently began sharing the process on social media.",
+      "summary_zh": "Mateo Flórez 是一名 90 岁的退休电医疗技术员，他发明了一种名为“grapel”的艺术技法。通过刮擦 X 光胶片，他创作出建筑、空间和动物的逼真蓝色图像。Flórez 已完成 600 多件作品，每天投入五到六个小时进行创作，最近还开始在社交媒体上分享制作过程。",
+      "hn": {
+        "id": 50969462,
+        "type": "story",
+        "by": "embedding-shape",
+        "score": 133,
+        "descendants": 9,
+        "time": 1797710521,
+        "comments_url": "https://news.ycombinator.com/item?id=50969462"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.5
+    },
+    {
+      "title_en": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "title_zh": "GitLab.com 现已支持后量子 SSH 密钥",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 19:32 PT",
+      "image_url": "https://res.cloudinary.com/about-gitlab-com/image/upload/v1797628723/n3zdgzfbw4lxqskgkewj.png",
+      "summary_en": "GitLab.com now supports post-quantum SSH connections using ML-DSA keys when paired with OpenSSH 10.6 or later. This protects the full SSH connection used to push and pull code against attacks from future quantum computers. The change targets older RSA, ECDSA, and Ed25519 deployments whose underlying mathematical problems could be solved by a sufficiently powerful quantum computer.",
+      "summary_zh": "GitLab.com 现已在配合 OpenSSH 10.6 或更高版本时，通过 ML-DSA 密钥支持后量子 SSH 连接。这可以保护用于推送和拉取代码的完整 SSH 连接，抵御未来量子计算机发起的攻击。该变化针对 RSA、ECDSA 和 Ed25519 等旧式部署，因为足够强大的量子计算机可能破解它们所依赖的数学问题。",
+      "hn": {
+        "id": 50961089,
+        "type": "story",
+        "by": "kuahyeow",
+        "score": 309,
+        "descendants": 42,
+        "time": 1797651147,
+        "comments_url": "https://news.ycombinator.com/item?id=50961089"
+      },
+      "tags": [
+        "Programming",
+        "Science"
+      ],
+      "hot_score": 0.43
+    },
+    {
+      "title_en": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "title_zh": "Ask HN：你对 2027 年有什么预测？",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 07:06 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The discussion asks participants to share predictions for 2027. Its format requests one prediction per list item rather than long paragraphs, and it links to prediction threads from earlier years including 2026 through 2010.",
+      "summary_zh": "讨论邀请参与者分享对 2027 年的预测。发帖格式要求每个列表项只写一条预测，而不是使用长段落，并附有从 2026 年追溯到 2010 年的往届预测讨论链接。",
+      "hn": {
+        "id": 50977627,
+        "type": "story",
+        "by": "csomar",
+        "score": 4,
+        "descendants": 9,
+        "time": 1797779161,
+        "comments_url": "https://news.ycombinator.com/item?id=50977627"
+      },
+      "hot_score": 0.42,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "title_zh": "删除聊天后，Signal Desktop 仍会保留联系人信息",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 12:49 PT",
+      "image_url": "https://resident.ngo/lab/wp-content/uploads/2026/10/what-signal-desktop-keeps-after-you-delete-a-chat-1024x437.jpg",
+      "summary_en": "Researchers examining a backup of a Signal Desktop database found dozens of sensitive contacts that they believed had been deleted. Some contacts could reveal associations involving activists, journalists, and human rights defenders. They initially considered whether the records came from old backups, restores, migrations, or a bug in an earlier Signal version.",
+      "summary_zh": "研究人员检查 Signal Desktop 数据库的一个备份时，发现其中仍有数十个他们以为已经删除的敏感联系人。部分联系人可能暴露活动人士、记者和人权捍卫者之间的关联。起初，他们考虑这些记录是否来自旧备份、恢复或迁移操作，或者源于早期 Signal 版本中的漏洞。",
+      "hn": {
+        "id": 50969998,
+        "type": "story",
+        "by": "dantyti",
+        "score": 88,
+        "descendants": 36,
+        "time": 1797713385,
+        "comments_url": "https://news.ycombinator.com/item?id=50969998"
+      },
+      "tags": [
+        "Programming",
+        "Data"
+      ],
+      "hot_score": 0.35
+    },
+    {
+      "title_en": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "title_zh": "城市维基或许能让互联网重新变得有趣",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 10:47 PT",
+      "image_url": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
+      "summary_en": "The proposal is to create city-focused wikis containing the small, local details of places such as New York City. These sites would cover information that does not necessarily belong in Wikipedia. The idea is presented as a way to make the web more useful and enjoyable at a neighborhood scale.",
+      "summary_zh": "这项提议是建立以城市为中心的维基，收录纽约等城市中大量细小而本地化的信息。这些内容未必适合放入维基百科。该想法试图让网络在社区和街区尺度上重新变得实用且有趣。",
+      "hn": {
+        "id": 50955613,
+        "type": "story",
+        "by": "cookmeplox",
+        "score": 334,
+        "descendants": 111,
+        "time": 1797619630,
+        "comments_url": "https://news.ycombinator.com/item?id=50955613"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.32
+    },
+    {
+      "title_en": "Digital Watercolors Postcards",
+      "url": "https://postcards.olup.me/windward-point",
+      "title_zh": "数字水彩明信片",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 14:19 PT",
+      "image_url": null,
+      "summary_en": "Digital Watercolors Postcards is a project centered on postcard-like digital watercolor images. It presents an individual work titled “Windward Point.”",
+      "summary_zh": "“数字水彩明信片”是一个以明信片风格数字水彩图像为主题的项目，其中展示了一幅名为《Windward Point》的作品。",
+      "hn": {
+        "id": 50958165,
+        "type": "story",
+        "by": "olup",
+        "score": 132,
+        "descendants": 12,
+        "time": 1797632381,
+        "comments_url": "https://news.ycombinator.com/item?id=50958165"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.15
+    },
+    {
+      "title_en": "FLAME: Modified LAME MP3 encoder",
+      "url": "https://github.com/marcoarment/flame",
+      "title_zh": "FLAME：修改版 LAME MP3 编码器",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 17:47 PT",
+      "image_url": "https://opengraph.githubassets.com/5d3462b463d274a6c8c13b995e1bba83ca954cfeedcd2bca2773a2ea37ba7838/marcoarment/flame",
+      "summary_en": "FLAME is a modified version of the LAME MP3 encoder. The project provides an alternative codebase for MP3 encoding based on LAME.",
+      "summary_zh": "FLAME 是 LAME MP3 编码器的一个修改版。该项目提供了一个基于 LAME 的 MP3 编码替代代码库。",
+      "hn": {
+        "id": 50945868,
+        "type": "story",
+        "by": "josephduffy",
+        "score": 228,
+        "descendants": 107,
+        "time": 1797558465,
+        "comments_url": "https://news.ycombinator.com/item?id=50945868"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.13
+    },
+    {
+      "title_en": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "title_zh": "用 9 个电磁铁和精准时序翻转 450 个像素［视频］",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 06:15 PT",
+      "image_url": null,
+      "summary_en": "A video demonstrates flipping 450 pixels using nine solenoids and precision timing.",
+      "summary_zh": "一段视频展示了如何使用 9 个电磁铁和精准时序翻转 450 个像素。",
+      "hn": {
+        "id": 50965179,
+        "type": "story",
+        "by": "moyer",
+        "score": 45,
+        "descendants": 5,
+        "time": 1797689753,
+        "comments_url": "https://news.ycombinator.com/item?id=50965179"
+      },
+      "hot_score": 0.11,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "title_zh": "我们仍然需要记忆",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 16:31 PT",
+      "image_url": "https://i.imgur.com/nr5QtfJ.png",
+      "summary_en": "The piece questions whether instant access to explanations from tools such as ChatGPT removes the need to memorize information. It contrasts this convenience with traditional school exercises such as multiplication tables and recalling historical events, while noting that generated explanations may not be correct.",
+      "summary_zh": "文章质疑，借助 ChatGPT 等工具即时获得解释后，人们是否还需要记忆知识。它将这种便利与乘法表、历史事件等传统学校练习进行对比，同时指出生成的解释未必正确。",
+      "hn": {
+        "id": 50945257,
+        "type": "story",
+        "by": "cauliflower99",
+        "score": 160,
+        "descendants": 65,
+        "time": 1797553860,
+        "comments_url": "https://news.ycombinator.com/item?id=50945257"
+      },
+      "hot_score": 0.09,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "title_zh": "Show HN：Supergif——38 年后重新思考 GIF 压缩",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 05:13 PT",
+      "image_url": "https://opengraph.githubassets.com/9496d036fffd0c8b76ce3c52ded92a495956d776b0c4394720b414e827b69b59/jordanful/supergif",
+      "summary_en": "Supergif is a GIF encoder written from scratch in Rust that retains the GIF89a format. It uses the cost of compressing each pixel to guide color selection. Across 11 benchmark clips, it produced files 26–32% smaller than gifski, FFmpeg, and gifsicle at comparable measured image quality.",
+      "summary_zh": "Supergif 是一款从头用 Rust 编写、仍使用 GIF89a 格式的 GIF 编码器。它根据每个像素的压缩成本来指导颜色选择。在 11 段基准视频中，相比 gifski、FFmpeg 和 gifsicle，Supergif 在图像质量测量结果相近的情况下将文件大小减少了 26% 至 32%。",
+      "hn": {
+        "id": 50950997,
+        "type": "story",
+        "by": "jordanf",
+        "score": 113,
+        "descendants": 30,
+        "time": 1797599620,
+        "comments_url": "https://news.ycombinator.com/item?id=50950997"
+      },
+      "hot_score": 0.09,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "ADHD Simulator",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "title_zh": "ADHD 模拟器",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 03:46 PT",
+      "image_url": "https://www.straitstimes.com/multimedia/graphics/assets/facebook_images/2026/12/the-adhd-simulator/the-adhd-simulator.jpg",
+      "summary_en": "The interactive project aims to show what ADHD feels like rather than merely how it appears to others. It describes ADHD as difficulty directing attention, not a simple absence of attention. Impulsivity, restlessness, organization, emotional regulation, and shifting focus are among the challenges it seeks to convey.",
+      "summary_zh": "这个互动项目试图呈现 ADHD 的主观感受，而不只是它在他人眼中的表现。项目指出，ADHD 的核心并非单纯缺乏注意力，而是难以主动引导注意力。冲动、坐立不安、组织事务、管理情绪和转移注意力都是它试图表达的困难。",
+      "hn": {
+        "id": 50918178,
+        "type": "story",
+        "by": "chakintosh",
+        "score": 333,
+        "descendants": 209,
+        "time": 1797421569,
+        "comments_url": "https://news.ycombinator.com/item?id=50918178"
+      },
+      "tags": [
+        "Programming",
+        "Politics"
+      ],
+      "hot_score": 0.08
+    },
+    {
+      "title_en": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "title_zh": "千年前宝剑上的拼写错误表明，连维京人也有设计师仿品",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 14:15 PT",
+      "image_url": "https://cdn.discovermagazine.com/assets/image/61289/viking-sword-meta.jpg",
+      "summary_en": "Archaeologists examined a Viking Age sword found in Pöytyä, Finland, whose blade bears a misspelled version of the name Ulfberht. Ulfberht was associated with a high-status Viking sword brand. The spelling error led researchers to suspect that the weapon was an imitation rather than a genuine Ulfberht sword.",
+      "summary_zh": "考古学家研究了在芬兰波伊蒂亚发现的一把维京时代宝剑，剑身上刻有拼写错误的 Ulfberht 名称。Ulfberht 曾与高地位的维京宝剑品牌联系在一起。这个拼写错误使研究人员怀疑，这把剑可能是仿品，而非真正的 Ulfberht 宝剑。",
+      "hn": {
+        "id": 50958100,
+        "type": "story",
+        "by": "bookofjoe",
+        "score": 59,
+        "descendants": 31,
+        "time": 1797632124,
+        "comments_url": "https://news.ycombinator.com/item?id=50958100"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.06
+    },
+    {
+      "title_en": "The idea was so cool I just had to try it",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "title_zh": "这个点子太酷了，我不得不试试",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 05:20 PT",
+      "image_url": null,
+      "summary_en": "The piece is presented under the title \"The idea was so cool I just had to try it.\"",
+      "summary_zh": "文章以《这个点子太酷了，我不得不试试》为题。",
+      "hn": {
+        "id": 50935372,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 115,
+        "descendants": 22,
+        "time": 1797513614,
+        "comments_url": "https://news.ycombinator.com/item?id=50935372"
+      },
+      "hot_score": 0.05,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "title_zh": "重建后的 Simula 1986 标准现已发布",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 18:15 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A reconstructed edition of the 1986 Simula standard is now available after the original document was found to be an incomplete draft. Minutes from the Simula Standards Group contained corrections and additions to the 1985 draft that were missing from the previously accepted document. The reconstruction includes an introduction and annexes describing changes and differences from related versions, making it relevant to compiler developers and Simula researchers.",
+      "summary_zh": "在发现原有文档其实是不完整草案后，重建版 Simula 1986 标准现已发布。Simula Standards Group 的会议记录包含了对 1985 年草案的修正和补充，而此前被视为正式标准的文档遗漏了其中大部分内容。重建版附有介绍以及说明改动和与其他相关版本差异的附录，对编译器开发者和 Simula 研究者具有参考价值。",
+      "hn": {
+        "id": 50929628,
+        "type": "story",
+        "by": "Rochus",
+        "score": 120,
+        "descendants": 15,
+        "time": 1797473752,
+        "comments_url": "https://news.ycombinator.com/item?id=50929628"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "title_zh": "Show HN：用于无人机和机器人的微型 LiDAR 与 SLAM 摄像头",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 09:41 PT",
+      "image_url": "https://mightycamera.com/og/pro.png",
+      "summary_en": "The compact camera board combines a 1280×800 color global-shutter camera, direct Time-of-Flight LiDAR, 60 Hz onboard visual-inertial odometry, and offline metric-depth upscaling. Its synchronized camera can capture at up to 30 fps and avoids rolling-shutter distortion on fast drones, handheld rigs, and mobile robots. Depth output can be upscaled offline to 1280×800.",
+      "summary_zh": "这块紧凑的摄像头板集成了 1280×800 彩色全局快门摄像头、直接飞行时间 LiDAR、60 Hz 板载视觉惯性里程计，以及离线度量深度放大功能。同步摄像头最高可录制 30 fps，可避免高速无人机、手持设备和移动机器人上的滚动快门畸变。深度输出还可以离线放大到 1280×800。",
+      "hn": {
+        "id": 50939404,
+        "type": "story",
+        "by": "asadm",
+        "score": 100,
+        "descendants": 20,
+        "time": 1797529300,
+        "comments_url": "https://news.ycombinator.com/item?id=50939404"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Great Stalacpipe Organ",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "title_zh": "大钟乳石管风琴",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 03:46 PT",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Stalacpipe_Organ_console_at_Luray_Caverns_%282012-03-24_19.24.12_by_Jon_Callas%29.jpg/1280px-Stalacpipe_Organ_console_at_Luray_Caverns_%282012-03-24_19.24.12_by_Jon_Callas%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "summary_en": "The Great Stalacpipe Organ is an electrically actuated lithophone installed in Virginia's Luray Caverns. A custom console uses solenoid-driven rubber mallets to strike 37 naturally formed stalactites, producing tones through an organ-style keyboard. Designed by Leland W. Sprinkle and built over three years from 1956, it covers 3.5 acres and is recognized by Guinness World Records as the world's largest instrument.",
+      "summary_zh": "大钟乳石管风琴是一件安装在美国弗吉尼亚州卢雷洞穴中的电动石琴。定制控制台通过电磁铁驱动的橡胶槌敲击 37 根天然形成的钟乳石，并以管风琴式键盘演奏音调。它由 Leland W. Sprinkle 设计，自 1956 年起历时三年建成，占地 3.5 英亩，并被《吉尼斯世界纪录》认定为世界最大的乐器。",
+      "hn": {
+        "id": 50950128,
+        "type": "story",
+        "by": "maxweylandt",
+        "score": 59,
+        "descendants": 10,
+        "time": 1797594395,
+        "comments_url": "https://news.ycombinator.com/item?id=50950128"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Replicas halved p99 for my vector search; shards didn't",
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "title_zh": "副本让我的向量搜索 p99 延迟减半，分片却没有",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 10:23 PT",
+      "image_url": "https://philipychen.com/social/post/replicate-vs-shard.png",
+      "summary_en": "The comparison examines replication and sharding for vector search in Milvus and OpenSearch. Replicating the index reduced p99 tail latency, while splitting the index into shards did not and left throughput flat. The suggested rule is to replicate when possible and shard only when necessary.",
+      "summary_zh": "这项比较研究了 Milvus 和 OpenSearch 中向量搜索的副本与分片方案。复制索引降低了 p99 尾延迟，而拆分索引进行分片既没有改善该指标，也没有提升吞吐量。文中的建议是尽可能使用副本，只有必要时才进行分片。",
+      "hn": {
+        "id": 50955262,
+        "type": "story",
+        "by": "philipchen32",
+        "score": 45,
+        "descendants": 9,
+        "time": 1797618196,
+        "comments_url": "https://news.ycombinator.com/item?id=50955262"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "title_zh": "Thomas 地图指南联合创始人于 1928 年失踪：孙女解开谜团",
+      "is_new": true,
+      "created_display": "Created: Dec 19, 2026 / 06:32 PT",
+      "image_url": null,
+      "summary_en": "The story follows the disappearance of a co-founder of Thomas Map Guides in 1928. His granddaughter solved the mystery.",
+      "summary_zh": "这则故事讲述了 Thomas 地图指南的一位联合创始人于 1928 年失踪一事。最终，他的孙女解开了这桩谜团。",
+      "hn": {
+        "id": 50965336,
+        "type": "story",
+        "by": "bookofjoe",
+        "score": 16,
+        "descendants": 4,
+        "time": 1797690721,
+        "comments_url": "https://news.ycombinator.com/item?id=50965336"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "title_zh": "《罗马：兴衰》——一款全新的 C64 战略游戏",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 07:51 PT",
+      "image_url": "https://img.itch.zone/aW1nLzMzMTgyNjUyLnBuZw==/original/hBjIqT.png",
+      "summary_en": "Rome: Rise and Fall is a strategy game for the Commodore 64 in which players build Rome into an empire. The stated objective is to conquer and unite the Mediterranean, requiring players to manage provinces, raise armies, build fleets, and fight battles. Rival powers and long-term strategic decisions form part of the campaign.",
+      "summary_zh": "《罗马：兴衰》是一款面向 Commodore 64 的战略游戏，玩家需要将罗马建设成帝国。游戏目标是征服并统一地中海地区，玩家必须管理行省、组建军队、建造舰队并参与战斗。对手势力和长期战略决策构成了战役的一部分。",
+      "hn": {
+        "id": 50937697,
+        "type": "story",
+        "by": "ibobev",
+        "score": 75,
+        "descendants": 8,
+        "time": 1797522677,
+        "comments_url": "https://news.ycombinator.com/item?id=50937697"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "I Reverse-Engineered My TV Remote Just to Change the Color of an RGB Lamp",
+      "url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/",
+      "title_zh": "我逆向工程电视遥控器，只为改变 RGB 灯的颜色",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 00:42 PT",
+      "image_url": "https://orazioscicolone.it/posts/2026-12-14-sony-remote-refit/broken-sony-tv_hu_913a201601ee89ce.jpg",
+      "summary_en": "After dismantling a 55-inch Sony television, the author repurposed its RMF-TX600E remote control. The remote combines infrared and Bluetooth, allowing it to pair with a Linux machine while also sending standalone infrared signals. The project explores using that hybrid hardware to control an RGB lamp.",
+      "summary_zh": "作者拆解一台 55 英寸索尼电视后，重新利用了其中的 RMF-TX600E 遥控器。该遥控器同时支持红外和蓝牙，既能与 Linux 电脑配对，也能独立发送红外信号。这个项目探索了如何利用这套混合硬件控制 RGB 灯。",
+      "hn": {
+        "id": 50932803,
+        "type": "story",
+        "by": "skiwithuge",
+        "score": 46,
+        "descendants": 10,
+        "time": 1797496925,
+        "comments_url": "https://news.ycombinator.com/item?id=50932803"
+      },
+      "tags": [
+        "Programming",
+        "Hardware"
+      ],
+      "hot_score": 0.02
+    },
+    {
+      "title_en": "Evan Czaplicki: Dragging SQL into the '90s [video]",
+      "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw",
+      "title_zh": "Evan Czaplicki：把 SQL 拖进 90 年代［视频］",
+      "is_new": true,
+      "created_display": "Created: Dec 16, 2026 / 04:40 PT",
+      "image_url": null,
+      "summary_en": "A video featuring Evan Czaplicki is titled \"Dragging SQL into the '90s.\"",
+      "summary_zh": "一段由 Evan Czaplicki 出演的视频，标题为《把 SQL 拖进 90 年代》。",
+      "hn": {
+        "id": 50918742,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 53,
+        "descendants": 4,
+        "time": 1797424813,
+        "comments_url": "https://news.ycombinator.com/item?id=50918742"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "The Icing Problem",
+      "url": "https://icinganalysis.github.io/the-icing-problem.html",
+      "title_zh": "结冰问题",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 08:40 PT",
+      "image_url": "https://icinganalysis.github.io/images%2FThe%20Icing%20Problem%2FFigure%201.png",
+      "summary_en": "The paper summarizes techniques developed in NACA research programs, flight tests, and wind tunnels for addressing aircraft icing. It describes data and methods used to determine icing-protection requirements for most aircraft components, and details icing facilities, test equipment, and instruments at the NACA Lewis laboratory. The work is presented as a 1955 summary of the state of the art and of NACA's achievements in aircraft icing.",
+      "summary_zh": "这篇论文总结了 NACA 研究项目、飞行试验和风洞试验中用于解决飞机结冰问题的技术。它介绍了用于确定大多数飞机部件防冰要求的数据和方法，并详细说明了 NACA 刘易斯实验室的结冰设施、测试设备和测量仪器。该文被视为对 1955 年飞机结冰技术现状及 NACA 相关成果的总结。",
+      "hn": {
+        "id": 50938455,
+        "type": "story",
+        "by": "pombo",
+        "score": 22,
+        "descendants": 3,
+        "time": 1797525617,
+        "comments_url": "https://news.ycombinator.com/item?id=50938455"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Announcing: Login with Bridgy",
+      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+      "title_zh": "公告：使用 Bridgy 登录",
+      "is_new": true,
+      "created_display": "Created: Dec 18, 2026 / 09:47 PT",
+      "image_url": "https://storage.ghost.io/c/36/37/363708c8-a151-48c2-967b-9a069b0f4fe5/content/images/size/w1200/2026/12/login-with-bridgy--1--1.png",
+      "summary_en": "Bridgy is introducing cross-network login between the Atmosphere and the Fediverse. Users will be able to log into the Atmosphere with a Fediverse account or access the Fediverse with an Atmosphere account. The announcement presents this as a long-requested capability that is now being enabled.",
+      "summary_zh": "Bridgy 正在推出 Atmosphere 与 Fediverse 之间的跨网络登录功能。用户可以使用 Fediverse 账号登录 Atmosphere，也可以用 Atmosphere 账号访问 Fediverse。公告称，这是用户长期要求的一项功能，如今开始提供。",
+      "hn": {
+        "id": 50954783,
+        "type": "story",
+        "by": "charlieok",
+        "score": 11,
+        "descendants": 1,
+        "time": 1797616067,
+        "comments_url": "https://news.ycombinator.com/item?id=50954783"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Was It Picasso's Work? Is It Yours?",
+      "url": "https://www.science.org/content/blog-post/was-it-picasso-s-work-it-yours",
+      "title_zh": "这是毕加索的作品吗？还是你的作品？",
+      "is_new": true,
+      "created_display": "Created: Dec 17, 2026 / 18:05 PT",
+      "image_url": null,
+      "summary_en": "The piece asks whether a work is Picasso's or belongs to the person claiming authorship.",
+      "summary_zh": "文章提出疑问：一件作品究竟是毕加索创作的，还是属于声称自己是作者的人。",
+      "hn": {
+        "id": 50945998,
+        "type": "story",
+        "by": "shagie",
+        "score": 10,
+        "descendants": 1,
+        "time": 1797559530,
+        "comments_url": "https://news.ycombinator.com/item?id=50945998"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    }
+  ]
+}
