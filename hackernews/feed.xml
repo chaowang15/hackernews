@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 02:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:05:40 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -154,19 +154,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
-      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50888574</guid>
-      <dc:creator>tadhglewis</dc:creator>
-      <pubDate>Mon, 14 Dec 2026 11:52:31 +0000</pubDate>
-      <category>Programming</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;GitHub Sponsors recently charged a $1,000 fee on a $1,000 donation to @hyperknot, then fixed that issue after negative publicity. The author says GitHub is still ignoring another bug reported in 2025 that has withheld thousands of dollars from open-source developers. In one case, A$750 was held for 131 days, despite GitHub's terms specifying a 60-day period, and was paid only after repeated contact with support.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;GitHub Sponsors 最近曾对 @hyperknot 的 1,000 美元捐款收取 1,000 美元手续费，并在引发负面舆论后修复了这一问题。作者称，GitHub 仍在忽视他于 2025 年报告的另一个漏洞，该漏洞导致开源开发者数千美元的款项被扣留。有一次，750 澳元被扣留了 131 天，超过 GitHub 条款规定的 60 天，最终作者多次联系支持团队后才收到款项。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1664 · 💬 261 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50888574&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50888574&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Bill C-22's passage is a generational mistake</title>
       <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936183</guid>
@@ -179,16 +166,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anna's Archive Torrent Swarm Triage</title>
-      <link>https://project-elyx.github.io/ATor/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955002</guid>
-      <dc:creator>rendx</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
+      <title>Goodbye, Anthropic</title>
+      <link>https://verne.sh/goodbye-anthropic/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50983207</guid>
+      <dc:creator>v_e_r_n_e</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 23:50:36 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;The project maintains a JSON list of critical torrents from Anna's Archive. Contributors can refresh the data by cloning the repository, running `python3 scrape_swarm.py`, and submitting a pull request. Available storage determines which torrents are selected.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该项目维护一份 Anna's Archive 关键种子的 JSON 列表。贡献者可以克隆仓库、运行 `python3 scrape_swarm.py` 刷新数据，然后提交拉取请求。可提供的存储空间将决定最终选择哪些种子。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1483 · 💬 391 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI</category>
+      <description>&lt;p&gt;The author says they have spent $5,945.90 and hundreds of hours using Claude since March 2024. They are canceling all subscriptions, exporting their data, and deleting the app, including their Claude Ultra subscriptions. The decision is presented as a personal rejection of Anthropic after an unspecified recent incident.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者称，自 2024 年 3 月以来，自己在 Claude 上花费了 5,945.90 美元和数百小时。如今作者准备取消所有订阅、导出数据并删除应用，包括 Claude Ultra 订阅。这一决定被描述为在最近某起未具体说明的事件后，对 Anthropic 的个人拒绝。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1633 · 💬 837 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50983207&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50983207&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Block Anthropic traffic from your websites</title>
@@ -200,8 +188,20 @@
       <category>AI</category>
       <description>&lt;p&gt;The project provides rules for blocking known Anthropic source networks. It covers registered ASNs and published crawler or service addresses, using either nftables or Cloudflare. The rules are intended for site operators who want to deny traffic from those networks.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;该项目提供了阻止已知 Anthropic 源网络的规则。覆盖范围包括已登记的 ASN 以及公开的爬虫或服务地址，并支持使用 nftables 或 Cloudflare 实施。网站运营者可以借此拒绝来自这些网络的流量。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1399 · 💬 602 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50976255&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50976255&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1602 · 💬 647 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50976255&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50976255&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anna's Archive Torrent Swarm Triage</title>
+      <link>https://project-elyx.github.io/ATor/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955002</guid>
+      <dc:creator>rendx</dc:creator>
+      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The project maintains a JSON list of critical torrents from Anna's Archive. Contributors can refresh the data by cloning the repository, running `python3 scrape_swarm.py`, and submitting a pull request. Available storage determines which torrents are selected.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该项目维护一份 Anna's Archive 关键种子的 JSON 列表。贡献者可以克隆仓库、运行 `python3 scrape_swarm.py` 刷新数据，然后提交拉取请求。可提供的存储空间将决定最终选择哪些种子。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1483 · 💬 391 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>We call upon Congress to protect open source and open-weight A.I.</title>
@@ -294,16 +294,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50971112&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>How Diplomats See the World</title>
-      <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
-      <dc:creator>jdjxicndkso</dc:creator>
-      <pubDate>Sat, 12 Dec 2026 01:09:04 +0000</pubDate>
+      <title>To Anthropic: &quot;Not a great way for paying back what you learned from others&quot;</title>
+      <link>https://twitter.com/arthurmensch/status/2134902728568774739</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50988103</guid>
+      <dc:creator>matthieu_bl</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 09:32:34 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;Foreign Service. One example describes a colleague leaking a false claim to the press because it supported a narrative favored by influential political leaders. The account suggests that saying what powerful people want to hear can help an aspiring official gain access to partisan Washington.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文章考察了美国外交部门内部刻意保持乏味的事实核查机制。文中举例称，一名同事向媒体泄露了虚假说法，因为该说法符合有影响力政治人物偏好的叙事。这个案例表明，迎合权势人物的说法可能帮助有志进入政界的人获得进入党派化华盛顿圈子的机会。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 944 · 💬 215 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50861500&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50861500&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI</category>
+      <description>&lt;p&gt;The item is a criticism directed at Anthropic over how it is repaying or using knowledge learned from others. No further details are available.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这是一则针对 Anthropic 的批评，质疑其回报或使用从他人那里学到的知识的方式。没有更多具体细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 959 · 💬 400 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50988103&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50988103&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Permission received from Arm to keep running this site</title>
@@ -356,6 +357,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50899404&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50899404&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>It's already too late</title>
+      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50978627</guid>
+      <dc:creator>aghuang</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 16:41:00 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The author criticizes what they call Anthropic's latest AI-doom messaging and its restrictions on publicly diffusing model knowledge. They argue that the apparent outrage surrounding the restrictions may be intentional and compare the strategy with Anthropic's earlier handling of the unreleased Mythos model. The author concludes that open-source models have already surpassed the Mythos model they once feared would be withheld.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者批评 Anthropic 最近关于 AI 灾难的宣传，以及其对公开传播模型知识的限制。作者认为，围绕这些限制形成的愤怒可能是有意制造的，并将这种策略与 Anthropic 过去处理未发布 Mythos 模型的方式相比较。作者最后称，开源模型已经超过了当初担心会被封闭的 Mythos 模型。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 865 · 💬 791 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50978627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50978627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Windscribe Is Leaving Canada</title>
       <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50926931</guid>
@@ -367,6 +382,21 @@
 &lt;p&gt;&lt;em&gt;Windscribe 表示，在加拿大运营近 11 年后将离开该国，原因是《C-22 法案》（《合法访问法》）已经成为法律。公司称，继续留在加拿大将迫使其削弱无日志 VPN 的隐私保护，因此选择离开。Windscribe 表示，其 1.15 亿用户从未有可提交的日志，因为这些日志从未存在过。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 858 · 💬 179 · Programming · Privacy&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50926931&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50926931&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I got a live feed of everyone's Gemini chat titles</title>
+      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50980867</guid>
+      <dc:creator>sdko</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>DevOps</category>
+      <category>Web</category>
+      <description>&lt;p&gt;A live feed could expose Gemini chat title updates in a browser without requiring a user ID, a chat link, or even a Google account. The researcher investigated whether knowing the ID of a Gemini chat enabled further actions, using standard IDOR checks against gemini.google.com. The findings point to a potential access-control flaw in Gemini's chat infrastructure.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一个实时 feed 可能会把 Gemini 聊天标题的更新显示在浏览器中，而且不需要用户 ID、聊天链接，甚至不需要 Google 账号。研究者通过对 gemini.google.com 进行常规 IDOR 检查，调查仅凭已知聊天 ID 是否还能执行其他操作。这些发现指向 Gemini 聊天基础设施中可能存在的访问控制漏洞。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 827 · 💬 228 · Programming · AI · DevOps · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50980867&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50980867&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Hacker News community in your city</title>
@@ -511,18 +541,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50933107&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50933107&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>It's already too late</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50978627</guid>
-      <dc:creator>aghuang</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 16:41:00 +0000</pubDate>
+      <title>Ask HN: What are your predictions for 2027?</title>
+      <link>https://news.ycombinator.com/item?id=50977627</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50977627</guid>
+      <dc:creator>csomar</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 15:06:01 +0000</pubDate>
       <category>Programming</category>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The author criticizes what they call Anthropic's latest AI-doom messaging and its restrictions on publicly diffusing model knowledge. They argue that the apparent outrage surrounding the restrictions may be intentional and compare the strategy with Anthropic's earlier handling of the unreleased Mythos model. The author concludes that open-source models have already surpassed the Mythos model they once feared would be withheld.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者批评 Anthropic 最近关于 AI 灾难的宣传，以及其对公开传播模型知识的限制。作者认为，围绕这些限制形成的愤怒可能是有意制造的，并将这种策略与 Anthropic 过去处理未发布 Mythos 模型的方式相比较。作者最后称，开源模型已经超过了当初担心会被封闭的 Mythos 模型。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 688 · 💬 660 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50978627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50978627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The discussion asks participants to share predictions for 2027. Its format requests one prediction per list item rather than long paragraphs, and it links to prediction threads from earlier years including 2026 through 2010.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;讨论邀请参与者分享对 2027 年的预测。发帖格式要求每个列表项只写一条预测，而不是使用长段落，并附有从 2026 年追溯到 2010 年的往届预测讨论链接。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 703 · 💬 1466 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50977627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50977627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>GTA VI Now Playable at 30 FPS on Linux</title>
@@ -577,18 +605,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50938868&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50938868&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</title>
-      <link>https://gravitylinux.org/blog/m4-release/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50880229</guid>
-      <dc:creator>ADevWithAnIdea</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 19:39:58 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Gravity Linux, a Fedora remix for Apple Silicon Macs, has released an alpha for all M4-class Macs and the MacBook Neo. On devices tested by the core team, major features including display output and Thunderbolt are working. Untested devices are temporarily gated behind an optional Developer Mode flag in the installer.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;面向 Apple Silicon Mac 的 Fedora 衍生版 Gravity Linux 已为所有 M4 系列 Mac 和 MacBook Neo 发布 Alpha 版本。在核心团队测试过的设备上，包括外接显示器和 Thunderbolt 在内的主要功能均已运行。尚未测试的设备暂时需要在安装器中开启可选的开发者模式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 654 · 💬 340 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50880229&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50880229&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Linux privilege escalation on every kernel from v4.20</title>
       <link>https://seclists.org/oss-sec/2026/q4/1214</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50928210</guid>
@@ -640,19 +656,6 @@
 &lt;p&gt;&lt;em&gt;一篇分为两部分的文章认为，当前 AI 的发展方向与 50 多年来关于有效解决问题的研究相冲突。艺术、分子生物学、工业设计等领域的研究表明，找到正确的问题往往比解决一个定义明确的问题更困难。作者指出，当前 AI 模型主要被训练和用于处理约束清晰、定义明确的问题并输出解决方案。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 613 · 💬 260 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921804&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921804&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini Decision 2</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50911482</guid>
-      <dc:creator>ravenical</dc:creator>
-      <pubDate>Tue, 15 Dec 2026 22:07:20 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Gemini Decision 2 is presented as a named Gemini release. The available material provides no reliable details about its capabilities, availability, or results.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Gemini Decision 2 是一个名为 Gemini 的版本或项目。现有材料没有提供其功能、可用性或结果的可靠细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 607 · 💬 179 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50911482&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50911482&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
