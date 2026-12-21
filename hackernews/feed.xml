@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:06:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:06:47 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -43,7 +43,7 @@
       <category>Science</category>
       <description>&lt;p&gt;The claim is that Anthropic is becoming one of the greatest threats to scientific freedom.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;该说法认为，Anthropic 正逐渐成为科学自由最大的威胁之一。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2700 · 💬 890 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2864 · 💬 941 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50965083&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50965083&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -97,7 +97,7 @@
       <category>AI</category>
       <description>&lt;p&gt;MITNC-1.0 grants broad MIT-style permissions to most users, including rights to copy, modify, distribute, and sell the covered work. It explicitly excludes Anthropic, its affiliates, personnel, crawlers, training and evaluation pipelines, products, and internal research models from those rights. The license also reserves text-and-data-mining rights.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;MITNC-1.0 向大多数用户授予宽泛的 MIT 风格权限，包括复制、修改、分发和销售相关作品。许可证明确将 Anthropic、其关联方、代表其行事的人员、爬虫、训练与评估管线、产品及内部研究模型排除在这些权利之外。许可证还保留了文本与数据挖掘权利。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2026 · 💬 480 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2082 · 💬 504 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50966598&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50966598&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -110,8 +110,22 @@
       <category>Hardware</category>
       <description>&lt;p&gt;The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Own Your Phone 计划指出，银行、公共服务和身份认证应用正在排斥运行非出厂系统的手机。该计划呼吁所有硬件都支持无条件解锁和重新锁定引导加载程序，并允许使用自定义密钥，且无需厂商许可或放弃保修。其目标是让用户更好地控制手机的修改和使用方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2005 · 💬 552 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 2027 · 💬 563 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
+      <link>https://news.ycombinator.com/item?id=50968353</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
+      <dc:creator>f6v</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Science</category>
+      <description>&lt;p&gt;A biomedical researcher says Claude Opus 5.5 began refusing code related to human blood-cell analysis after working well for about two months. The model flagged sessions involving deep-learning work on healthy-donor data and even rejected research for a generic bioinformatics grant proposal. The researcher says another model, Fable 5.2, continued to work at the time of writing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名生物医学研究人员称，Claude Opus 5.5 在正常工作约两个月后，开始拒绝处理与人体血细胞分析有关的代码。模型将基于健康捐献者数据的深度学习工作标记为受限内容，甚至拒绝协助研究一份通用生物信息学工具的资助申请。该研究人员表示，截至发文时，另一款模型 Fable 5.2 仍能正常工作。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1832 · 💬 543 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968353&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968353&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Skydive</title>
@@ -138,20 +152,6 @@
 &lt;p&gt;&lt;em&gt;Mistral AI 预览了 Mistral 5 系列的两款开放模型：Nano 和 Flash。这些模型由 Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作开发，被描述为以更小规模和更低成本提供前沿级性能的高效模型。它们已按照灵活的开放权重许可提供预览版，面向包括网络防御在内的多种工作负载。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1680 · 💬 392 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-      <link>https://news.ycombinator.com/item?id=50968353</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
-      <dc:creator>f6v</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;A biomedical researcher says Claude Opus 5.5 began refusing code related to human blood-cell analysis after working well for about two months. The model flagged sessions involving deep-learning work on healthy-donor data and even rejected research for a generic bioinformatics grant proposal. The researcher says another model, Fable 5.2, continued to work at the time of writing.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名生物医学研究人员称，Claude Opus 5.5 在正常工作约两个月后，开始拒绝处理与人体血细胞分析有关的代码。模型将基于健康捐献者数据的深度学习工作标记为受限内容，甚至拒绝协助研究一份通用生物信息学工具的资助申请。该研究人员表示，截至发文时，另一款模型 Fable 5.2 仍能正常工作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1673 · 💬 501 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968353&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968353&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
@@ -187,8 +187,21 @@
       <category>Programming</category>
       <description>&lt;p&gt;The project maintains a JSON list of critical torrents from Anna's Archive. Contributors can refresh the data by cloning the repository, running `python3 scrape_swarm.py`, and submitting a pull request. Available storage determines which torrents are selected.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;该项目维护一份 Anna's Archive 关键种子的 JSON 列表。贡献者可以克隆仓库、运行 `python3 scrape_swarm.py` 刷新数据，然后提交拉取请求。可提供的存储空间将决定最终选择哪些种子。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1437 · 💬 381 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1483 · 💬 391 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Block Anthropic traffic from your websites</title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50976255</guid>
+      <dc:creator>ashbreaker</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The project provides rules for blocking known Anthropic source networks. It covers registered ASNs and published crawler or service addresses, using either nftables or Cloudflare. The rules are intended for site operators who want to deny traffic from those networks.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该项目提供了阻止已知 Anthropic 源网络的规则。覆盖范围包括已登记的 ASN 以及公开的爬虫或服务地址，并支持使用 nftables 或 Cloudflare 实施。网站运营者可以借此拒绝来自这些网络的流量。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1399 · 💬 602 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50976255&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50976255&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>We call upon Congress to protect open source and open-weight A.I.</title>
@@ -268,6 +281,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50912948&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50912948&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Don't pay Claude API rates</title>
+      <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50971112</guid>
+      <dc:creator>lukasschwab</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The author argues that Anthropic’s Claude API is too expensive for the results it delivers. After using Claude models for applications and benchmarking, the author found the price-performance ratio uncompetitive. They ultimately removed Claude from their analysis.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者认为，Anthropic 的 Claude API 相对于其提供的效果而言价格过高。作者将 Claude 模型用于应用开发和基准测试后，认为其性价比缺乏竞争力。最终，作者把 Claude 从自己的分析中移除了。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 960 · 💬 433 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50971112&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>How Diplomats See the World</title>
       <link>https://asteriskmag.com/issues/15/how-diplomats-see-the-world</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50861500</guid>
@@ -330,19 +356,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50899404&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/15/top_stories_12152026#story-50899404&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Don't pay Claude API rates</title>
-      <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50971112</guid>
-      <dc:creator>lukasschwab</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The author argues that Anthropic’s Claude API is too expensive for the results it delivers. After using Claude models for applications and benchmarking, the author found the price-performance ratio uncompetitive. They ultimately removed Claude from their analysis.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者认为，Anthropic 的 Claude API 相对于其提供的效果而言价格过高。作者将 Claude 模型用于应用开发和基准测试后，认为其性价比缺乏竞争力。最终，作者把 Claude 从自己的分析中移除了。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 891 · 💬 405 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50971112&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Windscribe Is Leaving Canada</title>
       <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50926931</guid>
@@ -366,6 +379,18 @@
 &lt;p&gt;&lt;em&gt;Meet.hn 是一个帮助用户在所在城市联系 Hacker News 社区成员的服务。它此前曾在 2024 年 9 月的一篇 Show HN 帖子中亮相，该帖获得了 372 条评论。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 823 · 💬 283 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50947153&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50947153&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
+      <link>https://news.ycombinator.com/item?id=50968901</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968901</guid>
+      <dc:creator>neya</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 19:18:21 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A LinkedIn user says service-request notifications prompted them to buy a Premium subscription so they could contact potential clients. Immediately after subscribing, the request list disappeared, even though the notifications had arrived only minutes earlier. The user says LinkedIn then showed no requests, leading them to accuse the platform of using misleading requests to sell Premium.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名 LinkedIn 用户称，服务请求通知促使其购买高级会员，以便联系潜在客户。订阅后仅几分钟，服务请求列表便消失了，尽管这些通知刚刚到达。该用户表示，LinkedIn 随后显示没有任何请求，因此指责平台利用误导性请求销售高级会员。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 818 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Gemini Helium</title>
@@ -405,18 +430,6 @@
 &lt;p&gt;&lt;em&gt;Rattle 被定位为研究预览项目，目前不维护，也不接受贡献。它尚未经过安全审计，不应被用于部署或验证不受信任的恶意代码。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 798 · 💬 442 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
-      <link>https://news.ycombinator.com/item?id=50968901</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968901</guid>
-      <dc:creator>neya</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 19:18:21 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A LinkedIn user says service-request notifications prompted them to buy a Premium subscription so they could contact potential clients. Immediately after subscribing, the request list disappeared, even though the notifications had arrived only minutes earlier. The user says LinkedIn then showed no requests, leading them to accuse the platform of using misleading requests to sell Premium.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 LinkedIn 用户称，服务请求通知促使其购买高级会员，以便联系潜在客户。订阅后仅几分钟，服务请求列表便消失了，尽管这些通知刚刚到达。该用户表示，LinkedIn 随后显示没有任何请求，因此指责平台利用误导性请求销售高级会员。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 770 · 💬 135 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Ask HN: Google disabled my company's billing mail out of the blue</title>
@@ -470,19 +483,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921547&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921547&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Block Anthropic traffic from your websites</title>
-      <link>https://github.com/LEXUGE/robotic</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50976255</guid>
-      <dc:creator>ashbreaker</dc:creator>
-      <pubDate>Sun, 20 Dec 2026 12:37:23 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The project provides rules for blocking known Anthropic source networks. It covers registered ASNs and published crawler or service addresses, using either nftables or Cloudflare. The rules are intended for site operators who want to deny traffic from those networks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该项目提供了阻止已知 Anthropic 源网络的规则。覆盖范围包括已登记的 ASN 以及公开的爬虫或服务地址，并支持使用 nftables 或 Cloudflare 实施。网站运营者可以借此拒绝来自这些网络的流量。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 721 · 💬 330 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50976255&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50976255&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>HashiCorp HCP Terraform is still down after the weekend</title>
       <link>https://status.hashicorp.com</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50889233</guid>
@@ -511,6 +511,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50933107&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50933107&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>It's already too late</title>
+      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50978627</guid>
+      <dc:creator>aghuang</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 16:41:00 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The author criticizes what they call Anthropic's latest AI-doom messaging and its restrictions on publicly diffusing model knowledge. They argue that the apparent outrage surrounding the restrictions may be intentional and compare the strategy with Anthropic's earlier handling of the unreleased Mythos model. The author concludes that open-source models have already surpassed the Mythos model they once feared would be withheld.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者批评 Anthropic 最近关于 AI 灾难的宣传，以及其对公开传播模型知识的限制。作者认为，围绕这些限制形成的愤怒可能是有意制造的，并将这种策略与 Anthropic 过去处理未发布 Mythos 模型的方式相比较。作者最后称，开源模型已经超过了当初担心会被封闭的 Mythos 模型。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 688 · 💬 660 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50978627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50978627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>GTA VI Now Playable at 30 FPS on Linux</title>
       <link>https://portwatch-vi.xyz/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50957790</guid>
@@ -522,6 +536,18 @@
 &lt;p&gt;&lt;em&gt;PortWatch 跟踪社区对泄露的 Xbox Series 版 GTA VI 进行重新编译、模拟或移植到 PC 的尝试。项目按照从基础工作到可完整通关的统一尺度评分。该追踪器每三小时更新一次，并记录经过社区测试的进展。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 688 · 💬 665 · Programming · Gaming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957790&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50957790&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cloudflare blocks users who try to avoid being fingerprinted</title>
+      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50975635</guid>
+      <dc:creator>ferfumarma</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 11:13:15 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Cloudflare blocks users who try to avoid being fingerprinted.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Cloudflare 会屏蔽试图避免被指纹识别的用户。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 680 · 💬 343 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50975635&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50975635&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</title>
@@ -627,33 +653,6 @@
 &lt;p&gt;&lt;em&gt;Gemini Decision 2 是一个名为 Gemini 的版本或项目。现有材料没有提供其功能、可用性或结果的可靠细节。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 607 · 💬 179 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50911482&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/16/top_stories_12162026#story-50911482&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>I’m leaving Canonical and planning to support open source software in Namibia</title>
-      <link>https://vurt.org/articles/leaving-canonical/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50882876</guid>
-      <dc:creator>lumpa</dc:creator>
-      <pubDate>Sun, 13 Dec 2026 23:31:19 +0000</pubDate>
-      <category>Programming</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;The author says their last day at Canonical will be December 31, 2026. They joined the company five and a half years ago as a director of engineering and head of documentation. They plan to support open-source software in Namibia after leaving.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者表示，自己在 Canonical 的最后工作日将是 2026 年 12 月 31 日。作者于五年半前加入公司，担任工程总监兼文档负责人。离职后，作者计划在纳米比亚支持开源软件。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 596 · 💬 162 · Programming · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50882876&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/14/top_stories_12142026#story-50882876&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Opensky – Open-source alternative to OpenAI Skydive</title>
-      <link>https://github.com/saadkamal/opensky</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50920909</guid>
-      <dc:creator>alfanick</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 15:19:06 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;Opensky is a free, open-source AI desktop agent for macOS, Windows, and Linux. It can control the desktop by voice or text, including opening apps, clicking, scrolling, typing, and pointing to interface elements. It supports ChatGPT through Codex, screen streaming with Gemini Live, or offline operation with Ollama and Whisper.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Opensky 是一款面向 macOS、Windows 和 Linux 的免费开源 AI 桌面代理。它可以通过语音或文字控制桌面，包括打开应用、点击、滚动、输入文字以及指向界面元素。它支持通过 Codex 使用 ChatGPT、通过 Gemini Live 传输屏幕，也可以使用 Ollama 和 Whisper 离线运行。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 591 · 💬 154 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50920909&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50920909&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
