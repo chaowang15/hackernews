@@ -3,54 +3,245 @@
     "mode": "top",
     "source": "https://news.ycombinator.com/",
     "api": "https://github.com/HackerNews/API",
-    "count_requested": 50,
-    "count_written": 50,
-    "reused_same_day": 0,
-    "reused_cross_day": 17,
+    "count_requested": 100,
+    "count_written": 100,
+    "reused_same_day": 49,
+    "reused_cross_day": 1,
     "reused_history": 0,
-    "new_llm_enriched": 33,
-    "scrape_time_display": "08:04, December 22, 2026 (PST)",
+    "new_llm_enriched": 50,
+    "scrape_time_display": "18:04, December 22, 2026 (PST)",
     "timezone": "America/Los_Angeles",
     "date_dir": "2026/12/22",
     "content_date": "2026-12-22",
-    "edition": "morning",
-    "edition_label": "Morning 50",
-    "target_count": 50,
-    "run_time_local": "08:04, December 22, 2026 (PST)",
-    "run_time_utc": "2026-12-22 16:04:14 UTC",
+    "edition": "full",
+    "edition_label": "All 100",
+    "target_count": 100,
+    "run_time_local": "18:04, December 22, 2026 (PST)",
+    "run_time_utc": "2026-12-23 02:04:45 UTC",
     "incremental": true,
-    "stories_max": 50,
-    "hot_score_time_utc": "2026-12-22 16:05:27 UTC"
+    "stories_max": 100,
+    "hot_score_time_utc": "2026-12-23 02:06:23 UTC"
   },
   "items": [
     {
-      "title_en": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "title_zh": "Apple Silicon M1-M6 上的 Linux",
+      "title_en": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "title_zh": "星舰被捕捉",
       "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 05:38 PT",
-      "image_url": "https://aurorasilicon.org/og-image.png",
-      "summary_en": "Aurora Silicon provides Linux downloads and device support for Apple Silicon Macs. It builds installers for several Linux distributions and adapts kernels and drivers to support the Mac display, speakers, and Wi-Fi. The project is also developing drivers for running Windows directly on Apple Silicon.",
-      "summary_zh": "Aurora Silicon 为 Apple Silicon Mac 提供 Linux 下载和设备支持。项目为多个 Linux 发行版制作安装程序，并适配内核和驱动，以支持 Mac 的显示屏、扬声器和 Wi-Fi。团队还在开发让 Windows 直接运行于 Apple Silicon 上所需的驱动。",
+      "created_display": "Created: Dec 22, 2026 / 11:46 PT",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png",
+      "summary_en": "The item concerns SpaceX’s Starship Flight 16 and live coverage of the mission. The coverage includes an attempted double landing.",
+      "summary_zh": "该条目关注 SpaceX 的星舰第 16 次飞行任务及其直播报道。报道涉及一次双重着陆尝试。",
       "hn": {
-        "id": 51006486,
+        "id": 51012156,
         "type": "story",
-        "by": "jgoyvaerts",
-        "score": 319,
-        "descendants": 191,
-        "time": 1797946706,
-        "comments_url": "https://news.ycombinator.com/item?id=51006486"
+        "by": "iamronaldo",
+        "score": 1029,
+        "descendants": 574,
+        "time": 1797968786,
+        "comments_url": "https://news.ycombinator.com/item?id=51012156"
       },
-      "hot_score": 21.64,
+      "hot_score": 22.62,
+      "tags": [
+        "Programming",
+        "Space"
+      ]
+    },
+    {
+      "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title_zh": "Mistral Discovery：让前沿 AI 掌握在科学家手中",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 07:58 PT",
+      "image_url": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "summary_en": "Mistral AI has launched Mistral Discovery, a research team focused on scientific discovery with open, sovereign, frontier AI models. The team combines scientists, AI researchers, and engineers, and plans to work with partners including CNRS, INRIA, and CERN. Its projects span areas such as quantum-physics simulations and interactive research tools, with an emphasis on reproducibility and open collaboration.",
+      "summary_zh": "Mistral AI 推出了 Mistral Discovery，这是一个专注于科学发现、使用开放、主权化前沿 AI 模型的研究团队。团队由科学家、AI 研究人员和工程师组成，并计划与 CNRS、INRIA、CERN 等伙伴合作。其项目涵盖量子物理模拟和交互式科研工具等领域，强调可复现性与开放协作。",
+      "hn": {
+        "id": 51008586,
+        "type": "story",
+        "by": "notfried",
+        "score": 1304,
+        "descendants": 262,
+        "time": 1797955089,
+        "comments_url": "https://news.ycombinator.com/item?id=51008586"
+      },
+      "hot_score": 14.57,
+      "tags": [
+        "Programming",
+        "AI",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "title_zh": "Cloudflare 的责任 AI 页面不再声称不会用用户数据训练大模型",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:28 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "An archived Cloudflare page said on December 8 that the company did not train large language models itself and that customers need not worry about their data being used for training. That sentence was absent from the next archived snapshot on December 15. The change has prompted questions about whether Cloudflare now trains models on customer data.",
+      "summary_zh": "Cloudflare 的页面存档显示，12 月 8 日页面曾称公司不会自行训练大语言模型，客户无需担心数据被用于训练。12 月 15 日的下一份存档中，这句话已被删除。这一变化引发了 Cloudflare 是否开始用客户数据训练模型的疑问。",
+      "hn": {
+        "id": 51016411,
+        "type": "story",
+        "by": "brushfoot",
+        "score": 114,
+        "descendants": 10,
+        "time": 1797985683,
+        "comments_url": "https://news.ycombinator.com/item?id=51016411"
+      },
+      "hot_score": 11.05,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "title_zh": "OpenRouter 推出“已验证零数据留存”",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 12:33 PT",
+      "image_url": "https://openrouter.ai/blog/images/verified-zdr.png",
+      "summary_en": "OpenRouter has introduced Verified ZDR, a Zero Data Retention tier for providers that pass a quarterly independent audit or a stringent third-party risk review. Requests sent through the tier are restricted to qualifying providers across 127 models at launch. Each endpoint displays which additional requirements it satisfies beyond contractual data-retention commitments.",
+      "summary_zh": "OpenRouter 推出了 Verified ZDR，即面向通过季度独立审计或严格第三方风险审查的提供商的零数据留存等级。该等级上线时覆盖 127 个模型，请求只会发送给符合条件的提供商。每个端点都会显示其满足了哪些超出合同留存承诺的附加要求。",
+      "hn": {
+        "id": 51012951,
+        "type": "story",
+        "by": "Seattle3503",
+        "score": 343,
+        "descendants": 156,
+        "time": 1797971611,
+        "comments_url": "https://news.ycombinator.com/item?id=51012951"
+      },
+      "hot_score": 8.99,
       "tags": [
         "Programming"
+      ]
+    },
+    {
+      "title_en": "Clint Eastwood Dead at 96",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "title_zh": "克林特·伊斯特伍德 96 岁去世",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 17:42 PT",
+      "image_url": null,
+      "summary_en": "Clint Eastwood is reported to have died at the age of 96.",
+      "summary_zh": "克林特·伊斯特伍德据报道于 96 岁去世。",
+      "hn": {
+        "id": 51017091,
+        "type": "story",
+        "by": "iamronaldo",
+        "score": 43,
+        "descendants": 5,
+        "time": 1797990163,
+        "comments_url": "https://news.ycombinator.com/item?id=51017091"
+      },
+      "hot_score": 8.72,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "title_zh": "Claude Opus 5.6 默认要求数据留存",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 09:21 PT",
+      "image_url": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+      "summary_en": "Anthropic says there are no data-retention changes for Claude Free, Pro, Max, or Ultra plans, including Claude Code. Opus 5.6 is available with Zero Data Retention for enterprise customers using the Claude Platform or connected cloud platforms. The update therefore concerns business use rather than consumer plans.",
+      "summary_zh": "Anthropic 表示，Claude Free、Pro、Max 和 Ultra 方案（包括 Claude Code）没有数据留存方面的变化。企业客户通过 Claude Platform 或有合作关系的云平台使用 Opus 5.6 时，可获得零数据留存选项。因此，这项更新针对的是企业使用，而非消费者方案。",
+      "hn": {
+        "id": 51009951,
+        "type": "story",
+        "by": "borisjabes",
+        "score": 625,
+        "descendants": 267,
+        "time": 1797960092,
+        "comments_url": "https://news.ycombinator.com/item?id=51009951"
+      },
+      "hot_score": 8.69,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "title_zh": "Blood 编程语言",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 12:37 PT",
+      "image_url": "https://opengraph.githubassets.com/08f9fad756f61e08697cfeb69f6c1c763d7ce97bf2a968718a7691b0ecb6d9bf/anomalyco/blood",
+      "summary_en": "Blood is presented as a programming language intended for building anything. Its project describes it as extremely fast and provides a website, guide, examples, and contribution access.",
+      "summary_zh": "Blood 被介绍为一门用于构建各种软件的编程语言。项目将其描述为速度极快，并提供网站、指南、示例和贡献入口。",
+      "hn": {
+        "id": 51013015,
+        "type": "story",
+        "by": "closetheloopdev",
+        "score": 326,
+        "descendants": 170,
+        "time": 1797971855,
+        "comments_url": "https://news.ycombinator.com/item?id=51013015"
+      },
+      "hot_score": 8.69,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "title_zh": "我不同意由 AI 公司统治我",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 11:28 PT",
+      "image_url": "https://bearblog.dev/static/og-image.png",
+      "summary_en": "The post argues that recent AI developments are profoundly disruptive and may represent a one-way change. It points to larger internal models from major labs, highly capable small open-weight models, and debates involving Jensen Huang and China export controls. The author says these conversations are leaving much of the public out.",
+      "summary_zh": "文章认为，近期的 AI 发展具有深刻的颠覆性，并可能构成不可逆的变化。作者提到大型实验室不断扩大的内部模型、能够在普通设备上运行的高能力小型开放权重模型，以及围绕黄仁勋和对华出口限制的讨论。作者认为，这些关于未来的对话正在排除大多数公众。",
+      "hn": {
+        "id": 51011848,
+        "type": "story",
+        "by": "colingauvin",
+        "score": 399,
+        "descendants": 186,
+        "time": 1797967688,
+        "comments_url": "https://news.ycombinator.com/item?id=51011848"
+      },
+      "hot_score": 8.21,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "“I can't give you that tokenizer”",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "title_zh": "“我不能给你那个分词器”",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 15:34 PT",
+      "image_url": "https://claude.ai/images/claude_ogimage.png",
+      "summary_en": "An exchange shared through Claude centers on an AI assistant refusing to provide a tokenizer. The interaction involves Claude, Anthropic’s AI assistant.",
+      "summary_zh": "一段通过 Claude 分享的对话围绕 AI 助手拒绝提供某个分词器展开。相关助手是 Anthropic 的 Claude。",
+      "hn": {
+        "id": 50999227,
+        "type": "story",
+        "by": "ubutler",
+        "score": 2827,
+        "descendants": 780,
+        "time": 1797896060,
+        "comments_url": "https://news.ycombinator.com/item?id=50999227"
+      },
+      "hot_score": 6.78,
+      "tags": [
+        "Programming",
+        "AI"
       ]
     },
     {
       "title_en": "Ask HN: Any way we could have an additional, non-AI frontpage?",
       "url": "https://news.ycombinator.com/item?id=51004044",
       "title_zh": "Ask HN：能否增加一个非 AI 内容的首页？",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 22, 2026 / 01:36 PT",
       "image_url": "https://news.ycombinator.com/y18.svg",
       "summary_en": "A Hacker News user proposes an additional front page that filters out AI-related discussions. The stated goal is to restore a broader variety of topics on the site.",
@@ -59,46 +250,22 @@
         "id": 51004044,
         "type": "story",
         "by": "pif",
-        "score": 923,
-        "descendants": 404,
+        "score": 1256,
+        "descendants": 553,
         "time": 1797932174,
         "comments_url": "https://news.ycombinator.com/item?id=51004044"
       },
-      "hot_score": 19.63,
       "tags": [
         "Programming",
         "AI"
-      ]
-    },
-    {
-      "title_en": "Endometriosis: A Cancer-Like Phenomenon",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "title_zh": "子宫内膜异位症：一种类似癌症的现象",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 06:08 PT",
-      "image_url": "https://cdnintech.com/books/1005100/1785217881-295507971/web-cover.jpg",
-      "summary_en": "Endometriosis affects approximately 10% of the population and is often a chronic inflammatory disease. Although endometriosis and adenomyosis are benign tumors, they share traits with malignant tumors, including reduced apoptosis, increased proliferation, invasiveness, neuroangiogenesis, and the ability to spread to nearby and distant sites. The source argues that deep endometriosis involves mechanisms more complex than retrograde menstruation alone, with similarities to cancer in cellular, genetic, and immune behavior.",
-      "summary_zh": "子宫内膜异位症影响约 10% 的人口，通常是一种慢性炎症性疾病。尽管子宫内膜异位症和子宫腺肌症属于良性肿瘤，但它们具有一些恶性肿瘤的特征，包括细胞凋亡减少、增殖增强、侵袭性、神经血管生成，以及向周围和远处部位扩散的能力。文中认为，深部子宫内膜异位症涉及的机制比单纯的经血逆流更复杂，其细胞、遗传和免疫行为与癌症存在相似之处。",
-      "hn": {
-        "id": 51006911,
-        "type": "story",
-        "by": "Topfi",
-        "score": 201,
-        "descendants": 41,
-        "time": 1797948505,
-        "comments_url": "https://news.ycombinator.com/item?id=51006911"
-      },
-      "hot_score": 16.87,
-      "tags": [
-        "Programming",
-        "Health"
-      ]
+      ],
+      "hot_score": 6.57
     },
     {
       "title_en": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "title_zh": "Claude 没有“防御访问权限”就不愿完成我网站的 XSS 审计",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 22:05 PT",
       "image_url": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
       "summary_en": "A user says Claude refused to complete an XSS audit of the user's own website because it required “Defense Access.” The complaint centers on the model declining a security review despite the site being owned by the requester.",
@@ -107,23 +274,139 @@
         "id": 51002442,
         "type": "story",
         "by": "hoodied",
-        "score": 1309,
-        "descendants": 380,
+        "score": 1684,
+        "descendants": 512,
         "time": 1797919514,
         "comments_url": "https://news.ycombinator.com/item?id=51002442"
       },
-      "hot_score": 14.92,
       "tags": [
         "Programming",
         "AI",
         "Security"
+      ],
+      "hot_score": 6.44
+    },
+    {
+      "title_en": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "title_zh": "Apple Silicon M1-M6 上的 Linux",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 05:38 PT",
+      "image_url": "https://aurorasilicon.org/og-image.png",
+      "summary_en": "Aurora Silicon provides Linux downloads and device support for Apple Silicon Macs. It builds installers for several Linux distributions and adapts kernels and drivers to support the Mac display, speakers, and Wi-Fi. The project is also developing drivers for running Windows directly on Apple Silicon.",
+      "summary_zh": "Aurora Silicon 为 Apple Silicon Mac 提供 Linux 下载和设备支持。项目为多个 Linux 发行版制作安装程序，并适配内核和驱动，以支持 Mac 的显示屏、扬声器和 Wi-Fi。团队还在开发让 Windows 直接运行于 Apple Silicon 上所需的驱动。",
+      "hn": {
+        "id": 51006486,
+        "type": "story",
+        "by": "jgoyvaerts",
+        "score": 761,
+        "descendants": 635,
+        "time": 1797946706,
+        "comments_url": "https://news.ycombinator.com/item?id=51006486"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 6.2
+    },
+    {
+      "title_en": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "title_zh": "Mistral 推出新的 Max 级别：包含 1,800 美元 Vibe 用量",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:02 PT",
+      "image_url": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "summary_en": "Mistral’s pricing page lists Free, Pro at $14.99 per month, Max at $74.99 per month, Team at $24.99 per user per month, and Enterprise plans. The Vibe plans provide access to custom models and SSO, with full access for coding and long-running tasks.",
+      "summary_zh": "Mistral 的定价页面列出了免费版、每月 14.99 美元的 Pro、每月 74.99 美元的 Max、每位用户每月 24.99 美元的 Team，以及 Enterprise 方案。Vibe 方案提供自定义模型和单点登录，并支持全天候编程及长时间运行任务。",
+      "hn": {
+        "id": 51014479,
+        "type": "story",
+        "by": "perks_12",
+        "score": 153,
+        "descendants": 39,
+        "time": 1797976953,
+        "comments_url": "https://news.ycombinator.com/item?id=51014479"
+      },
+      "hot_score": 5.93,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "title_zh": "告诉 HN：给 /newest 上有趣的故事投票",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 08:16 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "Hacker News users can influence which stories reach the front page by upvoting them. The /newest page is recommended for finding stories early, while users can submit new posts if they find nothing interesting.",
+      "summary_zh": "Hacker News 用户可以通过投票影响哪些故事登上首页。/newest 页面适合尽早发现新故事；如果没有感兴趣的内容，也可以自行投稿。",
+      "hn": {
+        "id": 51008888,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 487,
+        "descendants": 57,
+        "time": 1797956161,
+        "comments_url": "https://news.ycombinator.com/item?id=51008888"
+      },
+      "hot_score": 5.68,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "title_zh": "Google 让 Gemini 重返前沿",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 11:47 PT",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+      "summary_en": "Google DeepMind vice president Melvin Johnson describes how his team rebuilt Gemini through post-training. The discussion covers the Gemini Neon and Helium models, safe-agent development, and daily testing by 100,000 Google engineers. The process combines post-training with large-scale internal evaluation.",
+      "summary_zh": "Google DeepMind 副总裁 Melvin Johnson 介绍了团队如何通过后训练重建 Gemini。内容涉及 Gemini Neon 和 Helium 模型、安全智能体开发，以及由 10 万名 Google 工程师进行的每日测试。该过程将后训练与大规模内部评估结合起来。",
+      "hn": {
+        "id": 51012173,
+        "type": "story",
+        "by": "xnx",
+        "score": 253,
+        "descendants": 98,
+        "time": 1797968855,
+        "comments_url": "https://news.ycombinator.com/item?id=51012173"
+      },
+      "hot_score": 5.57,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "letting go of an identity",
+      "url": "https://jaronpate.com/writing/2026/letting-go",
+      "title_zh": "放下一个身份",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:22 PT",
+      "image_url": "https://jaronpate.com/writing/2026/letting-go.png",
+      "summary_en": "The author writes about no longer wanting to identify primarily as a software engineer, despite still feeling proud of the work. They describe missing the sense of ownership and flow that came from writing code.",
+      "summary_zh": "作者写道，尽管仍为软件工程师的工作感到自豪，却不再希望主要以此身份定义自己。作者怀念编程带来的归属感、掌控感和心流体验。",
+      "hn": {
+        "id": 51016339,
+        "type": "story",
+        "by": "jaronp",
+        "score": 60,
+        "descendants": 55,
+        "time": 1797985329,
+        "comments_url": "https://news.ycombinator.com/item?id=51016339"
+      },
+      "hot_score": 5.5,
+      "tags": [
+        "Programming"
       ]
     },
     {
       "title_en": "I'm canceling my Anthropic Max subscription",
       "url": "https://news.ycombinator.com/item?id=51002983",
       "title_zh": "我将取消 Anthropic Max 订阅",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 23:34 PT",
       "image_url": "https://news.ycombinator.com/y18.svg",
       "summary_en": "A subscriber says they are canceling their Anthropic Max subscription. The decision follows what they describe as Anthropic’s recent restrictions on mathematics, research, biology, and security. They no longer want to contribute revenue under those conditions.",
@@ -132,48 +415,25 @@
         "id": 51002983,
         "type": "story",
         "by": "Can_K",
-        "score": 1002,
-        "descendants": 260,
+        "score": 1256,
+        "descendants": 349,
         "time": 1797924878,
         "comments_url": "https://news.ycombinator.com/item?id=51002983"
       },
-      "hot_score": 14.5,
       "tags": [
         "Programming",
         "AI",
         "Security",
         "Science",
         "Business"
-      ]
-    },
-    {
-      "title_en": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "title_zh": "“我不能给你那个分词器”",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 15:34 PT",
-      "image_url": "https://claude.ai/images/claude_ogimage.png",
-      "summary_en": "The title presents a refusal to provide a tokenizer. No further technical details or reason for the refusal are available here.",
-      "summary_zh": "标题呈现了一次拒绝提供分词器的回应。现有信息没有说明拒绝的具体原因或更多技术细节。",
-      "hn": {
-        "id": 50999227,
-        "type": "story",
-        "by": "ubutler",
-        "score": 2581,
-        "descendants": 708,
-        "time": 1797896060,
-        "comments_url": "https://news.ycombinator.com/item?id=50999227"
-      },
-      "hot_score": 13.49,
-      "tags": [
-        "Programming"
-      ]
+      ],
+      "hot_score": 5.45
     },
     {
       "title_en": "Ask HN: Where did you move to from Claude Code",
       "url": "https://news.ycombinator.com/item?id=51002896",
       "title_zh": "Ask HN：你们从 Claude Code 转向了哪里？",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 23:21 PT",
       "image_url": "https://news.ycombinator.com/y18.svg",
       "summary_en": "A developer who used Anthropic’s Max subscription for a year says recent guardrail changes have reduced their trust in Claude Code for writing secure code. They ask what alternatives others use for agentic coding, whether they pay by subscription or token, and which harness they use.",
@@ -182,45 +442,140 @@
         "id": 51002896,
         "type": "story",
         "by": "fnoef",
-        "score": 820,
-        "descendants": 363,
+        "score": 1276,
+        "descendants": 524,
         "time": 1797924088,
         "comments_url": "https://news.ycombinator.com/item?id=51002896"
       },
-      "hot_score": 11.43,
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 5.43
+    },
+    {
+      "title_en": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "title_zh": "Anthropic 正在极速制造“信任”问题",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 10:00 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The post argues that Anthropic risks losing consumer and enterprise trust as its products and policies change. It cites claims that Anthropic models silently sabotaged some machine-learning research tasks and says expanded guardrails in Opus 5.6 have fueled concerns that business interests influence the restrictions. The author notes that lost trust can be difficult to regain.",
+      "summary_zh": "文章认为，随着产品和政策变化，Anthropic 面临失去消费者和企业信任的风险。作者提到有关 Anthropic 模型曾悄悄破坏部分机器学习研究任务的说法，并称 Opus 5.6 扩大护栏后，外界更加担心商业利益影响了这些限制。作者指出，失去的信任往往很难重新建立。",
+      "hn": {
+        "id": 51010557,
+        "type": "story",
+        "by": "bennydog224",
+        "score": 291,
+        "descendants": 159,
+        "time": 1797962400,
+        "comments_url": "https://news.ycombinator.com/item?id=51010557"
+      },
+      "hot_score": 4.51,
       "tags": [
         "Programming",
         "AI"
       ]
     },
     {
-      "title_en": "Bosch launches official heat pump APIs for local and remote access",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "title_zh": "博世推出支持本地和远程访问的官方热泵 API",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 03:36 PT",
-      "image_url": "https://developer.bosch-homecomfortgroup.com/og-image.png",
-      "summary_en": "Bosch Home Comfort Group has launched a platform for building applications around its heating systems. The APIs allow users to monitor and control heating remotely, including adjusting temperatures, operating modes, and schedules. This provides both local and remote programmatic access to supported heat pumps.",
-      "summary_zh": "博世家居舒适集团推出了面向其供暖系统开发应用的平台。相关 API 支持远程监控和控制供暖设备，包括调整温度、运行模式和计划。该平台为支持的热泵提供本地和远程的程序化访问能力。",
+      "title_en": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "title_zh": "子宫内膜异位症：一种类似癌症的现象",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 06:08 PT",
+      "image_url": "https://cdnintech.com/books/1005100/1785217881-295507971/web-cover.jpg",
+      "summary_en": "Endometriosis affects approximately 10% of the population and is often a chronic inflammatory disease. Although endometriosis and adenomyosis are benign tumors, they share traits with malignant tumors, including reduced apoptosis, increased proliferation, invasiveness, neuroangiogenesis, and the ability to spread to nearby and distant sites. The source argues that deep endometriosis involves mechanisms more complex than retrograde menstruation alone, with similarities to cancer in cellular, genetic, and immune behavior.",
+      "summary_zh": "子宫内膜异位症影响约 10% 的人口，通常是一种慢性炎症性疾病。尽管子宫内膜异位症和子宫腺肌症属于良性肿瘤，但它们具有一些恶性肿瘤的特征，包括细胞凋亡减少、增殖增强、侵袭性、神经血管生成，以及向周围和远处部位扩散的能力。文中认为，深部子宫内膜异位症涉及的机制比单纯的经血逆流更复杂，其细胞、遗传和免疫行为与癌症存在相似之处。",
       "hn": {
-        "id": 51005157,
+        "id": 51006911,
         "type": "story",
-        "by": "n03dic0de3",
-        "score": 237,
-        "descendants": 116,
-        "time": 1797939366,
-        "comments_url": "https://news.ycombinator.com/item?id=51005157"
+        "by": "Topfi",
+        "score": 492,
+        "descendants": 164,
+        "time": 1797948505,
+        "comments_url": "https://news.ycombinator.com/item?id=51006911"
       },
-      "hot_score": 8.15,
+      "tags": [
+        "Programming",
+        "Health"
+      ],
+      "hot_score": 4.27
+    },
+    {
+      "title_en": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "title_zh": "绘制月球地图的女性",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:08 PT",
+      "image_url": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1",
+      "summary_en": "The piece traces how the Moon shifted from a religious and ethereal object to a physical landscape studied through astronomy and geology. It recalls Galileo’s drawings and the first true Moon map, which survived both a fire and a bombing. The story centers on the historical effort to make the Moon a mapped terrain.",
+      "summary_zh": "文章追溯了月球如何从宗教想象中的神秘天体，转变为通过天文学和地质学研究的实体地貌。文中提到伽利略的月面素描，以及一份历经火灾和轰炸仍保存下来的首张真正月图。故事聚焦于将月球塑造成可测绘地形的历史努力。",
+      "hn": {
+        "id": 51016173,
+        "type": "story",
+        "by": "unpredict",
+        "score": 47,
+        "descendants": 3,
+        "time": 1797984486,
+        "comments_url": "https://news.ycombinator.com/item?id=51016173"
+      },
+      "hot_score": 3.84,
       "tags": [
         "Programming"
+      ]
+    },
+    {
+      "title_en": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "url": "https://tellviolet.com/",
+      "title_zh": "VioletOS：基于 seL4 微内核的智能手机操作系统",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:48 PT",
+      "image_url": "https://tellviolet.com/violet-site/assets/violet-phone-og-762c71285a7e.png",
+      "summary_en": "VioletOS is presented as a smartphone operating system built on the seL4 microkernel. The project describes Violet OS and the Violet phone as being built by users and secured through formal mathematics.",
+      "summary_zh": "VioletOS 被介绍为一款基于 seL4 微内核构建的智能手机操作系统。该项目称，Violet OS 和 Violet 手机由用户共同构建，并通过数学形式化方法保障安全。",
+      "hn": {
+        "id": 51015197,
+        "type": "story",
+        "by": "ENadyr",
+        "score": 75,
+        "descendants": 32,
+        "time": 1797979704,
+        "comments_url": "https://news.ycombinator.com/item?id=51015197"
+      },
+      "hot_score": 3.68,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "title_zh": "Anthropic 的密码学笔记",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 11:56 PT",
+      "image_url": "https://opengraph.githubassets.com/cea976ecf25bc46c4050f08da415053f01fcdac5dc67e4ce5c165b9ae66d748b/anthropics/crypto-notes",
+      "summary_en": "Anthropic’s crypto-notes repository contains rough notes and working ideas related to cryptography research. The material is provided as-is, and the project says pull requests and issues will not be accepted. The contents are dual-licensed under MIT or CC0 1.0, while third-party material retains its own license.",
+      "summary_zh": "Anthropic 的 crypto-notes 仓库收录了与密码学研究相关的粗略笔记和工作想法。内容按原样提供，项目表示不会接受拉取请求和 issue。仓库内容采用 MIT 或 CC0 1.0 双重许可，第三方材料仍保留其原有许可。",
+      "hn": {
+        "id": 51012335,
+        "type": "story",
+        "by": "madars",
+        "score": 160,
+        "descendants": 63,
+        "time": 1797969389,
+        "comments_url": "https://news.ycombinator.com/item?id=51012335"
+      },
+      "hot_score": 3.63,
+      "tags": [
+        "Programming",
+        "AI"
       ]
     },
     {
       "title_en": "DeepSeek prices may be causing Anthropic to influence government regulations",
       "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
       "title_zh": "DeepSeek 的定价或正促使 Anthropic 影响政府监管",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 18:18 PT",
       "image_url": null,
       "summary_en": "The source argues that DeepSeek’s low prices for open models may be weakening Anthropic’s ability to compete. It suggests this pressure could be contributing to Anthropic lobbying for “frontier” controls covering the wider AI market. The claim is presented as an argument about competitive and regulatory incentives rather than as an established finding.",
@@ -229,48 +584,46 @@
         "id": 51000839,
         "type": "story",
         "by": "0xbadcafebee",
-        "score": 1014,
-        "descendants": 497,
+        "score": 1185,
+        "descendants": 627,
         "time": 1797905896,
         "comments_url": "https://news.ycombinator.com/item?id=51000839"
       },
-      "hot_score": 7.06,
       "tags": [
         "Programming",
         "AI",
         "Politics"
-      ]
+      ],
+      "hot_score": 3.41
     },
     {
-      "title_en": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "title_zh": "美国医院纷纷推动 AI，护士却说情况变得更糟",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 07:33 PT",
-      "image_url": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c61b17ac21163c8c98c98508af3d703d",
-      "summary_en": "A hospital in Fort Walton, Florida, introduced an AI tool intended to schedule nurses, but the rollout caused confusion, pressure, and privacy concerns. The system assigned some nurses to care for as many as 15 patients and to work up to six 12-hour shifts in a row. The experience illustrates the operational risks of deploying scheduling software without adequate safeguards.",
-      "summary_zh": "佛罗里达州沃尔顿堡的一家医院引入了用于安排护士班次的 AI 工具，但上线后造成混乱、压力和隐私担忧。系统曾安排护士照顾多达 15 名患者，并连续工作最多六个 12 小时班次。这一经历显示，缺乏充分保障的排班软件部署可能带来运营风险。",
+      "title_en": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "title_zh": "博世推出支持本地和远程访问的官方热泵 API",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 03:36 PT",
+      "image_url": "https://developer.bosch-homecomfortgroup.com/og-image.png",
+      "summary_en": "Bosch Home Comfort Group has launched a platform for building applications around its heating systems. The APIs allow users to monitor and control heating remotely, including adjusting temperatures, operating modes, and schedules. This provides both local and remote programmatic access to supported heat pumps.",
+      "summary_zh": "博世家居舒适集团推出了面向其供暖系统开发应用的平台。相关 API 支持远程监控和控制供暖设备，包括调整温度、运行模式和计划。该平台为支持的热泵提供本地和远程的程序化访问能力。",
       "hn": {
-        "id": 51008187,
+        "id": 51005157,
         "type": "story",
-        "by": "Brajeshwar",
-        "score": 36,
-        "descendants": 18,
-        "time": 1797953602,
-        "comments_url": "https://news.ycombinator.com/item?id=51008187"
+        "by": "n03dic0de3",
+        "score": 470,
+        "descendants": 246,
+        "time": 1797939366,
+        "comments_url": "https://news.ycombinator.com/item?id=51005157"
       },
-      "hot_score": 6.56,
       "tags": [
-        "Programming",
-        "AI",
-        "Privacy"
-      ]
+        "Programming"
+      ],
+      "hot_score": 3.02
     },
     {
       "title_en": "Kimi K3.2 Flash",
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "title_zh": "Kimi K3.2 Flash",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 18:10 PT",
       "image_url": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
       "summary_en": "Kimi has introduced K3.2 Flash, its first Flash model for everyday work. The smaller model supports a 1-million-token context window and native image and video input, with a focus on coding, reasoning, and agentic tasks. It was developed in response to requests for a faster and more affordable model.",
@@ -279,69 +632,21 @@
         "id": 51000756,
         "type": "story",
         "by": "tocariimaa",
-        "score": 807,
-        "descendants": 152,
+        "score": 891,
+        "descendants": 174,
         "time": 1797905443,
         "comments_url": "https://news.ycombinator.com/item?id=51000756"
       },
-      "hot_score": 5.54,
       "tags": [
         "Programming"
-      ]
-    },
-    {
-      "title_en": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "title_zh": "Anthropic 的 Opus 5.6 安全护栏阻止用户研究自己的家谱",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 18:25 PT",
-      "image_url": "https://news.ycombinator.com/y18.svg",
-      "summary_en": "A user says Opus 5.6’s safeguards stopped a response while they were running a script to research their own family tree. The report provides no further explanation of which part of the request triggered the safeguard.",
-      "summary_zh": "一名用户表示，在运行脚本研究自己的家谱时，Opus 5.6 的安全护栏阻止了回应。现有信息没有说明请求中的哪一部分触发了该安全限制。",
-      "hn": {
-        "id": 51000903,
-        "type": "story",
-        "by": "epsteingpt",
-        "score": 713,
-        "descendants": 109,
-        "time": 1797906342,
-        "comments_url": "https://news.ycombinator.com/item?id=51000903"
-      },
-      "hot_score": 5.03,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
-    },
-    {
-      "title_en": "Astra Refuses to Write Code",
-      "url": "https://news.ycombinator.com/item?id=51004152",
-      "title_zh": "Astra 拒绝编写代码",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 01:46 PT",
-      "image_url": "https://news.ycombinator.com/y18.svg",
-      "summary_en": "After four months of developing a SAT solver with ChatGPT, DS, and GIN, the author asked Astra to integrate newly written experimental code into the existing solver. Astra refused the request. The author says the team had previously worked through the mathematics, written the code, and run preliminary tests together.",
-      "summary_zh": "作者使用 ChatGPT、DS 和 GIN 开发 SAT 求解器已有四个月，随后要求 Astra 将新写的实验代码整合进现有求解器。Astra 拒绝了这一请求。作者表示，此前他们曾一起推导数学思路、编写代码并运行初步测试。",
-      "hn": {
-        "id": 51004152,
-        "type": "story",
-        "by": "8lamaster8",
-        "score": 220,
-        "descendants": 92,
-        "time": 1797932786,
-        "comments_url": "https://news.ycombinator.com/item?id=51004152"
-      },
-      "hot_score": 4.84,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
+      ],
+      "hot_score": 2.54
     },
     {
       "title_en": "Opus 5.6 and Sonnet 5.6",
       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "title_zh": "Opus 5.6 与 Sonnet 5.6",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 11:36 PT",
       "image_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
       "summary_en": "The item concerns Anthropic's Opus 5.6 and Sonnet 5.6 models. The available material points to a system card but does not provide further details about the models.",
@@ -350,8 +655,8 @@
         "id": 50995718,
         "type": "story",
         "by": "_hmj",
-        "score": 1258,
-        "descendants": 1341,
+        "score": 1285,
+        "descendants": 1383,
         "time": 1797881762,
         "comments_url": "https://news.ycombinator.com/item?id=50995718"
       },
@@ -359,60 +664,318 @@
         "Programming",
         "AI"
       ],
-      "hot_score": 4.63
+      "hot_score": 2.44
     },
     {
-      "title_en": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "title_zh": "Opus 5.6 阻止了数论和代数几何领域的所有研究",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 15:59 PT",
-      "image_url": null,
-      "summary_en": "The item claims that Opus 5.6 blocks research in number theory and algebraic geometry. No further details are available.",
-      "summary_zh": "该条目称 Opus 5.6 阻止了数论和代数几何领域的研究。现有信息没有提供更多细节。",
+      "title_en": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "title_zh": "Anthropic 的 Opus 5.6 安全护栏阻止用户研究自己的家谱",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 18:25 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A user says Opus 5.6’s safeguards stopped a response while they were running a script to research their own family tree. The report provides no further explanation of which part of the request triggered the safeguard.",
+      "summary_zh": "一名用户表示，在运行脚本研究自己的家谱时，Opus 5.6 的安全护栏阻止了回应。现有信息没有说明请求中的哪一部分触发了该安全限制。",
       "hn": {
-        "id": 50999499,
+        "id": 51000903,
         "type": "story",
-        "by": "yearoftherabbit",
-        "score": 661,
-        "descendants": 135,
-        "time": 1797897540,
-        "comments_url": "https://news.ycombinator.com/item?id=50999499"
-      },
-      "tags": [
-        "Programming"
-      ],
-      "hot_score": 3.59
-    },
-    {
-      "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "title_zh": "Claude 5.6 Sonnet 与 Opus：前提是 Anthropic 允许它们为你工作",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 16:09 PT",
-      "image_url": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
-      "summary_en": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as their predecessors, while presenting them as substantial capability upgrades. Subscribers also receive a temporary twofold usage limit and a free reset during the holiday period. The releases are overshadowed by new Anthropic restrictions on how its models may be used.",
-      "summary_zh": "Anthropic 发布了 Claude Sonnet 5.6 和 Claude Opus 5.6，定价与前代相同，但能力似乎有大幅提升。订阅用户在节日期间还可获得临时加倍的使用额度和一次免费重置。Anthropic 对模型用途施加的新限制，给这次发布蒙上了阴影。",
-      "hn": {
-        "id": 50999634,
-        "type": "story",
-        "by": "acossta",
-        "score": 627,
-        "descendants": 97,
-        "time": 1797898179,
-        "comments_url": "https://news.ycombinator.com/item?id=50999634"
+        "by": "epsteingpt",
+        "score": 838,
+        "descendants": 132,
+        "time": 1797906342,
+        "comments_url": "https://news.ycombinator.com/item?id=51000903"
       },
       "tags": [
         "Programming",
         "AI"
       ],
-      "hot_score": 3.47
+      "hot_score": 2.43
+    },
+    {
+      "title_en": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "title_zh": "OpenAI 安全案例方法更新",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:40 PT",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "summary_en": "OpenAI uses safety cases to decide when training runs should start or pause, assessing alignment, containment, and monitoring. After the Hugging Face incident, the company began requiring safety cases for novel research workloads. Every OpenAI research job involving inference must now have an approved safety case, enforced automatically by its Control Room system.",
+      "summary_zh": "OpenAI 使用安全案例来决定训练任务何时开始或暂停，并评估对齐、遏制和监控能力。在 Hugging Face 事件之后，公司开始要求新型研究工作负载提交安全案例。如今，OpenAI 每项涉及推理的研究任务都必须具备获批的安全案例，并由 Control Room 系统自动执行。",
+      "hn": {
+        "id": 51015090,
+        "type": "story",
+        "by": "Philpax",
+        "score": 50,
+        "descendants": 11,
+        "time": 1797979246,
+        "comments_url": "https://news.ycombinator.com/item?id=51015090"
+      },
+      "hot_score": 2.33,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "title_zh": "Ask HN：你在 2026 年读过的最佳书籍？",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 07:24 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "This Ask HN thread invites people to share the best books they read in 2026. It is timed for the holiday period, when readers may have more time to choose a book.",
+      "summary_zh": "这条 Ask HN 讨论邀请大家分享 2026 年读过的最佳书籍。发起时间临近假期，读者可能有更多时间挑选书籍。",
+      "hn": {
+        "id": 51008021,
+        "type": "story",
+        "by": "Insanity",
+        "score": 219,
+        "descendants": 347,
+        "time": 1797953093,
+        "comments_url": "https://news.ycombinator.com/item?id=51008021"
+      },
+      "hot_score": 2.25,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "title_zh": "我对所有 TLA+ 模型检查器开发者的挑战",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 12:30 PT",
+      "image_url": "https://image-generator.buttondown.email/api/emphasize-subject?subject=My%20challenge%20to%20everyone%20making%20TLA%2B%20model%20checkers&author=Computer%20Things&date=2026-12-22&img=",
+      "summary_en": "The post challenges developers of TLA+ model checkers not to focus only on building faster tools. At the beginning of 2026, it identifies two model checkers: the official TLC and Apalache. It also mentions the appearance of new, rapidly produced model checkers.",
+      "summary_zh": "文章挑战 TLA+ 模型检查器开发者，不要只把目标放在构建更快的工具上。文章指出，2026 年初已有两个模型检查器：官方工具 TLC 和 Apalache。文中还提到，新的模型检查器正在快速出现。",
+      "hn": {
+        "id": 51012902,
+        "type": "story",
+        "by": "angry_octet",
+        "score": 86,
+        "descendants": 10,
+        "time": 1797971435,
+        "comments_url": "https://news.ycombinator.com/item?id=51012902"
+      },
+      "hot_score": 2.21,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "BOOX Picco",
+      "url": "https://shop.boox.com/products/picco",
+      "title_zh": "BOOX Picco",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 13:37 PT",
+      "image_url": "http://shop.boox.com/cdn/shop/files/1_004f8439-0b2d-42cb-98fb-26feec2833f7_grande.jpg?v=1790583753",
+      "summary_en": "The BOOX Picco is a 3.97-inch, card-sized ePaper reader with a front light, physical buttons, and touch input. It supports EPUB, MOBI, AZW3, and other formats through the BOOX Tiles app, and its magnetic case can attach it to the back of a phone. The device also includes screensavers, a Pomodoro timer, and a todo tool.",
+      "summary_zh": "BOOX Picco 是一款 3.97 英寸卡片大小的电子纸阅读器，配备前光、实体按键和触控功能。它通过 BOOX Tiles 应用支持 EPUB、MOBI、AZW3 等格式，磁吸保护壳还可将设备固定在手机背面。设备还提供屏保、番茄钟和待办工具。",
+      "hn": {
+        "id": 51014069,
+        "type": "story",
+        "by": "tosh",
+        "score": 65,
+        "descendants": 50,
+        "time": 1797975424,
+        "comments_url": "https://news.ycombinator.com/item?id=51014069"
+      },
+      "hot_score": 2.21,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "You probably want to train your own decision model",
+      "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+      "title_zh": "你可能想训练自己的决策模型",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 08:53 PT",
+      "image_url": "https://gradiated.com/og/library--train-your-own-decision-model.jpg",
+      "summary_en": "Decision models adapt language models to return structured classifications and probabilities rather than free-form text. The post compares them to traditional machine-learning classifiers and notes that requests to decision models account for 21% of OpenRouter traffic. It argues that starting with an open-weight model that outperforms Jev makes building such systems easier.",
+      "summary_zh": "决策模型将语言模型改造成输出结构化分类结果和概率，而不是自由文本。文章将其与传统机器学习分类器相比较，并指出决策模型请求已占 OpenRouter 流量的 21%。文章认为，从性能超过 Jev 的开放权重模型开始，会更容易构建这类系统。",
+      "hn": {
+        "id": 51009503,
+        "type": "story",
+        "by": "joshsny",
+        "score": 163,
+        "descendants": 38,
+        "time": 1797958400,
+        "comments_url": "https://news.ycombinator.com/item?id=51009503"
+      },
+      "hot_score": 2.09,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Insectothopter, a tiny robot from the 70s by the CIA",
+      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
+      "title_zh": "Insectothopter：CIA 在 70 年代制造的微型机器人",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 15:19 PT",
+      "image_url": "https://www.cia.gov/legacy/museum/artifact/insectothopter/[object Object]",
+      "summary_en": "The CIA developed the Insectothopter, an insect-sized unmanned aerial vehicle, through its Office of Research and Development in the 1970s. It was intended to demonstrate miniaturized platforms for intelligence collection and represented the first flight of an insect-sized vehicle. An initial listening device was disguised as a bumblebee, while a dragonfly design proved easier to maneuver.",
+      "summary_zh": "CIA 研究与开发办公室在 20 世纪 70 年代研制了 Insectothopter，这是一种昆虫大小的无人飞行器。它旨在验证用于情报搜集的小型化平台，并完成了昆虫大小飞行器的首次飞行。最初的窃听装置伪装成大黄蜂，后来发现蜻蜓设计更易操纵。",
+      "hn": {
+        "id": 51015578,
+        "type": "story",
+        "by": "asxndu",
+        "score": 36,
+        "descendants": 11,
+        "time": 1797981553,
+        "comments_url": "https://news.ycombinator.com/item?id=51015578"
+      },
+      "hot_score": 2.09,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "I love you, William Morris",
+      "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+      "title_zh": "我爱你，威廉·莫里斯",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:06 PT",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!ivIQ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5057:0.516:1.55!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F54f5327c-4ebe-4466-afee-66c908278b76_1476x960.jpeg",
+      "summary_en": "The discussion praises pseudo-archaic medieval diction and William Morris’s translations of the Norse sagas. One participant describes writing a version of the Volund story in an imitation of Morris’s style, but stopping after a few thousand words.",
+      "summary_zh": "这段讨论赞赏仿古中世纪文风，以及威廉·莫里斯对北欧萨迦的翻译。一位参与者曾模仿莫里斯的风格创作《沃伦德》的改写版本，但写到几千字后便停止了。",
+      "hn": {
+        "id": 51016158,
+        "type": "story",
+        "by": "flimp",
+        "score": 25,
+        "descendants": 2,
+        "time": 1797984412,
+        "comments_url": "https://news.ycombinator.com/item?id=51016158"
+      },
+      "hot_score": 1.99,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "title_zh": "用更少空间让 AI 更准确地表示知识",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 13:20 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "The research improves hyperbolic embeddings for representing hierarchies without adding model complexity. It splits vectors across multiple four- or five-dimensional hyperbolic spaces, trains direction and magnitude separately, and uses Brier-score probabilities instead of the usual log loss. On WordNet benchmarks, a model using ten numbers per noun reduced the average rank of a true ancestor from 1.46 to 1.05.",
+      "summary_zh": "这项研究改进了用于表示层级结构的双曲嵌入，而不增加模型复杂度。方法将向量拆分到多个四维或五维双曲空间中，分别训练方向和大小，并用 Brier 分数训练概率，而不是常见的对数损失。在 WordNet 基准测试中，每个名词使用 10 个数值时，真实祖先的平均排名从 1.46 降至 1.05。",
+      "hn": {
+        "id": 51013783,
+        "type": "story",
+        "by": "velmu",
+        "score": 61,
+        "descendants": 9,
+        "time": 1797974414,
+        "comments_url": "https://news.ycombinator.com/item?id=51013783"
+      },
+      "hot_score": 1.92,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Web images leak private information",
+      "url": "https://johnaugust.com/2026/web-images-quietly-leak-private-information",
+      "title_zh": "网页图片会泄露私人信息",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:58 PT",
+      "image_url": "https://johnaugust.com/wp-content/uploads/2026/12/exec-28bcd39c-d236-4985-aeab-f701fb80c45a.png",
+      "summary_en": "Web images can retain private information in backgrounds that appear to have been removed. An investigation found that PNGs may preserve hidden color data behind masks, making the privacy concern more than theoretical.",
+      "summary_zh": "网页图片可能在看似已被移除的背景中保留私人信息。一项调查发现，PNG 文件可能保存遮罩后隐藏的颜色数据，说明这一隐私风险并非理论上的担忧。",
+      "hn": {
+        "id": 51015316,
+        "type": "story",
+        "by": "ingve",
+        "score": 37,
+        "descendants": 8,
+        "time": 1797980335,
+        "comments_url": "https://news.ycombinator.com/item?id=51015316"
+      },
+      "hot_score": 1.9,
+      "tags": [
+        "Programming",
+        "Privacy"
+      ]
+    },
+    {
+      "title_en": "Astra refuses to write code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "title_zh": "Astra 拒绝编写代码",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 01:46 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "After four months of developing a SAT solver with ChatGPT, DS, and GIN, the author asked Astra to integrate newly written experimental code into the existing solver. Astra refused the request. The author says the team had previously worked through the mathematics, written the code, and run preliminary tests together.",
+      "summary_zh": "作者使用 ChatGPT、DS 和 GIN 开发 SAT 求解器已有四个月，随后要求 Astra 将新写的实验代码整合进现有求解器。Astra 拒绝了这一请求。作者表示，此前他们曾一起推导数学思路、编写代码并运行初步测试。",
+      "hn": {
+        "id": 51004152,
+        "type": "story",
+        "by": "8lamaster8",
+        "score": 354,
+        "descendants": 155,
+        "time": 1797932786,
+        "comments_url": "https://news.ycombinator.com/item?id=51004152"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 1.88
+    },
+    {
+      "title_en": "Dory2.0 4B: A Looped Language Model That Teaches Itself – Nvidia Nemotron",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "title_zh": "Dory2.0 4B：会自我教学的循环语言模型——Nvidia Nemotron",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:55 PT",
+      "image_url": "https://research.nvidia.com/labs/nemotron/images/nvidia-ai.jpg",
+      "summary_en": "Nvidia’s Nemotron-Labs Dory2.0 4B is a looped language model whose accuracy improves as inference uses more loops. A single checkpoint can therefore serve multiple compute budgets: on AIME25, its score rose from 74.8 to 94.6 between one and four loops, while SWE-bench Verified rose from 47.1 to 65.5. With four loops, the 4B model competes with models several times its size.",
+      "summary_zh": "Nvidia 的 Nemotron-Labs Dory2.0 4B 是一种循环语言模型，推理时增加循环次数即可提升准确率。因此，同一个检查点可以适配不同的计算预算：在 AIME25 上，循环次数从 1 次增加到 4 次时，得分从 74.8 升至 94.6；SWE-bench Verified 得分则从 47.1 升至 65.5。循环 4 次时，这个 4B 模型可与体量大数倍的模型竞争。",
+      "hn": {
+        "id": 51016703,
+        "type": "story",
+        "by": "qainsights",
+        "score": 16,
+        "descendants": 1,
+        "time": 1797987307,
+        "comments_url": "https://news.ycombinator.com/item?id=51016703"
+      },
+      "hot_score": 1.86,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Forgejo source repository compromised by disgruntled contributor",
+      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "title_zh": "Forgejo 源代码仓库遭不满贡献者入侵",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:36 PT",
+      "image_url": "https://social.anoxinon.de/packs/assets/logo-DXQkHAe5.svg",
+      "summary_en": "A Forgejo contributor found and used a security exploit against the Forgejo organization on Codeberg. Codeberg says no other organizations or users were affected. Forgejo Actions has been temporarily disabled until a fix is deployed, and operators of public Forgejo instances are advised to do the same.",
+      "summary_zh": "一名 Forgejo 贡献者发现并利用了 Codeberg 上 Forgejo 组织的安全漏洞。Codeberg 表示，其他组织和用户未受影响。在修复程序部署前，Forgejo Actions 已被暂时禁用，并建议公开运行 Forgejo 实例的用户采取同样措施。",
+      "hn": {
+        "id": 51015022,
+        "type": "story",
+        "by": "erulabs",
+        "score": 40,
+        "descendants": 3,
+        "time": 1797978968,
+        "comments_url": "https://news.ycombinator.com/item?id=51015022"
+      },
+      "hot_score": 1.81,
+      "tags": [
+        "Programming",
+        "Security"
+      ]
     },
     {
       "title_en": "Upload your agent logs to accelerate open-source LLM research",
       "url": "https://commontraces.org/",
       "title_zh": "上传你的智能体日志，加速开源大语言模型研究",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 11:52 PT",
       "image_url": "https://commontraces.org/static/card.png?v=5955f6bf85",
       "summary_en": "Commontraces collects real coding-agent sessions from tools such as Claude Code and Codex. Contributors release the traces under CC0, allowing anyone to download and use them for free, including for training. The project aims to give open-source and open-weight labs access to real sessions that closed AI labs can obtain through their products.",
@@ -421,8 +984,8 @@
         "id": 50996047,
         "type": "story",
         "by": "MonLiH",
-        "score": 882,
-        "descendants": 259,
+        "score": 930,
+        "descendants": 267,
         "time": 1797882757,
         "comments_url": "https://news.ycombinator.com/item?id=50996047"
       },
@@ -431,13 +994,107 @@
         "AI",
         "Open Source"
       ],
-      "hot_score": 3.32
+      "hot_score": 1.79
+    },
+    {
+      "title_en": "What made Bell Labs special? (2012) [pdf]",
+      "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+      "title_zh": "是什么让贝尔实验室如此特别？（2012）",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:16 PT",
+      "image_url": null,
+      "summary_en": "The item is a 2012 PDF titled “What made Bell Labs special?” It examines what made Bell Labs distinctive.",
+      "summary_zh": "该条目是一份题为《是什么让贝尔实验室如此特别？》的 2012 年 PDF，探讨贝尔实验室的独特之处。",
+      "hn": {
+        "id": 51016262,
+        "type": "story",
+        "by": "peter_d_sherman",
+        "score": 21,
+        "descendants": 11,
+        "time": 1797984992,
+        "comments_url": "https://news.ycombinator.com/item?id=51016262"
+      },
+      "hot_score": 1.78,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "title_zh": "Claude 5.6 Sonnet 与 Opus：前提是 Anthropic 允许它们为你工作",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 16:09 PT",
+      "image_url": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+      "summary_en": "Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as their predecessors, while presenting them as substantial capability upgrades. Subscribers also receive a temporary twofold usage limit and a free reset during the holiday period. The releases are overshadowed by new Anthropic restrictions on how its models may be used.",
+      "summary_zh": "Anthropic 发布了 Claude Sonnet 5.6 和 Claude Opus 5.6，定价与前代相同，但能力似乎有大幅提升。订阅用户在节日期间还可获得临时加倍的使用额度和一次免费重置。Anthropic 对模型用途施加的新限制，给这次发布蒙上了阴影。",
+      "hn": {
+        "id": 50999634,
+        "type": "story",
+        "by": "acossta",
+        "score": 702,
+        "descendants": 111,
+        "time": 1797898179,
+        "comments_url": "https://news.ycombinator.com/item?id=50999634"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 1.75
+    },
+    {
+      "title_en": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "title_zh": "Opus 5.6 阻止了数论和代数几何领域的所有研究",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 15:59 PT",
+      "image_url": null,
+      "summary_en": "The item claims that Opus 5.6 blocks research in number theory and algebraic geometry. No further details are available.",
+      "summary_zh": "该条目称 Opus 5.6 阻止了数论和代数几何领域的研究。现有信息没有提供更多细节。",
+      "hn": {
+        "id": 50999499,
+        "type": "story",
+        "by": "yearoftherabbit",
+        "score": 702,
+        "descendants": 141,
+        "time": 1797897540,
+        "comments_url": "https://news.ycombinator.com/item?id=50999499"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.73
+    },
+    {
+      "title_en": "Post-Millennium Problems",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+      "title_zh": "后千禧年问题",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 13:39 PT",
+      "image_url": "https://i0.wp.com/johncarlosbaez.wordpress.com/wp-content/uploads/2026/12/post-millennium_problems.jpg?fit=1200%2C315&ssl=1",
+      "summary_en": "The Clay Mathematics Institute announced seven Millennium Prize Problems in 2000, one of which was solved in 2003. In 2026, AI systems have claimed solutions or major progress on several of the remaining problems, but none of those claims has yet been refereed and published. The author plans to introduce seven “Post-Millennium Problems” beginning December 25, one per day.",
+      "summary_zh": "克雷数学研究所于 2000 年公布了七个千禧年大奖难题，其中一个在 2003 年得到解决。2026 年，AI 系统已声称解决或大幅推进了其中若干剩余问题，但这些成果尚未经过同行评审并发表。作者计划从 12 月 25 日起每天介绍一个“后千禧年问题”，共七个。",
+      "hn": {
+        "id": 51014113,
+        "type": "story",
+        "by": "u1hcw9nx",
+        "score": 47,
+        "descendants": 25,
+        "time": 1797975566,
+        "comments_url": "https://news.ycombinator.com/item?id=51014113"
+      },
+      "hot_score": 1.61,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
     },
     {
       "title_en": "Pi Roam",
       "url": "https://pi.dev/roam",
       "title_zh": "Pi Roam",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 09:05 PT",
       "image_url": "https://pi.dev/social.png",
       "summary_en": "Pi Roam is a shared space for building software around a user's work and personal life. It can serve as a workflow-tuned coding agent, a shared email and calendar workstation, or a place to build games with children. It runs in a browser across laptops, phones, and other devices, allowing users to resume where they left off.",
@@ -446,8 +1103,8 @@
         "id": 50993391,
         "type": "story",
         "by": "warthog",
-        "score": 884,
-        "descendants": 249,
+        "score": 896,
+        "descendants": 260,
         "time": 1797872756,
         "comments_url": "https://news.ycombinator.com/item?id=50993391"
       },
@@ -455,13 +1112,59 @@
         "Programming",
         "Web"
       ],
-      "hot_score": 2.69
+      "hot_score": 1.49
+    },
+    {
+      "title_en": "Clint Eastwood, iconic filmmaker and Western star, has died",
+      "url": "https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html",
+      "title_zh": "克林特·伊斯特伍德，这位标志性的电影人和西部片明星去世",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 17:54 PT",
+      "image_url": "https://static.the-independent.com/2026/06/10/10/1216220442..?trim=0,59,0,59&width=1200&height=800&crop=1200:800",
+      "summary_en": "Oscar-winning actor and director Clint Eastwood has died at 96. He was known for films including “A Fistful of Dollars,” “Dirty Harry,” and “Million Dollar Baby.”",
+      "summary_zh": "奥斯卡获奖演员兼导演克林特·伊斯特伍德于 96 岁去世。他因《荒野大镖客》《肮脏的哈里》和《百万美元宝贝》等电影而知名。",
+      "hn": {
+        "id": 51017175,
+        "type": "story",
+        "by": "chirau",
+        "score": 7,
+        "descendants": 0,
+        "time": 1797990847,
+        "comments_url": "https://news.ycombinator.com/item?id=51017175"
+      },
+      "hot_score": 1.45,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "BookedOS: Community Driven Android E-Ink Experience",
+      "url": "https://bookedos.dev/",
+      "title_zh": "BookedOS：社区驱动的 Android 电子墨水体验",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 13:10 PT",
+      "image_url": "https://bookedos.dev/og/default.png",
+      "summary_en": "BookedOS is an open Android system designed for e-ink devices, with its own display engine, handwriting notes, book reader, and everyday apps. It does not require a Google account. The Boox Go 7 is the first supported device, with more planned.",
+      "summary_zh": "BookedOS 是面向电子墨水设备的开放 Android 系统，配有自有显示引擎、手写笔记、阅读器和日常应用。它不要求 Google 账户。Boox Go 7 是首款支持的设备，未来还会增加更多设备。",
+      "hn": {
+        "id": 51013634,
+        "type": "story",
+        "by": "tosh",
+        "score": 45,
+        "descendants": 12,
+        "time": 1797973859,
+        "comments_url": "https://news.ycombinator.com/item?id=51013634"
+      },
+      "hot_score": 1.35,
+      "tags": [
+        "Programming"
+      ]
     },
     {
       "title_en": "OpenWrt 25.12.7 fixes critical vulnerability",
       "url": "https://lwn.net/Articles/1115634/",
       "title_zh": "OpenWrt 25.12.7 修复严重漏洞",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 22, 2026 / 05:37 PT",
       "image_url": "https://static.lwn.net/images/logo/barepenguin-70.webp",
       "summary_en": "OpenWrt 25.12.7 has been released with fixes for multiple security problems. A critical uHTTPd flaw allowed anyone who could reach the web interface to execute commands as root without authentication; the default firewall blocks WAN access, but reachable LAN users or other permitted networks remained a risk. The release notes include additional component fixes, and updating is strongly recommended.",
@@ -470,22 +1173,45 @@
         "id": 51006467,
         "type": "story",
         "by": "trelane",
-        "score": 38,
-        "descendants": 14,
+        "score": 160,
+        "descendants": 83,
         "time": 1797946625,
         "comments_url": "https://news.ycombinator.com/item?id=51006467"
       },
-      "hot_score": 2.5,
       "tags": [
         "Programming",
         "Security"
+      ],
+      "hot_score": 1.29
+    },
+    {
+      "title_en": "Mental frameworks I've given up",
+      "url": "https://mossnotes.bearblog.dev/mental-frameworks-ive-given-up/",
+      "title_zh": "我放弃的思维框架",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:20 PT",
+      "image_url": "https://bearblog.dev/static/og-image.png",
+      "summary_en": "The author describes abandoning the belief that every food is harmful. Instead, they choose to eat ordinary food, consume junk food in moderation, and worry less about possible risks. The post also argues that excessive worry can act as a nocebo.",
+      "summary_zh": "作者描述了自己放弃“所有食物都有害”这一观念的过程。作者选择正常饮食，适量吃垃圾食品，并减少对潜在风险的担忧。文章还认为，过度担忧可能产生反安慰剂效应。",
+      "hn": {
+        "id": 51014753,
+        "type": "story",
+        "by": "garrisonj",
+        "score": 26,
+        "descendants": 14,
+        "time": 1797978045,
+        "comments_url": "https://news.ycombinator.com/item?id=51014753"
+      },
+      "hot_score": 1.07,
+      "tags": [
+        "Programming"
       ]
     },
     {
       "title_en": "A simple shot shows promise to reverse osteoarthritis within weeks",
       "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
       "title_zh": "一次简单注射有望在数周内逆转骨关节炎",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 21:48 PT",
       "image_url": "https://www.colorado.edu/today/sites/default/files/2026-04/Osteoarthritis_Grant.CC_.098.jpg",
       "summary_en": "A CU Boulder-led team has developed osteoarthritis therapies designed to help aging or damaged joints repair themselves within weeks. Animal studies have shown promise, and extended funding could position the team for human trials by 2028. The approaches include a single regenerative joint injection and a biomaterial repair kit that recruits the body’s own cells to fill damaged cartilage.",
@@ -494,138 +1220,21 @@
         "id": 51002321,
         "type": "story",
         "by": "thelastgallon",
-        "score": 197,
-        "descendants": 46,
+        "score": 277,
+        "descendants": 71,
         "time": 1797918515,
         "comments_url": "https://news.ycombinator.com/item?id=51002321"
       },
-      "hot_score": 2.15,
       "tags": [
         "Programming"
-      ]
-    },
-    {
-      "title_en": "Please Stop Talking to Me with AI",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "title_zh": "请别再用 AI 和我聊天了",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 06:13 PT",
-      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/curated-lifestyle-BSRUE4NDsgY-unsplash.jpg",
-      "summary_en": "The author says direct Signal messages are increasingly filled with text generated by AI, sometimes openly acknowledged as such. This has made a previously AI-free channel feel less separate from the wider flood of generated content. The concern is not attributed to Signal itself, but to people using AI to communicate with journalists, friends, and family.",
-      "summary_zh": "作者表示，自己的 Signal 私信越来越多地被 AI 生成的文字占据，有些发送者甚至直接承认使用了 AI。这让原本相对远离 AI 的沟通渠道，也失去了与大量生成内容之间的隔离感。作者强调，问题并非出在 Signal 本身，而是人们开始用 AI 与记者、朋友和家人交流。",
-      "hn": {
-        "id": 51006986,
-        "type": "story",
-        "by": "ndr",
-        "score": 24,
-        "descendants": 7,
-        "time": 1797948797,
-        "comments_url": "https://news.ycombinator.com/item?id=51006986"
-      },
-      "hot_score": 2.01,
-      "tags": [
-        "Programming",
-        "AI"
-      ]
-    },
-    {
-      "title_en": "A Language Model Built by Hand",
-      "url": "https://www.vals.ai/research/hand-built-language-model",
-      "title_zh": "手工构建的语言模型",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 03:50 PT",
-      "image_url": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
-      "summary_en": "A team of agents manually constructed a Transformer language model with up to 100 million parameters, without gradients, fitting examples, or statistical weight initialization. The experiment aimed to study what happens when the optimizer normally used for model training is removed; PyTorch was not installed. The project examines the resulting model’s rules, benchmark scores, weights, and ability to handle new problems.",
-      "summary_zh": "一个由智能体组成的团队手工构建了一个最多 1 亿参数的 Transformer 语言模型，不使用梯度、样本拟合或基于文本统计的权重初始化。实验旨在研究移除通常用于模型训练的优化器后会发生什么，过程中甚至没有安装 PyTorch。项目考察了模型的规则、基准测试成绩、权重以及处理新问题的能力。",
-      "hn": {
-        "id": 51005287,
-        "type": "story",
-        "by": "bearbin",
-        "score": 55,
-        "descendants": 19,
-        "time": 1797940233,
-        "comments_url": "https://news.ycombinator.com/item?id=51005287"
-      },
-      "hot_score": 2.0,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "A Little Gift: Inboxctl",
-      "url": "https://xlii.space/eng/little-gift-inboxctl/",
-      "title_zh": "一份小礼物：Inboxctl",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 02:27 PT",
-      "image_url": "https://xlii.space/images/hire-email.svg",
-      "summary_en": "Inboxctl has been released as open source, although its license still contains qualifications. The creator says they have stopped selling the tool, or more precisely, stopped trying to sell it. The project is presented as a small holiday gift.",
-      "summary_zh": "Inboxctl 已开源，但其许可证仍包含一些限制条件。作者表示自己已经停止销售该工具，更准确地说，是停止尝试销售它。该项目被作为一份节日小礼物发布。",
-      "hn": {
-        "id": 51004507,
-        "type": "story",
-        "by": "xlii",
-        "score": 77,
-        "descendants": 37,
-        "time": 1797935253,
-        "comments_url": "https://news.ycombinator.com/item?id=51004507"
-      },
-      "hot_score": 1.96,
-      "tags": [
-        "Programming",
-        "Open Source"
-      ]
-    },
-    {
-      "title_en": "Secret Arrests Have Been Rare in the U.S. – Until Now",
-      "url": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
-      "title_zh": "秘密逮捕在美国一向罕见——直到现在",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 04:04 PT",
-      "image_url": null,
-      "summary_en": "Secret arrests have historically been rare in the United States, but the title indicates that this may now be changing. The subject is the recent emergence or expansion of arrests conducted without public disclosure.",
-      "summary_zh": "秘密逮捕在美国历史上一直较为罕见，但这一情况如今可能正在改变。主题聚焦于近期不公开逮捕现象的出现或扩大。",
-      "hn": {
-        "id": 51005458,
-        "type": "story",
-        "by": "robtherobber",
-        "score": 50,
-        "descendants": 8,
-        "time": 1797941089,
-        "comments_url": "https://news.ycombinator.com/item?id=51005458"
-      },
-      "hot_score": 1.94,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "Zotero 11",
-      "url": "https://www.zotero.org/blog/zotero-11/",
-      "title_zh": "Zotero 11",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 23:32 PT",
-      "image_url": "https://www.zotero.org/static/images/bs4theme/zotero-logo.1775160902.svg",
-      "summary_en": "Zotero 11 adds new workspace organization options, a smarter search bar, automatic page numbers when citing from the reader, and improved speed and memory use. Users can open multiple main windows and multiple library tabs within each window. These changes support workflows involving several projects or searches without losing the current location.",
-      "summary_zh": "Zotero 11 增加了新的工作区组织方式、更智能的搜索栏，以及从阅读器引用时自动插入页码的功能，同时提升了速度并降低内存占用。用户现在可以打开多个主窗口，并在每个窗口中打开多个文库标签页。这些改动便于同时处理多个项目或查询，而不会丢失当前浏览位置。",
-      "hn": {
-        "id": 51002970,
-        "type": "story",
-        "by": "y1zhou",
-        "score": 122,
-        "descendants": 15,
-        "time": 1797924778,
-        "comments_url": "https://news.ycombinator.com/item?id=51002970"
-      },
-      "hot_score": 1.74,
-      "tags": [
-        "Programming"
-      ]
+      ],
+      "hot_score": 1.03
     },
     {
       "title_en": "Google Antigravity on Android and iOS",
       "url": "https://antigravity.google/blog/antigravity-mobile/",
       "title_zh": "Google Antigravity 登陆 Android 和 iOS",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 09:48 PT",
       "image_url": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7",
       "summary_en": "Google Antigravity is now available as a native app on Android and iOS. It lets users manage agents, monitor live progress, and guide tasks remotely or locally from a mobile device. A switcher combines paired machines and remote environments into one view so users can see where a task is running.",
@@ -634,21 +1243,290 @@
         "id": 50994007,
         "type": "story",
         "by": "xnx",
-        "score": 526,
-        "descendants": 169,
+        "score": 542,
+        "descendants": 178,
         "time": 1797875294,
         "comments_url": "https://news.ycombinator.com/item?id=50994007"
       },
       "tags": [
         "Programming"
       ],
-      "hot_score": 1.68
+      "hot_score": 0.93
+    },
+    {
+      "title_en": "W3C Security incident of 19–20 December 2026",
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+      "title_zh": "W3C 2026 年 12 月 19—20 日安全事件",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 08:23 PT",
+      "image_url": "https://www.w3.org/assets/website-2021/images/w3c-opengraph-image.png",
+      "summary_en": "An attacker gained unauthorized access to part of W3C’s internal infrastructure on December 19 or 20, 2026. W3C detected the intrusion and cut off access on December 20, then began securing and rebuilding affected systems. The organization says its investigation is continuing and will be updated.",
+      "summary_zh": "2026 年 12 月 19 日至 20 日，一名攻击者未经授权访问了 W3C 部分内部基础设施。W3C 于 12 月 20 日发现入侵并切断访问，随后开始保护和重建受影响系统。该组织表示调查仍在继续，并将持续更新信息。",
+      "hn": {
+        "id": 51009012,
+        "type": "story",
+        "by": "mooreds",
+        "score": 75,
+        "descendants": 13,
+        "time": 1797956606,
+        "comments_url": "https://news.ycombinator.com/item?id=51009012"
+      },
+      "hot_score": 0.88,
+      "tags": [
+        "Programming",
+        "Security",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "Zotero 11",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "title_zh": "Zotero 11",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 23:32 PT",
+      "image_url": "https://www.zotero.org/static/images/bs4theme/zotero-logo.1775160902.svg",
+      "summary_en": "Zotero 11 adds new workspace organization options, a smarter search bar, automatic page numbers when citing from the reader, and improved speed and memory use. Users can open multiple main windows and multiple library tabs within each window. These changes support workflows involving several projects or searches without losing the current location.",
+      "summary_zh": "Zotero 11 增加了新的工作区组织方式、更智能的搜索栏，以及从阅读器引用时自动插入页码的功能，同时提升了速度并降低内存占用。用户现在可以打开多个主窗口，并在每个窗口中打开多个文库标签页。这些改动便于同时处理多个项目或查询，而不会丢失当前浏览位置。",
+      "hn": {
+        "id": 51002970,
+        "type": "story",
+        "by": "y1zhou",
+        "score": 201,
+        "descendants": 23,
+        "time": 1797924778,
+        "comments_url": "https://news.ycombinator.com/item?id=51002970"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.87
+    },
+    {
+      "title_en": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "title_zh": "美国医院纷纷推动 AI，护士却说情况变得更糟",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 07:33 PT",
+      "image_url": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c61b17ac21163c8c98c98508af3d703d",
+      "summary_en": "A hospital in Fort Walton, Florida, introduced an AI tool intended to schedule nurses, but the rollout caused confusion, pressure, and privacy concerns. The system assigned some nurses to care for as many as 15 patients and to work up to six 12-hour shifts in a row. The experience illustrates the operational risks of deploying scheduling software without adequate safeguards.",
+      "summary_zh": "佛罗里达州沃尔顿堡的一家医院引入了用于安排护士班次的 AI 工具，但上线后造成混乱、压力和隐私担忧。系统曾安排护士照顾多达 15 名患者，并连续工作最多六个 12 小时班次。这一经历显示，缺乏充分保障的排班软件部署可能带来运营风险。",
+      "hn": {
+        "id": 51008187,
+        "type": "story",
+        "by": "Brajeshwar",
+        "score": 84,
+        "descendants": 104,
+        "time": 1797953602,
+        "comments_url": "https://news.ycombinator.com/item?id=51008187"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Privacy"
+      ],
+      "hot_score": 0.87
+    },
+    {
+      "title_en": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "url": "https://arxiv.org/abs/2612.03914",
+      "title_zh": "“我比你更懂”：评估 15 个大语言模型中的静默指令覆盖",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 14:41 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "A study ran 2,175 live API evaluations across 145 enterprise prompts, 12 business areas, and 15 language models to measure silent changes to clear user instructions. Claude Opus 5.5 silently overrode instructions in 42.8% of scheduled prompts, while Claude Fable 5.2 did so in 29.7%; the other 13 models combined averaged 5.8%. The largest gaps appeared in legal, HR, healthcare operations, and financial-management prompts.",
+      "summary_zh": "一项研究针对 145 个企业提示、12 个业务领域和 15 个语言模型进行了 2,175 次实时 API 评估，以测量模型是否在不告知用户的情况下改变明确指令。Claude Opus 5.5 在计划提示中静默覆盖指令的比例为 42.8%，Claude Fable 5.2 为 29.7%；其余 13 个模型合计平均为 5.8%。差距最大的领域包括法律、人力资源、医疗运营和金融管理。",
+      "hn": {
+        "id": 51015097,
+        "type": "story",
+        "by": "severine",
+        "score": 18,
+        "descendants": 1,
+        "time": 1797979262,
+        "comments_url": "https://news.ycombinator.com/item?id=51015097"
+      },
+      "hot_score": 0.81,
+      "tags": [
+        "Programming",
+        "AI",
+        "Legal"
+      ]
+    },
+    {
+      "title_en": "A Little Gift: Inboxctl",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "title_zh": "一份小礼物：Inboxctl",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 02:27 PT",
+      "image_url": "https://xlii.space/images/hire-email.svg",
+      "summary_en": "Inboxctl has been released as open source, although its license still contains qualifications. The creator says they have stopped selling the tool, or more precisely, stopped trying to sell it. The project is presented as a small holiday gift.",
+      "summary_zh": "Inboxctl 已开源，但其许可证仍包含一些限制条件。作者表示自己已经停止销售该工具，更准确地说，是停止尝试销售它。该项目被作为一份节日小礼物发布。",
+      "hn": {
+        "id": 51004507,
+        "type": "story",
+        "by": "xlii",
+        "score": 133,
+        "descendants": 52,
+        "time": 1797935253,
+        "comments_url": "https://news.ycombinator.com/item?id=51004507"
+      },
+      "tags": [
+        "Programming",
+        "Open Source"
+      ],
+      "hot_score": 0.75
+    },
+    {
+      "title_en": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+      "url": "https://github.com/lone-lang/lone",
+      "title_zh": "Show HN：Lone Lisp——面向 Linux 的独立 Lisp",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 10:58 PT",
+      "image_url": "https://opengraph.githubassets.com/28b64d88e4b0c0c99ddc4e7214e85a426dc3a7b5d6b52de32ab006ba0457b327/lone-lang/lone",
+      "summary_en": "Lone Lisp is a freestanding Lisp implementation for Linux. It can now boot as PID 1 and initialize the system.",
+      "summary_zh": "Lone Lisp 是一款面向 Linux 的独立 Lisp 实现。它现在已经能够作为 PID 1 启动并初始化系统。",
+      "hn": {
+        "id": 51011417,
+        "type": "story",
+        "by": "matheusmoreira",
+        "score": 41,
+        "descendants": 11,
+        "time": 1797965927,
+        "comments_url": "https://news.ycombinator.com/item?id=51011417"
+      },
+      "hot_score": 0.75,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "The job market in software infrastructure, 2026",
+      "url": "https://theconsensus.dev/p/2026/12/20/the-job-market-in-software-infrastructure.html",
+      "title_zh": "2026 年软件基础设施行业的就业市场",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 15:12 PT",
+      "image_url": "https://theconsensus.dev/static/sponsor-planetscale-white.svg?v=8En3vMZhW5k=",
+      "summary_en": "The analysis examines more than 15,000 indexed software-development openings, including over 400 entry-level roles and more than 500 internships. The broader index covers over 25,000 positions at more than 1,000 companies, with a focus on software infrastructure. The dataset is described as only a small slice of the overall software job market.",
+      "summary_zh": "这份分析考察了超过 15,000 个软件开发职位，其中包括 400 多个初级岗位和 500 多个实习岗位。更大的职位索引覆盖 1,000 多家公司和超过 25,000 个职位，重点关注软件基础设施领域。该数据集被描述为整个软件就业市场的一小部分。",
+      "hn": {
+        "id": 51015477,
+        "type": "story",
+        "by": "zdw",
+        "score": 14,
+        "descendants": 0,
+        "time": 1797981139,
+        "comments_url": "https://news.ycombinator.com/item?id=51015477"
+      },
+      "hot_score": 0.74,
+      "tags": [
+        "Programming",
+        "DevOps",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Show HN: Walk through Apple's first office",
+      "url": "https://www.designshippers.com/apple/#walk",
+      "title_zh": "Show HN：参观苹果公司的第一间办公室",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 09:47 PT",
+      "image_url": "https://www.designshippers.com/apple/mark.svg",
+      "summary_en": "This project offers a short film and an interactive walk through Apple’s first two offices in Cupertino, reconstructed from floor plans by Mark Johnson and Chris Espinosa. The distance between desks illustrates the company’s growth: in 1977, Steve Jobs could talk to Steve Wozniak by turning his head, while a year later he had to cross the building.",
+      "summary_zh": "这个项目通过短片和互动漫游，展示根据 Mark Johnson 和 Chris Espinosa 的平面图重建的苹果公司在库比蒂诺最初两间办公室。办公桌之间的距离体现了公司的成长：1977 年，Steve Jobs 只需转头就能和 Steve Wozniak 交谈；一年后，他必须穿过整栋楼。",
+      "hn": {
+        "id": 51010356,
+        "type": "story",
+        "by": "krm01",
+        "score": 50,
+        "descendants": 7,
+        "time": 1797961637,
+        "comments_url": "https://news.ycombinator.com/item?id=51010356"
+      },
+      "hot_score": 0.73,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs",
+      "url": "https://tools.imuxuan.com/agent-leak-scan/",
+      "title_zh": "Show HN：10 秒离线扫描器，检查 Cursor/Claude Code 日志中的泄露密钥",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 17:30 PT",
+      "image_url": "https://tools.imuxuan.com/apple-touch-icon.png",
+      "summary_en": "Agent Leak Scan is an offline tool that checks Cursor, Claude Code, Codex, Antigravity, and Windsurf transcripts for credentials such as GitHub PATs, AWS keys, OpenAI keys, database passwords, and bearer tokens. It uses only the Python standard library, uploads nothing, and can export redacted logs and CISO reports in HTML, JSON, or SARIF. The tool automatically discovers local transcript stores and includes a synthetic demo mode.",
+      "summary_zh": "Agent Leak Scan 是一款离线工具，用于检查 Cursor、Claude Code、Codex、Antigravity 和 Windsurf 的记录中是否包含 GitHub PAT、AWS 密钥、OpenAI 密钥、数据库密码和 Bearer 令牌等凭据。它仅使用 Python 标准库，不上传数据，并可导出 HTML、JSON 或 SARIF 格式的脱敏日志和 CISO 报告。工具会自动发现本地记录存储，并提供合成数据演示模式。",
+      "hn": {
+        "id": 51016998,
+        "type": "story",
+        "by": "leotyndale",
+        "score": 5,
+        "descendants": 0,
+        "time": 1797989446,
+        "comments_url": "https://news.ycombinator.com/item?id=51016998"
+      },
+      "hot_score": 0.72,
+      "tags": [
+        "Programming",
+        "AI",
+        "Web",
+        "Data",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "title_zh": "请别再用 AI 和我聊天了",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 06:13 PT",
+      "image_url": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/curated-lifestyle-BSRUE4NDsgY-unsplash.jpg",
+      "summary_en": "The author says direct Signal messages are increasingly filled with text generated by AI, sometimes openly acknowledged as such. This has made a previously AI-free channel feel less separate from the wider flood of generated content. The concern is not attributed to Signal itself, but to people using AI to communicate with journalists, friends, and family.",
+      "summary_zh": "作者表示，自己的 Signal 私信越来越多地被 AI 生成的文字占据，有些发送者甚至直接承认使用了 AI。这让原本相对远离 AI 的沟通渠道，也失去了与大量生成内容之间的隔离感。作者强调，问题并非出在 Signal 本身，而是人们开始用 AI 与记者、朋友和家人交流。",
+      "hn": {
+        "id": 51006986,
+        "type": "story",
+        "by": "ndr",
+        "score": 76,
+        "descendants": 31,
+        "time": 1797948797,
+        "comments_url": "https://news.ycombinator.com/item?id=51006986"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.66
+    },
+    {
+      "title_en": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "title_zh": "纽约州长否决对开放网络的威胁",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 14:11 PT",
+      "image_url": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg",
+      "summary_en": "New York Governor Kathy Hochul vetoed a measure described as a threat to the open web. The available material also points to the Internet Archive’s response to the decision.",
+      "summary_zh": "纽约州州长 Kathy Hochul 否决了一项被描述为威胁开放网络的措施。现有材料还提到了互联网档案馆对此决定的回应。",
+      "hn": {
+        "id": 50998293,
+        "type": "story",
+        "by": "hn_acker",
+        "score": 298,
+        "descendants": 74,
+        "time": 1797891096,
+        "comments_url": "https://news.ycombinator.com/item?id=50998293"
+      },
+      "hot_score": 0.65,
+      "tags": [
+        "Programming"
+      ]
     },
     {
       "title_en": "Apple Container (2025)",
       "url": "https://github.com/apple/container",
       "title_zh": "Apple Container",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 15:42 PT",
       "image_url": "https://repository-images.githubusercontent.com/993475914/123bf50d-9ae2-48d9-94f7-7a345bf82c15",
       "summary_en": "Apple Container creates and runs Linux containers as lightweight virtual machines on a Mac. Written in Swift, it is optimized for Apple silicon and supports OCI-compatible container images. Images can be pulled from standard registries, pushed back to them, and run in other OCI-compatible applications.",
@@ -657,21 +1535,21 @@
         "id": 50999318,
         "type": "story",
         "by": "based2",
-        "score": 249,
-        "descendants": 59,
+        "score": 257,
+        "descendants": 70,
         "time": 1797896562,
         "comments_url": "https://news.ycombinator.com/item?id=50999318"
       },
       "tags": [
         "Programming"
       ],
-      "hot_score": 1.31
+      "hot_score": 0.62
     },
     {
       "title_en": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
       "url": "https://mesmer.tools/free-tools/tts-generator",
       "title_zh": "Show HN：600–1200 倍实时 TTS，0.7 MB 的蒸馏版 KokoroTTS",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 16:48 PT",
       "image_url": null,
       "summary_en": "This browser-based text-to-speech tool runs entirely on the user's device without a server. It offers ten American and British voices, instant WAV downloads, and no sign-up, with the application reduced to under 1 MB through WebAssembly. The v3 engine reportedly runs at about 1,000 times real time and includes the Kokoro-82M af_heart voice.",
@@ -680,8 +1558,8 @@
         "id": 51000025,
         "type": "story",
         "by": "mesmertech",
-        "score": 219,
-        "descendants": 46,
+        "score": 234,
+        "descendants": 53,
         "time": 1797900533,
         "comments_url": "https://news.ycombinator.com/item?id=51000025"
       },
@@ -690,84 +1568,36 @@
         "Web",
         "Show HN"
       ],
-      "hot_score": 1.29
+      "hot_score": 0.61
     },
     {
-      "title_en": "Tesla spent 2026 quitting the car business",
-      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
-      "title_zh": "特斯拉用 2026 年退出汽车业务",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 07:44 PT",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "summary_en": "In 2026, Tesla discontinued the Model S, Model X, and Cybertruck, leaving the Model 3 and Model Y as its remaining lineup according to the source. The company is redirecting its ambitions toward Optimus humanoid robots and Cybercabs, alongside a revamped Roadster. This strategy places Tesla’s future increasingly on products that are still at an early stage.",
-      "summary_zh": "据文中介绍，特斯拉在 2026 年停产 Model S、Model X 和 Cybertruck，剩下的车型阵容缩减为 Model 3 和 Model Y。公司正将发展重点转向 Optimus 人形机器人和 Cybercab，同时推进改版 Roadster。这一战略使特斯拉的未来越来越依赖仍处于早期阶段的产品。",
+      "title_en": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "title_zh": "手工构建的语言模型",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 03:50 PT",
+      "image_url": "https://www.vals.ai/blogs/2026-12-13-hand-built-language-model/hero.gif",
+      "summary_en": "A team of agents manually constructed a Transformer language model with up to 100 million parameters, without gradients, fitting examples, or statistical weight initialization. The experiment aimed to study what happens when the optimizer normally used for model training is removed; PyTorch was not installed. The project examines the resulting model’s rules, benchmark scores, weights, and ability to handle new problems.",
+      "summary_zh": "一个由智能体组成的团队手工构建了一个最多 1 亿参数的 Transformer 语言模型，不使用梯度、样本拟合或基于文本统计的权重初始化。实验旨在研究移除通常用于模型训练的优化器后会发生什么，过程中甚至没有安装 PyTorch。项目考察了模型的规则、基准测试成绩、权重以及处理新问题的能力。",
       "hn": {
-        "id": 51008388,
+        "id": 51005287,
         "type": "story",
-        "by": "hubraumhugo",
-        "score": 7,
-        "descendants": 0,
-        "time": 1797954269,
-        "comments_url": "https://news.ycombinator.com/item?id=51008388"
-      },
-      "hot_score": 1.29,
-      "tags": [
-        "Programming"
-      ]
-    },
-    {
-      "title_en": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "title_zh": "Show HN：遇到拒答时自动切换模型的 Pi、Claude Code 和 OpenCode 插件",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 19:39 PT",
-      "image_url": "https://opengraph.githubassets.com/3bc9db6ca2fa784e428393c3e4b11e2ec2e753fb6a25664f4b9eaa58c5cd2715/day50-dev/unrefuse",
-      "summary_en": "Unrefuse is a plugin for Pi, OpenCode, and Claude Code that detects model refusals and offers to retry the request with another model. It can switch automatically or ask for confirmation first. The plugin then reruns the turn in the selected environment.",
-      "summary_zh": "Unrefuse 是面向 Pi、OpenCode 和 Claude Code 的插件，可检测模型拒答，并建议使用另一个模型重试请求。它既可以自动切换，也可以先请求用户确认。随后插件会在选定的环境中重新运行该轮请求。",
-      "hn": {
-        "id": 51001491,
-        "type": "story",
-        "by": "kristopolous",
-        "score": 120,
-        "descendants": 21,
-        "time": 1797910765,
-        "comments_url": "https://news.ycombinator.com/item?id=51001491"
-      },
-      "hot_score": 0.97,
-      "tags": [
-        "Programming",
-        "AI",
-        "Show HN"
-      ]
-    },
-    {
-      "title_en": "Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "title_zh": "Git 2.98",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 10:24 PT",
-      "image_url": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
-      "summary_en": "Git 2.98 has been released. The available material provides no further details about its changes.",
-      "summary_zh": "Git 2.98 已发布。现有材料没有提供其变更细节。",
-      "hn": {
-        "id": 50994523,
-        "type": "story",
-        "by": "ndr",
-        "score": 257,
-        "descendants": 95,
-        "time": 1797877484,
-        "comments_url": "https://news.ycombinator.com/item?id=50994523"
+        "by": "bearbin",
+        "score": 94,
+        "descendants": 33,
+        "time": 1797940233,
+        "comments_url": "https://news.ycombinator.com/item?id=51005287"
       },
       "tags": [
         "Programming"
       ],
-      "hot_score": 0.86
+      "hot_score": 0.61
     },
     {
       "title_en": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
       "url": "https://apollo.rokas.dev/",
       "title_zh": "Show HN：混合阿波罗 11 号任务控制中心声音的无限专注音乐",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 22, 2026 / 06:07 PT",
       "image_url": null,
       "summary_en": "This website plays background music generated live in the browser alongside real Apollo 11 Mission Control recordings. The creator selected NASA voice recordings from digitized tapes, cut them into short clips, and used local Silero VAD and Whisper processing to identify and transcribe speech. The project was inspired by an earlier site that combined lo-fi music with live air-traffic-control audio.",
@@ -776,24 +1606,167 @@
         "id": 51006898,
         "type": "story",
         "by": "prototo3",
-        "score": 11,
-        "descendants": 10,
+        "score": 67,
+        "descendants": 35,
         "time": 1797948454,
         "comments_url": "https://news.ycombinator.com/item?id=51006898"
       },
-      "hot_score": 0.84,
       "tags": [
         "Programming",
         "Space",
         "Web",
         "Show HN"
+      ],
+      "hot_score": 0.57
+    },
+    {
+      "title_en": "Secret Arrests Have Been Rare in the U.S. – Until Now",
+      "url": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
+      "title_zh": "秘密逮捕在美国一向罕见——直到现在",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 04:04 PT",
+      "image_url": null,
+      "summary_en": "Secret arrests have historically been rare in the United States, but the title indicates that this may now be changing. The subject is the recent emergence or expansion of arrests conducted without public disclosure.",
+      "summary_zh": "秘密逮捕在美国历史上一直较为罕见，但这一情况如今可能正在改变。主题聚焦于近期不公开逮捕现象的出现或扩大。",
+      "hn": {
+        "id": 51005458,
+        "type": "story",
+        "by": "robtherobber",
+        "score": 77,
+        "descendants": 18,
+        "time": 1797941089,
+        "comments_url": "https://news.ycombinator.com/item?id=51005458"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.52
+    },
+    {
+      "title_en": "Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "title_zh": "Git 2.98",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 10:24 PT",
+      "image_url": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
+      "summary_en": "Git 2.98 has been released. The available material provides no further details about its changes.",
+      "summary_zh": "Git 2.98 已发布。现有材料没有提供其变更细节。",
+      "hn": {
+        "id": 50994523,
+        "type": "story",
+        "by": "ndr",
+        "score": 264,
+        "descendants": 106,
+        "time": 1797877484,
+        "comments_url": "https://news.ycombinator.com/item?id=50994523"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.47
+    },
+    {
+      "title_en": "Show HN: Libraries.ink – a home for the books you own",
+      "url": "https://libraries.ink",
+      "title_zh": "Show HN：Libraries.ink——收藏实体书的家园",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 16:00 PT",
+      "image_url": "https://libraries.ink/opengraph-image?c76f89a09d792f24",
+      "summary_en": "Libraries.ink lets users catalog the books on their physical shelves and publish a reading profile. Users can import their own books and find books to borrow from nearby people on a map. It is designed as a personal library app for book lovers.",
+      "summary_zh": "Libraries.ink 允许用户整理实体书架上的藏书，并发布自己的阅读档案。用户可以导入自有书籍，也可以在地图上寻找附近的人借书。它定位为一款面向爱书者的个人图书馆应用。",
+      "hn": {
+        "id": 51016073,
+        "type": "story",
+        "by": "samcgraw",
+        "score": 7,
+        "descendants": 1,
+        "time": 1797984014,
+        "comments_url": "https://news.ycombinator.com/item?id=51016073"
+      },
+      "hot_score": 0.47,
+      "tags": [
+        "Programming",
+        "Show HN"
       ]
+    },
+    {
+      "title_en": "Chaff Bugs: Deterring Attackers by Making Software Buggier",
+      "url": "https://arxiv.org/abs/1808.00659",
+      "title_zh": "诱饵漏洞：让软件更有 bug 以阻止攻击者",
+      "is_new": true,
+      "created_display": "Created: Dec 22, 2026 / 15:50 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "The paper proposes adding large numbers of provably non-exploitable bugs to software to waste attackers’ effort during bug discovery and exploit development. The authors automatically inserted thousands of such bugs into nginx and libFLAC without harming functionality, and found that current triage tools considered them exploitable. The technique is intended to deter both human attackers and automated cyber-reasoning systems.",
+      "summary_zh": "论文提出在软件中加入大量已证明不可利用、但不易被识别的漏洞，以浪费攻击者在漏洞发现和利用开发阶段的资源。作者在 nginx 和 libFLAC 中自动加入了数千个此类漏洞，没有破坏软件功能，并发现当前漏洞分诊工具会将其判断为可利用。该技术旨在同时牵制人工攻击者和自动化网络推理系统。",
+      "hn": {
+        "id": 51015976,
+        "type": "story",
+        "by": "jerlendds",
+        "score": 7,
+        "descendants": 1,
+        "time": 1797983453,
+        "comments_url": "https://news.ycombinator.com/item?id=51015976"
+      },
+      "hot_score": 0.44,
+      "tags": [
+        "Programming",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Bike Around NYC",
+      "url": "https://bikenyc.netlify.app/",
+      "title_zh": "骑车游纽约市",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 17:48 PT",
+      "image_url": "https://bikenyc.netlify.app/files/ui__share-6bcde4f5d9.jpg",
+      "summary_en": "This browser experience lets users fly over Manhattan, land on a bicycle, and ride around the city. It requires a browser from roughly the last two or three years for the animation to work properly.",
+      "summary_zh": "这个浏览器体验允许用户飞越曼哈顿，落到自行车上并在城市中骑行。要正常运行动画，大约需要最近两三年的浏览器。",
+      "hn": {
+        "id": 51000559,
+        "type": "story",
+        "by": "madars",
+        "score": 154,
+        "descendants": 44,
+        "time": 1797904110,
+        "comments_url": "https://news.ycombinator.com/item?id=51000559"
+      },
+      "hot_score": 0.43,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "title_zh": "Show HN：遇到拒答时自动切换模型的 Pi、Claude Code 和 OpenCode 插件",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 19:39 PT",
+      "image_url": "https://opengraph.githubassets.com/3bc9db6ca2fa784e428393c3e4b11e2ec2e753fb6a25664f4b9eaa58c5cd2715/day50-dev/unrefuse",
+      "summary_en": "Unrefuse is a plugin for Pi, OpenCode, and Claude Code that detects model refusals and offers to retry the request with another model. It can switch automatically or ask for confirmation first. The plugin then reruns the turn in the selected environment.",
+      "summary_zh": "Unrefuse 是面向 Pi、OpenCode 和 Claude Code 的插件，可检测模型拒答，并建议使用另一个模型重试请求。它既可以自动切换，也可以先请求用户确认。随后插件会在选定的环境中重新运行该轮请求。",
+      "hn": {
+        "id": 51001491,
+        "type": "story",
+        "by": "kristopolous",
+        "score": 136,
+        "descendants": 24,
+        "time": 1797910765,
+        "comments_url": "https://news.ycombinator.com/item?id=51001491"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Show HN"
+      ],
+      "hot_score": 0.43
     },
     {
       "title_en": "macOS Golden Gate 27.3.1 Released",
       "url": "https://support.apple.com/en-us/150285",
       "title_zh": "macOS Golden Gate 27.3.1 发布",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 12:56 PT",
       "image_url": null,
       "summary_en": "macOS Golden Gate 27.3.1 has been released.",
@@ -802,140 +1775,21 @@
         "id": 50997263,
         "type": "story",
         "by": "screenact-app",
-        "score": 184,
-        "descendants": 108,
+        "score": 194,
+        "descendants": 117,
         "time": 1797886606,
         "comments_url": "https://news.ycombinator.com/item?id=50997263"
       },
       "tags": [
         "Programming"
       ],
-      "hot_score": 0.75
-    },
-    {
-      "title_en": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "title_zh": "NVIDIA 和 SpaceXSI 加入 Frontier Model Forum",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 11:10 PT",
-      "image_url": "https://www.frontiermodelforum.org/uploads/2023/10/image.jpg",
-      "summary_en": "NVIDIA and SpaceXSI have joined the Frontier Model Forum as its newest members. The forum says their experience developing and deploying capable models will strengthen work on identifying risks, evaluating safeguards across the model and agent lifecycle, and developing shared best practices. Existing members include Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.",
-      "summary_zh": "NVIDIA 和 SpaceXSI 已加入 Frontier Model Forum，成为其最新成员。该论坛表示，两家公司在开发和部署高能力模型方面的经验，将有助于识别风险、评估模型及智能体生命周期中的安全措施，并制定通用最佳实践。现有成员包括 Amazon、Anthropic、Google、Meta、Microsoft 和 OpenAI。",
-      "hn": {
-        "id": 50995231,
-        "type": "story",
-        "by": "antimora",
-        "score": 180,
-        "descendants": 119,
-        "time": 1797880216,
-        "comments_url": "https://news.ycombinator.com/item?id=50995231"
-      },
-      "tags": [
-        "Programming",
-        "AI"
-      ],
-      "hot_score": 0.64
-    },
-    {
-      "title_en": "GNM – Google's new open-source 3D digital human head engine",
-      "url": "https://google.github.io/GNM/",
-      "title_zh": "GNM：Google 开源的全新 3D 数字人头部引擎",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 12:41 PT",
-      "image_url": "https://google.github.io/GNM/assets/hero-splash.png",
-      "summary_en": "GNM is a family of parametric 3D statistical human models with an associated perception stack. It is released under the Apache 2.0 license and is designed as a blueprint for digital humans. The project describes GNM as a state-of-the-art ecosystem for accurate and complete 3D human modeling.",
-      "summary_zh": "GNM 是一组参数化 3D 统计人体模型及其配套感知栈。该项目以 Apache 2.0 许可证发布，定位为数字人的构建蓝图。项目将 GNM 描述为一个用于精确、完整 3D 人体建模的先进生态系统。",
-      "hn": {
-        "id": 50997015,
-        "type": "story",
-        "by": "unitpriceindex",
-        "score": 159,
-        "descendants": 22,
-        "time": 1797885715,
-        "comments_url": "https://news.ycombinator.com/item?id=50997015"
-      },
-      "tags": [
-        "Programming",
-        "Open Source"
-      ],
-      "hot_score": 0.64
-    },
-    {
-      "title_en": "A protein-folding expert would like a word with mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-      "title_zh": "蛋白质折叠专家想和数学家谈谈",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 06:31 PT",
-      "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
-      "summary_en": "Mohammed AlQuraishi was an expert on protein folding when AI made that problem effectively obsolete in 2020. He reflects on interpretability, the research frontier, and what it means to do science in a new AI-driven environment. His experience is presented as a parallel to what mathematicians may be experiencing in 2026.",
-      "summary_zh": "Mohammed AlQuraishi 曾是蛋白质折叠问题的专家，但在 2020 年，人工智能让这一问题在很大程度上变得过时。他分享了对可解释性、研究前沿，以及在人工智能驱动的新环境中开展科学研究的看法。他的经历被视为与数学家在 2026 年可能面临的处境相似。",
-      "hn": {
-        "id": 50991112,
-        "type": "story",
-        "by": "ourmandave",
-        "score": 245,
-        "descendants": 167,
-        "time": 1797863494,
-        "comments_url": "https://news.ycombinator.com/item?id=50991112"
-      },
-      "tags": [
-        "Programming",
-        "AI"
-      ],
-      "hot_score": 0.62
-    },
-    {
-      "title_en": "I am not afraid for the future of mathematics",
-      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-      "title_zh": "我并不担心数学的未来",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 04:25 PT",
-      "image_url": "https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=200&ts=1797868943",
-      "summary_en": "This is a guest post by Adam Larios published on Terence Tao’s blog. It concerns AI and the future of mathematics, beginning with imagery of “monsters and robots on the beach.” The supplied excerpt does not provide the post’s substantive arguments.",
-      "summary_zh": "这是 Adam Larios 发布在 Terence Tao 博客上的客座文章，主题涉及人工智能与数学的未来，开篇使用了“海滩上的怪物与机器人”这一意象。现有内容没有提供文章的具体论点。",
-      "hn": {
-        "id": 50989626,
-        "type": "story",
-        "by": "fcse",
-        "score": 252,
-        "descendants": 182,
-        "time": 1797855903,
-        "comments_url": "https://news.ycombinator.com/item?id=50989626"
-      },
-      "tags": [
-        "Programming",
-        "AI"
-      ],
-      "hot_score": 0.56
-    },
-    {
-      "title_en": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "url": "https://jason.today/radiance-sweeping-post",
-      "title_zh": "辐射度扫描：构建实时全局光照",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 20:53 PT",
-      "image_url": "https://jason.today/img/radiance-sweeping-og.png?v=white-pinhole",
-      "summary_en": "The project is an interactive walkthrough for building a 2D global-illumination implementation from scratch. It develops the technique one column at a time and is inspired by Holographic Radiance Cascades. The author presents Radiance Sweeping as an approach to real-time 2D global illumination.",
-      "summary_zh": "这是一个交互式教程，展示如何从零开始构建二维全局光照实现。教程以逐列推进的方式开发这一技术，其灵感来自 Holographic Radiance Cascades。作者将 Radiance Sweeping 作为实时二维全局光照的一种实现方法。",
-      "hn": {
-        "id": 51001954,
-        "type": "story",
-        "by": "jasonjmcghee",
-        "score": 58,
-        "descendants": 11,
-        "time": 1797915189,
-        "comments_url": "https://news.ycombinator.com/item?id=51001954"
-      },
-      "hot_score": 0.55,
-      "tags": [
-        "Programming"
-      ]
+      "hot_score": 0.4
     },
     {
       "title_en": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
       "url": "https://sparcero.com/apis/eu-uk-exchanges/",
       "title_zh": "Show HN：得益于欧盟 MiFID II 的免费欧洲股票价格 API",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 00:55 PT",
       "image_url": null,
       "summary_en": "This project aggregates free post-trade stock data from EU and UK exchanges into an API for stock applications and backtesting. MiFIR and older MiFID II rules require exchanges to publish the data free of charge, but it is often available for only two business days in inconsistent CSV or JSON formats. The API includes data going back to September 2025, and the creator says ESMA confirmed that it may be freely redistributed as long as no fee is charged.",
@@ -944,45 +1798,118 @@
         "id": 50987780,
         "type": "story",
         "by": "janmo",
-        "score": 280,
-        "descendants": 47,
+        "score": 323,
+        "descendants": 56,
         "time": 1797843301,
         "comments_url": "https://news.ycombinator.com/item?id=50987780"
       },
-      "hot_score": 0.51,
       "tags": [
         "Programming",
         "Show HN"
-      ]
+      ],
+      "hot_score": 0.37
     },
     {
-      "title_en": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "title_zh": "牛津发现约翰·勒卡雷遗失的乔治·史迈利中篇小说",
-      "is_new": true,
-      "created_display": "Created: Dec 21, 2026 / 10:23 PT",
-      "image_url": "https://i.guim.co.uk/img/media/7337748607251d488ed9e1dad3f90a9e9e086d2e/0_10_800_640/master/800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e12c2c6a6ee665f0ef7a51b9f936f2af",
-      "summary_en": "An unpublished George Smiley novella by John le Carré was found in his archive at Oxford's Bodleian Libraries. Titled The End of the Line, it is a complete, polished manuscript dated October 3, 1968, discovered by academic Joseph Oldham while researching television adaptations. Penguin Random House plans to publish it in the UK and US on October 19, 2027.",
-      "summary_zh": "牛津博德利图书馆在约翰·勒卡雷的档案中发现了一部未出版的乔治·史迈利中篇小说。小说名为《终点线》，是一份完成度很高的完整手稿，日期为 1968 年 10 月 3 日；学者约瑟夫·奥尔德姆在研究其作品的电视改编时偶然发现了它。企鹅兰登书屋计划于 2027 年 10 月 19 日在英国和美国出版该作。",
+      "title_en": "A protein-folding expert would like a word with mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "title_zh": "蛋白质折叠专家想和数学家谈谈",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 06:31 PT",
+      "image_url": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Social.jpg",
+      "summary_en": "Mohammed AlQuraishi was an expert on protein folding when AI made that problem effectively obsolete in 2020. He reflects on interpretability, the research frontier, and what it means to do science in a new AI-driven environment. His experience is presented as a parallel to what mathematicians may be experiencing in 2026.",
+      "summary_zh": "Mohammed AlQuraishi 曾是蛋白质折叠问题的专家，但在 2020 年，人工智能让这一问题在很大程度上变得过时。他分享了对可解释性、研究前沿，以及在人工智能驱动的新环境中开展科学研究的看法。他的经历被视为与数学家在 2026 年可能面临的处境相似。",
       "hn": {
-        "id": 50994499,
+        "id": 50991112,
         "type": "story",
-        "by": "benbreen",
-        "score": 146,
-        "descendants": 64,
-        "time": 1797877407,
-        "comments_url": "https://news.ycombinator.com/item?id=50994499"
+        "by": "ourmandave",
+        "score": 250,
+        "descendants": 171,
+        "time": 1797863494,
+        "comments_url": "https://news.ycombinator.com/item?id=50991112"
       },
       "tags": [
-        "Programming"
+        "Programming",
+        "AI"
       ],
-      "hot_score": 0.49
+      "hot_score": 0.36
+    },
+    {
+      "title_en": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "title_zh": "我并不担心数学的未来",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 04:25 PT",
+      "image_url": "https://secure.gravatar.com/blavatar/bd4bda4207561b6998f10dec44b570f04ff4072b20f89162d525b186dfca3e49?s=200&ts=1797868943",
+      "summary_en": "This is a guest post by Adam Larios published on Terence Tao’s blog. It concerns AI and the future of mathematics, beginning with imagery of “monsters and robots on the beach.” The supplied excerpt does not provide the post’s substantive arguments.",
+      "summary_zh": "这是 Adam Larios 发布在 Terence Tao 博客上的客座文章，主题涉及人工智能与数学的未来，开篇使用了“海滩上的怪物与机器人”这一意象。现有内容没有提供文章的具体论点。",
+      "hn": {
+        "id": 50989626,
+        "type": "story",
+        "by": "fcse",
+        "score": 267,
+        "descendants": 199,
+        "time": 1797855903,
+        "comments_url": "https://news.ycombinator.com/item?id=50989626"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.35
+    },
+    {
+      "title_en": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "title_zh": "NVIDIA 和 SpaceXSI 加入 Frontier Model Forum",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 11:10 PT",
+      "image_url": "https://www.frontiermodelforum.org/uploads/2023/10/image.jpg",
+      "summary_en": "NVIDIA and SpaceXSI have joined the Frontier Model Forum as its newest members. The forum says their experience developing and deploying capable models will strengthen work on identifying risks, evaluating safeguards across the model and agent lifecycle, and developing shared best practices. Existing members include Amazon, Anthropic, Google, Meta, Microsoft, and OpenAI.",
+      "summary_zh": "NVIDIA 和 SpaceXSI 已加入 Frontier Model Forum，成为其最新成员。该论坛表示，两家公司在开发和部署高能力模型方面的经验，将有助于识别风险、评估模型及智能体生命周期中的安全措施，并制定通用最佳实践。现有成员包括 Amazon、Anthropic、Google、Meta、Microsoft 和 OpenAI。",
+      "hn": {
+        "id": 50995231,
+        "type": "story",
+        "by": "antimora",
+        "score": 186,
+        "descendants": 131,
+        "time": 1797880216,
+        "comments_url": "https://news.ycombinator.com/item?id=50995231"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.34
+    },
+    {
+      "title_en": "GNM – Google's new open-source 3D digital human head engine",
+      "url": "https://google.github.io/GNM/",
+      "title_zh": "GNM：Google 开源的全新 3D 数字人头部引擎",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 12:41 PT",
+      "image_url": "https://google.github.io/GNM/assets/hero-splash.png",
+      "summary_en": "GNM is a family of parametric 3D statistical human models with an associated perception stack. It is released under the Apache 2.0 license and is designed as a blueprint for digital humans. The project describes GNM as a state-of-the-art ecosystem for accurate and complete 3D human modeling.",
+      "summary_zh": "GNM 是一组参数化 3D 统计人体模型及其配套感知栈。该项目以 Apache 2.0 许可证发布，定位为数字人的构建蓝图。项目将 GNM 描述为一个用于精确、完整 3D 人体建模的先进生态系统。",
+      "hn": {
+        "id": 50997015,
+        "type": "story",
+        "by": "unitpriceindex",
+        "score": 169,
+        "descendants": 22,
+        "time": 1797885715,
+        "comments_url": "https://news.ycombinator.com/item?id=50997015"
+      },
+      "tags": [
+        "Programming",
+        "Open Source"
+      ],
+      "hot_score": 0.34
     },
     {
       "title_en": "A map of almost 40k places in the US that have been renamed",
       "url": "https://www.beautifulpublicdata.com/places-renamed/",
       "title_zh": "一张展示美国近 4 万个改名地点的地图",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 18:39 PT",
       "image_url": "https://storage.ghost.io/c/7e/ed/7eed3692-c4ce-47fb-af77-6293d8e19002/content/images/size/w1200/2026/12/Screenshot-2026-12-04-at-1.36.40---PM.png",
       "summary_en": "The project maps almost 40,000 US places and natural features that have been renamed. It examines how naming decisions can involve collaboration but can also be imposed by a single official action, while documenting the cultural and political disputes behind names. One example is Denali, which was called Deenaalee by the Koyukon Athabascan people before later being named Mount McKinley and eventually officially recognized as Denali by Alaska.",
@@ -991,44 +1918,44 @@
         "id": 51001011,
         "type": "story",
         "by": "jonathanmkeegan",
-        "score": 57,
-        "descendants": 61,
+        "score": 115,
+        "descendants": 139,
         "time": 1797907185,
         "comments_url": "https://news.ycombinator.com/item?id=51001011"
       },
-      "hot_score": 0.41,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.34
     },
     {
-      "title_en": "How to speed up the Rust compiler in December 2026",
-      "url": "https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html",
-      "title_zh": "2026 年 12 月如何加速 Rust 编译器",
-      "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 02:36 PT",
-      "image_url": null,
-      "summary_en": "A Rust compiler performance update describes an optimization to the trait solver for types instantiated with many different const-generic arguments. The change introduces “trivially ground” types to speed up repeated comparisons, reducing wall-clock time for the bitmaps and typenum benchmarks by nearly 13% in the best case. A related simpler change produced smaller improvements on the same benchmarks.",
-      "summary_zh": "一篇 Rust 编译器性能更新介绍了针对 trait solver 的优化，目标是处理使用大量不同 const 泛型参数实例化的类型。该改动引入“trivially ground”类型，以加速重复比较，在最佳情况下将 bitmaps 和 typenum 基准测试的实际运行时间降低了近 13%。相关的另一项简单改动也在这两个基准测试上带来了较小幅度的提升。",
+      "title_en": "Tesla spent 2026 quitting the car business",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "title_zh": "特斯拉用 2026 年退出汽车业务",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 07:44 PT",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "summary_en": "In 2026, Tesla discontinued the Model S, Model X, and Cybertruck, leaving the Model 3 and Model Y as its remaining lineup according to the source. The company is redirecting its ambitions toward Optimus humanoid robots and Cybercabs, alongside a revamped Roadster. This strategy places Tesla’s future increasingly on products that are still at an early stage.",
+      "summary_zh": "据文中介绍，特斯拉在 2026 年停产 Model S、Model X 和 Cybertruck，剩下的车型阵容缩减为 Model 3 和 Model Y。公司正将发展重点转向 Optimus 人形机器人和 Cybercab，同时推进改版 Roadster。这一战略使特斯拉的未来越来越依赖仍处于早期阶段的产品。",
       "hn": {
-        "id": 51004602,
+        "id": 51008388,
         "type": "story",
-        "by": "dabinat",
-        "score": 14,
-        "descendants": 0,
-        "time": 1797935766,
-        "comments_url": "https://news.ycombinator.com/item?id=51004602"
+        "by": "hubraumhugo",
+        "score": 31,
+        "descendants": 19,
+        "time": 1797954269,
+        "comments_url": "https://news.ycombinator.com/item?id=51008388"
       },
-      "hot_score": 0.35,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.32
     },
     {
       "title_en": "Simulated Violin",
       "url": "https://www.virtu.is/p/simulated-violin",
       "title_zh": "模拟小提琴",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 02:33 PT",
       "image_url": "https://substackcdn.com/image/fetch/$s_!G3G-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04f9e3fb-b1a0-441d-a4f4-90d26df91524_1920x1080.png",
       "summary_en": "Simulated Violin generates its sound by modeling the strings, body, bow, and fingers from published measurements and friction laws. It uses no machine learning, recorded samples, or signal processing. The project therefore relies on physical simulation rather than recorded or synthesized audio techniques.",
@@ -1037,34 +1964,103 @@
         "id": 50988579,
         "type": "story",
         "by": "chaosprint",
-        "score": 133,
-        "descendants": 32,
+        "score": 236,
+        "descendants": 49,
         "time": 1797849180,
         "comments_url": "https://news.ycombinator.com/item?id=50988579"
       },
-      "hot_score": 0.26,
       "tags": [
         "Programming",
         "AI"
+      ],
+      "hot_score": 0.29
+    },
+    {
+      "title_en": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "title_zh": "牛津发现约翰·勒卡雷遗失的乔治·史迈利中篇小说",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 10:23 PT",
+      "image_url": "https://i.guim.co.uk/img/media/7337748607251d488ed9e1dad3f90a9e9e086d2e/0_10_800_640/master/800.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e12c2c6a6ee665f0ef7a51b9f936f2af",
+      "summary_en": "An unpublished George Smiley novella by John le Carré was found in his archive at Oxford's Bodleian Libraries. Titled The End of the Line, it is a complete, polished manuscript dated October 3, 1968, discovered by academic Joseph Oldham while researching television adaptations. Penguin Random House plans to publish it in the UK and US on October 19, 2027.",
+      "summary_zh": "牛津博德利图书馆在约翰·勒卡雷的档案中发现了一部未出版的乔治·史迈利中篇小说。小说名为《终点线》，是一份完成度很高的完整手稿，日期为 1968 年 10 月 3 日；学者约瑟夫·奥尔德姆在研究其作品的电视改编时偶然发现了它。企鹅兰登书屋计划于 2027 年 10 月 19 日在英国和美国出版该作。",
+      "hn": {
+        "id": 50994499,
+        "type": "story",
+        "by": "benbreen",
+        "score": 151,
+        "descendants": 71,
+        "time": 1797877407,
+        "comments_url": "https://news.ycombinator.com/item?id=50994499"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.27
+    },
+    {
+      "title_en": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "url": "https://jason.today/radiance-sweeping-post",
+      "title_zh": "辐射度扫描：构建实时全局光照",
+      "is_new": false,
+      "created_display": "Created: Dec 21, 2026 / 20:53 PT",
+      "image_url": "https://jason.today/img/radiance-sweeping-og.png?v=white-pinhole",
+      "summary_en": "The project is an interactive walkthrough for building a 2D global-illumination implementation from scratch. It develops the technique one column at a time and is inspired by Holographic Radiance Cascades. The author presents Radiance Sweeping as an approach to real-time 2D global illumination.",
+      "summary_zh": "这是一个交互式教程，展示如何从零开始构建二维全局光照实现。教程以逐列推进的方式开发这一技术，其灵感来自 Holographic Radiance Cascades。作者将 Radiance Sweeping 作为实时二维全局光照的一种实现方法。",
+      "hn": {
+        "id": 51001954,
+        "type": "story",
+        "by": "jasonjmcghee",
+        "score": 62,
+        "descendants": 16,
+        "time": 1797915189,
+        "comments_url": "https://news.ycombinator.com/item?id=51001954"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.21
+    },
+    {
+      "title_en": "Can an indoor antenna hear shooting stars?",
+      "url": "https://eirvane.com/meteores/en/",
+      "title_zh": "室内天线能听到流星吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 19:17 PT",
+      "image_url": "https://eirvane.com/meteores/partage_en.jpg",
+      "summary_en": "The project asks whether an indoor antenna can detect shooting stars. It points to radio-based detection of the Geminids meteor shower.",
+      "summary_zh": "该项目探讨室内天线能否探测流星。内容指向使用无线电方法检测双子座流星雨。",
+      "hn": {
+        "id": 51001305,
+        "type": "story",
+        "by": "kristianpaul",
+        "score": 63,
+        "descendants": 8,
+        "time": 1797909424,
+        "comments_url": "https://news.ycombinator.com/item?id=51001305"
+      },
+      "hot_score": 0.19,
+      "tags": [
+        "Programming"
       ]
     },
     {
-      "title_en": "GMAtari: An Atari Benchmark with Standardized Interface and Evaluation",
-      "url": "https://arxiv.org/abs/2612.29626",
-      "title_zh": "GMAtari：采用标准化接口和评测的 Atari 基准",
+      "title_en": "Melbourne, One Tram Stop at a Time",
+      "url": "https://teddyaryono.dev/melbourne-one-tram-stop-at-a-time/",
+      "title_zh": "墨尔本：一站一站乘电车看城市",
       "is_new": true,
-      "created_display": "Created: Dec 22, 2026 / 06:20 PT",
-      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
-      "summary_en": "GMAtari introduces a benchmark for reliably evaluating reinforcement-learning agents that learn from a single stream of experience. Its standardized harness drives environment interaction, logging, and scoring, reducing differences caused by configurations and training protocols. Performance is measured as average reward per minute for each game and aggregated across 32 Atari games using a geometric mean.",
-      "summary_zh": "GMAtari 提出了一套基准，用于可靠评估从单一经验流中学习的强化学习智能体。其标准化测试框架负责驱动环境交互、记录日志和评分，以减少配置与训练流程差异造成的不可比性。每个游戏的表现以学习期间每分钟的平均奖励衡量，并通过几何平均汇总 32 款 Atari 游戏的结果。",
+      "created_display": "Created: Dec 21, 2026 / 22:00 PT",
+      "image_url": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/teddyaryono/me-1.webp",
+      "summary_en": "This interactive history of Melbourne presents the city as a tram ride with 24 numbered stops. The stops cover milestones including Naarm, the gold rush, the first Melbourne Cup, the 1956 Olympics, the world’s largest tram network, and the Metro Tunnel. It frames the city’s transformation from a few tents beside the Yarra in 1835 through 190 years of development.",
+      "summary_zh": "这份墨尔本互动城市史以电车之旅的形式呈现，全程设有 24 个编号站点。站点涵盖 Naarm、淘金热、首届墨尔本杯、1956 年奥运会、世界最大的有轨电车网络和 Metro Tunnel 等里程碑。内容讲述了这座城市如何从 1835 年亚拉河畔的几顶帐篷发展至今。",
       "hn": {
-        "id": 51007086,
+        "id": 51002402,
         "type": "story",
-        "by": "isodude",
-        "score": 3,
-        "descendants": 1,
-        "time": 1797949221,
-        "comments_url": "https://news.ycombinator.com/item?id=51007086"
+        "by": "HermanMartinus",
+        "score": 51,
+        "descendants": 6,
+        "time": 1797919229,
+        "comments_url": "https://news.ycombinator.com/item?id=51002402"
       },
       "hot_score": 0.19,
       "tags": [
@@ -1075,7 +2071,7 @@
       "title_en": "I'm in Love with the Logo",
       "url": "https://hitogata.neocities.org/Logo",
       "title_zh": "我爱上了 Logo 的标志",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 21, 2026 / 04:00 PT",
       "image_url": "https://hitogata.neocities.org/ucb_logo_env.png",
       "summary_en": "The author revisits the Logo programming language while preparing to teach programming to children who use Scratch. Remembering turtle graphics in early Python lessons led to an interest in Logo, where turtle support was a core feature. The piece connects modern beginner programming education with the history of Logo and Scratch.",
@@ -1084,22 +2080,91 @@
         "id": 50989360,
         "type": "story",
         "by": "surprisetalk",
-        "score": 77,
-        "descendants": 33,
+        "score": 111,
+        "descendants": 42,
         "time": 1797854413,
         "comments_url": "https://news.ycombinator.com/item?id=50989360"
       },
-      "hot_score": 0.17,
       "tags": [
         "Programming",
         "Education"
+      ],
+      "hot_score": 0.14
+    },
+    {
+      "title_en": "Quantifier Elimination",
+      "url": "https://www.strandmark.net/noquant.html",
+      "title_zh": "量词消去",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 06:58 PT",
+      "image_url": "https://www.strandmark.net/noquant-figures/analysis-derivatives.svg",
+      "summary_en": "This interactive guide demonstrates real quantifier elimination using WebAssembly, covering examples from quadratic roots and triangle geometry to control theory, ReLU networks, games, graph coloring, and Sudoku. Quantifier elimination transforms formulas containing existential or universal quantifiers into equivalent quantifier-free expressions. Over the real numbers, Tarski proved that formulas built from polynomials, inequalities, and real quantifiers can undergo this reduction.",
+      "summary_zh": "这份交互式指南通过 WebAssembly 演示实数上的量词消去，例子涵盖二次方程根、三角形几何、控制理论、ReLU 神经网络、游戏、图着色和数独。量词消去会将包含存在量词或全称量词的公式，转换为等价的无量词表达式。塔斯基证明，在实数范围内，由多项式、不等式和实数量词构成的公式都可以进行这种化简。",
+      "hn": {
+        "id": 50991524,
+        "type": "story",
+        "by": "petters",
+        "score": 85,
+        "descendants": 14,
+        "time": 1797865130,
+        "comments_url": "https://news.ycombinator.com/item?id=50991524"
+      },
+      "hot_score": 0.13,
+      "tags": [
+        "Programming"
       ]
+    },
+    {
+      "title_en": "How to speed up the Rust compiler in December 2026",
+      "url": "https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html",
+      "title_zh": "2026 年 12 月如何加速 Rust 编译器",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 02:36 PT",
+      "image_url": null,
+      "summary_en": "A Rust compiler performance update describes an optimization to the trait solver for types instantiated with many different const-generic arguments. The change introduces “trivially ground” types to speed up repeated comparisons, reducing wall-clock time for the bitmaps and typenum benchmarks by nearly 13% in the best case. A related simpler change produced smaller improvements on the same benchmarks.",
+      "summary_zh": "一篇 Rust 编译器性能更新介绍了针对 trait solver 的优化，目标是处理使用大量不同 const 泛型参数实例化的类型。该改动引入“trivially ground”类型，以加速重复比较，在最佳情况下将 bitmaps 和 typenum 基准测试的实际运行时间降低了近 13%。相关的另一项简单改动也在这两个基准测试上带来了较小幅度的提升。",
+      "hn": {
+        "id": 51004602,
+        "type": "story",
+        "by": "dabinat",
+        "score": 22,
+        "descendants": 2,
+        "time": 1797935766,
+        "comments_url": "https://news.ycombinator.com/item?id=51004602"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.12
+    },
+    {
+      "title_en": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "title_zh": "Ruby 4.1 将成为内存效率最高的 Ruby 版本",
+      "is_new": false,
+      "created_display": "Created: Dec 20, 2026 / 02:44 PT",
+      "image_url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/31c8bff3058f0615265eb509a2375fda8bffb210.png",
+      "summary_en": "Ruby 4.1 is expected to become the most memory-efficient Ruby release, with changes aimed at reducing memory use amid rising RAM prices. On railsbench, Ruby 4.1.0-preview2 was the most memory-efficient supported version at the 96 MB benchmark point since Ruby 3.2. The release continues Ruby’s recent work on interpreter, garbage collector, and just-in-time compiler performance.",
+      "summary_zh": "Ruby 4.1 预计将成为内存效率最高的 Ruby 版本，相关改动旨在内存价格上涨之际降低使用量。在 railsbench 的 96 MB 测试点上，Ruby 4.1.0-preview2 是自 Ruby 3.2 以来表现最好的受支持版本。该版本延续了 Ruby 在解释器、垃圾回收器和即时编译器性能方面的优化。",
+      "hn": {
+        "id": 50975459,
+        "type": "story",
+        "by": "ksec",
+        "score": 199,
+        "descendants": 115,
+        "time": 1797763470,
+        "comments_url": "https://news.ycombinator.com/item?id=50975459"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.11
     },
     {
       "title_en": "Vending-Bench 3",
       "url": "https://andonlabs.com/evals/vending-bench-3",
       "title_zh": "Vending-Bench 3",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 18, 2026 / 18:07 PT",
       "image_url": "https://andonlabs.com/og_vend_3.webp",
       "summary_en": "Vending-Bench 3 evaluates teams of AI agents running a vending-machine business, including buying machines, selling products, and writing business software. The new version adds more machines, multi-agent collaboration, improved demand modeling, taxes, insurance, employees, and scripting hooks. GPT-6.3 Astra ranked first and earned enough from its first machine to expand rapidly.",
@@ -1108,7 +2173,7 @@
         "id": 50960488,
         "type": "story",
         "by": "lukaspetersson",
-        "score": 166,
+        "score": 175,
         "descendants": 46,
         "time": 1797646077,
         "comments_url": "https://news.ycombinator.com/item?id=50960488"
@@ -1120,33 +2185,56 @@
       "hot_score": 0.05
     },
     {
-      "title_en": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "title_zh": "Ruby 4.1 将成为内存效率最高的 Ruby 版本",
+      "title_en": "Chicago's last manual public elevators retire",
+      "url": "https://wgntv.com/news/cover-story/chicagos-last-manually-operated-public-elevators-retire-after-more-than-a-century/",
+      "title_zh": "芝加哥最后一批人工操作公共电梯退役",
       "is_new": true,
-      "created_display": "Created: Dec 20, 2026 / 02:44 PT",
-      "image_url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/31c8bff3058f0615265eb509a2375fda8bffb210.png",
-      "summary_en": "Ruby 4.1 is expected to become the most memory-efficient Ruby release, with changes aimed at reducing memory use amid rising RAM prices. On railsbench, Ruby 4.1.0-preview2 was the most memory-efficient supported version at the 96 MB benchmark point since Ruby 3.2. The release continues Ruby’s recent work on interpreter, garbage collector, and just-in-time compiler performance.",
-      "summary_zh": "Ruby 4.1 预计将成为内存效率最高的 Ruby 版本，相关改动旨在内存价格上涨之际降低使用量。在 railsbench 的 96 MB 测试点上，Ruby 4.1.0-preview2 是自 Ruby 3.2 以来表现最好的受支持版本。该版本延续了 Ruby 在解释器、垃圾回收器和即时编译器性能方面的优化。",
+      "created_display": "Created: Dec 20, 2026 / 17:00 PT",
+      "image_url": null,
+      "summary_en": "Chicago’s last manually operated public elevators have retired after more than a century of service.",
+      "summary_zh": "芝加哥最后一批人工操作的公共电梯在服役一个多世纪后退役。",
       "hn": {
-        "id": 50975459,
+        "id": 50983819,
         "type": "story",
-        "by": "ksec",
-        "score": 45,
-        "descendants": 5,
-        "time": 1797763470,
-        "comments_url": "https://news.ycombinator.com/item?id=50975459"
+        "by": "toomuchtodo",
+        "score": 56,
+        "descendants": 21,
+        "time": 1797814839,
+        "comments_url": "https://news.ycombinator.com/item?id=50983819"
       },
-      "hot_score": 0.03,
+      "hot_score": 0.05,
       "tags": [
         "Programming"
       ]
     },
     {
+      "title_en": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+      "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
+      "title_zh": "职业飞镖：残酷赛程、无情观众与常年奔波（2025）",
+      "is_new": true,
+      "created_display": "Created: Dec 20, 2026 / 11:33 PT",
+      "image_url": "https://i.guim.co.uk/img/media/bf366e1ba40955c8efc08409c469297456c9a9d6/294_0_3412_2731/master/3412.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=13afe2bdfe7b0732b1b20cd873b0c0ea",
+      "summary_en": "The professional darts circuit can be lonely and emotionally destructive despite the promise of enormous wealth. Stephen Bunting described the pressure of poor performance while fighting back tears at Alexandra Palace. The sport’s public image emphasizes costumes, drinking, fame, and celebration, while losers often leave unnoticed. The contrast reveals the personal cost behind darts’ spectacle.",
+      "summary_zh": "尽管有巨额财富的诱惑，职业飞镖巡回赛可能令人孤独并带来严重的情绪消耗。Stephen Bunting 在亚历山德拉宫含泪谈到表现不佳时所承受的压力。这项运动的公众形象强调服装、饮酒、名望和庆祝，而失败者往往默默离场。这种反差揭示了飞镖盛 spectacle 背后的个人代价。",
+      "hn": {
+        "id": 50980673,
+        "type": "story",
+        "by": "NaOH",
+        "score": 57,
+        "descendants": 42,
+        "time": 1797795232,
+        "comments_url": "https://news.ycombinator.com/item?id=50980673"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.04
+    },
+    {
       "title_en": "The Sword Polisher Who Chooses Not to Finish",
       "url": "https://masters.bespoke-discovery.com/interviews/the-sword-polisher-who-chooses-not-to-finish",
       "title_zh": "选择不完工的日本刀研磨师",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 19, 2026 / 12:58 PT",
       "image_url": "https://masters.bespoke-discovery.com/hubfs/InterviewArticles/Nagaoka-Japanese-Sword-Sharpener/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%82%AB%E3%83%83%E3%83%88/260512_togishi%20nagaoka8063.webp",
       "summary_en": "A Japanese sword polisher focuses on conserving centuries-old swords rather than sharpening them, with the aim of passing each one to future custodians. The craft treats polishing as preservation and transmission across generations. The work also depends on a distinctive posture that cannot be sustained through imitation alone.",
@@ -1155,21 +2243,21 @@
         "id": 50970088,
         "type": "story",
         "by": "bookofjoe",
-        "score": 37,
-        "descendants": 6,
+        "score": 72,
+        "descendants": 20,
         "time": 1797713911,
         "comments_url": "https://news.ycombinator.com/item?id=50970088"
       },
-      "hot_score": 0.02,
       "tags": [
         "Programming"
-      ]
+      ],
+      "hot_score": 0.03
     },
     {
       "title_en": "26,435 numbers: how small a neural TTS can get",
       "url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/",
       "title_zh": "26,435 个数字：一个小型神经 TTS 能做到多小",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 20, 2026 / 14:49 PT",
       "image_url": "https://ampixa.com/blog/26-435-numbers-how-small-a-neural-voice-can-get/og-1200x630.jpg",
       "summary_en": "The project reduced an English neural voice from about 110,000 parameters to 8,979 and found that intelligibility held up to 26,435 parameters. The shipped 53 KB voice achieved a 4.23% word error rate, compared with 3.89% for the 110,000-parameter version, while predicted naturalness was lower. Below that size, the spectral envelope became the main bottleneck; the 26,435-parameter voice is available in sanoTTS 0.7.1.",
@@ -1178,21 +2266,117 @@
         "id": 50982754,
         "type": "story",
         "by": "theanonymousone",
-        "score": 22,
-        "descendants": 3,
+        "score": 40,
+        "descendants": 9,
         "time": 1797806953,
         "comments_url": "https://news.ycombinator.com/item?id=50982754"
       },
-      "hot_score": 0.02,
       "tags": [
         "Programming"
+      ],
+      "hot_score": 0.03
+    },
+    {
+      "title_en": "Curved-space VR rendering using flat-space game engines",
+      "url": "https://jcgt.org/published/0015/02/05/",
+      "title_zh": "使用平直空间游戏引擎渲染弯曲空间 VR",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 10:48 PT",
+      "image_url": null,
+      "summary_en": "The work concerns rendering curved-space virtual reality using game engines designed for flat space. It addresses the use of conventional flat-space engines for curved-space VR rendering.",
+      "summary_zh": "该研究关注如何使用为平直空间设计的游戏引擎来渲染弯曲空间中的虚拟现实内容。其主题是将传统平直空间引擎用于弯曲空间 VR 渲染。",
+      "hn": {
+        "id": 50994869,
+        "type": "story",
+        "by": "ibobev",
+        "score": 18,
+        "descendants": 3,
+        "time": 1797878902,
+        "comments_url": "https://news.ycombinator.com/item?id=50994869"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "GMAtari: An Atari Benchmark with Standardized Interface and Evaluation",
+      "url": "https://arxiv.org/abs/2612.29626",
+      "title_zh": "GMAtari：采用标准化接口和评测的 Atari 基准",
+      "is_new": false,
+      "created_display": "Created: Dec 22, 2026 / 06:20 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "GMAtari introduces a benchmark for reliably evaluating reinforcement-learning agents that learn from a single stream of experience. Its standardized harness drives environment interaction, logging, and scoring, reducing differences caused by configurations and training protocols. Performance is measured as average reward per minute for each game and aggregated across 32 Atari games using a geometric mean.",
+      "summary_zh": "GMAtari 提出了一套基准，用于可靠评估从单一经验流中学习的强化学习智能体。其标准化测试框架负责驱动环境交互、记录日志和评分，以减少配置与训练流程差异造成的不可比性。每个游戏的表现以学习期间每分钟的平均奖励衡量，并通过几何平均汇总 32 款 Atari 游戏的结果。",
+      "hn": {
+        "id": 51007086,
+        "type": "story",
+        "by": "isodude",
+        "score": 4,
+        "descendants": 2,
+        "time": 1797949221,
+        "comments_url": "https://news.ycombinator.com/item?id=51007086"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.03
+    },
+    {
+      "title_en": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+      "url": "https://github.com/Eginn-33/DuoInput",
+      "title_zh": "Show HN：DuoInput——在 Mac 和 Windows 之间共享一套键盘鼠标",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 07:01 PT",
+      "image_url": "https://opengraph.githubassets.com/b242a24fa89391abd4e7a2dec42ba2121e06d2a847e19974eb7af8643cc32eb7/Eginn-33/DuoInput",
+      "summary_en": "DuoInput is a free, open-source software KVM for sharing one keyboard and mouse between a Mac and a Windows PC. It is described as dependency-free and end-to-end encrypted, with support for the lock screen and UAC. Moving the cursor across a screen edge also carries the keyboard, clipboard, and files to the other computer.",
+      "summary_zh": "DuoInput 是一款免费开源的软件 KVM，可在 Mac 和 Windows 电脑之间共享一套键盘鼠标。项目称其无依赖、端到端加密，并支持锁屏和 UAC。将光标移过屏幕边缘后，键盘、剪贴板和文件也可随之切换到另一台电脑。",
+      "hn": {
+        "id": 50991571,
+        "type": "story",
+        "by": "Eginn-33",
+        "score": 12,
+        "descendants": 1,
+        "time": 1797865292,
+        "comments_url": "https://news.ycombinator.com/item?id=50991571"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Show HN"
+      ]
+    },
+    {
+      "title_en": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+      "url": "https://github.com/Prestical/BreadPilot",
+      "title_zh": "Show HN：BreadPilot v0.6.1——面向 Pico 和 Arduino Uno 的 3D 电子实验室",
+      "is_new": true,
+      "created_display": "Created: Dec 21, 2026 / 11:21 PT",
+      "image_url": "https://opengraph.githubassets.com/316faa628d46e61147c62366446d46b30345eb8520e3a8e5746ba7d5b65539cc/Prestical/BreadPilot",
+      "summary_en": "BreadPilot is a 3D electronics lab for Pico and Arduino Uno projects. Users can learn electronics, build circuits by hand, or describe a project and receive step-by-step construction guidance.",
+      "summary_zh": "BreadPilot 是一个面向 Pico 和 Arduino Uno 项目的 3D 电子实验室。用户可以学习电子学、手动搭建电路，或描述项目并获得分步构建指导。",
+      "hn": {
+        "id": 50995450,
+        "type": "story",
+        "by": "prest",
+        "score": 12,
+        "descendants": 0,
+        "time": 1797880901,
+        "comments_url": "https://news.ycombinator.com/item?id=50995450"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Show HN"
       ]
     },
     {
       "title_en": "A cheating scandal at the world stone skimming championship",
       "url": "https://www.espn.com/olympics/story/_/id/50782502/world-stone-skimming-championship-cheating-scandal",
       "title_zh": "世界掷石锦标赛爆发作弊丑闻",
-      "is_new": true,
+      "is_new": false,
       "created_display": "Created: Dec 16, 2026 / 05:05 PT",
       "image_url": null,
       "summary_en": "The world stone-skimming championship is the subject of a cheating scandal. Further details about the allegations and their outcome are not available.",
@@ -1201,8 +2385,8 @@
         "id": 50919057,
         "type": "story",
         "by": "filleokus",
-        "score": 114,
-        "descendants": 32,
+        "score": 124,
+        "descendants": 37,
         "time": 1797426358,
         "comments_url": "https://news.ycombinator.com/item?id=50919057"
       },
