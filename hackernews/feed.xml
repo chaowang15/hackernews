@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:06:32 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:05:29 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -58,21 +58,6 @@
 &lt;p&gt;&lt;em&gt;该说法认为，Anthropic 正逐渐成为科学自由最大的威胁之一。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2864 · 💬 941 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50965083&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50965083&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
-      <link>https://news.ycombinator.com/item?id=50927980</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50927980</guid>
-      <dc:creator>slopinthebag</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 23:44:46 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Privacy</category>
-      <category>Politics</category>
-      <description>&lt;p&gt;The Canadian Civil Liberties Association says Bill C-22 would let the government secretly order digital services and device makers to build surveillance capabilities without judicial authorization. Companies could be required to track everyone’s location, interactions, and app usage for up to six months. VPN provider Windscribe announced it would not comply and would leave Canada, while all opposition parties in Parliament opposed the bill. The government issued the legislation as it also urged citizens to stock cash and supplies against AI-driven cyberattacks.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;加拿大公民自由协会称，C-22 法案将允许政府在无需司法授权的情况下，秘密要求数字服务和设备制造商内置监控能力。企业可能被要求记录所有人的位置、交往对象和应用使用情况，并保存最长六个月。VPN 提供商 Windscribe 已宣布拒绝遵守并退出加拿大，加拿大议会所有反对党也反对该法案。政府通过法案的同时，还曾建议民众储备现金和物资，以应对 AI 驱动的网络攻击。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2435 · 💬 1021 · Programming · AI · Privacy · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50927980&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50927980&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
@@ -300,6 +285,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002983&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51002983&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025885</guid>
+      <dc:creator>samwho</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Shellvetica is a portable Unix-like operating system that runs inside a font through TrueType shaping. It supports basic Unix-style data processing with tools such as cut and grep, as well as text editing with ed. It also follows Unix conventions for file and directory permissions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Shellvetica 是一个通过 TrueType shaping 运行在字体内部的可移植类 Unix 操作系统。它支持使用 cut、grep 等工具进行基础数据处理，也支持使用标准 Unix 编辑器 ed 编辑文本。系统还遵循 Unix 的文件和目录权限约定。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1229 · 💬 160 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51025885&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51025885&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>DeepSeek prices may be causing Anthropic to influence government regulations</title>
       <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000839</guid>
@@ -377,16 +374,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50971112&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Shellvetica</title>
-      <link>https://eieio.games/shellvetica/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025885</guid>
-      <dc:creator>samwho</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+      <title>Judge Bans Meta Glasses Effective Immediately in the Netherlands</title>
+      <link>https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51036197</guid>
+      <dc:creator>Vinnl</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 11:35:41 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;Shellvetica is a portable Unix-like operating system that runs inside a font through TrueType shaping. It supports basic Unix-style data processing with tools such as cut and grep, as well as text editing with ed. It also follows Unix conventions for file and directory permissions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Shellvetica 是一个通过 TrueType shaping 运行在字体内部的可移植类 Unix 操作系统。它支持使用 cut、grep 等工具进行基础数据处理，也支持使用标准 Unix 编辑器 ed 编辑文本。系统还遵循 Unix 的文件和目录权限约定。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 934 · 💬 132 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51025885&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51025885&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Privacy</category>
+      <category>Legal</category>
+      <description>&lt;p&gt;The Amsterdam District Court has immediately banned Meta glasses in the Netherlands and ordered that audio and video recorded by the glasses and stored on Meta’s servers may not be processed further. The ruling followed a preliminary-injunction case brought by Offlimits and The Firewall against Meta and EssilorLuxottica. The organizations argued that the glasses failed to comply with European privacy law.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;阿姆斯特丹地方法院已立即禁止 Meta 眼镜在荷兰销售，并裁定不得继续处理这些眼镜录制并存储在 Meta 服务器上的音视频。该裁决源于 Offlimits 和 The Firewall 针对 Meta 与 EssilorLuxottica 提起的初步禁令诉讼。两家组织认为，这款眼镜不符合欧洲隐私法规。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 951 · 💬 483 · Programming · Privacy · Legal&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036197&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51036197&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Upload your agent logs to accelerate open-source LLM research</title>
@@ -479,19 +478,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50991352&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50991352&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Windscribe Is Leaving Canada</title>
-      <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50926931</guid>
-      <dc:creator>sdko</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 22:05:48 +0000</pubDate>
-      <category>Programming</category>
-      <category>Privacy</category>
-      <description>&lt;p&gt;Windscribe says it will leave Canada after nearly 11 years because Bill C-22, the Lawful Access Act, became law. The company says remaining in Canada would require weakening the privacy protections of its no-logs VPN, so it chose to leave instead. Windscribe says it has never had logs to hand over for its 115 million users because those logs have never existed.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Windscribe 表示，在加拿大运营近 11 年后将离开该国，原因是《C-22 法案》（《合法访问法》）已经成为法律。公司称，继续留在加拿大将迫使其削弱无日志 VPN 的隐私保护，因此选择离开。Windscribe 表示，其 1.15 亿用户从未有可提交的日志，因为这些日志从未存在过。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 858 · 💬 179 · Programming · Privacy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50926931&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50926931&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>I got a live feed of everyone's Gemini chat titles</title>
       <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50980867</guid>
@@ -542,6 +528,18 @@
 &lt;p&gt;&lt;em&gt;一名 LinkedIn 用户称，服务请求通知促使其购买高级会员，以便联系潜在客户。订阅后仅几分钟，服务请求列表便消失了，尽管这些通知刚刚到达。该用户表示，LinkedIn 随后显示没有任何请求，因此指责平台利用误导性请求销售高级会员。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 818 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>We are entering the software singularity</title>
+      <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999769</guid>
+      <dc:creator>carnevalem</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:22:44 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Software programming has progressed from machine code and punch-card-era instructions to high-level languages such as COBOL, Prolog, Python, Haskell, and Java. The next stage described here is prompting models to generate source code. The author uses the amount of code needed to represent a program as an imperfect proxy for the friction between human intent and machine execution, and identifies three eras of software programming.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;软件编程已经从机器码和打孔卡时代的指令，发展到 COBOL、Prolog、Python、Haskell 和 Java 等高级语言。文中所描述的下一阶段，是通过提示词让模型生成源代码。作者将表示一个程序所需的代码量，作为衡量人类意图与机器执行之间摩擦的一个不完美指标，并据此区分出软件编程的三个时代。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 814 · 💬 1181 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999769&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-50999769&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
