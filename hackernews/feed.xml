@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:05:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:06:32 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -33,6 +33,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924121&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50924121&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>“I can't give you that tokenizer”</title>
+      <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999227</guid>
+      <dc:creator>ubutler</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 23:34:20 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;An exchange shared through Claude centers on an AI assistant refusing to provide a tokenizer. The interaction involves Claude, Anthropic’s AI assistant.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一段通过 Claude 分享的对话围绕 AI 助手拒绝提供某个分词器展开。相关助手是 Anthropic 的 Claude。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2895 · 💬 801 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999227&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-50999227&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
       <link>https://twitter.com/mark_k/status/2134189805395120497</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50965083</guid>
@@ -45,19 +58,6 @@
 &lt;p&gt;&lt;em&gt;该说法认为，Anthropic 正逐渐成为科学自由最大的威胁之一。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2864 · 💬 941 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50965083&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50965083&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>“I can't give you that tokenizer”</title>
-      <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999227</guid>
-      <dc:creator>ubutler</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:34:20 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;An exchange shared through Claude centers on an AI assistant refusing to provide a tokenizer. The interaction involves Claude, Anthropic’s AI assistant.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一段通过 Claude 分享的对话围绕 AI 助手拒绝提供某个分词器展开。相关助手是 Anthropic 的 Claude。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2827 · 💬 780 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999227&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999227&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
@@ -125,7 +125,7 @@
       <category>Security</category>
       <description>&lt;p&gt;A user says Claude refused to complete an XSS audit of the user's own website because it required “Defense Access.” The complaint centers on the model declining a security review despite the site being owned by the requester.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;一名用户表示，Claude 因要求“防御访问权限”，拒绝完成对其自有网站的 XSS 审计。用户不满的原因是，模型在网站确属其本人所有的情况下仍拒绝进行安全检查。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1723 · 💬 517 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1742 · 💬 522 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002442&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51002442&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -155,6 +155,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Starship Caught</title>
+      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012156</guid>
+      <dc:creator>iamronaldo</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 19:46:26 +0000</pubDate>
+      <category>Programming</category>
+      <category>Space</category>
+      <description>&lt;p&gt;The item concerns SpaceX’s Starship Flight 16 and live coverage of the mission. The coverage includes an attempted double landing.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该条目关注 SpaceX 的星舰第 16 次飞行任务及其直播报道。报道涉及一次双重着陆尝试。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1672 · 💬 1005 · Programming · Space&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51012156&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51012156&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Bill C-22's passage is a generational mistake</title>
       <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936183</guid>
@@ -180,17 +193,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50976255&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50976255&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Starship Caught</title>
-      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012156</guid>
-      <dc:creator>iamronaldo</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 19:46:26 +0000</pubDate>
+      <title>Tell HN: Claude is stopping my everything</title>
+      <link>https://news.ycombinator.com/item?id=51019938</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51019938</guid>
+      <dc:creator>cik</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 08:07:08 +0000</pubDate>
       <category>Programming</category>
-      <category>Space</category>
-      <description>&lt;p&gt;The item concerns SpaceX’s Starship Flight 16 and live coverage of the mission. The coverage includes an attempted double landing.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该条目关注 SpaceX 的星舰第 16 次飞行任务及其直播报道。报道涉及一次双重着陆尝试。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1613 · 💬 890 · Programming · Space&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51012156&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51012156&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI</category>
+      <description>&lt;p&gt;A Claude user says the service has become difficult enough that they are quitting it and exploring open-weight models. They are frustrated that Claude no longer allows them to fuzz-test their own protocol and board across models. The post asks others to share similar frustrations.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名 Claude 用户表示，服务如今已经难用到促使他放弃，并开始探索开放权重模型。他不满 Claude 不再允许自己对所开发的协议和硬件板卡进行跨模型模糊测试。发帖人希望其他用户分享类似的不满经历。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1585 · 💬 711 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51019938&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51019938&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
@@ -203,7 +216,7 @@
       <category>Science</category>
       <description>&lt;p&gt;Mistral AI has launched Mistral Discovery, a research team focused on scientific discovery with open, sovereign, frontier AI models. The team combines scientists, AI researchers, and engineers, and plans to work with partners including CNRS, INRIA, and CERN. Its projects span areas such as quantum-physics simulations and interactive research tools, with an emphasis on reproducibility and open collaboration.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Mistral AI 推出了 Mistral Discovery，这是一个专注于科学发现、使用开放、主权化前沿 AI 模型的研究团队。团队由科学家、AI 研究人员和工程师组成，并计划与 CNRS、INRIA、CERN 等伙伴合作。其项目涵盖量子物理模拟和交互式科研工具等领域，强调可复现性与开放协作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1539 · 💬 319 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1564 · 💬 328 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51008586&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51008586&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -217,6 +230,19 @@
 &lt;p&gt;&lt;em&gt;该项目维护一份 Anna's Archive 关键种子的 JSON 列表。贡献者可以克隆仓库、运行 `python3 scrape_swarm.py` 刷新数据，然后提交拉取请求。可提供的存储空间将决定最终选择哪些种子。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1483 · 💬 391 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: Where did you move to from Claude Code</title>
+      <link>https://news.ycombinator.com/item?id=51002896</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51002896</guid>
+      <dc:creator>fnoef</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 07:21:28 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;A developer who used Anthropic’s Max subscription for a year says recent guardrail changes have reduced their trust in Claude Code for writing secure code. They ask what alternatives others use for agentic coding, whether they pay by subscription or token, and which harness they use.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名使用 Anthropic Max 订阅一年的开发者表示，近期的安全护栏变化降低了其对 Claude Code 编写安全代码的信任。该用户询问其他人转用了哪些智能体编程工具，以及采用订阅制还是按 token 付费、使用什么 harness。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1368 · 💬 544 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002896&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51002896&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Not a great way for paying back what you learned from others</title>
@@ -243,19 +269,6 @@
 &lt;p&gt;&lt;em&gt;该条目涉及 Anthropic 的 Opus 5.6 和 Sonnet 5.6 模型。现有材料指向一份系统卡片，但没有提供更多模型细节。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1285 · 💬 1383 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50995718&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50995718&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: Where did you move to from Claude Code</title>
-      <link>https://news.ycombinator.com/item?id=51002896</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51002896</guid>
-      <dc:creator>fnoef</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 07:21:28 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A developer who used Anthropic’s Max subscription for a year says recent guardrail changes have reduced their trust in Claude Code for writing secure code. They ask what alternatives others use for agentic coding, whether they pay by subscription or token, and which harness they use.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名使用 Anthropic Max 订阅一年的开发者表示，近期的安全护栏变化降低了其对 Claude Code 编写安全代码的信任。该用户询问其他人转用了哪些智能体编程工具，以及采用订阅制还是按 token 付费、使用什么 harness。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1276 · 💬 524 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002896&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51002896&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Ask HN: Any way we could have an additional, non-AI frontpage?</title>
@@ -313,19 +326,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50951237&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50951237&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Tell HN: Claude Is Stopping My Everything</title>
-      <link>https://news.ycombinator.com/item?id=51019938</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51019938</guid>
-      <dc:creator>cik</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 08:07:08 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A Claude user says the service has become difficult enough that they are quitting it and exploring open-weight models. They are frustrated that Claude no longer allows them to fuzz-test their own protocol and board across models. The post asks others to share similar frustrations.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 Claude 用户表示，服务如今已经难用到促使他放弃，并开始探索开放权重模型。他不满 Claude 不再允许自己对所开发的协议和硬件板卡进行跨模型模糊测试。发帖人希望其他用户分享类似的不满经历。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1115 · 💬 440 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51019938&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51019938&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
       <link>https://news.ycombinator.com/item?id=50962809</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50962809</guid>
@@ -360,7 +360,7 @@
       <category>Programming</category>
       <description>&lt;p&gt;Hacker News users can influence which stories reach the front page by upvoting them. The /newest page is recommended for finding stories early, while users can submit new posts if they find nothing interesting.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Hacker News 用户可以通过投票影响哪些故事登上首页。/newest 页面适合尽早发现新故事；如果没有感兴趣的内容，也可以自行投稿。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 967 · 💬 110 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1009 · 💬 118 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51008888&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51008888&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -375,6 +375,18 @@
 &lt;p&gt;&lt;em&gt;作者认为，Anthropic 的 Claude API 相对于其提供的效果而言价格过高。作者将 Claude 模型用于应用开发和基准测试后，认为其性价比缺乏竞争力。最终，作者把 Claude 从自己的分析中移除了。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 960 · 💬 433 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50971112&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025885</guid>
+      <dc:creator>samwho</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Shellvetica is a portable Unix-like operating system that runs inside a font through TrueType shaping. It supports basic Unix-style data processing with tools such as cut and grep, as well as text editing with ed. It also follows Unix conventions for file and directory permissions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Shellvetica 是一个通过 TrueType shaping 运行在字体内部的可移植类 Unix 操作系统。它支持使用 cut、grep 等工具进行基础数据处理，也支持使用标准 Unix 编辑器 ed 编辑文本。系统还遵循 Unix 的文件和目录权限约定。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 934 · 💬 132 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51025885&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51025885&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Upload your agent logs to accelerate open-source LLM research</title>
@@ -401,6 +413,18 @@
 &lt;p&gt;&lt;em&gt;该项目聚焦于还原 Epstein 文件中的碎纸内容。现有材料未提供具体方法或结果的更多细节。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 925 · 💬 359 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50930817&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/18/top_stories_12182026#story-50930817&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Clint Eastwood has died</title>
+      <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51017091</guid>
+      <dc:creator>iamronaldo</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 01:42:43 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Clint Eastwood has died. No further details are available here.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;克林特·伊斯特伍德去世。现有信息未提供更多细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 899 · 💬 211 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51017091&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51017091&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>It's already too late</title>
@@ -483,18 +507,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50980867&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50980867&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Clint Eastwood has died</title>
-      <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51017091</guid>
-      <dc:creator>iamronaldo</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 01:42:43 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Clint Eastwood has died. No further details are available here.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;克林特·伊斯特伍德去世。现有信息未提供更多细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 842 · 💬 194 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51017091&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51017091&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
       <link>https://news.ycombinator.com/item?id=51000903</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000903</guid>
@@ -530,6 +542,19 @@
 &lt;p&gt;&lt;em&gt;一名 LinkedIn 用户称，服务请求通知促使其购买高级会员，以便联系潜在客户。订阅后仅几分钟，服务请求列表便消失了，尽管这些通知刚刚到达。该用户表示，LinkedIn 随后显示没有任何请求，因此指责平台利用误导性请求销售高级会员。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 818 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
+      <link>https://news.ycombinator.com/item?id=51016411</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
+      <dc:creator>brushfoot</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;An archived Cloudflare page said on December 8 that the company did not train large language models itself and that customers need not worry about their data being used for training. That sentence was absent from the next archived snapshot on December 15. The change has prompted questions about whether Cloudflare now trains models on customer data.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Cloudflare 的页面存档显示，12 月 8 日页面曾称公司不会自行训练大语言模型，客户无需担心数据被用于训练。12 月 15 日的下一份存档中，这句话已被删除。这一变化引发了 Cloudflare 是否开始用客户数据训练模型的疑问。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 813 · 💬 106 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51016411&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51016411&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Gemini Helium</title>
@@ -630,33 +655,6 @@
 &lt;p&gt;&lt;em&gt;Muse Glimmer 1.5 是 Muse 模型系列中的一个模型。现有信息显示，它是一款拥有 300 亿参数的图像文本到文本模型。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 743 · 💬 234 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50957517&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50957517&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Gemini Titanium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50921547</guid>
-      <dc:creator>acossta</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 16:03:28 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Security</category>
-      <description>&lt;p&gt;Google introduced Gemini Titanium as a frontier cybersecurity model for cyber defense. It is intended for vulnerability discovery, patching, and red-team operations. The announcement places the model in the context of a surge in AI-assisted cyberattacks and the resulting need to defend critical systems.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 推出了 Gemini Titanium，将其定位为面向网络防御的前沿网络安全模型。该模型用于漏洞发现、打补丁和红队行动。发布信息将其置于 AI 辅助网络攻击增加、关键系统防御需求上升的背景下。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 737 · 💬 337 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50921547&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/17/top_stories_12172026#story-50921547&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
-      <dc:creator>brushfoot</dc:creator>
-      <pubDate>Wed, 23 Dec 2026 00:28:03 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;An archived Cloudflare page said on December 8 that the company did not train large language models itself and that customers need not worry about their data being used for training. That sentence was absent from the next archived snapshot on December 15. The change has prompted questions about whether Cloudflare now trains models on customer data.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Cloudflare 的页面存档显示，12 月 8 日页面曾称公司不会自行训练大语言模型，客户无需担心数据被用于训练。12 月 15 日的下一份存档中，这句话已被删除。这一变化引发了 Cloudflare 是否开始用客户数据训练模型的疑问。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 713 · 💬 85 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51016411&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51016411&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
