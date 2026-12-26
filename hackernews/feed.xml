@@ -5,21 +5,9 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:06:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:05:11 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Internet Friends</title>
-      <link>https://xkcd.com/3338/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50924121</guid>
-      <dc:creator>bergie</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 18:53:47 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;“Internet Friends” is an xkcd comic. It is licensed under Creative Commons Attribution-NonCommercial 2.5, allowing copying and sharing but not selling.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;《Internet Friends》是一幅 xkcd 漫画。它采用知识共享署名—非商业性使用 2.5 许可，允许复制和分享，但不得出售。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 3338 · 💬 694 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50924121&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50924121&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
     <item>
       <title>“I can't give you that tokenizer”</title>
       <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
@@ -85,8 +73,8 @@
       <category>Politics</category>
       <description>&lt;p&gt;A loose coalition of open-source AI advocates is organizing in Washington ahead of a potentially prolonged political fight over AI. Researchers, nonprofits, and technology companies are discussing how to educate the incoming Congress, oppose legislation they consider misguided, and propose alternatives. They also aim to counter heavily funded frontier labs such as Anthropic and OpenAI.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;一个由开源 AI 支持者组成的松散联盟，正准备在华盛顿应对一场可能旷日持久的 AI 政治争论。研究人员、非营利组织和科技公司正在讨论如何向新一届国会普及开源 AI 知识、反对他们认为不当的立法，并提出替代方案。他们还希望抗衡 Anthropic 和 OpenAI 等资金雄厚的前沿实验室。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1898 · 💬 681 · Programming · AI · Open Source · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51027595&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51027595&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1985 · 💬 713 · Programming · AI · Open Source · Politics&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51027595&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51027595&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
@@ -141,31 +129,6 @@
 &lt;p&gt;&lt;em&gt;该条目关注 SpaceX 的星舰第 16 次飞行任务及其直播报道。报道涉及一次双重着陆尝试。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1696 · 💬 1058 · Programming · Space&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51012156&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51012156&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Mistral 5 Nano and Flash</title>
-      <link>https://mistral.ai/news/mistral-5/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50940325</guid>
-      <dc:creator>terramex</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 18:33:57 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Mistral AI has previewed two open models in the Mistral 5 family: Nano and Flash. Developed with NVIDIA and the Nemotron Coalition, they are described as highly efficient models offering frontier-level performance at lower size and cost. The models are available as previews under a flexible open-weight license and are intended for workloads including cyber defense.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Mistral AI 预览了 Mistral 5 系列的两款开放模型：Nano 和 Flash。这些模型由 Mistral AI 与 NVIDIA 及 Nemotron Coalition 合作开发，被描述为以更小规模和更低成本提供前沿级性能的高效模型。它们已按照灵活的开放权重许可提供预览版，面向包括网络防御在内的多种工作负载。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1680 · 💬 392 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50940325&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50940325&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Bill C-22's passage is a generational mistake</title>
-      <link>https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50936183</guid>
-      <dc:creator>laurex</dc:creator>
-      <pubDate>Thu, 17 Dec 2026 14:24:52 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;The passage of Bill C-22 is described as a generational mistake.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;C-22 法案的通过被称为一个影响一代人的错误。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1645 · 💬 476 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50936183&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50936183&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Block Anthropic traffic from your websites</title>
@@ -241,8 +204,8 @@
       <category>Programming</category>
       <description>&lt;p&gt;Shellvetica is a portable Unix-like operating system that runs inside a font through TrueType shaping. It supports basic Unix-style data processing with tools such as cut and grep, as well as text editing with ed. It also follows Unix conventions for file and directory permissions.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Shellvetica 是一个通过 TrueType shaping 运行在字体内部的可移植类 Unix 操作系统。它支持使用 cut、grep 等工具进行基础数据处理，也支持使用标准 Unix 编辑器 ed 编辑文本。系统还遵循 Unix 的文件和目录权限约定。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1446 · 💬 168 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51025885&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51025885&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;small&gt;▲ 1471 · 💬 168 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51025885&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51025885&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Opus had silently removed full protein sequences from our mutation SFT data</title>
@@ -293,6 +256,18 @@
 &lt;p&gt;&lt;em&gt;这是一则针对 Anthropic 的批评，质疑其回报或使用从他人那里学到的知识的方式。没有更多具体细节。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1314 · 💬 546 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50988103&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50988103&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Freenet 1.0</title>
+      <link>https://freenet.org/about/news/freenet-1-0/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51052051</guid>
+      <dc:creator>theanonymousone</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 18:01:56 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Freenet 1.0 has been released as a decentralized replacement for the World Wide Web. Its applications run without servers, while users' computers collectively provide bandwidth, storage, and processing power to host network data. As an app gains users, more peers hold and serve its data, allowing capacity to grow with demand.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Freenet 1.0 已发布，定位是万维网的去中心化替代方案。其应用无需服务器即可运行，由用户的计算机共同提供带宽、存储和处理能力来托管网络数据。应用用户越多，持有并提供数据的节点就越多，容量也会随需求增长。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1304 · 💬 466 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51052051&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51052051&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Opus 5.6 and Sonnet 5.6</title>
@@ -378,18 +353,6 @@
 &lt;p&gt;&lt;em&gt;文中认为，DeepSeek 的低价开放模型可能正在削弱 Anthropic 的竞争能力。文章提出，这种压力或许促使 Anthropic 游说推动覆盖整个 AI 市场的“前沿”监管。该说法被作为对竞争和监管动机的分析提出，并非已被证实的结论。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1185 · 💬 627 · Programming · AI · Politics&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51000839&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51000839&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
-      <link>https://news.ycombinator.com/item?id=50962809</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50962809</guid>
-      <dc:creator>0-day</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 08:04:59 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A domain owner says Wix refunded a transfer, locked the only account involved, and refused to provide the domain's Auth Code even after receiving identity and bank-card photos. Wix allegedly requested those documents through an insecure email channel and later claimed that the refunded transaction meant the domain no longer belonged to the customer. An ICANN complaint has produced slow responses and repeated requests for additional evidence.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名域名所有者称，Wix 退还了域名转移款、锁定了唯一涉及该交易的账户，并在收到身份证件和银行卡照片后仍拒绝提供域名授权码。Wix 据称通过不安全的电子邮件渠道索取这些资料，之后又声称交易已退款，因此域名不再属于客户。该用户提交了 ICANN 投诉，但得到的回复缓慢，并被反复要求提供额外证据。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1093 · 💬 333 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50962809&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50962809&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
@@ -585,33 +548,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51016411&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51016411&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Gemini Helium</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953587</guid>
-      <dc:creator>_hmj</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 16:33:12 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Google introduces Gemini Helium for high-volume workflows, coding tasks, parallel subagents, and everyday work. It is positioned around intelligence, speed, and efficiency, with lower latency and costs for high-volume workloads. The model is intended to support demanding workloads while reducing operating overhead.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Google 推出了面向高吞吐工作流、编码任务、并行子代理和日常工作的 Gemini Helium。该模型主打智能、速度和效率，旨在降低高负载场景的延迟与成本。它面向需要较高处理量、同时希望减少运行开销的工作负载。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 810 · 💬 660 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953587&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953587&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic's Rattle Language</title>
-      <link>https://github.com/anthropics/rattle</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50953345</guid>
-      <dc:creator>guybedo</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 16:15:01 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Security</category>
-      <description>&lt;p&gt;Rattle is presented as a research preview and is not maintained or accepting contributions. It has not undergone a security audit and should not be used to deploy or verify untrusted or malicious code.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Rattle 被定位为研究预览项目，目前不维护，也不接受贡献。它尚未经过安全审计，不应被用于部署或验证不受信任的恶意代码。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 798 · 💬 442 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50953345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50953345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Linux on Apple Silicon M1-M6</title>
       <link>https://aurorasilicon.org/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51006486</guid>
@@ -636,29 +572,89 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50977627&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50977627&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Expanding our safeguards on AI research</title>
-      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50960304</guid>
-      <dc:creator>surprisetalk</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 01:45:19 +0000</pubDate>
+      <title>End of an Era</title>
+      <link>https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51054158</guid>
+      <dc:creator>czottmann</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 21:29:57 +0000</pubDate>
       <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Anthropic says its next Opus model will block pretraining research, the first stage of building large language models. It has also made targeted changes to the training of publicly released models to slow their improvement in AI research and development. The company says both measures are intended to keep these models from advancing substantially beyond Claude Opus 5.5 in that area.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anthropic 表示，其下一款 Opus 模型将禁止预训练研究，即构建大型语言模型的第一阶段。公司还对公开发布模型的训练方式进行了针对性调整，以减缓模型在 AI 研究与开发方面的进步速度。Anthropic 称，这两项措施旨在避免这些模型在该领域的能力大幅超越 Claude Opus 5.5。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 760 · 💬 773 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50960304&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/19/top_stories_12192026#story-50960304&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The author usually spends the holiday season catching up on games missed during the year. This year, however, the author says they are mourning what they describe as the end of software as we know it.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者通常会在假期补玩一年中错过的游戏。今年，作者却表示自己正在哀悼所谓“我们所熟知的软件时代”的终结。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 756 · 💬 635 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51054158&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51054158&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Freenet 1.0</title>
-      <link>https://freenet.org/about/news/freenet-1-0/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51052051</guid>
-      <dc:creator>theanonymousone</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 18:01:56 +0000</pubDate>
+      <title>The Grug Brained Developer (2022)</title>
+      <link>https://grugbrain.dev/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51049398</guid>
+      <dc:creator>tosh</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 13:35:44 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;Freenet 1.0 has been released as a decentralized replacement for the World Wide Web. Its applications run without servers, while users' computers collectively provide bandwidth, storage, and processing power to host network data. As an app gains users, more peers hold and serve its data, allowing capacity to grow with demand.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Freenet 1.0 已发布，定位是万维网的去中心化替代方案。其应用无需服务器即可运行，由用户的计算机共同提供带宽、存储和处理能力来托管网络数据。应用用户越多，持有并提供数据的节点就越多，容量也会随需求增长。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 746 · 💬 247 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51052051&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51052051&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;This collection presents thoughts on software development from a developer who describes himself as inexperienced but having programmed for many years. It offers lessons gathered through that experience while acknowledging continued confusion about much of the field.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这是一名自称并不聪明、但已经编程多年的开发者对软件开发的思考汇编。内容整理了他在长期实践中获得的一些经验，同时也承认自己对许多事情仍然感到困惑。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 713 · 💬 220 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51049398&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51049398&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Neutrino-2: Frontier 26B Reasoning in 4.8 GB</title>
+      <link>https://www.fermionresearch.com/research/neutrino-2/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51033885</guid>
+      <dc:creator>thrtythreeforty</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 06:01:58 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Neutrino-2 is a 26.4-billion-parameter reasoning model compressed to 4.8 GB, or 11 times smaller than its 16-bit weights. It retains 98.8% of the official release’s accuracy across nine benchmarks, matching it on MATH-500 and surpassing it on HumanEval+, BFCL, and MGSM. On a fanless 16 GB MacBook Air, it reportedly sustains 102.1 tokens per second while supporting a full 131K context in 6.3 GB of RAM.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Neutrino-2 是一个 264 亿参数的推理模型，压缩后仅 4.8 GB，比其 16 位权重小 11 倍。在九项基准测试中，它保留了官方版本 98.8% 的准确率，在 MATH-500 上持平，并在 HumanEval+、BFCL 和 MGSM 上胜出。在无风扇的 16 GB MacBook Air 上，该模型据称可持续达到每秒 102.1 个 token，并以 6.3 GB 内存支持完整的 131K 上下文。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 712 · 💬 326 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51033885&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51033885&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Backdoor in upstream anacron since Dec 2025</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51041924</guid>
+      <dc:creator>amlweems</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 19:48:05 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The item concerns a reported backdoor in upstream anacron dating from December 2025. The supplied excerpt contains mailing-list navigation text but no technical details about the backdoor, affected versions, or remediation. Those specifics therefore cannot be established here.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该条目涉及据报自 2025 年 12 月起存在于上游 anacron 中的后门。现有摘录主要是邮件列表导航文字，没有提供后门的技术细节、受影响版本或修复方法。因此无法据此确认这些具体信息。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 708 · 💬 286 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51041924&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51041924&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999634</guid>
+      <dc:creator>acossta</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as their predecessors, while presenting them as substantial capability upgrades. Subscribers also receive a temporary twofold usage limit and a free reset during the holiday period. The releases are overshadowed by new Anthropic restrictions on how its models may be used.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anthropic 发布了 Claude Sonnet 5.6 和 Claude Opus 5.6，定价与前代相同，但能力似乎有大幅提升。订阅用户在节日期间还可获得临时加倍的使用额度和一次免费重置。Anthropic 对模型用途施加的新限制，给这次发布蒙上了阴影。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 702 · 💬 111 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999634&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999634&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Opus 5.6 blocks any research in number theory and algebraic geometry</title>
+      <link>https://twitter.com/littmath/status/2135122318204526837</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999499</guid>
+      <dc:creator>yearoftherabbit</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 23:59:00 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The item claims that Opus 5.6 blocks research in number theory and algebraic geometry. No further details are available.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该条目称 Opus 5.6 阻止了数论和代数几何领域的研究。现有信息没有提供更多细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 702 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999499&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999499&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cloudflare blocks users who try to avoid being fingerprinted</title>
+      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50975635</guid>
+      <dc:creator>ferfumarma</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 11:13:15 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Cloudflare blocks users who try to avoid being fingerprinted.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Cloudflare 会屏蔽试图避免被指纹识别的用户。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 680 · 💬 343 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50975635&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50975635&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
