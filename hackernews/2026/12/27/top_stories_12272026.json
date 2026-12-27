@@ -1,0 +1,1211 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 15,
+    "reused_history": 0,
+    "new_llm_enriched": 35,
+    "scrape_time_display": "08:04, December 27, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/27",
+    "content_date": "2026-12-27",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 27, 2026 (PST)",
+    "run_time_utc": "2026-12-27 16:04:10 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-27 16:05:31 UTC"
+  },
+  "items": [
+    {
+      "title_en": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "title_zh": "SHA-512 新碰撞攻击：实现 37 步和 38 步碰撞",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 03:10 PT",
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "summary_en": "Researchers report the first practical standard-IV collision attacks against 37- and 38-step reduced SHA-512. They combine new message-difference structures with SAT-based characteristic searches and specialized message-modification and table-matching algorithms. The reported search complexities are 2^52.39 compressions for 37 steps and 2^53.58 compressions for 38 steps, while a theoretical attack on 39 steps is also improved.",
+      "summary_zh": "研究人员报告了首批针对 37 步和 38 步缩减版 SHA-512 的实用标准 IV 碰撞攻击。他们将新的消息差分结构与基于 SAT 的特征搜索，以及专用的消息修改和表匹配算法结合起来。据报告，37 步和 38 步的搜索复杂度分别降至 2^52.39 次和 2^53.58 次压缩，同时还改进了针对 39 步版本的理论攻击。",
+      "hn": {
+        "id": 51072633,
+        "type": "story",
+        "by": "quantumauditlab",
+        "score": 290,
+        "descendants": 89,
+        "time": 1798369856,
+        "comments_url": "https://news.ycombinator.com/item?id=51072633"
+      },
+      "hot_score": 8.91,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title_zh": "为 Gemini 增加专门的密码分析防护",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 07:01 PT",
+      "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w1200-h630-n-nu-rw",
+      "summary_en": "Google DeepMind describes safeguards intended to prevent Gemini from being used to break widely deployed cryptographic schemes. The effort responds to growing concern that AI and quantum computing could weaken existing cryptography, alongside a call from US agencies and a pledge by AI labs and internet companies to accelerate post-quantum migration.",
+      "summary_zh": "Google DeepMind 介绍了旨在防止 Gemini 被用于破解广泛使用的密码方案的安全措施。随着人们担心 AI 和量子计算可能削弱现有密码学，美国多个机构已呼吁加快向后量子加密迁移，多个 AI 实验室和互联网公司也承诺支持这一转型。",
+      "hn": {
+        "id": 51074534,
+        "type": "story",
+        "by": "rbinv",
+        "score": 64,
+        "descendants": 61,
+        "time": 1798383667,
+        "comments_url": "https://news.ycombinator.com/item?id=51074534"
+      },
+      "hot_score": 8.35,
+      "tags": [
+        "Programming",
+        "AI",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "title_zh": "日本年度词汇“gyurareru”：因 AI 丢掉工作",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 01:16 PT",
+      "image_url": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+      "summary_en": "Japanese dictionary publisher Sanseidō chose “gyurareru” (ギュられる) as its 2026 word of the year. The verb describes humans being bested or overtaken by AI, reflecting anxiety about people being pushed aside by advancing artificial intelligence.",
+      "summary_zh": "日本词典出版社三省堂将“gyurareru”（ギュられる）选为 2026 年度词汇。这个动词描述人类被 AI 击败或超越，反映出人们对先进人工智能将人排挤出局的担忧。",
+      "hn": {
+        "id": 51072023,
+        "type": "story",
+        "by": "DeepLogin",
+        "score": 304,
+        "descendants": 187,
+        "time": 1798362999,
+        "comments_url": "https://news.ycombinator.com/item?id=51072023"
+      },
+      "hot_score": 6.03,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "title_zh": "Asahi Linux 进展：Linux 7.4",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 02:13 PT",
+      "image_url": "https://asahilinux.org/img/AsahiLinux_logomark_256px.png",
+      "summary_en": "Asahi Linux reports that Linux 7.4 has been released, along with new kernel work for Apple Silicon. Initial device trees for M5-family devices are sufficient to boot to a framebuffer, while CPU operating-point data for M3 SoCs will support energy-aware scheduling and frequency control.",
+      "summary_zh": "Asahi Linux 宣布 Linux 7.4 已发布，并介绍了面向 Apple Silicon 的最新内核工作。M5 系列设备的初始设备树已经足以启动到帧缓冲界面；M3 SoC 的 CPU 工作点信息则将支持能耗感知调度和频率控制。",
+      "hn": {
+        "id": 51072336,
+        "type": "story",
+        "by": "hjun1052",
+        "score": 239,
+        "descendants": 108,
+        "time": 1798366434,
+        "comments_url": "https://news.ycombinator.com/item?id=51072336"
+      },
+      "hot_score": 5.82,
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Energy"
+      ]
+    },
+    {
+      "title_en": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "title_zh": "Ask HN：你最喜欢哪种深刻、优雅或美妙的解释？",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 04:48 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "This Ask HN thread invites people to share explanations that fundamentally changed how they understand a subject. Suggested areas include mathematics, physics, biology, computer science, economics, and human behavior, along with what makes each explanation beautiful and what the contributor sees differently afterward.",
+      "summary_zh": "这则 Ask HN 讨论邀请大家分享那些从根本上改变自己理解方式的解释。话题可以来自数学、物理、生物、计算机科学、经济学或人类行为等领域，并说明其美妙之处，以及理解之后看待哪些事物发生了变化。",
+      "hn": {
+        "id": 51073273,
+        "type": "story",
+        "by": "joddystreet",
+        "score": 112,
+        "descendants": 122,
+        "time": 1798375719,
+        "comments_url": "https://news.ycombinator.com/item?id=51073273"
+      },
+      "hot_score": 5.55,
+      "tags": [
+        "Programming",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "title_zh": "Tinyapps.org：收录小于 1.44 MB 的 Windows 和 Mac 软件",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 05:45 PT",
+      "image_url": null,
+      "summary_en": "Tinyapps.org catalogs small, well-made software, primarily for Windows and also for Mac. The site is now maintained mainly as an irregular technology blog and document archive, with search and an FAQ available.",
+      "summary_zh": "Tinyapps.org 收录体积小巧、制作精良的软件，主要面向 Windows，也涵盖 Mac。如今该站主要以不定期科技博客和文档库的形式维护，并提供搜索和 FAQ。",
+      "hn": {
+        "id": 51073734,
+        "type": "story",
+        "by": "_mpn_",
+        "score": 74,
+        "descendants": 13,
+        "time": 1798379112,
+        "comments_url": "https://news.ycombinator.com/item?id=51073734"
+      },
+      "hot_score": 5.2,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "title_zh": "人人都在做东西，却没人真正使用",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 07:10 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The discussion argues that software currently faces a serious supply-and-demand imbalance: many substantial projects are released every day, but few people install or use them. It attributes this partly to members of niche communities spending their time building competing projects rather than adopting existing ones. The post also suggests that projects need clearer direction and coordination to turn this excess output into useful results.",
+      "summary_zh": "这场讨论认为，当前软件领域存在严重的供需失衡：每天都有大量扎实的项目发布，却很少有人安装或使用它们。文章认为，部分原因是各个小众社区的成员都在忙于开发彼此竞争的项目，而不是采用已有成果。文章还认为，项目需要更明确的方向和协调，才能将过剩的产出转化为有用的结果。",
+      "hn": {
+        "id": 51061881,
+        "type": "story",
+        "by": "thelamer",
+        "score": 1749,
+        "descendants": 1265,
+        "time": 1798297846,
+        "comments_url": "https://news.ycombinator.com/item?id=51061881"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 4.66
+    },
+    {
+      "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title_zh": "英伟达 AI 芯片占全球 EUV 产能 6%–9%，高于 2023 年的 1%",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 05:29 PT",
+      "image_url": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "summary_en": "An estimate says Nvidia’s AI chips consumed 6–9% of global extreme ultraviolet lithography capacity in 2026, up from about 1% in 2023. Producing those chips required roughly 13 million EUV wafer exposures in 2026, compared with 0.7 million in 2023. About 60% of the increase came from high-bandwidth memory, as newer chips use more HBM and more HBM is made with EUV.",
+      "summary_zh": "一项估算显示，英伟达 AI 芯片在 2026 年占用了全球 6%–9% 的极紫外光刻（EUV）产能，高于 2023 年约 1% 的水平。2026 年生产这些芯片大约需要 1300 万次 EUV 晶圆曝光，而 2023 年约为 70 万次。增量中约 60% 来自高带宽内存（HBM）：新芯片搭载了更多 HBM，且越来越多 HBM 采用 EUV 制造。",
+      "hn": {
+        "id": 51073598,
+        "type": "story",
+        "by": "acossta",
+        "score": 61,
+        "descendants": 29,
+        "time": 1798378164,
+        "comments_url": "https://news.ycombinator.com/item?id=51073598"
+      },
+      "hot_score": 3.84,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "title_zh": "Ask HN：哪些软件是由人类制作的？",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 06:08 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "This Ask HN discussion seeks a list of software made entirely without AI assistance. The prompt notes that existing lists usually identify software without built-in AI features, but repositories may still contain files such as AGENTS.md or commits generated with LLMs.",
+      "summary_zh": "这则 Ask HN 讨论希望找出完全没有 AI 协助制作的软件清单。发帖者指出，现有列表通常只列出不集成 AI 功能的软件，但其代码仓库中仍可能存在 AGENTS.md 等文件或由 LLM 生成的提交。",
+      "hn": {
+        "id": 51073954,
+        "type": "story",
+        "by": "noaiatallplease",
+        "score": 46,
+        "descendants": 52,
+        "time": 1798380495,
+        "comments_url": "https://news.ycombinator.com/item?id=51073954"
+      },
+      "hot_score": 3.79,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title_zh": "前沿 AI 大约 11 个月后进入笔记本大小的开放模型",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 08:19 PT",
+      "image_url": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "summary_en": "Open-weight models with fewer than 40 billion parameters match frontier capabilities an average of 11.2 months later on the Epoch Capabilities Index. The researchers confirmed that the three highest-scoring models could run coding-agent tasks on a 48GB MacBook Pro without an API connection. The gap varies by benchmark: smaller open models are closer in agentic coding and STEM reasoning but farther behind in offline world knowledge. This trend is making advanced local AI workflows increasingly practical on consumer hardware.",
+      "summary_zh": "在 Epoch Capabilities Index 上，参数量少于 400 亿的开放权重模型平均在 11.2 个月后追上前沿模型的能力。研究人员确认，得分最高的三个模型可以在 48GB 内存的 MacBook Pro 上运行编码代理任务，而无需连接 API。不同基准的差距差异很大：小型开放模型在代理式编程和 STEM 推理方面更接近前沿模型，但在离线世界知识方面落后更多。这一趋势正让先进的本地 AI 工作流越来越能在消费级硬件上运行。",
+      "hn": {
+        "id": 51062875,
+        "type": "story",
+        "by": "ksec",
+        "score": 1121,
+        "descendants": 440,
+        "time": 1798301959,
+        "comments_url": "https://news.ycombinator.com/item?id=51062875"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Hardware"
+      ],
+      "hot_score": 3.23
+    },
+    {
+      "title_en": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "title_zh": "他曾是全球通缉的要犯，于是买下了一个西非国家",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 02:48 PT",
+      "image_url": "https://unwall.app/og-image.png",
+      "summary_en": "The title describes a story about a man who was among the world’s most wanted people and then bought a West African country. No further reliable details are available here.",
+      "summary_zh": "这则内容讲述一名曾是全球通缉要犯的人，后来买下了一个西非国家。现有信息未提供更多可靠细节。",
+      "hn": {
+        "id": 51072509,
+        "type": "story",
+        "by": "bryanrasmussen",
+        "score": 112,
+        "descendants": 42,
+        "time": 1798368526,
+        "comments_url": "https://news.ycombinator.com/item?id=51072509"
+      },
+      "hot_score": 3.12,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "title_zh": "dav1d 1.6.0“协和式”发布",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 22:48 PT",
+      "image_url": "https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_12517576240689002382.png",
+      "summary_en": "dav1d 1.6.0, the first release in the “Concorde” series, adds a mostly lock-free task scheduler, leaner frame threading, faster film-grain processing, and many fixes. dav1d is the VideoLAN community’s small, portable AV1 decoder and is used in VLC, FFmpeg, browsers, and phones.",
+      "summary_zh": "dav1d 1.6.0 是“协和式”系列的首个版本，加入了基本无锁的任务调度器、更精简的帧线程机制、更快的胶片颗粒处理，以及大量修复。dav1d 是 VideoLAN 社区开发的小型、便携式 AV1 解码器，已用于 VLC、FFmpeg、浏览器和手机。",
+      "hn": {
+        "id": 51071146,
+        "type": "story",
+        "by": "ksec",
+        "score": 207,
+        "descendants": 41,
+        "time": 1798354128,
+        "comments_url": "https://news.ycombinator.com/item?id=51071146"
+      },
+      "hot_score": 2.63,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title_zh": "Model_Citizens：第 40 届混沌通信大会",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 07:05 PT",
+      "image_url": null,
+      "summary_en": "The 40th Chaos Communication Congress is presented under the theme “Model_Citizens.” Its information pages provide the main source for congress information, official announcements, and related event updates.",
+      "summary_zh": "第 40 届混沌通信大会以“Model_Citizens”为主题。大会信息页面集中提供会议信息、官方公告及相关活动更新。",
+      "hn": {
+        "id": 51074580,
+        "type": "story",
+        "by": "sebastian_z",
+        "score": 19,
+        "descendants": 1,
+        "time": 1798383927,
+        "comments_url": "https://news.ycombinator.com/item?id=51074580"
+      },
+      "hot_score": 2.49,
+      "tags": [
+        "Programming",
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "title_zh": "用不重叠的程序化花卉图案填充任意形状",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 12:01 PT",
+      "image_url": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+      "summary_en": "A new algorithm fills arbitrary shapes with interlocking, procedurally generated floral patterns, with typography among its intended applications. The design aims for high spatial frequency, planar layouts with minimal overlap, and the ability to adapt patterns to differently shaped areas.",
+      "summary_zh": "一种新算法可以用相互交错、程序生成的花卉图案填充任意形状，字体设计是其应用方向之一。该设计追求较高的空间频率、尽量减少重叠的平面布局，以及适应不同形状区域的能力。",
+      "hn": {
+        "id": 51065904,
+        "type": "story",
+        "by": "ndr",
+        "score": 464,
+        "descendants": 35,
+        "time": 1798315282,
+        "comments_url": "https://news.ycombinator.com/item?id=51065904"
+      },
+      "hot_score": 1.77,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "OSAI Defense",
+      "url": "https://osaidefense.org/",
+      "title_zh": "OSAI Defense",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 20:16 PT",
+      "image_url": "https://osaidefense.org/og/home.png",
+      "summary_en": "OSAI Defense advocates for open-weight AI, open-source software, fair competition, and the ability of people in the United States to build with and benefit from artificial intelligence.",
+      "summary_zh": "OSAI Defense 致力于支持开放权重 AI、开源软件、公平竞争，以及美国民众构建和受益于人工智能的能力。",
+      "hn": {
+        "id": 51070257,
+        "type": "story",
+        "by": "simonpure",
+        "score": 153,
+        "descendants": 41,
+        "time": 1798344992,
+        "comments_url": "https://news.ycombinator.com/item?id=51070257"
+      },
+      "hot_score": 1.35,
+      "tags": [
+        "Programming",
+        "AI",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "title_zh": "大型元分析梳理哪些措施能减少犯罪和暴力",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 19:47 PT",
+      "image_url": "https://bsos.umd.edu/sites/bsos.umd.edu/files/2022-12/white-logo.png",
+      "summary_en": "A meta-review of 169 systematic reviews identified 11 strategies with strong evidence of reducing crime, violence, or both, while punishment alone generally performs poorly. The study covered interventions published from 1990 through 2023, classified them into 58 categories, and evaluated them using a new evidence-grading system called GEAR.",
+      "summary_zh": "一项汇总 169 篇系统综述的元分析发现，有 11 类策略拥有减少犯罪、暴力或两者的强有力证据，而单靠惩罚通常效果不佳。研究涵盖 1990 至 2023 年发表的干预措施，将其分为 58 类，并用名为 GEAR 的新证据分级体系进行评估。",
+      "hn": {
+        "id": 51070087,
+        "type": "story",
+        "by": "gmays",
+        "score": 155,
+        "descendants": 248,
+        "time": 1798343272,
+        "comments_url": "https://news.ycombinator.com/item?id=51070087"
+      },
+      "hot_score": 1.28,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "title_zh": "Dither：用于创意编程的编程语言",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 19:57 PT",
+      "image_url": null,
+      "summary_en": "Dither is a programming language designed for creative coding.",
+      "summary_zh": "Dither 是一门面向创意编程的编程语言。",
+      "hn": {
+        "id": 51070142,
+        "type": "story",
+        "by": "droidjj",
+        "score": 146,
+        "descendants": 35,
+        "time": 1798343854,
+        "comments_url": "https://news.ycombinator.com/item?id=51070142"
+      },
+      "hot_score": 1.23,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "title_zh": "生物学的苦涩教训",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 06:51 PT",
+      "image_url": null,
+      "summary_en": "“The Bitter Lesson of Biology” is an essay about biology and the lessons it offers for understanding intelligence and technological progress.",
+      "summary_zh": "《生物学的苦涩教训》是一篇探讨生物学，以及生物学对理解智能和技术进步所带来启示的文章。",
+      "hn": {
+        "id": 51061657,
+        "type": "story",
+        "by": "JohnHammersley",
+        "score": 442,
+        "descendants": 439,
+        "time": 1798296699,
+        "comments_url": "https://news.ycombinator.com/item?id=51061657"
+      },
+      "tags": [
+        "Programming",
+        "Science"
+      ],
+      "hot_score": 1.15
+    },
+    {
+      "title_en": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "title_zh": "完整的 Birch–Swinnerton-Dyer 猜想",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 02:10 PT",
+      "image_url": "https://opengraph.githubassets.com/9d705725a9c2983785ba832fe6be6ebbe098ba3ef1594ac36da15082f64ff8b7/openai/math",
+      "summary_en": "The cited preprint states that the Birch–Swinnerton-Dyer leading-coefficient formula holds for every elliptic curve over the rational numbers. It illustrates the claim using a rank-two curve of conductor 389 and two twists whose ranks are zero and one, recovering L''(E,1)/2 from a quotient’s central value and twist coefficients.",
+      "summary_zh": "所引预印本声称，Birch–Swinnerton-Dyer 猜想中的首项系数公式对所有有理数域上的椭圆曲线都成立。文中以导子为 389 的秩二曲线及其两个秩分别为零和一的扭曲为例，通过一个商在中心点的函数值和扭曲系数恢复 L''(E,1)/2。",
+      "hn": {
+        "id": 51072320,
+        "type": "story",
+        "by": "bananaflag",
+        "score": 47,
+        "descendants": 13,
+        "time": 1798366221,
+        "comments_url": "https://news.ycombinator.com/item?id=51072320"
+      },
+      "hot_score": 1.11,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "title_zh": "Rust 的 LLM 政策不起作用",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 06:29 PT",
+      "image_url": "https://ht.ltdk.xyz/thumb/face/dk/lw.svg",
+      "summary_en": "The author argues that Rust’s safety guarantees make code that appears correct more likely to be correct, but do not solve the fundamental problems of LLM-generated programming. Safe Rust can hide many dangerous details, while unsafe Rust requires developers to understand subtle rules and provides no such protection.",
+      "summary_zh": "作者认为，Rust 的安全保证能让“看起来正确”的代码更可能真正正确，但并不能解决 LLM 生成代码的根本问题。安全 Rust 可以隐藏许多危险细节，而 unsafe Rust 则要求开发者理解大量微妙规则，也不再提供同样的保护。",
+      "hn": {
+        "id": 51074176,
+        "type": "story",
+        "by": "sinnsro",
+        "score": 11,
+        "descendants": 5,
+        "time": 1798381792,
+        "comments_url": "https://news.ycombinator.com/item?id=51074176"
+      },
+      "hot_score": 1.0,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "State of Obsidian 2026",
+      "url": "https://obsidian.md/2026/",
+      "title_zh": "Obsidian 2026 年度报告",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 13:54 PT",
+      "image_url": "https://obsidian.md/2026/og.png?v=6b918c78",
+      "summary_en": "Obsidian's survey describes how 3,785 people use the application, covering plugins, sync, AI, and collaboration. Respondents submitted 272,344 data points in October. The interactive presentation lets visitors answer questions and follow the survey respondent whose answers most closely match their own.",
+      "summary_zh": "Obsidian 的调查介绍了 3,785 名用户如何使用这款应用，涵盖插件、同步、AI 和协作等方面。受访者在 10 月提交了 272,344 个数据点。交互式页面允许访客回答问题，并跟随一名回答最接近自己的调查受访者。",
+      "hn": {
+        "id": 51067212,
+        "type": "story",
+        "by": "kepano",
+        "score": 216,
+        "descendants": 131,
+        "time": 1798322094,
+        "comments_url": "https://news.ycombinator.com/item?id=51067212"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.96
+    },
+    {
+      "title_en": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "title_zh": "Stryker：什么是变异测试？",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 22:47 PT",
+      "image_url": "https://stryker-mutator.io/images/strykerman.png",
+      "summary_en": "Mutation testing automatically changes production code and runs the unit tests against each changed version, known as a mutant. A mutant is killed when tests fail and survives when they pass; the percentage killed indicates how effectively the test suite detects changes.",
+      "summary_zh": "变异测试会自动修改生产代码，并针对每个修改版本（称为变异体）运行单元测试。测试失败时变异体被“杀死”，测试通过时则“存活”；被杀死变异体的比例反映测试套件检测变化的能力。",
+      "hn": {
+        "id": 51071138,
+        "type": "story",
+        "by": "doodlesdev",
+        "score": 74,
+        "descendants": 45,
+        "time": 1798354064,
+        "comments_url": "https://news.ycombinator.com/item?id=51071138"
+      },
+      "hot_score": 0.93,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "title_zh": "英特尔 GPU D270：为不断演进的 AI 模型准备软件",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 20:46 PT",
+      "image_url": "https://www.intel.com/content/dam/www/central-libraries/us/en/images/2022-05/adobestock-318017950.jpeg",
+      "summary_en": "Intel describes the GPU D270 as targeting rapid model enablement, strong inference performance, and an open software ecosystem. The accompanying software stack is intended to support new generative and agentic AI architectures through adaptable tooling and open-source components.",
+      "summary_zh": "英特尔将 GPU D270 定位为支持快速适配模型、强大推理性能和开放软件生态的产品。其软件栈旨在通过可适应的工具和开源组件，支持不断出现的新型生成式和智能体 AI 架构。",
+      "hn": {
+        "id": 51070459,
+        "type": "story",
+        "by": "peter_d_sherman",
+        "score": 97,
+        "descendants": 51,
+        "time": 1798346760,
+        "comments_url": "https://news.ycombinator.com/item?id=51070459"
+      },
+      "hot_score": 0.91,
+      "tags": [
+        "Programming",
+        "AI",
+        "Open Source",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "title_zh": "WorldFlow：在表示空间中进行大规模文本生成视频",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 20:36 PT",
+      "image_url": "https://tianxingwu.github.io/pages/WorldFlow/assets/share.jpg",
+      "summary_en": "WorldFlow generates video in two complementary spaces: native V-JEPA 2.1 representations for scene structure and motion, and VAE latent space for visual detail. V-JEPA features emphasize object-level semantics, while VAE latents emphasize color and texture.",
+      "summary_zh": "WorldFlow 在两个互补空间中生成视频：使用原生 V-JEPA 2.1 表示捕捉场景结构和运动，使用 VAE 潜空间合成视觉细节。V-JEPA 特征侧重对象级语义，VAE 潜变量则侧重颜色和纹理。",
+      "hn": {
+        "id": 51070392,
+        "type": "story",
+        "by": "JDDunn9",
+        "score": 97,
+        "descendants": 10,
+        "time": 1798346206,
+        "comments_url": "https://news.ycombinator.com/item?id=51070392"
+      },
+      "hot_score": 0.89,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "title_zh": "英国盗版电台：英国盗版广播电台档案",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 12:44 PT",
+      "image_url": "https://ukpirateradio.co.uk/static/share.png",
+      "summary_en": "The archive lets visitors search 1,400 British pirate radio stations and explore them on a map. It also provides listening guides covering offshore stations, jungle, garage, and grime. Users can save tapes across devices and participate in a forum.",
+      "summary_zh": "这个档案库允许访客搜索 1,400 个英国盗版广播电台，并在地图上探索它们。网站还提供涵盖海上电台、jungle、garage 和 grime 的收听指南。用户可以跨设备保存录音，并参与论坛交流。",
+      "hn": {
+        "id": 51066416,
+        "type": "story",
+        "by": "rdmuser",
+        "score": 215,
+        "descendants": 72,
+        "time": 1798317860,
+        "comments_url": "https://news.ycombinator.com/item?id=51066416"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.87
+    },
+    {
+      "title_en": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "title_zh": "Qwen3-32B 的缓冲区溢出检测已经很完善了吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 13:18 PT",
+      "image_url": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+      "summary_en": "The author examines how code-security concepts are represented inside models such as Qwen3-32B. The investigation focuses on whether buffer-overflow knowledge is localized in individual neurons or distributed across many neurons. Buffer overflow is used as the test case because it involves copying memory into a buffer that is too small. The work is motivated by the growing use of AI in security research.",
+      "summary_zh": "作者研究 Qwen3-32B 等模型如何表示代码安全概念。重点是考察缓冲区溢出知识究竟集中在单个神经元中，还是分散在大量神经元之间。之所以选择缓冲区溢出，是因为它涉及将内存复制到容量不足的缓冲区中，属于最经典的漏洞类型之一。这项研究受到 AI 日益用于安全分析这一趋势的推动。",
+      "hn": {
+        "id": 51066798,
+        "type": "story",
+        "by": "dguard",
+        "score": 188,
+        "descendants": 43,
+        "time": 1798319908,
+        "comments_url": "https://news.ycombinator.com/item?id=51066798"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Security"
+      ],
+      "hot_score": 0.79
+    },
+    {
+      "title_en": "C/C++: Faster Than Light Compiler",
+      "url": "https://rysana.com/ftlc",
+      "title_zh": "C/C++：超光速编译器",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 12:23 PT",
+      "image_url": "https://rysana.com/og?title=FTLC&description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+      "summary_en": "FTLC is a C and C++ compiler targeting x86-64, ARM64, and WebAssembly on Linux, macOS, and Windows. It claims faster production builds, stronger optimization, and smaller binaries than GCC. Its stated benchmarks show programs running 1.21 times faster and binaries being 1.74 times smaller than GCC's.",
+      "summary_zh": "FTLC 是一款面向 C 和 C++ 的编译器，支持 Linux、macOS 和 Windows 上的 x86-64、ARM64 及 WebAssembly。它声称相比 GCC 能提供更快的生产构建、更好的优化和更小的二进制文件。其公布的基准结果显示，程序运行速度提高到 GCC 的 1.21 倍，生成的二进制文件缩小至 1.74 分之一。",
+      "hn": {
+        "id": 51066178,
+        "type": "story",
+        "by": "magoghm",
+        "score": 191,
+        "descendants": 163,
+        "time": 1798316600,
+        "comments_url": "https://news.ycombinator.com/item?id=51066178"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.75
+    },
+    {
+      "title_en": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "title_zh": "Proxmox VE 漏洞允许容器控制台用户在主机上以 root 执行命令",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 09:35 PT",
+      "image_url": "https://cdn.prod.website-files.com/673b71f0790aabf30bd30bf8/6b2cefd792fabb0f07da7750_6b2ceed6546054dde6a84bef_cve-2026-157312-cover.png",
+      "summary_en": "Proxmox released spiceterm 3.4.3 and vncterm 1.9.3 to fix five vulnerabilities in the programs powering Proxmox VE's SPICE and noVNC consoles. CVE-2026-157312 is an integer overflow in spiceterm that can let a user with console access to one container corrupt host memory and execute commands as root. The flaw was reproduced on Proxmox VE 9.3 hosts, while the researcher has not published an exploit; testing confirmed that the fix stops the memory corruption but did not attempt code execution.",
+      "summary_zh": "Proxmox 发布了 spiceterm 3.4.3 和 vncterm 1.9.3，修复 Proxmox VE 的 SPICE 和 noVNC 控制台组件中的五个漏洞。CVE-2026-157312 是 spiceterm 中的整数溢出漏洞，拥有单个容器控制台访问权限的用户可借此破坏主机内存，并以 root 身份执行命令。该漏洞已在 Proxmox VE 9.3 主机上复现，但研究人员尚未公开利用代码；测试确认补丁能阻止内存破坏，但没有尝试执行代码。",
+      "hn": {
+        "id": 51063954,
+        "type": "story",
+        "by": "acossta",
+        "score": 211,
+        "descendants": 89,
+        "time": 1798306531,
+        "comments_url": "https://news.ycombinator.com/item?id=51063954"
+      },
+      "tags": [
+        "Programming",
+        "Security"
+      ],
+      "hot_score": 0.66
+    },
+    {
+      "title_en": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "title_zh": "离线 2026 年 IRS Schedule C 银行 CSV 分类器",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 18:28 PT",
+      "image_url": "https://opengraph.githubassets.com/3439787adfccab7434203a6a9d86afaa2155084019385cdfa935f09501726824/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "summary_en": "This free Python script sorts US bank, card, PayPal, or Stripe CSV exports into 2026 IRS Schedule C categories and flags uncertain rows for review. A companion spreadsheet supports up to 2,500 rows, includes 67 editable keyword rules, and provides Schedule C and monthly summaries.",
+      "summary_zh": "这个免费的 Python 脚本可将美国银行、信用卡、PayPal 或 Stripe 导出的 CSV 按 2026 年 IRS Schedule C 类别归类，并标记不确定的行供复核。配套电子表格支持最多 2500 行，包含 67 条可编辑关键词规则，并提供 Schedule C 汇总和月度明细。",
+      "hn": {
+        "id": 51069516,
+        "type": "story",
+        "by": "fivebuckshop",
+        "score": 73,
+        "descendants": 15,
+        "time": 1798338527,
+        "comments_url": "https://news.ycombinator.com/item?id=51069516"
+      },
+      "hot_score": 0.51,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "title_zh": "用于清除放射性金属的药片在首次人体试验中耐受性良好",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 16:31 PT",
+      "image_url": null,
+      "summary_en": "A pill designed to remove radioactive metals was well tolerated in its first human trial. The title does not provide details about the participants, the specific metals, or the treatment's effectiveness.",
+      "summary_zh": "一种旨在清除放射性金属的药片在首次人体试验中表现出良好的耐受性。现有信息没有说明参与者、具体针对的金属种类或治疗效果。",
+      "hn": {
+        "id": 51055663,
+        "type": "story",
+        "by": "geox",
+        "score": 349,
+        "descendants": 83,
+        "time": 1798245097,
+        "comments_url": "https://news.ycombinator.com/item?id=51055663"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.42
+    },
+    {
+      "title_en": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "title_zh": "在亚里士多德教授亚历山大大帝的学校发现卵石马赛克",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 22:07 PT",
+      "image_url": "https://archaeologymag.com/wp-content/uploads/pebble-mosaic-school-mieza-1.webp",
+      "summary_en": "Archaeologists at Mieza in Greece uncovered a 150-square-meter pebble mosaic. The site is identified as the school where Aristotle taught Alexander the Great. The discovery adds a substantial architectural find to the remains associated with that school.",
+      "summary_zh": "希腊迈扎的考古学家发现了一幅面积 150 平方米的卵石马赛克。该地点被认为是亚里士多德教授亚历山大大帝的学校所在地。这一发现为与该学校相关的遗址增添了一项规模可观的建筑遗存。",
+      "hn": {
+        "id": 51057952,
+        "type": "story",
+        "by": "geox",
+        "score": 259,
+        "descendants": 82,
+        "time": 1798265268,
+        "comments_url": "https://news.ycombinator.com/item?id=51057952"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.41
+    },
+    {
+      "title_en": "OSMates, Parallels Alternative for macOS",
+      "url": "https://osmates.com/",
+      "title_zh": "OSMates：macOS 的 Parallels 替代方案",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 23:54 PT",
+      "image_url": "https://osmates.com/og/home.png",
+      "summary_en": "OSMates is a free, open-source tool for running Windows 11, Linux, and macOS virtual machines on a Mac. Virtual machines can be used in a window, from Terminal and CI, or through an agent, and the setup claims to sign Windows in about 20 minutes after providing an ISO.",
+      "summary_zh": "OSMates 是一款免费开源工具，可在 Mac 上运行 Windows 11、Linux 和 macOS 虚拟机。虚拟机可以通过窗口、终端、CI 或代理使用；提供 ISO 后，安装流程声称大约 20 分钟即可进入 Windows。",
+      "hn": {
+        "id": 51071534,
+        "type": "story",
+        "by": "aquir",
+        "score": 25,
+        "descendants": 1,
+        "time": 1798358058,
+        "comments_url": "https://news.ycombinator.com/item?id=51071534"
+      },
+      "hot_score": 0.37,
+      "tags": [
+        "Programming",
+        "Open Source"
+      ]
+    },
+    {
+      "title_en": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "title_zh": "Roughly Here：仅凭网络延迟定位你所在的大致位置",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 12:55 PT",
+      "image_url": "https://roughlyhere.com/og.png?v=2",
+      "summary_en": "Roughly Here estimates a user's approximate location from ping times and the speed of light in fiber. It does not use GPS or IP lookup. The project presents the result through an interactive 3D globe showing undersea cables and network latency.",
+      "summary_zh": "Roughly Here 根据 ping 时间和光纤中的光速估算用户的大致位置。它不使用 GPS 或 IP 查询。项目通过一个交互式 3D 地球展示结果，以及海底电缆和网络延迟。",
+      "hn": {
+        "id": 51053815,
+        "type": "story",
+        "by": "theanonymousone",
+        "score": 342,
+        "descendants": 146,
+        "time": 1798232143,
+        "comments_url": "https://news.ycombinator.com/item?id=51053815"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.36
+    },
+    {
+      "title_en": "London's facial recognition cameras blur the lines between security and privacy",
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "title_zh": "伦敦的人脸识别摄像头模糊了安全与隐私的界线",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 03:10 PT",
+      "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/img-2645.jpg?c=16x9&q=w_800,c_fill",
+      "summary_en": "Police are deploying controversial facial-recognition technology in London's West End shortly before Christmas. The deployment takes place amid ordinary winter shopping activity. The supplied report does not provide further details about the system or its results.",
+      "summary_zh": "圣诞节前夕，警方正在伦敦西区部署有争议的人脸识别技术。部署发生在普通的冬季购物活动期间。现有信息没有提供有关该系统或其结果的更多细节。",
+      "hn": {
+        "id": 51059804,
+        "type": "story",
+        "by": "cisc",
+        "score": 175,
+        "descendants": 196,
+        "time": 1798283431,
+        "comments_url": "https://news.ycombinator.com/item?id=51059804"
+      },
+      "tags": [
+        "Programming",
+        "Security",
+        "Privacy"
+      ],
+      "hot_score": 0.36
+    },
+    {
+      "title_en": "The Art of the Holzhausen",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "title_zh": "Holzhausen 的艺术",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 15:19 PT",
+      "image_url": "https://compote.slate.com/images/b3189313-5bf1-451c-b537-6e1d3c0a444c.jpeg?crop=1560%2C1040%2Cx0%2Cy0&width=1560",
+      "summary_en": "The author describes making a Scandinavian-style woodpile after acquiring a wood-burning stove. The piece contrasts woodstoves with fireplaces, noting that cast-iron stoves absorb and radiate heat into a room instead of sending most of it up the chimney. The project turns the practical task of stacking firewood into a personal craft.",
+      "summary_zh": "作者在拥有燃木炉后，开始尝试搭建斯堪的纳维亚风格的木柴堆。文章将燃木炉与壁炉进行对比，指出铸铁炉会吸收热量并向室内辐射，而不是让大部分热量随烟囱散失。这个项目把堆放木柴这一实用工作变成了一种个人手艺。",
+      "hn": {
+        "id": 51068052,
+        "type": "story",
+        "by": "flannery",
+        "score": 64,
+        "descendants": 15,
+        "time": 1798327196,
+        "comments_url": "https://news.ycombinator.com/item?id=51068052"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.32
+    },
+    {
+      "title_en": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "title_zh": "Skymetal 项目：逐步将 Bazel 从 Java 移植到 Rust",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 11:02 PT",
+      "image_url": "https://opengraph.githubassets.com/180802a20f194066daf6e00701b29c2c08c67f16828d7eb67526f42eae1e9ef9/bazelbuild/bazel/issues/32824",
+      "summary_en": "Project Skymetal proposes incrementally porting Bazel from Java and the JVM to Rust. The proposal cites per-object heap overhead, pointer-heavy graphs, large transient allocations, garbage-collection costs, and JVM startup and JIT latency as problems for large monorepos. Early prototypes target more than 50% lower peak process RSS and more than 25% lower CPU and wall-clock time on builds that mostly use the remote cache.",
+      "summary_zh": "Skymetal 项目提议将 Bazel 从 Java 和 JVM 逐步移植到 Rust。提案指出，大型单体仓库受到对象堆开销、指针密集型对象图、巨量临时分配、垃圾回收成本以及 JVM 启动和 JIT 延迟的影响。早期原型的目标是在大多数操作命中远程缓存的构建中，将进程峰值 RSS 降低超过 50%，并将 CPU 时间和实际耗时降低超过 25%。",
+      "hn": {
+        "id": 51052680,
+        "type": "story",
+        "by": "ejboy",
+        "score": 193,
+        "descendants": 48,
+        "time": 1798225346,
+        "comments_url": "https://news.ycombinator.com/item?id=51052680"
+      },
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Startups"
+      ],
+      "hot_score": 0.19
+    },
+    {
+      "title_en": "How BART (Balanced Routing Tables) works",
+      "url": "https://gaissmai.github.io/bart/",
+      "title_zh": "BART（平衡路由表）的工作原理",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 08:00 PT",
+      "image_url": null,
+      "summary_en": "BART is a Go package for IP routing tables that stores millions of CIDR prefixes and finds the most specific prefix for an IP address in 10–40 nanoseconds. It balances speed and memory usage, targeting roughly 19–29 bytes per IPv4 prefix rather than maximizing raw lookup speed.",
+      "summary_zh": "BART 是一个用于 IP 路由表的 Go 软件包，可存储数百万个 CIDR 前缀，并在 10–40 纳秒内为 IP 地址找到最具体的匹配前缀。它在速度与内存之间取平衡，目标是每个 IPv4 前缀约占 19–29 字节，而不是追求极限查询速度。",
+      "hn": {
+        "id": 51062572,
+        "type": "story",
+        "by": "todsacerdoti",
+        "score": 55,
+        "descendants": 27,
+        "time": 1798300824,
+        "comments_url": "https://news.ycombinator.com/item?id=51062572"
+      },
+      "hot_score": 0.15,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "title_zh": "我花了 4 天尝试伪造人类鼠标操作",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 02:27 PT",
+      "image_url": "https://sylvestre.dev/og.png",
+      "summary_en": "A developer trying to automate a website found that the site blocked the automation even when the browser, page, and button were unchanged. The only apparent difference was who controlled the mouse, prompting an investigation into human-like mouse movement and the information browsers expose about it.",
+      "summary_zh": "一名开发者尝试自动操作网站时发现，即使浏览器、页面和按钮都不变，网站仍会拦截自动化操作。表面上唯一的差异在于鼠标由谁控制，这促使他研究人类式鼠标移动，以及浏览器会暴露哪些相关信息。",
+      "hn": {
+        "id": 51035710,
+        "type": "story",
+        "by": "kugurerdem",
+        "score": 174,
+        "descendants": 52,
+        "time": 1798108041,
+        "comments_url": "https://news.ycombinator.com/item?id=51035710"
+      },
+      "hot_score": 0.07,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "We Built the Saturn V",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+      "title_zh": "我们造出了土星五号",
+      "is_new": true,
+      "created_display": "Created: Dec 23, 2026 / 18:53 PT",
+      "image_url": "https://th-thumbnailer.cdn-si-edu.com/W7UaXB6h4RrRPY8k1ZYAoLcDpo0=/fit-in/1600x0/filters:focal(1638x2756:1639x2757)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/08/62/0862a808-d3dc-446f-96e4-f950e7496571/09d_on2017_opener_saturnv3s71-17620_orig_live.jpg",
+      "summary_en": "The Saturn V was built around five F-1 engines in the first stage, which were described as the most powerful rocket engines ever built. The rocket grew from a late-1950s U.S. military requirement for a booster capable of launching large satellites. After President Kennedy's 1961 lunar-landing goal, Wernher von Braun's team in Huntsville led a large engineering and manufacturing effort to realize the design.",
+      "summary_zh": "土星五号的第一级采用五台 F-1 发动机，这些发动机被称为迄今制造过的最强大火箭发动机。该火箭源于美国在 20 世纪 50 年代末提出的一项军事需求：建造能够发射大型卫星的助推器。肯尼迪总统在 1961 年提出登月目标后，沃纳·冯·布劳恩领导的亨茨维尔团队组织大规模工程和制造力量，最终实现了这一设计。",
+      "hn": {
+        "id": 51032454,
+        "type": "story",
+        "by": "johnnyballgame",
+        "score": 187,
+        "descendants": 63,
+        "time": 1798080785,
+        "comments_url": "https://news.ycombinator.com/item?id=51032454"
+      },
+      "tags": [
+        "Programming",
+        "Space"
+      ],
+      "hot_score": 0.06
+    },
+    {
+      "title_en": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "title_zh": "在 1988 年的游戏机上运行神经网络、流体和 splat[视频]",
+      "is_new": true,
+      "created_display": "Created: Dec 26, 2026 / 08:54 PT",
+      "image_url": null,
+      "summary_en": "The video demonstrates neural networks, fluid simulations, and splat-based graphics running on a 1988 game console.",
+      "summary_zh": "这段视频展示了在一台 1988 年的游戏机上运行神经网络、流体模拟和基于 splat 的图形效果。",
+      "hn": {
+        "id": 51063422,
+        "type": "story",
+        "by": "msephton",
+        "score": 16,
+        "descendants": 3,
+        "time": 1798304075,
+        "comments_url": "https://news.ycombinator.com/item?id=51063422"
+      },
+      "hot_score": 0.05,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "title_zh": "你无法强迫人们修复问题：采访 Colin Percival",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 01:07 PT",
+      "image_url": "https://www.saasmag.com/wp-content/uploads/2026/12/29-colin-percival-tarsnap-headshot.png",
+      "summary_en": "An interview with Tarsnap founder Colin Percival covers where a security researcher’s duty ends, the deterioration of coordinated disclosure, and why every new feature creates security liability. The discussion also addresses the relationship between security work and responsible software development.",
+      "summary_zh": "对 Tarsnap 创始人 Colin Percival 的采访涉及安全研究人员的责任边界、协调披露为何变得更糟，以及为什么每项新功能都会带来安全责任。访谈也讨论了安全工作与负责任软件开发之间的关系。",
+      "hn": {
+        "id": 51035138,
+        "type": "story",
+        "by": "luu",
+        "score": 117,
+        "descendants": 41,
+        "time": 1798103247,
+        "comments_url": "https://news.ycombinator.com/item?id=51035138"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Revisiting Windows NT circa April 1991",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "title_zh": "重访 1991 年 4 月左右的 Windows NT",
+      "is_new": true,
+      "created_display": "Created: Dec 23, 2026 / 21:09 PT",
+      "image_url": "https://www.pcjs.org/blog/images/Square-Reversi.png",
+      "summary_en": "In April 1991, a Microsoft team demonstrated a 16-bit Windows application running on an MIPS-based Windows NT system. The author ported an existing x86 emulator and the WOW binaries to MIPS, then preserved the demonstration on three floppy disks, with Reversi as the showcased application.",
+      "summary_zh": "1991 年 4 月，微软一个团队在基于 MIPS 的 Windows NT 系统上演示了运行 16 位 Windows 应用。作者将已有的 x86 模拟器和 WOW 二进制文件移植到 MIPS，并把这次演示保存到三张软盘中，展示的应用是 Reversi。",
+      "hn": {
+        "id": 51033495,
+        "type": "story",
+        "by": "wewewedxfgdf",
+        "score": 93,
+        "descendants": 37,
+        "time": 1798088977,
+        "comments_url": "https://news.ycombinator.com/item?id=51033495"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "title_zh": "“我造了一枚像人眼一样工作的相机镜头”[视频]",
+      "is_new": true,
+      "created_display": "Created: Dec 23, 2026 / 06:53 PT",
+      "image_url": null,
+      "summary_en": "The video presents a camera lens designed to work like the human eye.",
+      "summary_zh": "这段视频展示了一枚旨在像人眼一样工作的相机镜头。",
+      "hn": {
+        "id": 51023882,
+        "type": "story",
+        "by": "NordStreamYacht",
+        "score": 73,
+        "descendants": 5,
+        "time": 1798037585,
+        "comments_url": "https://news.ycombinator.com/item?id=51023882"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Kioxia develops firmware-based SSD recovery for radiation errors in orbit",
+      "url": "https://www.eetasia.com/kioxia-receives-grant-to-develop-self-recovering-ssd-technology-for-low-earth-orbit/",
+      "title_zh": "铠侠开发基于固件的 SSD 轨道辐射错误恢复技术",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 04:03 PT",
+      "image_url": null,
+      "summary_en": "Kioxia is developing firmware-based recovery for SSD errors caused by radiation in orbit.",
+      "summary_zh": "铠侠正在开发一种基于固件的恢复技术，用于处理轨道环境中的辐射导致的 SSD 错误。",
+      "hn": {
+        "id": 51036435,
+        "type": "story",
+        "by": "giuliomagnifico",
+        "score": 48,
+        "descendants": 8,
+        "time": 1798113797,
+        "comments_url": "https://news.ycombinator.com/item?id=51036435"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming",
+        "Space"
+      ]
+    },
+    {
+      "title_en": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "title_zh": "Tailremote：小到能装进软盘的 WebRTC 桌面串流工具",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 04:27 PT",
+      "image_url": "https://opengraph.githubassets.com/8eb0ea7855e21a3f6dbeb1cf727e94aa2a968cba663de3c2848dc673e4431a9a/LewisOrton/tailremote",
+      "summary_en": "Tailremote is a native remote-desktop application with a 0.5 MB host for macOS, Windows, and Linux. It targets very low latency over Tailscale or LAN and also offers native clients for iPad, Android, desktop systems, and Steam Deck.",
+      "summary_zh": "Tailremote 是一款原生远程桌面应用，macOS、Windows 和 Linux 主机端大小为 0.5 MB。它通过 Tailscale 或局域网提供超低延迟连接，并提供 iPad、Android、桌面系统和 Steam Deck 原生客户端。",
+      "hn": {
+        "id": 51036693,
+        "type": "story",
+        "by": "gigatexal",
+        "score": 32,
+        "descendants": 8,
+        "time": 1798115274,
+        "comments_url": "https://news.ycombinator.com/item?id=51036693"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "ClassicTraffic – traffic camera timelapses from across the United States",
+      "url": "https://classictraffic.fyi/",
+      "title_zh": "ClassicTraffic：来自美国各地的交通摄像头延时视频",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 16:23 PT",
+      "image_url": "https://classictraffic.fyi/og.png",
+      "summary_en": "ClassicTraffic provides a live map of recent traffic-camera clips posted by bots across all 50 US states.",
+      "summary_zh": "ClassicTraffic 提供一张实时地图，展示由机器人发布的美国 50 个州各地最新交通摄像头片段。",
+      "hn": {
+        "id": 51044613,
+        "type": "story",
+        "by": "classictraffic",
+        "score": 22,
+        "descendants": 0,
+        "time": 1798158232,
+        "comments_url": "https://news.ycombinator.com/item?id=51044613"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Experimental Rust verifier for the SHRINCS signature scheme",
+      "url": "https://github.com/yuvadm/shrincs",
+      "title_zh": "SHRINCS 签名方案的实验性 Rust 验证器",
+      "is_new": true,
+      "created_display": "Created: Dec 23, 2026 / 10:42 PT",
+      "image_url": "https://opengraph.githubassets.com/c63a047c646f0e4f9c47ff9bed2c6206ccc83561bb44aae371961a6283f63b3b/yuvadm/shrincs",
+      "summary_en": "This experimental Rust implementation verifies the draft SHRINCS signature scheme and supports key generation, stateful FXMSS and stateless SLH-DSA signing, public-key extraction, and verification. It is no-std, requires no allocator, and forbids unsafe, but lacks CSPRNG sampling, persistent state management, side-channel hardening, and secure erasure of secret intermediates, so it is not production-ready.",
+      "summary_zh": "这个实验性 Rust 实现用于验证 SHRINCS 签名方案草案，支持密钥生成、有状态 FXMSS 和无状态 SLH-DSA 签名、公钥提取及验证。它采用 no-std、无需分配器并禁止 unsafe，但不提供 CSPRNG 采样、持久状态管理或侧信道防护，也不会擦除栈中的秘密中间数据，因此不适合生产环境。",
+      "hn": {
+        "id": 51027089,
+        "type": "story",
+        "by": "znano",
+        "score": 22,
+        "descendants": 1,
+        "time": 1798051378,
+        "comments_url": "https://news.ycombinator.com/item?id=51027089"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Unraveling the Iridescence of Bird Feathers",
+      "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "title_zh": "揭开鸟类羽毛虹彩的奥秘",
+      "is_new": true,
+      "created_display": "Created: Dec 23, 2026 / 23:08 PT",
+      "image_url": "https://www.fau.eu/.within.website/x/cmd/anubis/static/img/pensive.webp?cacheBuster=v1.28.2",
+      "summary_en": "The target page could not be loaded because it presented a browser challenge requiring a proof-of-work calculation. No reliable scientific details about the study are available.",
+      "summary_zh": "目标页面因显示需要浏览器完成工作量证明计算的验证而无法加载。目前没有可可靠确认的研究细节。",
+      "hn": {
+        "id": 51034370,
+        "type": "story",
+        "by": "1659447091",
+        "score": 19,
+        "descendants": 1,
+        "time": 1798096097,
+        "comments_url": "https://news.ycombinator.com/item?id=51034370"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "Science",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "Verified optimization for Doppio, a Lean proof checker",
+      "url": "https://leanprover.github.io/doppio/",
+      "title_zh": "为 Doppio Lean 证明检查器提供可验证优化",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 23:53 PT",
+      "image_url": null,
+      "summary_en": "Doppio addresses the problem of verifying that an AI-optimized program still behaves as callers expect. Passing tests may miss untested inputs, and an agent can produce another optimization before human review is complete; verified optimization is intended to provide stronger assurance.",
+      "summary_zh": "Doppio 旨在解决验证 AI 优化程序是否仍按调用方预期运行的问题。即使所有测试通过，也可能遗漏未覆盖的输入，而代码代理可能在人工审查完成前再次生成优化版本；可验证优化试图提供更强的保证。",
+      "hn": {
+        "id": 51047217,
+        "type": "story",
+        "by": "matt_d",
+        "score": 17,
+        "descendants": 1,
+        "time": 1798185193,
+        "comments_url": "https://news.ycombinator.com/item?id=51047217"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "How Does the P-85 EPiano2 Bark?",
+      "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+      "title_zh": "Yamaha P-85 电钢琴的“咆哮声”是怎么来的？",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 04:00 PT",
+      "image_url": "https://www.jefftk.com/p85-bark-harmonics-C4-big.png",
+      "summary_en": "An analysis of the Yamaha P-85’s Rhodes-style voice identifies four velocity layers: pure, bright, growl, and bark. Each note uses a short attack and a looped sustain, while the growl and bark mainly result from stronger harmonics as the recorded piano tine vibrates more intensely.",
+      "summary_zh": "对 Yamaha P-85 Rhodes 风格音色的分析识别出四个力度层：pure、bright、growl 和 bark。每个音符都使用短促起音和循环延音，而 growl 与 bark 主要来自更强的泛音，这是因为录音所用钢琴的音叉片振动得更为剧烈。",
+      "hn": {
+        "id": 51036405,
+        "type": "story",
+        "by": "surprisetalk",
+        "score": 8,
+        "descendants": 0,
+        "time": 1798113617,
+        "comments_url": "https://news.ycombinator.com/item?id=51036405"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Programming"
+      ]
+    }
+  ]
+}

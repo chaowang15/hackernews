@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:06:58 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:05:46 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -20,46 +20,6 @@
 &lt;p&gt;&lt;em&gt;一段通过 Claude 分享的对话围绕 AI 助手拒绝提供某个分词器展开。相关助手是 Anthropic 的 Claude。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2895 · 💬 801 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999227&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-50999227&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
-      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50965083</guid>
-      <dc:creator>fauigerzigerk</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 14:06:24 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;The claim is that Anthropic is becoming one of the greatest threats to scientific freedom.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该说法认为，Anthropic 正逐渐成为科学自由最大的威胁之一。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2864 · 💬 941 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50965083&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50965083&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50966598</guid>
-      <dc:creator>grej</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 16:14:51 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;MITNC-1.0 grants broad MIT-style permissions to most users, including rights to copy, modify, distribute, and sell the covered work. It explicitly excludes Anthropic, its affiliates, personnel, crawlers, training and evaluation pipelines, products, and internal research models from those rights. The license also reserves text-and-data-mining rights.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;MITNC-1.0 向大多数用户授予宽泛的 MIT 风格权限，包括复制、修改、分发和销售相关作品。许可证明确将 Anthropic、其关联方、代表其行事的人员、爬虫、训练与评估管线、产品及内部研究模型排除在这些权利之外。许可证还保留了文本与数据挖掘权利。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2082 · 💬 504 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50966598&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50966598&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Own Your Phone</title>
-      <link>https://www.ownyourphone.org/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50925154</guid>
-      <dc:creator>todsacerdoti</dc:creator>
-      <pubDate>Wed, 16 Dec 2026 19:58:25 +0000</pubDate>
-      <category>Programming</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;The Own Your Phone initiative argues that banking, public-service, and identity apps are excluding phones running non-factory systems. It calls for unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or loss of warranty. The proposal is aimed at giving users more control over how their phones can be modified and used.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Own Your Phone 计划指出，银行、公共服务和身份认证应用正在排斥运行非出厂系统的手机。该计划呼吁所有硬件都支持无条件解锁和重新锁定引导加载程序，并允许使用自定义密钥，且无需厂商许可或放弃保修。其目标是让用户更好地控制手机的修改和使用方式。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2027 · 💬 563 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50925154&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50925154&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Open-source AI backers are organizing for a Washington fight</title>
@@ -77,18 +37,16 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51027595&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51027595&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-      <link>https://news.ycombinator.com/item?id=50968353</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968353</guid>
-      <dc:creator>f6v</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 18:29:30 +0000</pubDate>
+      <title>Tell HN: Everyone is building something and no one is using anything</title>
+      <link>https://news.ycombinator.com/item?id=51061881</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51061881</guid>
+      <dc:creator>thelamer</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 15:10:46 +0000</pubDate>
       <category>Programming</category>
-      <category>AI</category>
-      <category>Science</category>
-      <description>&lt;p&gt;A biomedical researcher says Claude Opus 5.5 began refusing code related to human blood-cell analysis after working well for about two months. The model flagged sessions involving deep-learning work on healthy-donor data and even rejected research for a generic bioinformatics grant proposal. The researcher says another model, Fable 5.2, continued to work at the time of writing.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名生物医学研究人员称，Claude Opus 5.5 在正常工作约两个月后，开始拒绝处理与人体血细胞分析有关的代码。模型将基于健康捐献者数据的深度学习工作标记为受限内容，甚至拒绝协助研究一份通用生物信息学工具的资助申请。该研究人员表示，截至发文时，另一款模型 Fable 5.2 仍能正常工作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1832 · 💬 543 · Programming · AI · Science&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968353&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968353&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;The discussion argues that software currently faces a serious supply-and-demand imbalance: many substantial projects are released every day, but few people install or use them. It attributes this partly to members of niche communities spending their time building competing projects rather than adopting existing ones. The post also suggests that projects need clearer direction and coordination to turn this excess output into useful results.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这场讨论认为，当前软件领域存在严重的供需失衡：每天都有大量扎实的项目发布，却很少有人安装或使用它们。文章认为，部分原因是各个小众社区的成员都在忙于开发彼此竞争的项目，而不是采用已有成果。文章还认为，项目需要更明确的方向和协调，才能将过剩的产出转化为有用的结果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1749 · 💬 1265 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51061881&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51061881&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Claude won't finish an XSS audit on my own website without “Defense Access”</title>
@@ -196,18 +154,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51046440&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51046440&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anna's Archive Torrent Swarm Triage</title>
-      <link>https://project-elyx.github.io/ATor/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50955002</guid>
-      <dc:creator>rendx</dc:creator>
-      <pubDate>Fri, 18 Dec 2026 18:06:01 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;The project maintains a JSON list of critical torrents from Anna's Archive. Contributors can refresh the data by cloning the repository, running `python3 scrape_swarm.py`, and submitting a pull request. Available storage determines which torrents are selected.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该项目维护一份 Anna's Archive 关键种子的 JSON 列表。贡献者可以克隆仓库、运行 `python3 scrape_swarm.py` 刷新数据，然后提交拉取请求。可提供的存储空间将决定最终选择哪些种子。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1483 · 💬 391 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50955002&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50955002&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Shellvetica</title>
       <link>https://eieio.games/shellvetica/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51025885</guid>
@@ -255,18 +201,6 @@
 &lt;p&gt;&lt;em&gt;一名使用 Anthropic Max 订阅一年的开发者表示，近期的安全护栏变化降低了其对 Claude Code 编写安全代码的信任。该用户询问其他人转用了哪些智能体编程工具，以及采用订阅制还是按 token 付费、使用什么 harness。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1368 · 💬 544 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002896&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51002896&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tell HN: Everyone is building something and no one is using anything</title>
-      <link>https://news.ycombinator.com/item?id=51061881</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51061881</guid>
-      <dc:creator>thelamer</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 15:10:46 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;The discussion argues that software currently faces a serious supply-and-demand imbalance: many substantial projects are released every day, but few people install or use them. It attributes this partly to members of niche communities spending their time building competing projects rather than adopting existing ones. The post also suggests that projects need clearer direction and coordination to turn this excess output into useful results.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这场讨论认为，当前软件领域存在严重的供需失衡：每天都有大量扎实的项目发布，却很少有人安装或使用它们。文章认为，部分原因是各个小众社区的成员都在忙于开发彼此竞争的项目，而不是采用已有成果。文章还认为，项目需要更明确的方向和协调，才能将过剩的产出转化为有用的结果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1325 · 💬 959 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51061881&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51061881&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Not a great way for paying back what you learned from others</title>
@@ -367,6 +301,20 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51000839&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51000839&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
+      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51062875</guid>
+      <dc:creator>ksec</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Hardware</category>
+      <description>&lt;p&gt;Open-weight models with fewer than 40 billion parameters match frontier capabilities an average of 11.2 months later on the Epoch Capabilities Index. The researchers confirmed that the three highest-scoring models could run coding-agent tasks on a 48GB MacBook Pro without an API connection. The gap varies by benchmark: smaller open models are closer in agentic coding and STEM reasoning but farther behind in offline world knowledge. This trend is making advanced local AI workflows increasingly practical on consumer hardware.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;在 Epoch Capabilities Index 上，参数量少于 400 亿的开放权重模型平均在 11.2 个月后追上前沿模型的能力。研究人员确认，得分最高的三个模型可以在 48GB 内存的 MacBook Pro 上运行编码代理任务，而无需连接 API。不同基准的差距差异很大：小型开放模型在代理式编程和 STEM 推理方面更接近前沿模型，但在离线世界知识方面落后更多。这一趋势正让先进的本地 AI 工作流越来越能在消费级硬件上运行。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1121 · 💬 440 · Programming · AI · Hardware&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51062875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51062875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
       <link>https://news.ycombinator.com/item?id=51008888</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51008888</guid>
@@ -390,19 +338,6 @@
 &lt;p&gt;&lt;em&gt;荷兰法院已下令 Meta 停止在荷兰销售其智能眼镜。该裁决涉及这款眼镜在荷兰的销售。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 981 · 💬 1134 · Programming · Legal&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036098&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51036098&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Don't pay Claude API rates</title>
-      <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50971112</guid>
-      <dc:creator>lukasschwab</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 22:47:07 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The author argues that Anthropic’s Claude API is too expensive for the results it delivers. After using Claude models for applications and benchmarking, the author found the price-performance ratio uncompetitive. They ultimately removed Claude from their analysis.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者认为，Anthropic 的 Claude API 相对于其提供的效果而言价格过高。作者将 Claude 模型用于应用开发和基准测试后，认为其性价比缺乏竞争力。最终，作者把 Claude 从自己的分析中移除了。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 960 · 💬 433 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50971112&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50971112&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>End of an Era</title>
@@ -547,18 +482,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51048937&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51048937&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
-      <link>https://news.ycombinator.com/item?id=50968901</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50968901</guid>
-      <dc:creator>neya</dc:creator>
-      <pubDate>Sat, 19 Dec 2026 19:18:21 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A LinkedIn user says service-request notifications prompted them to buy a Premium subscription so they could contact potential clients. Immediately after subscribing, the request list disappeared, even though the notifications had arrived only minutes earlier. The user says LinkedIn then showed no requests, leading them to accuse the platform of using misleading requests to sell Premium.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 LinkedIn 用户称，服务请求通知促使其购买高级会员，以便联系潜在客户。订阅后仅几分钟，服务请求列表便消失了，尽管这些通知刚刚到达。该用户表示，LinkedIn 随后显示没有任何请求，因此指责平台利用误导性请求销售高级会员。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 818 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50968901&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/20/top_stories_12202026#story-50968901&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
       <link>https://news.ycombinator.com/item?id=51016411</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51016411</guid>
@@ -570,20 +493,6 @@
 &lt;p&gt;&lt;em&gt;Cloudflare 的页面存档显示，12 月 8 日页面曾称公司不会自行训练大语言模型，客户无需担心数据被用于训练。12 月 15 日的下一份存档中，这句话已被删除。这一变化引发了 Cloudflare 是否开始用客户数据训练模型的疑问。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 813 · 💬 106 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51016411&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51016411&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
-      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51062875</guid>
-      <dc:creator>ksec</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 16:19:19 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;Open-weight models with fewer than 40 billion parameters match frontier capabilities an average of 11.2 months later on the Epoch Capabilities Index. The researchers confirmed that the three highest-scoring models could run coding-agent tasks on a 48GB MacBook Pro without an API connection. The gap varies by benchmark: smaller open models are closer in agentic coding and STEM reasoning but farther behind in offline world knowledge. This trend is making advanced local AI workflows increasingly practical on consumer hardware.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;在 Epoch Capabilities Index 上，参数量少于 400 亿的开放权重模型平均在 11.2 个月后追上前沿模型的能力。研究人员确认，得分最高的三个模型可以在 48GB 内存的 MacBook Pro 上运行编码代理任务，而无需连接 API。不同基准的差距差异很大：小型开放模型在代理式编程和 STEM 推理方面更接近前沿模型，但在离线世界知识方面落后更多。这一趋势正让先进的本地 AI 工作流越来越能在消费级硬件上运行。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 793 · 💬 332 · Programming · AI · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51062875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51062875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Linux on Apple Silicon M1-M6</title>
@@ -657,6 +566,93 @@
 &lt;p&gt;&lt;em&gt;Anthropic 发布了 Claude Sonnet 5.6 和 Claude Opus 5.6，定价与前代相同，但能力似乎有大幅提升。订阅用户在节日期间还可获得临时加倍的使用额度和一次免费重置。Anthropic 对模型用途施加的新限制，给这次发布蒙上了阴影。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 702 · 💬 111 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999634&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999634&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Opus 5.6 blocks any research in number theory and algebraic geometry</title>
+      <link>https://twitter.com/littmath/status/2135122318204526837</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999499</guid>
+      <dc:creator>yearoftherabbit</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 23:59:00 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The item claims that Opus 5.6 blocks research in number theory and algebraic geometry. No further details are available.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该条目称 Opus 5.6 阻止了数论和代数几何领域的研究。现有信息没有提供更多细节。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 702 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999499&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999499&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51030873</guid>
+      <dc:creator>seizethecheese</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 23:53:32 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A playful Elo ranking of model condescension originally placed Opus 5.5 at the top. After Opus 5.6 was released, the ranking was updated and the new model scored as even more condescending. The chart compares leaderboard Elo with condescension Elo.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一项以模型“居高临下程度”为指标的趣味 Elo 排名，最初将 Opus 5.5 排在首位。Opus 5.6 发布后，作者更新了排名，结果显示新模型的居高临下程度更高。图表比较了模型的排行榜 Elo 与居高临下 Elo。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 641 · 💬 283 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51030873&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51030873&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Don't cancel your subscriptions, open-source your traces</title>
+      <link>https://www.jonat.li/writing/share-your-traces</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50997088</guid>
+      <dc:creator>davidyli</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 20:45:25 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Open Source</category>
+      <description>&lt;p&gt;The author argues that canceling an Anthropic plan has little effect, while publicly sharing coding-agent traces could help open labs close their data gap with frontier labs. The proposal follows outrage over Anthropic blocking use of its models to pretrain new large language models, which led some people to cancel their plans. Sharing traces is presented as a more useful response.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者认为，取消 Anthropic 订阅的作用有限，而公开分享编码智能体的运行轨迹，可能帮助开源实验室缩小与前沿实验室之间的数据差距。这一倡议源于 Anthropic 禁止使用其模型预训练新大语言模型所引发的争议，并已有一些人因此取消订阅。文章将分享轨迹视为更有用的回应方式。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 639 · 💬 138 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50997088&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50997088&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Found a backdoor on my NixOS laptop</title>
+      <link>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050196</guid>
+      <dc:creator>aendruk</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 14:59:10 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A NixOS user found a 12 MB Go binary named `nix-update`, along with a systemd service and timer, in their home directory. The files were not managed by home-manager and were not symlinks. Preliminary reverse engineering identified the binary as a heavily customized, obfuscated build of ligolo-ng, a reverse-tunneling and pivoting tool.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名 NixOS 用户在主目录中发现了一个名为 `nix-update` 的 12 MB Go 二进制文件，以及对应的 systemd 服务和定时器。这些文件并非由 home-manager 管理，也不是符号链接。初步逆向分析显示，该二进制文件是经过深度定制和混淆的 ligolo-ng 构建版本；ligolo-ng 是一种反向隧道和内网跳转工具。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 627 · 💬 510 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51050196&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51050196&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 requires data retention by default</title>
+      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51009951</guid>
+      <dc:creator>borisjabes</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 17:21:32 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Anthropic says there are no data-retention changes for Claude Free, Pro, Max, or Ultra plans, including Claude Code. Opus 5.6 is available with Zero Data Retention for enterprise customers using the Claude Platform or connected cloud platforms. The update therefore concerns business use rather than consumer plans.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anthropic 表示，Claude Free、Pro、Max 和 Ultra 方案（包括 Claude Code）没有数据留存方面的变化。企业客户通过 Claude Platform 或有合作关系的云平台使用 Opus 5.6 时，可获得零数据留存选项。因此，这项更新针对的是企业使用，而非消费者方案。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 625 · 💬 267 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51009951&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51009951&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: What fiction books have you been reading in 2026?</title>
+      <link>https://news.ycombinator.com/item?id=51053147</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51053147</guid>
+      <dc:creator>floweronthehill</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 19:53:20 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The discussion asks hackers to share the fiction novels they have been reading in 2026, contrasting with book threads that focus mostly on nonfiction. The author mentions reading Dickens's A Tale of Two Cities, Don Winslow's Cartel trilogy, Stendhal's The Red and the Black, and abandoning Joyce's Ulysses after a third attempt. The thread welcomes classics, recent novels, literary fiction, thrillers, and lighter reading.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这场讨论邀请黑客分享自己在 2026 年阅读的小说，以区别于主要聚焦非虚构作品的读书帖。发帖人提到读过狄更斯的《双城记》、唐·温斯洛的《毒枭三部曲》和司汤达的《红与黑》，并在第三次尝试后放弃了乔伊斯的《尤利西斯》。讨论欢迎经典作品、当代小说、严肃文学、惊悚小说以及轻松读物。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 614 · 💬 899 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51053147&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51053147&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>There's currently no reason to use Fable 5.2 or Opus 5.5</title>
+      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50994244</guid>
+      <dc:creator>seizethecheese</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 18:04:34 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The author evaluates models using quality, cost per task, and time per task. On the Agent Duel leaderboard, Fable 5.2 and Opus 5.5 are reportedly dominated by other models on all three measures. The comparison excludes models that are fully dominated.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者从质量、单任务成本和单任务耗时三个维度评估模型。据 Agent Duel 排行榜，Fable 5.2 和 Opus 5.5 在这三项指标上都被其他模型全面压制。该比较排除了所有完全被支配的模型。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 607 · 💬 327 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50994244&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/21/top_stories_12212026#story-50994244&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
