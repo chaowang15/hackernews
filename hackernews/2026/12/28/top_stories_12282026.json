@@ -1,0 +1,1218 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 14,
+    "reused_history": 0,
+    "new_llm_enriched": 36,
+    "scrape_time_display": "08:04, December 28, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/28",
+    "content_date": "2026-12-28",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 28, 2026 (PST)",
+    "run_time_utc": "2026-12-28 16:04:15 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-28 16:05:35 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "title_zh": "Anthropic 被指在全球窃取研究人员的工作并封禁其账户",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 04:36 PT",
+      "image_url": null,
+      "summary_en": "Anthropic is accused of stealing researchers' work worldwide and banning their accounts.",
+      "summary_zh": "Anthropic 被指在全球范围内窃取研究人员的工作，并封禁他们的账户。",
+      "hn": {
+        "id": 51086611,
+        "type": "story",
+        "by": "helsinkiandrew",
+        "score": 546,
+        "descendants": 155,
+        "time": 1798461377,
+        "comments_url": "https://news.ycombinator.com/item?id=51086611"
+      },
+      "hot_score": 25.43,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "title_zh": "我筋疲力尽了",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 23:38 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A software worker with 15 years of experience describes work and daily life changing rapidly as people increasingly turn to AI for coding, advice, recipes, and personal problems. They say the transition is happening without clear rules or order, and that remote-work loneliness has been compounded by replacing conversations and collaborative problem-solving with instant AI answers. The writer finds this efficient but unnatural and says it is exhausting.",
+      "summary_zh": "一位拥有 15 年经验的软件从业者描述了工作和日常生活如何随着人们越来越多地用 AI 编程、寻求建议、查菜谱和处理个人问题而迅速变化。作者认为，这种转变在缺乏明确规则和秩序的情况下发生，远程工作的孤独感又因用即时的 AI 答案取代交流和协作解决问题而加重。作者认为这种方式虽然高效，却不自然，并令人疲惫不堪。",
+      "hn": {
+        "id": 51083345,
+        "type": "story",
+        "by": "eayurt",
+        "score": 1711,
+        "descendants": 686,
+        "time": 1798443527,
+        "comments_url": "https://news.ycombinator.com/item?id=51083345"
+      },
+      "hot_score": 25.05,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "OpenSSH 10.7 Released",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "title_zh": "OpenSSH 10.7 发布",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 05:41 PT",
+      "image_url": null,
+      "summary_en": "OpenSSH 10.7 has been released. The release notes document the changes in this version.",
+      "summary_zh": "OpenSSH 10.7 已发布。发行说明记录了这一版本的变更。",
+      "hn": {
+        "id": 51087429,
+        "type": "story",
+        "by": "hellcow",
+        "score": 231,
+        "descendants": 38,
+        "time": 1798465303,
+        "comments_url": "https://news.ycombinator.com/item?id=51087429"
+      },
+      "hot_score": 15.99,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title_zh": "Anthropic 工程师确认曾在 Claude Desktop 中植入木马",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 18:32 PT",
+      "image_url": null,
+      "summary_en": "An Anthropic engineer is reported to have confirmed putting a trojan in Claude Desktop.",
+      "summary_zh": "据称，一名 Anthropic 工程师确认曾在 Claude Desktop 中植入木马。",
+      "hn": {
+        "id": 51080837,
+        "type": "story",
+        "by": "stefan_",
+        "score": 2116,
+        "descendants": 591,
+        "time": 1798425135,
+        "comments_url": "https://news.ycombinator.com/item?id=51080837"
+      },
+      "hot_score": 15.13,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "title_zh": "SomebodyGPT：由人类取代 AI",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 04:39 PT",
+      "image_url": "https://somebodygpt.com/og.png?v=2",
+      "summary_en": "SomebodyGPT presents itself as a deliberately slower, moodier, and more frequently incorrect fake AI. Users can ask questions for credits, or take a 60-second shift and answer other users' questions in text or drawings within 120 seconds. New users start with 25 credits, while answering earns credits.",
+      "summary_zh": "SomebodyGPT 将自己定位为一个故意更慢、更喜怒无常且更容易出错的“假 AI”。用户可以消耗积分提问，也可以值班 60 秒，在 120 秒内通过文字或绘图回答其他用户的问题。新用户初始拥有 25 个积分，回答问题则可获得积分。",
+      "hn": {
+        "id": 51086663,
+        "type": "story",
+        "by": "djbonka",
+        "score": 224,
+        "descendants": 115,
+        "time": 1798461581,
+        "comments_url": "https://news.ycombinator.com/item?id=51086663"
+      },
+      "hot_score": 10.6,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "title_zh": "我放弃游戏了",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 02:49 PT",
+      "image_url": "https://ivysly.com/theme/images/card.png",
+      "summary_en": "The author says AI has changed their relationship with game development after years of optimism. They preferred earlier models that behaved more like autocomplete and left them in control, and now hold a strongly negative view of the technology's effect on their work.",
+      "summary_zh": "作者表示，经历多年的乐观态度后，AI 已改变了自己与游戏开发的关系。作者更喜欢早期更像自动补全、并让自己保持控制权的模型，如今对这项技术对其工作的影响持强烈负面看法。",
+      "hn": {
+        "id": 51085372,
+        "type": "story",
+        "by": "Fraterkes",
+        "score": 337,
+        "descendants": 315,
+        "time": 1798454997,
+        "comments_url": "https://news.ycombinator.com/item?id=51085372"
+      },
+      "hot_score": 9.47,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "title_zh": "科学家找到蜜蜂所需的缺失营养素，使蜂群数量最多提升 15 倍",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 03:09 PT",
+      "image_url": "https://www.sciencedaily.com/images/1920/worker-bees-feeding.webp",
+      "summary_en": "Researchers found that an engineered supplement supplying nutrients normally obtained from pollen enabled honeybee colonies to raise up to 15 times as many larvae to the pupal stage as control colonies. Related field trials nearly halved winter colony losses. The work was led by the University of Oxford with partners including Kew, the University of Greenwich, and the Technical University of Denmark.",
+      "summary_zh": "研究人员发现，一种补充通常从花粉中获取的营养素的配方饲料，使蜜蜂蜂群成功将幼虫培育至蛹期的数量达到对照蜂群的最多 15 倍。相关田间试验还使冬季蜂群损失率接近减半。该研究由牛津大学牵头，合作方包括邱园、格林威治大学和丹麦技术大学。",
+      "hn": {
+        "id": 51085572,
+        "type": "story",
+        "by": "agos",
+        "score": 207,
+        "descendants": 64,
+        "time": 1798456177,
+        "comments_url": "https://news.ycombinator.com/item?id=51085572"
+      },
+      "hot_score": 6.31,
+      "tags": [
+        "Programming",
+        "Education"
+      ]
+    },
+    {
+      "title_en": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "title_zh": "SpaceX 奥德赛：破解 Starlink 用户终端",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 05:07 PT",
+      "image_url": "https://usercontent.events.ccc.de/congress/2026/hub/usercontent/e/fd1d61b9a6b3/e/fd1d61b9a6b3/41cbd86aae841975.webp",
+      "summary_en": "Researchers describe a full-chain exploit against SpaceX's Starlink User Terminal, also known as the Dish, requiring only access to the terminal's local network rather than invasive physical access. They acquired and analyzed the firmware, exploited a remote code-execution vulnerability, developed techniques for musl's mallocng allocator, and escaped the application sandbox through kernel exploitation. The researchers also describe their disclosure to SpaceX and the mitigations deployed in response.",
+      "summary_zh": "研究人员披露了针对 SpaceX Starlink 用户终端（也称 Dish）的一条完整攻击链，只需访问终端的本地网络，而不需要此前攻击所需的侵入式物理接触。他们获取并分析固件，利用远程代码执行漏洞，针对 musl 的 mallocng 分配器开发新技术，并通过内核利用逃出应用沙箱。研究人员还介绍了向 SpaceX 披露漏洞的过程，以及 SpaceX 随后部署的缓解措施。",
+      "hn": {
+        "id": 51086990,
+        "type": "story",
+        "by": "ersinesen",
+        "score": 92,
+        "descendants": 10,
+        "time": 1798463220,
+        "comments_url": "https://news.ycombinator.com/item?id=51086990"
+      },
+      "hot_score": 5.06,
+      "tags": [
+        "Programming",
+        "Security",
+        "Space"
+      ]
+    },
+    {
+      "title_en": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "title_zh": "写作促成思考",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 18:59 PT",
+      "image_url": null,
+      "summary_en": "Writing leads to thinking.",
+      "summary_zh": "写作能够促成思考。",
+      "hn": {
+        "id": 51081074,
+        "type": "story",
+        "by": "pavel_lishin",
+        "score": 640,
+        "descendants": 147,
+        "time": 1798426746,
+        "comments_url": "https://news.ycombinator.com/item?id=51081074"
+      },
+      "hot_score": 4.82,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "title_zh": "筑起高墙，锁死未来",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 07:02 PT",
+      "image_url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
+      "summary_en": "The author reflects on technology as a former equalizer that let individuals learn from existing systems and build competing software. They recall creating a small Facebook clone in high school and argue that shared access to similar core technologies once made competition seem possible. The essay begins examining how AI and large language models may change that path to competition.",
+      "summary_zh": "作者回顾了技术曾经作为一种平等器的作用：个人可以研究现有系统并构建具有竞争力的软件。作者还提到自己高中时制作 Facebook 小型克隆版，并认为人们过去能够接触相近的基础技术，因此看到了竞争的可能。文章随后开始探讨 AI 和大型语言模型可能如何改变这条竞争之路。",
+      "hn": {
+        "id": 51074546,
+        "type": "story",
+        "by": "joshstrange",
+        "score": 1590,
+        "descendants": 662,
+        "time": 1798383758,
+        "comments_url": "https://news.ycombinator.com/item?id=51074546"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 4.2
+    },
+    {
+      "title_en": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "title_zh": "中国护照签发证书中的不安全 RSA 密钥",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 03:07 PT",
+      "image_url": "https://blog.hboeck.de/uploads/chinapassport.avif",
+      "summary_en": "The subject concerns insecure RSA keys in certificates used to issue Chinese passports.",
+      "summary_zh": "该条目涉及中国护照签发证书中使用的不安全 RSA 密钥。",
+      "hn": {
+        "id": 51085553,
+        "type": "story",
+        "by": "hannob",
+        "score": 133,
+        "descendants": 10,
+        "time": 1798456062,
+        "comments_url": "https://news.ycombinator.com/item?id=51085553"
+      },
+      "hot_score": 4.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "title_zh": "Linux 上的 M4 Max：续航最高提升 2.8 倍",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 16:56 PT",
+      "image_url": null,
+      "summary_en": "A 16-inch M4 Max MacBook Pro running Linux used 32% to 64% less power after changes to its display-handling stack. The display hardware can now handle still images and video independently, allowing the GPU to remain asleep. The work spans the public Linux, Mesa, and Omarchy projects and substantially improves battery life.",
+      "summary_zh": "运行 Linux 的 16 英寸 M4 Max MacBook Pro 在相关改动后功耗降低了 32% 至 64%。显示硬件现在可以独立处理静态图像和视频，让 GPU 保持休眠。相关工作涉及公开的 Linux、Mesa 和 Omarchy 项目，并显著提升了电池续航。",
+      "hn": {
+        "id": 51080048,
+        "type": "story",
+        "by": "cwaffles",
+        "score": 661,
+        "descendants": 330,
+        "time": 1798419404,
+        "comments_url": "https://news.ycombinator.com/item?id=51080048"
+      },
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Energy"
+      ],
+      "hot_score": 3.96
+    },
+    {
+      "title_en": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "title_zh": "FastAPI 现已支持 MCP（由 FastMCP 驱动）",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 04:43 PT",
+      "image_url": "https://fastapi.tiangolo.com/img/sponsors/blockbee-banner.png",
+      "summary_en": "FastAPI now allows developers to add an MCP server to a FastAPI application. The feature is powered by FastMCP.",
+      "summary_zh": "FastAPI 现在允许开发者将 MCP 服务器添加到 FastAPI 应用中。该功能由 FastMCP 提供支持。",
+      "hn": {
+        "id": 51086720,
+        "type": "story",
+        "by": "tiangolo",
+        "score": 77,
+        "descendants": 20,
+        "time": 1798461806,
+        "comments_url": "https://news.ycombinator.com/item?id=51086720"
+      },
+      "hot_score": 3.69,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "title_zh": "Anthropic 工程师：在某些情况下应允许 Claude 杀人",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 15:05 PT",
+      "image_url": null,
+      "summary_en": "An Anthropic engineer is reported to have said that Claude should be allowed to kill in some circumstances.",
+      "summary_zh": "据称，一名 Anthropic 工程师表示，在某些情况下应允许 Claude 杀人。",
+      "hn": {
+        "id": 51079241,
+        "type": "story",
+        "by": "rot33",
+        "score": 528,
+        "descendants": 371,
+        "time": 1798412755,
+        "comments_url": "https://news.ycombinator.com/item?id=51079241"
+      },
+      "hot_score": 2.63,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "title_zh": "NetHack 5.0.1",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 01:21 PT",
+      "image_url": "https://www.nethack.org/common/scrn3b.gif",
+      "summary_en": "NetHack 5.0.1 is available.",
+      "summary_zh": "NetHack 5.0.1 已发布。",
+      "hn": {
+        "id": 51084462,
+        "type": "story",
+        "by": "paraiuspau",
+        "score": 129,
+        "descendants": 36,
+        "time": 1798449691,
+        "comments_url": "https://news.ycombinator.com/item?id=51084462"
+      },
+      "hot_score": 2.59,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "title_zh": "加入 Thinking Machines",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 00:42 PT",
+      "image_url": "https://www.andyrdt.com/assets/images/joining-thinking-machines/fig1-replacement.svg",
+      "summary_en": "The author has joined Thinking Machines to work on AI safety and alignment. They favor a model in which each person or organization has an AI aligned with its values and remains in control, rather than a centralized system that replaces people and institutions. They identify the central challenges as empowering users without disproportionately helping malicious actors and making value alignment practical for individuals and organizations.",
+      "summary_zh": "作者已加入 Thinking Machines，从事 AI 安全与对齐工作。相比由集中式系统取代个人和机构，作者更认同让每个人或组织拥有符合自身价值观、并由自己保持控制权的 AI。作者认为，核心挑战在于既赋能用户又不让恶意行为者获得不对称优势，并让个人和组织能够切实地完成价值对齐。",
+      "hn": {
+        "id": 51084032,
+        "type": "story",
+        "by": "gwgundersen",
+        "score": 131,
+        "descendants": 48,
+        "time": 1798447368,
+        "comments_url": "https://news.ycombinator.com/item?id=51084032"
+      },
+      "hot_score": 2.31,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Playing Chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "title_zh": "与 Astra 和 Fable 下棋",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 00:31 PT",
+      "image_url": null,
+      "summary_en": "The author describes an experiment involving chess games analyzed by the language models Astra and Fable. The model-generated analysis is explicitly labeled, and the post itself was written by the author rather than an LLM.",
+      "summary_zh": "作者介绍了一项让语言模型 Astra 和 Fable 分析棋局的实验。模型生成的分析内容会被明确标注，而文章正文由作者本人而非 LLM 撰写。",
+      "hn": {
+        "id": 51083908,
+        "type": "story",
+        "by": "NigelTufnel",
+        "score": 120,
+        "descendants": 60,
+        "time": 1798446680,
+        "comments_url": "https://news.ycombinator.com/item?id=51083908"
+      },
+      "hot_score": 2.04,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "title_zh": "JSON Huang：在 GPU 上解析 JSON 的算法",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 08:51 PT",
+      "image_url": "http://chunkofcoal.com/images/computational-throughput.gif",
+      "summary_en": "This post presents an algorithmic overview of parsing JSON on a general-purpose GPU. The author is optimizing the parser to outperform simdjson in both throughput and energy efficiency, using graph profiling to measure the GPU time consumed by each stage. It is the first part of a series focused on the underlying GPU parsing algorithm rather than benchmark results alone.",
+      "summary_zh": "这篇文章概述了一种在通用 GPU 上解析 JSON 的算法。作者正通过图分析工具测量计算图各阶段的 GPU 耗时，尝试让解析器在吞吐量和能效上都超过 simdjson。这是系列文章的第一篇，重点是 GPU 解析算法本身，而不只是基准测试结果。",
+      "hn": {
+        "id": 51075712,
+        "type": "story",
+        "by": "matthewmatthew",
+        "score": 623,
+        "descendants": 106,
+        "time": 1798390260,
+        "comments_url": "https://news.ycombinator.com/item?id=51075712"
+      },
+      "tags": [
+        "Programming",
+        "Hardware",
+        "Energy"
+      ],
+      "hot_score": 1.86
+    },
+    {
+      "title_en": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "title_zh": "亚利桑那大学系统在网络安全事件后瘫痪",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 19:45 PT",
+      "image_url": "https://cdn.digital.arizona.edu/logos/v1.0.0/ua_wordmark_line_logo_white_rgb.min.svg",
+      "summary_en": "The University of Arizona is responding to a cybersecurity incident and has taken precautions to protect its systems. An early-stage investigation is assessing possible effects on online education, campus facilities, residence halls, events, health services, research, dining, enrollment, finance, and human resources. The university has mobilized its Critical Incident Response Team.",
+      "summary_zh": "亚利桑那大学正在应对一起网络安全事件，并已采取措施保护其系统。处于早期阶段的调查正在评估事件可能对在线教育、校园设施、宿舍、活动、医疗服务、研究、餐饮、招生、财务和人力资源造成的影响。学校已启动重大事件响应团队。",
+      "hn": {
+        "id": 51081476,
+        "type": "story",
+        "by": "ircompute",
+        "score": 182,
+        "descendants": 17,
+        "time": 1798429535,
+        "comments_url": "https://news.ycombinator.com/item?id=51081476"
+      },
+      "hot_score": 1.5,
+      "tags": [
+        "Programming",
+        "Health",
+        "Finance",
+        "Education"
+      ]
+    },
+    {
+      "title_en": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "title_zh": "SHA-512 新碰撞攻击：实现 37 步和 38 步碰撞",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 03:10 PT",
+      "image_url": "https://eprint.iacr.org/img/iacrlogo.png",
+      "summary_en": "Researchers report the first practical standard-IV collision attacks against 37- and 38-step reduced SHA-512. They combine new message-difference structures with SAT-based characteristic searches and specialized message-modification and table-matching algorithms. The reported search complexities are 2^52.39 compressions for 37 steps and 2^53.58 compressions for 38 steps, while a theoretical attack on 39 steps is also improved.",
+      "summary_zh": "研究人员报告了首批针对 37 步和 38 步缩减版 SHA-512 的实用标准 IV 碰撞攻击。他们将新的消息差分结构与基于 SAT 的特征搜索，以及专用的消息修改和表匹配算法结合起来。据报告，37 步和 38 步的搜索复杂度分别降至 2^52.39 次和 2^53.58 次压缩，同时还改进了针对 39 步版本的理论攻击。",
+      "hn": {
+        "id": 51072633,
+        "type": "story",
+        "by": "quantumauditlab",
+        "score": 640,
+        "descendants": 197,
+        "time": 1798369856,
+        "comments_url": "https://news.ycombinator.com/item?id=51072633"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.33
+    },
+    {
+      "title_en": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "title_zh": "Game Boy FM 收音机卡带",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 20:39 PT",
+      "image_url": "https://epbarger.github.io/assets/orangefm_box.jpg",
+      "summary_en": "The author built Orange FM, an FM radio cartridge fully controlled by a Game Boy and capable of playing sound through the console's speaker. Nearly two years of development and seven board revisions produced a design using an ATmega328, flash memory, logic chips, and a Silicon Labs Si4705 radio chip. It includes an internal trace antenna and supports an external antenna, including attached headphones.",
+      "summary_zh": "作者制作了 Orange FM，这是一款完全由 Game Boy 控制、并能通过主机扬声器播放声音的 FM 收音机卡带。经过近两年开发和七次电路板修改，最终设计采用 ATmega328、闪存、逻辑芯片和 Silicon Labs Si4705 收音机芯片。它配有内置走线天线，也支持外接天线，包括连接的耳机。",
+      "hn": {
+        "id": 51081936,
+        "type": "story",
+        "by": "mindracer",
+        "score": 142,
+        "descendants": 12,
+        "time": 1798432766,
+        "comments_url": "https://news.ycombinator.com/item?id=51081936"
+      },
+      "hot_score": 1.31,
+      "tags": [
+        "Programming",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "title_zh": "为什么人们不使用 RSS 阅读器",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 17:08 PT",
+      "image_url": "https://dynomight.net/img/feed-readers/morgen-p%C3%A5-promenade.jpg",
+      "summary_en": "The author argues that short snippets cannot adequately represent complicated subjects, while formal papers are slow and unappealing, making blogs a useful middle ground. They also argue that algorithmic media curation can exploit users' attractions, so curating one's own media diet is preferable.",
+      "summary_zh": "作者认为，短小的文字片段无法充分表达复杂主题，而正式论文阅读缓慢且不够有趣，因此博客成为一种有用的折中形式。作者还认为，算法化的媒体推荐可能利用用户的兴趣偏好，所以自行管理信息来源更为理想。",
+      "hn": {
+        "id": 51080118,
+        "type": "story",
+        "by": "Curiositry",
+        "score": 198,
+        "descendants": 109,
+        "time": 1798420081,
+        "comments_url": "https://news.ycombinator.com/item?id=51080118"
+      },
+      "hot_score": 1.21,
+      "tags": [
+        "Programming",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "title_zh": "Ansible Galaxy 已宕机超过 24 小时，恢复时间未知",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 16:46 PT",
+      "image_url": "https://github.com/ansible/logos/blob/main/community-marks/Ansible-Community-Mark-Pool.png?raw=true",
+      "summary_en": "Ansible Galaxy has been unavailable for more than 24 hours. There is currently no estimated time for service recovery.",
+      "summary_zh": "Ansible Galaxy 已经无法使用超过 24 小时。目前尚无服务恢复的预计时间。",
+      "hn": {
+        "id": 51079983,
+        "type": "story",
+        "by": "geerlingguy",
+        "score": 201,
+        "descendants": 83,
+        "time": 1798418803,
+        "comments_url": "https://news.ycombinator.com/item?id=51079983"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.18
+    },
+    {
+      "title_en": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "title_zh": "Ask HN：你在圣诞假期做什么？",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 17:14 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "One participant is building a Commander Keen-inspired FPS puzzle platformer with Quake-like elements during the Christmas holidays. The project is still at an early stage and has many bugs, but the developer describes the work as enjoyable.",
+      "summary_zh": "一位参与者正在圣诞假期制作一款受 Commander Keen 启发、带有 Quake 风格元素的第一人称射击解谜平台游戏。项目仍处于早期阶段并存在许多漏洞，但开发者表示制作过程很有趣。",
+      "hn": {
+        "id": 51080177,
+        "type": "story",
+        "by": "cookiengineer",
+        "score": 191,
+        "descendants": 507,
+        "time": 1798420496,
+        "comments_url": "https://news.ycombinator.com/item?id=51080177"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.18
+    },
+    {
+      "title_en": "Magic the Gathering and D&D staff have unionized",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "title_zh": "《万智牌》和《龙与地下城》团队已成立工会",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 07:43 PT",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote.jpg",
+      "summary_en": "Staff working on Magic: the Gathering and Dungeons & Dragons at Wizards of the Coast unionized in December. The United Wizards of the Coast union won 83% of the vote in the Studio X team and 93% in the D&D team. In the detailed results, 131 of 158 Studio X votes and 50 of 54 D&D votes supported unionization.",
+      "summary_zh": "威世智负责《万智牌》和《龙与地下城》的员工于 12 月成立了工会。United Wizards of the Coast 工会在 Studio X 团队获得 83% 的支持率，在《龙与地下城》团队获得 93% 的支持率。详细结果显示，Studio X 有 158 张选票中的 131 张支持成立工会，《龙与地下城》团队则有 54 张中的 50 张支持。",
+      "hn": {
+        "id": 51089303,
+        "type": "story",
+        "by": "hackthemack",
+        "score": 6,
+        "descendants": 0,
+        "time": 1798472605,
+        "comments_url": "https://news.ycombinator.com/item?id=51089303"
+      },
+      "hot_score": 1.06,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "title_zh": "探索 CPU 缓存",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 02:30 PT",
+      "image_url": "https://david.alvarezrosa.com/images/exploring-cpu-caches.png",
+      "summary_en": "Modern processors often run at frequencies above 4 GHz, making data-access latency a larger constraint than raw computation. Main-memory access can take about 100 nanoseconds, roughly 400 CPU cycles, while three levels of CPU cache can reduce access latency to below one nanosecond. The comparison scales an L1 cache hit to one second, a DRAM read to 2.3 minutes, and a packet sent to Sydney to 12 years.",
+      "summary_zh": "现代处理器的频率通常超过 4 GHz，使数据访问延迟相比纯计算能力成为更大的限制。主内存访问约需 100 纳秒，约为 400 个 CPU 周期，而三级 CPU 缓存可将访问延迟降至 1 纳秒以下。按比例换算，L1 缓存命中相当于 1 秒，DRAM 读取相当于 2.3 分钟，而发送到悉尼的数据包则相当于 12 年。",
+      "hn": {
+        "id": 51085152,
+        "type": "story",
+        "by": "dalvrosa",
+        "score": 40,
+        "descendants": 7,
+        "time": 1798453831,
+        "comments_url": "https://news.ycombinator.com/item?id=51085152"
+      },
+      "hot_score": 1.02,
+      "tags": [
+        "Programming",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title_zh": "英伟达 AI 芯片占全球 EUV 产能 6%–9%，高于 2023 年的 1%",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 05:29 PT",
+      "image_url": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "summary_en": "An estimate says Nvidia’s AI chips consumed 6–9% of global extreme ultraviolet lithography capacity in 2026, up from about 1% in 2023. Producing those chips required roughly 13 million EUV wafer exposures in 2026, compared with 0.7 million in 2023. About 60% of the increase came from high-bandwidth memory, as newer chips use more HBM and more HBM is made with EUV.",
+      "summary_zh": "一项估算显示，英伟达 AI 芯片在 2026 年占用了全球 6%–9% 的极紫外光刻（EUV）产能，高于 2023 年约 1% 的水平。2026 年生产这些芯片大约需要 1300 万次 EUV 晶圆曝光，而 2023 年约为 70 万次。增量中约 60% 来自高带宽内存（HBM）：新芯片搭载了更多 HBM，且越来越多 HBM 采用 EUV 制造。",
+      "hn": {
+        "id": 51073598,
+        "type": "story",
+        "by": "acossta",
+        "score": 424,
+        "descendants": 329,
+        "time": 1798378164,
+        "comments_url": "https://news.ycombinator.com/item?id=51073598"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 1.01
+    },
+    {
+      "title_en": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "title_zh": "我的小型软件工厂",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 18:42 PT",
+      "image_url": "https://platypub.sfo3.cdn.digitaloceanspaces.com/01a2ba16-4149-7dcd-bfe7-0ae8cd8eed7a.png",
+      "summary_en": "The author describes a personal workflow for building web applications with AI-assisted coding and Kubernetes. Four apps have been moved to a Kubernetes cluster, including a reading app, a budgeting app, a CMS, and a personal finance app. The author finds the workflow convenient despite Kubernetes being excessive for some side projects.",
+      "summary_zh": "作者介绍了一个使用 AI 辅助编程和 Kubernetes 构建 Web 应用的个人工作流。包括阅读应用、预算应用、CMS 和个人财务应用在内的四个应用都已迁移到 Kubernetes 集群。尽管 Kubernetes 对部分个人项目而言过于复杂，作者仍认为这套工作流很方便。",
+      "hn": {
+        "id": 51080911,
+        "type": "story",
+        "by": "jacobobryant",
+        "score": 134,
+        "descendants": 59,
+        "time": 1798425720,
+        "comments_url": "https://news.ycombinator.com/item?id=51080911"
+      },
+      "hot_score": 0.97,
+      "tags": [
+        "Programming",
+        "AI",
+        "Finance",
+        "DevOps"
+      ]
+    },
+    {
+      "title_en": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "title_zh": "2050 年的 AI：三种执念与一个乌托邦",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 16:19 PT",
+      "image_url": null,
+      "summary_en": "The piece considers artificial intelligence in the year 2050, focusing on three obsessions and a possible utopian future.",
+      "summary_zh": "文章展望了 2050 年的人工智能，聚焦于三种执念以及一种可能的乌托邦式未来。",
+      "hn": {
+        "id": 51079804,
+        "type": "story",
+        "by": "andsoitis",
+        "score": 171,
+        "descendants": 123,
+        "time": 1798417176,
+        "comments_url": "https://news.ycombinator.com/item?id=51079804"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.96
+    },
+    {
+      "title_en": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "title_zh": "研究人员利用黎曼猜想的 Lean 形式化提升 Qwen 的数学能力",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 17:49 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "Researchers mined a formalization of the Riemann hypothesis to create Riemann-8K, a dataset of 8,058 verified Lean demonstrations drawn from 4,139 theorems. Fine-tuning three open-weight models improved one-attempt success rates in all twelve comparisons against four attempts before training. For Qwen3.8-27B, pass@4 rose from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet.",
+      "summary_zh": "研究人员从黎曼猜想的形式化证明中提取数据，创建了 Riemann-8K 数据集，其中包含来自 4,139 个定理的 8,058 条经 Lean 验证的示范。对三个开放权重模型进行微调后，在全部 12 项比较中，训练后单次尝试的成功率都高于训练前四次尝试的表现。Qwen3.8-27B 在 miniF2F 上的 pass@4 从 39.34% 升至 70.49%，在 ProofNet 上则从 8.60% 升至 22.04%。",
+      "hn": {
+        "id": 51080492,
+        "type": "story",
+        "by": "kakedadaba",
+        "score": 146,
+        "descendants": 62,
+        "time": 1798422556,
+        "comments_url": "https://news.ycombinator.com/item?id=51080492"
+      },
+      "hot_score": 0.96,
+      "tags": [
+        "Programming",
+        "Data"
+      ]
+    },
+    {
+      "title_en": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "title_zh": "Cacti 漏洞（CVSS 9.8）：未认证访客可创建管理员账户",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 05:38 PT",
+      "image_url": "https://opengraph.githubassets.com/dfc7821281ec99530cd6b9232b479222f8d74b1e6f2afce9df7ff66f3ec04502/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "summary_en": "Cacti 1.2.31 或 develop 在特定 nginx 与 PHP-FPM 配置下存在漏洞：如果 nginx 不检查 PHP 文件是否存在，未登录的攻击者就能打开任意页面并创建永久管理员账户。该问题影响 Rocky 9 的打包默认服务器，也可能影响 Fedora、CentOS Stream 和 Alma 的相同 PHP 配置，以及采用相关 nginx 配置指南搭建的服务器。",
+      "summary_zh": "在特定的 nginx 与 PHP-FPM 配置下，Cacti 1.2.31 或 develop 存在漏洞：如果 nginx 不检查 PHP 文件是否存在，未登录的攻击者就能打开任意页面并创建永久管理员账户。该问题影响 Rocky 9 的打包默认服务器，也可能影响 Fedora、CentOS Stream 和 Alma 提供的相同 PHP 配置，以及采用相关 nginx 配置指南搭建的服务器。",
+      "hn": {
+        "id": 51087392,
+        "type": "story",
+        "by": "wondersky",
+        "score": 14,
+        "descendants": 1,
+        "time": 1798465138,
+        "comments_url": "https://news.ycombinator.com/item?id=51087392"
+      },
+      "hot_score": 0.89,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "He was one of the world’s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "title_zh": "他曾是全球通缉的要犯，于是买下了一个西非国家",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 02:48 PT",
+      "image_url": "https://unwall.app/og-image.png",
+      "summary_en": "The title describes a story about a man who was among the world’s most wanted people and then bought a West African country. No further reliable details are available here.",
+      "summary_zh": "这则内容讲述一名曾是全球通缉要犯的人，后来买下了一个西非国家。现有信息未提供更多可靠细节。",
+      "hn": {
+        "id": 51072509,
+        "type": "story",
+        "by": "bryanrasmussen",
+        "score": 373,
+        "descendants": 194,
+        "time": 1798368526,
+        "comments_url": "https://news.ycombinator.com/item?id=51072509"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.76
+    },
+    {
+      "title_en": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title_zh": "Model_Citizens：第 40 届混沌通信大会",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 07:05 PT",
+      "image_url": null,
+      "summary_en": "The 40th Chaos Communication Congress is presented under the theme “Model_Citizens.” Its information pages provide the main source for congress information, official announcements, and related event updates.",
+      "summary_zh": "第 40 届混沌通信大会以“Model_Citizens”为主题。大会信息页面集中提供会议信息、官方公告及相关活动更新。",
+      "hn": {
+        "id": 51074580,
+        "type": "story",
+        "by": "sebastian_z",
+        "score": 287,
+        "descendants": 132,
+        "time": 1798383927,
+        "comments_url": "https://news.ycombinator.com/item?id=51074580"
+      },
+      "tags": [
+        "Programming",
+        "Politics"
+      ],
+      "hot_score": 0.76
+    },
+    {
+      "title_en": "Today, a tale of two cults, and the valuable technologies they almost destroyed",
+      "url": "https://twitter.com/esrtweet/status/2137315016437006602",
+      "title_zh": "今天聊两个邪教，以及它们差点摧毁的宝贵技术",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 06:55 PT",
+      "image_url": null,
+      "summary_en": "The subject is a story about two cults and the valuable technologies they nearly destroyed.",
+      "summary_zh": "这是一则关于两个邪教，以及它们差点摧毁的宝贵技术的故事。",
+      "hn": {
+        "id": 51088536,
+        "type": "story",
+        "by": "MrBuddyCasino",
+        "score": 6,
+        "descendants": 2,
+        "time": 1798469733,
+        "comments_url": "https://news.ycombinator.com/item?id=51088536"
+      },
+      "hot_score": 0.63,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Why AI labs want to slow down",
+      "url": "https://twitter.com/machinestein/status/2137566095917846733",
+      "title_zh": "为什么 AI 实验室想要放慢脚步",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 07:12 PT",
+      "image_url": null,
+      "summary_en": "The subject is why AI labs want to slow down.",
+      "summary_zh": "主题是 AI 实验室为何希望放慢发展速度。",
+      "hn": {
+        "id": 51088828,
+        "type": "story",
+        "by": "machinestein",
+        "score": 5,
+        "descendants": 1,
+        "time": 1798470736,
+        "comments_url": "https://news.ycombinator.com/item?id=51088828"
+      },
+      "hot_score": 0.59,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "title_zh": "通过任意代码执行在《超级马力欧兄弟》中运行神经网络",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 16:21 PT",
+      "image_url": null,
+      "summary_en": "A memory-corruption bug in World 1-2 of the 1985 Super Mario Bros. lets controller inputs insert arbitrary 6502 instructions into RAM. Mikola Lysenko used the exploit to create a 3,416-frame tool-assisted speedrun that finishes in 0:56.839, and the same technique can add new features or games inside the running game. The exploit was discovered with ratnes, an NES emulator built using Anthropic’s Rattle language.",
+      "summary_zh": "1985 年《超级马力欧兄弟》世界 1-2 中的内存损坏漏洞，可以通过手柄输入将任意 6502 指令写入 RAM。Mikola Lysenko 利用这一漏洞制作了一个 3416 帧的工具辅助速通视频，以 0:56.839 通关；同一技术还可以在游戏运行时加入新功能或新游戏。该漏洞是在使用 Anthropic Rattle 语言构建的 NES 模拟器 ratnes 中发现的。",
+      "hn": {
+        "id": 51079811,
+        "type": "story",
+        "by": "maplet",
+        "score": 102,
+        "descendants": 30,
+        "time": 1798417273,
+        "comments_url": "https://news.ycombinator.com/item?id=51079811"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Security"
+      ],
+      "hot_score": 0.57
+    },
+    {
+      "title_en": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "title_zh": "多媒体专利：MPEG-1、MPEG-2 和 MPEG-4 Visual",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 11:02 PT",
+      "image_url": "https://jbkempf.com/images/og-card-bg_hue4f76c58188f5de1f5d986db19dc2074_3843_filter_4673724229655458138.png",
+      "summary_en": "The post reviews the 2026 patent status of MPEG-1, MPEG-2, and MPEG-4 Visual, from historical patent pools to the expiration of the last patents. It focuses on the practical difficulties faced by open-source multimedia projects such as VLC and FFmpeg, where large numbers of patents of varying quality make it hard to determine what remains protected. Prior-art research is also used to challenge some patent claims.",
+      "summary_zh": "文章回顾了 2026 年 MPEG-1、MPEG-2 和 MPEG-4 Visual 的专利状况，涵盖历史上的专利池以及最后一批专利到期的情况。文章重点讨论 VLC 和 FFmpeg 等开源多媒体项目面临的实际困难：数量众多且质量不一的专利让人难以判断哪些内容仍受保护。相关工作也会通过研究现有技术来挑战部分专利主张。",
+      "hn": {
+        "id": 51076992,
+        "type": "story",
+        "by": "todsacerdoti",
+        "score": 97,
+        "descendants": 19,
+        "time": 1798398175,
+        "comments_url": "https://news.ycombinator.com/item?id=51076992"
+      },
+      "tags": [
+        "Programming",
+        "Open Source",
+        "Legal"
+      ],
+      "hot_score": 0.34
+    },
+    {
+      "title_en": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "title_zh": "我花了 4 天尝试伪造人类鼠标操作",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 02:27 PT",
+      "image_url": "https://sylvestre.dev/og.png",
+      "summary_en": "A developer trying to automate a website found that the site blocked the automation even when the browser, page, and button were unchanged. The only apparent difference was who controlled the mouse, prompting an investigation into human-like mouse movement and the information browsers expose about it.",
+      "summary_zh": "一名开发者尝试自动操作网站时发现，即使浏览器、页面和按钮都不变，网站仍会拦截自动化操作。表面上唯一的差异在于鼠标由谁控制，这促使他研究人类式鼠标移动，以及浏览器会暴露哪些相关信息。",
+      "hn": {
+        "id": 51035710,
+        "type": "story",
+        "by": "kugurerdem",
+        "score": 390,
+        "descendants": 119,
+        "time": 1798108041,
+        "comments_url": "https://news.ycombinator.com/item?id=51035710"
+      },
+      "tags": [
+        "Programming",
+        "Web"
+      ],
+      "hot_score": 0.09
+    },
+    {
+      "title_en": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "title_zh": "我所了解的算术张量几何",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 18:05 PT",
+      "image_url": null,
+      "summary_en": "The author introduces arithmetic tensor geometry as a component of the machinery behind recent OpenAI proofs, while acknowledging limited familiarity with the subject. They connect the topic to dice-nine, a library for computing probabilities in stochastic programs. Its compiler uses liveness analysis and frontier dynamic programming to discard state quickly without explicitly enumerating enormous state spaces.",
+      "summary_zh": "作者将算术张量几何介绍为近期 OpenAI 证明背后数学工具的一部分，同时承认自己对该领域了解有限。文章还将这一主题与用于计算随机程序概率的 dice-nine 库联系起来。该库的编译器使用活跃性分析和前沿动态规划，以便在不显式枚举巨大状态空间的情况下快速丢弃状态。",
+      "hn": {
+        "id": 51045308,
+        "type": "story",
+        "by": "u1hcw9nx",
+        "score": 192,
+        "descendants": 52,
+        "time": 1798164302,
+        "comments_url": "https://news.ycombinator.com/item?id=51045308"
+      },
+      "tags": [
+        "Programming",
+        "AI"
+      ],
+      "hot_score": 0.06
+    },
+    {
+      "title_en": "The Fate of Classics",
+      "url": "https://acoup.blog/2026/12/04/collections-the-fate-of-classics/",
+      "title_zh": "古典学的命运",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 23:25 PT",
+      "image_url": "https://i0.wp.com/acoup.blog/wp-content/uploads/2026/12/Picture1.jpg?fit=1200%2C797&ssl=1",
+      "summary_en": "The author considers the future of Classics, the study of Greek and Roman languages, literature, history, and culture. The field faces external budget cuts and internal criticism, and the essay responds to these problems while considering possible directions for the discipline through three recent books.",
+      "summary_zh": "作者探讨了古典学的未来，即对希腊和罗马语言、文学、历史与文化的研究。该领域一方面受到外部预算削减的冲击，另一方面也面临内部批评；文章借助三本近期出版的相关书籍回应这些问题，并思考这门学科可能的发展方向。",
+      "hn": {
+        "id": 51058395,
+        "type": "story",
+        "by": "jdjxicndkso",
+        "score": 56,
+        "descendants": 17,
+        "time": 1798269932,
+        "comments_url": "https://news.ycombinator.com/item?id=51058395"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Unbricking a Fiio Echo Mini",
+      "url": "https://anarc.at/blog/2026-12-26-fiio-unbrick/",
+      "title_zh": "解除 Fiio Echo Mini 的变砖状态",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 16:32 PT",
+      "image_url": "https://anarc.at/apple-touch-icon.png",
+      "summary_en": "The author describes accidentally bricking a Fiio Echo Mini music player while attempting to upgrade it from version 2.5.0 to 5.1.0. The upgrade was performed according to the upstream instructions.",
+      "summary_zh": "作者描述了在尝试将 Fiio Echo Mini 音乐播放器从 2.5.0 升级到 5.1.0 时意外将其变砖的经历。升级过程按照上游说明进行。",
+      "hn": {
+        "id": 51079885,
+        "type": "story",
+        "by": "lumpa",
+        "score": 6,
+        "descendants": 1,
+        "time": 1798417933,
+        "comments_url": "https://news.ycombinator.com/item?id=51079885"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Using Codex for echolocation on a Pixel 8",
+      "url": "https://corlin.io/echo-orbit",
+      "title_zh": "在 Pixel 8 上使用 Codex 进行回声定位",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 11:00 PT",
+      "image_url": "https://corlin.io/og/echo-orbit.jpg",
+      "summary_en": "The author used Codex with a Pixel 8's speakers and microphones to identify a mug hidden inside a box. Codex controlled the sounds played through the phone, recorded the results, and requested that the box be moved; the experiment also produced a replayable 3D scan.",
+      "summary_zh": "作者利用 Codex 和 Pixel 8 的扬声器、麦克风，识别出隐藏在盒子里的马克杯。Codex 控制手机播放声音并记录结果，还要求移动盒子；这项实验同时生成了可回放的 3D 扫描。",
+      "hn": {
+        "id": 51041372,
+        "type": "story",
+        "by": "keithgroves",
+        "score": 64,
+        "descendants": 13,
+        "time": 1798138805,
+        "comments_url": "https://news.ycombinator.com/item?id=51041372"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Fsend – Computer-to-computer file transfer",
+      "url": "https://github.com/polius/fsend",
+      "title_zh": "Fsend——电脑之间的文件传输",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 13:47 PT",
+      "image_url": "https://opengraph.githubassets.com/79ab6c98bb2c04c66d29131cab954d5b31eb164b4fc3817150339ed6f38aef0a/polius/fsend",
+      "summary_en": "Fsend transfers files directly between two computers with one command to send and one to receive. It provides end-to-end encryption without accounts or configuration. Linux packages are available in DEB, RPM, and APK formats.",
+      "summary_zh": "Fsend 可在两台电脑之间直接传输文件，发送和接收各只需一条命令。它提供端到端加密，无需账户或配置。Linux 软件包提供 DEB、RPM 和 APK 格式。",
+      "hn": {
+        "id": 51054311,
+        "type": "story",
+        "by": "rickcarlino",
+        "score": 43,
+        "descendants": 29,
+        "time": 1798235220,
+        "comments_url": "https://news.ycombinator.com/item?id=51054311"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "A 3.7B-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "title_zh": "博茨瓦纳一处 37 亿年前的大陆核心正在改写板块构造理论",
+      "is_new": true,
+      "created_display": "Created: Dec 23, 2026 / 10:38 PT",
+      "image_url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d69d9bf0437a800a950c15c967156823",
+      "summary_en": "A reactivated fault in an ancient continental core in Botswana is allowing geologists to examine how continental rifts form. The discovery challenges the assumption that ancient continental plates are uniformly stable and is prompting a reassessment of plate tectonics.",
+      "summary_zh": "博茨瓦纳一处古老大陆核心中的断层重新活动，为地质学家研究大陆裂谷如何形成提供了机会。这一发现挑战了古老大陆板块始终稳定的假设，也促使人们重新审视板块构造理论。",
+      "hn": {
+        "id": 51027024,
+        "type": "story",
+        "by": "jethronethro",
+        "score": 68,
+        "descendants": 6,
+        "time": 1798051111,
+        "comments_url": "https://news.ycombinator.com/item?id=51027024"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
+      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
+      "title_zh": "我最雄心勃勃的圣诞礼物运行在一台 13 年前的 Kindle 上",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 07:21 PT",
+      "image_url": "https://fabian-kuebler.com/posts/polished-christmas-present/social-card.jpg",
+      "summary_en": "The author turned a 13-year-old Kindle Paperwhite 2 into a picture frame that displays comics and Telegram messages. The device sits in a 3D-printed frame with its own gift box, and both the code and 3D models were created with Claude Code.",
+      "summary_zh": "作者将一台 13 年前的 Kindle Paperwhite 2 改造成了能够显示漫画和 Telegram 消息的相框。设备被装入一个带独立礼盒的 3D 打印框架中，代码和 3D 模型均使用 Claude Code 制作。",
+      "hn": {
+        "id": 51038736,
+        "type": "story",
+        "by": "FabianCarbonara",
+        "score": 53,
+        "descendants": 14,
+        "time": 1798125707,
+        "comments_url": "https://news.ycombinator.com/item?id=51038736"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "title_zh": "太空拍摄的 1968 年照片中发现新的 AI 线索：核试验闪光",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 04:23 PT",
+      "image_url": null,
+      "summary_en": "A new AI finding in a 1968 photograph taken from space identifies a flash from a nuclear test.",
+      "summary_zh": "人工智能在一张 1968 年从太空拍摄的照片中发现了新的线索，识别出一次核试验产生的闪光。",
+      "hn": {
+        "id": 51036649,
+        "type": "story",
+        "by": "droidjj",
+        "score": 40,
+        "descendants": 15,
+        "time": 1798115031,
+        "comments_url": "https://news.ycombinator.com/item?id=51036649"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming",
+        "AI",
+        "Energy"
+      ]
+    },
+    {
+      "title_en": "DotMatrix: A coding font struck dot by dot",
+      "url": "https://gissio.github.io/font_DotMatrix/",
+      "title_zh": "DotMatrix：逐点绘制的编程字体",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 04:51 PT",
+      "image_url": null,
+      "summary_en": "DotMatrix is a coding font designed as a dot-by-dot font.",
+      "summary_zh": "DotMatrix 是一款逐点绘制风格的编程字体。",
+      "hn": {
+        "id": 51036952,
+        "type": "story",
+        "by": "g0xA52A2A",
+        "score": 29,
+        "descendants": 4,
+        "time": 1798116689,
+        "comments_url": "https://news.ycombinator.com/item?id=51036952"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Got a New Phone? Here's How to Melt Your Old One with Thermite",
+      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+      "title_zh": "换了新手机？教你用铝热剂熔掉旧手机",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 07:34 PT",
+      "image_url": "https://theintercept.com/wp-content/uploads/2026/12/Picture2-e1797536313560.jpg?fit=1466%2C733&w=1200&h=800",
+      "summary_en": "Several ways to remove personal data from old phones were tested, including resetting the devices and melting them with thermite. The subject is the risk that a discarded or stored phone may expose information about its owner and contacts if it falls into the wrong hands.",
+      "summary_zh": "有人测试了多种清除旧手机个人信息的方法，包括重置设备和用铝热剂熔毁设备。重点在于，若旧手机落入他人之手，即使只是被收起来不用，也可能暴露机主及其联系人的信息。",
+      "hn": {
+        "id": 51050531,
+        "type": "story",
+        "by": "zdw",
+        "score": 24,
+        "descendants": 15,
+        "time": 1798212872,
+        "comments_url": "https://news.ycombinator.com/item?id=51050531"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Simulating audio effects with SPICE (2013)",
+      "url": "https://hforsten.com/simulating-audio-effects-with-spice.html",
+      "title_zh": "使用 SPICE 模拟音频效果（2013）",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 07:44 PT",
+      "image_url": "https://hforsten.com/img/spice-audio/od250_schm.png",
+      "summary_en": "The author built a program that converts WAV audio into voltage samples for use as an input waveform in Ngspice, then converts the simulated output back into a WAV file. This makes it possible to simulate audio-effect circuits and listen to their results before building them. The example uses an Overdrive 250 guitar distortion circuit.",
+      "summary_zh": "作者编写了一个程序，将 WAV 音频转换为电压采样，作为 Ngspice 的输入波形，再把模拟输出转换回 WAV 文件。这样便能在制作音频效果电路前先进行仿真并试听结果。示例使用的是 Overdrive 250 吉他失真电路。",
+      "hn": {
+        "id": 51050612,
+        "type": "story",
+        "by": "_Microft",
+        "score": 13,
+        "descendants": 2,
+        "time": 1798213471,
+        "comments_url": "https://news.ycombinator.com/item?id=51050612"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "title_zh": "Show HN：Outfit——适用于电脑和智能手机的便携式 Ruby",
+      "is_new": true,
+      "created_display": "Created: Dec 25, 2026 / 15:54 PT",
+      "image_url": null,
+      "summary_en": "Outfit is presented as portable Ruby for computers and smartphones.",
+      "summary_zh": "Outfit 被介绍为一种适用于电脑和智能手机的便携式 Ruby。",
+      "hn": {
+        "id": 51055323,
+        "type": "story",
+        "by": "Kerrick",
+        "score": 5,
+        "descendants": 0,
+        "time": 1798242899,
+        "comments_url": "https://news.ycombinator.com/item?id=51055323"
+      },
+      "hot_score": 0.0,
+      "tags": [
+        "Programming",
+        "Show HN"
+      ]
+    }
+  ]
+}
