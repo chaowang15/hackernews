@@ -337,3 +337,4 @@ New standalone-repository runs are appended below.
 | Time (PST) | Trigger | Mode | Duration | Total Items | New (LLM) | Reused (same-day) | Reused (cross-day) | Tokens | Cost (USD) | Note |
 |------------|---------|------|----------|------------:|----------:|------------------:|-------------------:|------:|-----------:|------|
 | 08:05:42 | manual | top | 92s | 50 | 35 | 0 | 15 | 12,809 | $0.0083 | Morning 50 |
+| 18:06:56 | manual | top | 120s | 100 | 39 | 50 | 11 | 13,927 | $0.0095 | All 100 |

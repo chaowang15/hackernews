@@ -809,3 +809,8 @@ New standalone-repository usage is appended below.
 | 08:05:31 | gpt-5.6-luna | llm_batch | 7,048 | 0 | 5,761 | 12,809 | $0.008323 | enrich 35 items, attempt 1 |
 | **Subtotal** | **1 calls** | — | **7,048** | **0** | **5,761** | **12,809** | **$0.008323** | Scrape batch |
 
+| Time | Model | Caller | Input | Cached | Output | Total | Cost (USD) | Note |
+|------|-------|--------|------:|-------:|-------:|------:|-----------:|------|
+| 18:06:45 | gpt-5.6-luna | llm_batch | 7,224 | 0 | 6,703 | 13,927 | $0.009488 | enrich 39 items, attempt 1 |
+| **Subtotal** | **1 calls** | — | **7,224** | **0** | **6,703** | **13,927** | **$0.009488** | Scrape batch |
+
