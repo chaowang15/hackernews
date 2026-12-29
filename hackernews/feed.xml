@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 02:07:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:06:21 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -61,6 +61,19 @@
 &lt;p&gt;&lt;em&gt;一位拥有 15 年经验的软件从业者描述了工作和日常生活如何随着人们越来越多地用 AI 编程、寻求建议、查菜谱和处理个人问题而迅速变化。作者认为，这种转变在缺乏明确规则和秩序的情况下发生，远程工作的孤独感又因用即时的 AI 答案取代交流和协作解决问题而加重。作者认为这种方式虽然高效，却不自然，并令人疲惫不堪。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2003 · 💬 835 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51083345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51083345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Time to DeClaude</title>
+      <link>https://de-claude.net/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093837</guid>
+      <dc:creator>hdjY28</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The site focuses on why people are leaving Claude, including research limits, bans, and appeals, and offers information on alternatives, data export, and cancellation. Separately, Anthropic announced that Claude Pro, Max, and Ultra users can try messaging between projects. The first request requires one-time or continuing permission, and the feature can be disabled in project settings.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该网站关注用户离开 Claude 的原因，包括研究限制、封禁和申诉，并提供替代方案、数据导出和取消服务的信息。另据 Anthropic 公告，Claude Pro、Max 和 Ultra 用户可以尝试在项目之间发送消息。首次请求需要授予一次性或持续权限，也可以在项目设置中关闭该功能。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1942 · 💬 484 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093837&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51093837&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Anthropic is stealing researchers' work and banning their accounts?</title>
@@ -229,19 +242,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002896&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51002896&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Opus 5.6 and Sonnet 5.6</title>
-      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50995718</guid>
-      <dc:creator>_hmj</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 19:36:02 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The item concerns Anthropic's Opus 5.6 and Sonnet 5.6 models. The available material points to a system card but does not provide further details about the models.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该条目涉及 Anthropic 的 Opus 5.6 和 Sonnet 5.6 模型。现有材料指向一份系统卡片，但没有提供更多模型细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1285 · 💬 1383 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50995718&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50995718&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
       <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51036170</guid>
@@ -255,48 +255,6 @@
 &lt;p&gt;&lt;em&gt;英伟达 CEO 黄仁勋在周二发布的一次采访中表示，公司将成为一家前沿 AI 模型公司。他说，英伟达的前沿研究不仅涉及语言模型，也包括物理 AI、机器人、生物学和交通领域。黄仁勋还表示，在存在疑问的情况下，公司将出租芯片而不是出售芯片。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1270 · 💬 748 · Programming · AI · Science · Business&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036170&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51036170&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: Any way we could have an additional, non-AI frontpage?</title>
-      <link>https://news.ycombinator.com/item?id=51004044</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51004044</guid>
-      <dc:creator>pif</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 09:36:14 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A Hacker News user proposes an additional front page that filters out AI-related discussions. The stated goal is to restore a broader variety of topics on the site.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 Hacker News 用户提议增加一个过滤 AI 相关讨论的独立首页。其目标是让网站恢复过去更丰富的主题多样性。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1256 · 💬 553 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51004044&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51004044&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>I'm canceling my Anthropic Max subscription</title>
-      <link>https://news.ycombinator.com/item?id=51002983</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51002983</guid>
-      <dc:creator>Can_K</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 07:34:38 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Security</category>
-      <category>Science</category>
-      <category>Business</category>
-      <description>&lt;p&gt;A subscriber says they are canceling their Anthropic Max subscription. The decision follows what they describe as Anthropic’s recent restrictions on mathematics, research, biology, and security. They no longer want to contribute revenue under those conditions.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名订阅者表示将取消 Anthropic Max 订阅。其决定源于 Anthropic 最近对数学、研究、生物学和安全领域的限制。订阅者表示，在这些条件下不再愿意为 Anthropic 提供收入。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1256 · 💬 349 · Programming · AI · Security · Science · Business&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002983&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51002983&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Time to DeClaude</title>
-      <link>https://de-claude.net/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093837</guid>
-      <dc:creator>hdjY28</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The site focuses on why people are leaving Claude, including research limits, bans, and appeals, and offers information on alternatives, data export, and cancellation. Separately, Anthropic announced that Claude Pro, Max, and Ultra users can try messaging between projects. The first request requires one-time or continuing permission, and the feature can be disabled in project settings.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该网站关注用户离开 Claude 的原因，包括研究限制、封禁和申诉，并提供替代方案、数据导出和取消服务的信息。另据 Anthropic 公告，Claude Pro、Max 和 Ultra 用户可以尝试在项目之间发送消息。首次请求需要授予一次性或持续权限，也可以在项目设置中关闭该功能。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1234 · 💬 266 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093837&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51093837&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Judge bans Meta glasses in the Netherlands</title>
@@ -313,20 +271,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036197&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51036197&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>DeepSeek prices may be causing Anthropic to influence government regulations</title>
-      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000839</guid>
-      <dc:creator>0xbadcafebee</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 02:18:16 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Politics</category>
-      <description>&lt;p&gt;The source argues that DeepSeek’s low prices for open models may be weakening Anthropic’s ability to compete. It suggests this pressure could be contributing to Anthropic lobbying for “frontier” controls covering the wider AI market. The claim is presented as an argument about competitive and regulatory incentives rather than as an established finding.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;文中认为，DeepSeek 的低价开放模型可能正在削弱 Anthropic 的竞争能力。文章提出，这种压力或许促使 Anthropic 游说推动覆盖整个 AI 市场的“前沿”监管。该说法被作为对竞争和监管动机的分析提出，并非已被证实的结论。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1185 · 💬 627 · Programming · AI · Politics&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51000839&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51000839&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
       <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51062875</guid>
@@ -339,6 +283,19 @@
 &lt;p&gt;&lt;em&gt;在 Epoch Capabilities Index 上，参数量少于 400 亿的开放权重模型平均在 11.2 个月后追上前沿模型的能力。研究人员确认，得分最高的三个模型可以在 48GB 内存的 MacBook Pro 上运行编码代理任务，而无需连接 API。不同基准的差距差异很大：小型开放模型在代理式编程和 STEM 推理方面更接近前沿模型，但在离线世界知识方面落后更多。这一趋势正让先进的本地 AI 工作流越来越能在消费级硬件上运行。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1171 · 💬 465 · Programming · AI · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51062875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51062875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Check if Claude Desktop's hidden device check ran on your computer</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093851</guid>
+      <dc:creator>prototo3</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Umber-Finch-check is a tool for determining whether Claude Desktop ran its hidden device check on a computer and whether the check was installed. The project was made by Rokas, who is also developing the free daily game Nopular, scheduled to launch on January 10.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Umber-Finch-check 用于判断 Claude Desktop 是否在电脑上运行过隐藏的设备检查，以及该检查是否曾被安装。该项目由 Rokas 制作；他还在开发免费每日游戏 Nopular，计划于 1 月 10 日发布。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1079 · 💬 360 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093851&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51093851&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Upvote interesting stories on /newest</title>
@@ -378,18 +335,42 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036098&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51036098&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Upload your agent logs to accelerate open-source LLM research</title>
-      <link>https://commontraces.org/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50996047</guid>
-      <dc:creator>MonLiH</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+      <title>Removing a fraud prevention test from Claude</title>
+      <link>https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51097445</guid>
+      <dc:creator>matthieu_bl</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 01:18:53 +0000</pubDate>
       <category>Programming</category>
       <category>AI</category>
-      <category>Open Source</category>
-      <description>&lt;p&gt;Commontraces collects real coding-agent sessions from tools such as Claude Code and Codex. Contributors release the traces under CC0, allowing anyone to download and use them for free, including for training. The project aims to give open-source and open-weight labs access to real sessions that closed AI labs can obtain through their products.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Commontraces 收集 Claude Code 和 Codex 等工具产生的真实编码智能体会话。贡献者以 CC0 公共领域许可发布这些轨迹，任何人都可以免费下载并用于训练。该项目希望让开源和开放权重实验室获得真实会话数据，而这类数据目前主要被闭源 AI 实验室通过自身产品获取。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 930 · 💬 267 · Programming · AI · Open Source&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50996047&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50996047&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;Claude Desktop has removed a fraud-prevention test that affected fewer than 10% of Free, Pro, Max, and Ultra accounts. The test did not run on Team or Enterprise accounts and did not read chats, documents, or typed content. Anthropic says the test is disabled for everyone, the collected information is being deleted, and users should update to the latest desktop version to remove inactive code.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Claude Desktop 移除了此前在不足 10% 的 Free、Pro、Max 和 Ultra 账户上运行的欺诈防范测试。Team 和 Enterprise 账户未参与测试，测试也没有读取聊天记录、文档或用户输入的内容。Anthropic 表示测试已对所有用户关闭，并将删除收集的信息；用户应更新到最新版桌面应用以移除停用代码。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 970 · 💬 680 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51097445&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51097445&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Linux man-pages are no longer maintained due to lack of funding</title>
+      <link>https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093501</guid>
+      <dc:creator>LawnGnome</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 20:16:25 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Alejandro Colomar said he had maintained the Linux man-pages project for two years under a sponsorship agreement. The funding never increased, inflation reduced its value, and the number of sponsors fell from five to three, leaving total support below a reasonable level. The renewal process also takes months and leaves the continuation of the agreement uncertain.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Alejandro Colomar 表示，他在赞助协议支持下维护 Linux man-pages 项目已有两年。赞助金额从未增加，通胀削弱了其价值，赞助方数量也从五家降至三家，使总资金低于合理水平。续约过程还需要数月，并让协议能否继续变得不确定。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 955 · 💬 421 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093501&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51093501&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claymation with Three.js</title>
+      <link>https://github.com/fournarin/claymation</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51090336</guid>
+      <dc:creator>_doctor_love</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 16:52:49 +0000</pubDate>
+      <category>Programming</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Claymation is a stop-motion clay kit for Three.js that can also work with a coding agent. Users can draw scenes in a browser, describe a scene for it to become a film, and save the result. It requires no installation, uploads nothing, and works on phones, making it accessible for children as well.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Claymation 是一个面向 Three.js 的定格黏土动画工具，也能与编程代理配合使用。用户可以在浏览器中绘制场景，或描述场景并将其生成影片，还能保存结果。它无需安装、不上传内容，并支持手机使用，因此也适合儿童操作。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 939 · 💬 155 · Programming · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51090336&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51090336&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Clint Eastwood has died</title>
@@ -404,19 +385,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51017091&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51017091&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Pi Roam</title>
-      <link>https://pi.dev/roam</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50993391</guid>
-      <dc:creator>warthog</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 17:05:56 +0000</pubDate>
-      <category>Programming</category>
-      <category>Web</category>
-      <description>&lt;p&gt;Pi Roam is a shared space for building software around a user's work and personal life. It can serve as a workflow-tuned coding agent, a shared email and calendar workstation, or a place to build games with children. It runs in a browser across laptops, phones, and other devices, allowing users to resume where they left off.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Pi Roam 是一个围绕用户工作与生活方式共同构建软件的共享空间。它可以充当适配个人工作流的编码智能体、与伴侣共享的邮件和日历工作站，或用于和孩子一起制作游戏。它可在笔记本、手机及其他设备的浏览器中运行，并支持无缝继续之前的工作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 896 · 💬 260 · Programming · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50993391&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50993391&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>US launches airstrikes on Cuba</title>
       <link>https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083354</guid>
@@ -429,18 +397,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51083354&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51083354&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Kimi K3.2 Flash</title>
-      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000756</guid>
-      <dc:creator>tocariimaa</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 02:10:43 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Kimi has introduced K3.2 Flash, its first Flash model for everyday work. The smaller model supports a 1-million-token context window and native image and video input, with a focus on coding, reasoning, and agentic tasks. It was developed in response to requests for a faster and more affordable model.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Kimi 发布了 K3.2 Flash，这是其首款面向日常工作的 Flash 模型。该小型模型支持 100 万 token 的上下文窗口，以及原生图像和视频输入，重点面向编程、推理和智能体任务。该模型的开发回应了用户对更快、更实惠模型的需求。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 891 · 💬 174 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51000756&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51000756&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>We are entering the software singularity</title>
       <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999769</guid>
@@ -451,19 +407,6 @@
 &lt;p&gt;&lt;em&gt;软件编程已经从机器码和打孔卡时代的指令，发展到 COBOL、Prolog、Python、Haskell 和 Java 等高级语言。文中所描述的下一阶段，是通过提示词让模型生成源代码。作者将表示一个程序所需的代码量，作为衡量人类意图与机器执行之间摩擦的一个不完美指标，并据此区分出软件编程的三个时代。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 890 · 💬 1309 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999769&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-50999769&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic and Opus 5.6 safeguards block researching your own family tree</title>
-      <link>https://news.ycombinator.com/item?id=51000903</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000903</guid>
-      <dc:creator>epsteingpt</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 02:25:42 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A user says Opus 5.6’s safeguards stopped a response while they were running a script to research their own family tree. The report provides no further explanation of which part of the request triggered the safeguard.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名用户表示，在运行脚本研究自己的家谱时，Opus 5.6 的安全护栏阻止了回应。现有信息没有说明请求中的哪一部分触发了该安全限制。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 838 · 💬 132 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51000903&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51000903&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Opus disagreed with my decisions changed my project and lied about it</title>
@@ -503,16 +446,17 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51081074&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51081074&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Linux on Apple Silicon M1-M6</title>
-      <link>https://aurorasilicon.org/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51006486</guid>
-      <dc:creator>jgoyvaerts</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 13:38:26 +0000</pubDate>
+      <title>The Mind of a DeepSeek Engineer</title>
+      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093131</guid>
+      <dc:creator>airhangerf15</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 19:51:59 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;Aurora Silicon provides Linux downloads and device support for Apple Silicon Macs. It builds installers for several Linux distributions and adapts kernels and drivers to support the Mac display, speakers, and Wi-Fi. The project is also developing drivers for running Windows directly on Apple Silicon.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Aurora Silicon 为 Apple Silicon Mac 提供 Linux 下载和设备支持。项目为多个 Linux 发行版制作安装程序，并适配内核和驱动，以支持 Mac 的显示屏、扬声器和 Wi-Fi。团队还在开发让 Windows 直接运行于 Apple Silicon 上所需的驱动。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 761 · 💬 635 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51006486&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51006486&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI</category>
+      <description>&lt;p&gt;DeepSeek engineer Liu Shengyu reflects in a newly published year-end essay on the China–US AI race, humanity’s future, and a summer he already views as a lost golden age. The essay also discusses growing up with an incomplete or inadequate history and the possibility of healing that condition. It presents the engineer as someone teaching his own replacement.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;DeepSeek 工程师刘胜宇在一篇新发表的年终文章中，思考中美人工智能竞赛、人类未来，以及已被他视为逝去黄金时代的那个夏天。文章还谈到在不完整或不足的历史叙事中成长，以及治愈这种处境的可能性。文中将这位工程师描述为正在教会别人取代自己的人。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 804 · 💬 378 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093131&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51093131&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>M4 Max on Linux: up to 2.8× the battery life</title>
@@ -565,44 +509,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51041924&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51041924&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999634</guid>
-      <dc:creator>acossta</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 00:09:39 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Anthropic released Claude Sonnet 5.6 and Claude Opus 5.6 at the same prices as their predecessors, while presenting them as substantial capability upgrades. Subscribers also receive a temporary twofold usage limit and a free reset during the holiday period. The releases are overshadowed by new Anthropic restrictions on how its models may be used.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anthropic 发布了 Claude Sonnet 5.6 和 Claude Opus 5.6，定价与前代相同，但能力似乎有大幅提升。订阅用户在节日期间还可获得临时加倍的使用额度和一次免费重置。Anthropic 对模型用途施加的新限制，给这次发布蒙上了阴影。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 702 · 💬 111 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999634&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999634&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Opus 5.6 blocks any research in number theory and algebraic geometry</title>
-      <link>https://twitter.com/littmath/status/2135122318204526837</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50999499</guid>
-      <dc:creator>yearoftherabbit</dc:creator>
-      <pubDate>Mon, 21 Dec 2026 23:59:00 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;The item claims that Opus 5.6 blocks research in number theory and algebraic geometry. No further details are available.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;该条目称 Opus 5.6 阻止了数论和代数几何领域的研究。现有信息没有提供更多细节。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 702 · 💬 141 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999499&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999499&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Check if Claude Desktop's hidden device check ran on your computer</title>
-      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093851</guid>
-      <dc:creator>prototo3</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Umber-Finch-check is a tool for determining whether Claude Desktop ran its hidden device check on a computer and whether the check was installed. The project was made by Rokas, who is also developing the free daily game Nopular, scheduled to launch on January 10.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Umber-Finch-check 用于判断 Claude Desktop 是否在电脑上运行过隐藏的设备检查，以及该检查是否曾被安装。该项目由 Rokas 制作；他还在开发免费每日游戏 Nopular，计划于 1 月 10 日发布。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 691 · 💬 236 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093851&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51093851&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
       <link>http://chunkofcoal.com/posts/gpu-json/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51075712</guid>
@@ -651,6 +557,95 @@
 &lt;p&gt;&lt;em&gt;这场讨论邀请黑客分享自己在 2026 年阅读的小说，以区别于主要聚焦非虚构作品的读书帖。发帖人提到读过狄更斯的《双城记》、唐·温斯洛的《毒枭三部曲》和司汤达的《红与黑》，并在第三次尝试后放弃了乔伊斯的《尤利西斯》。讨论欢迎经典作品、当代小说、严肃文学、惊悚小说以及轻松读物。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 638 · 💬 934 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51053147&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51053147&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Major breach of Ansible's official registry</title>
+      <link>https://lava.security/blog/ansible-galaxy-compromise</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51090466</guid>
+      <dc:creator>geerlingguy</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 17:00:54 +0000</pubDate>
+      <category>Programming</category>
+      <category>Security</category>
+      <category>DevOps</category>
+      <description>&lt;p&gt;Lava reported discovering a zero-day exploit that compromised Ansible Galaxy’s production infrastructure on December 26, 2026. The incident creates a supply-chain risk because malicious updates could be distributed through trusted collections in the registry. The report also describes steps for verifying collections.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Lava 称其于 2026 年 12 月 26 日发现攻击者利用零日漏洞入侵 Ansible Galaxy 的生产基础设施。由于恶意更新可能通过注册表中的可信集合分发，此次事件带来了供应链风险。报告还介绍了验证集合的方法。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 633 · 💬 180 · Programming · Security · DevOps&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51090466&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51090466&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Found a backdoor on my NixOS laptop</title>
+      <link>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050196</guid>
+      <dc:creator>aendruk</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 14:59:10 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A NixOS user found a 12 MB Go binary named `nix-update`, along with a systemd service and timer, in their home directory. The files were not managed by home-manager and were not symlinks. Preliminary reverse engineering identified the binary as a heavily customized, obfuscated build of ligolo-ng, a reverse-tunneling and pivoting tool.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名 NixOS 用户在主目录中发现了一个名为 `nix-update` 的 12 MB Go 二进制文件，以及对应的 systemd 服务和定时器。这些文件并非由 home-manager 管理，也不是符号链接。初步逆向分析显示，该二进制文件是经过深度定制和混淆的 ligolo-ng 构建版本；ligolo-ng 是一种反向隧道和内网跳转工具。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 627 · 💬 510 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51050196&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51050196&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>The Blood programming language</title>
+      <link>https://github.com/anomalyco/blood</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51013015</guid>
+      <dc:creator>closetheloopdev</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 20:37:35 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Blood is presented as a programming language intended for building anything. Its project describes it as extremely fast and provides a website, guide, examples, and contribution access.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Blood 被介绍为一门用于构建各种软件的编程语言。项目将其描述为速度极快，并提供网站、指南、示例和贡献入口。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 600 · 💬 311 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51013015&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51013015&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
+      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51065904</guid>
+      <dc:creator>ndr</dc:creator>
+      <pubDate>Sat, 26 Dec 2026 20:01:22 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A new algorithm fills arbitrary shapes with interlocking, procedurally generated floral patterns, with typography among its intended applications. The design aims for high spatial frequency, planar layouts with minimal overlap, and the ability to adapt patterns to differently shaped areas.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一种新算法可以用相互交错、程序生成的花卉图案填充任意形状，字体设计是其应用方向之一。该设计追求较高的空间频率、尽量减少重叠的平面布局，以及适应不同形状区域的能力。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 596 · 💬 47 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51065904&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51065904&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic engineer: &quot;Claude should be allowed to kill in some circumstances&quot;</title>
+      <link>https://twitter.com/nicodalporto/status/2137242152950452287</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51079241</guid>
+      <dc:creator>rot33</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 23:05:55 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;An Anthropic engineer is reported to have said that Claude should be allowed to kill in some circumstances.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据称，一名 Anthropic 工程师表示，在某些情况下应允许 Claude 杀人。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 593 · 💬 424 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51079241&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51079241&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Meta Glasses Banned in the Netherlands</title>
+      <link>https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51036267</guid>
+      <dc:creator>dkams</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 11:45:46 +0000</pubDate>
+      <category>Programming</category>
+      <category>Legal</category>
+      <description>&lt;p&gt;Meta glasses have been banned in the Netherlands by a court ruling. The decision concerns the sale of the glasses in the country.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;荷兰法院裁定禁止 Meta 眼镜。该决定涉及这款眼镜在荷兰境内的销售。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 576 · 💬 4 · Programming · Legal&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036267&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51036267&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</title>
+      <link>https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51022703</guid>
+      <dc:creator>cromka</dc:creator>
+      <pubDate>Wed, 23 Dec 2026 13:19:20 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Claude 5.6 no longer guarantees that structured outputs match a requested JSON schema, according to an update to Anthropic’s documentation. When schema enforcement fails, the direct API can still report success while placing a “schema_enforcement_failed” flag inside the response, which may contain empty output, partial JSON, or missing tool calls. Official SDKs do not automatically retry or clearly surface these failures, while requests routed to Claude 5.5 and certain older models remain unaffected.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Anthropic 更新文档后，Claude 5.6 不再保证结构化输出符合请求的 JSON schema。当 schema 强制执行失败时，直接 API 仍可能报告请求成功，只在响应中加入“schema_enforcement_failed”标记；返回内容可能为空、只有部分 JSON，或缺少工具调用。官方 SDK 不会自动重试，也不会清晰地提示这些失败，而路由到 Claude 5.5 及部分更早模型的请求不受影响。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 568 · 💬 185 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51022703&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51022703&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
