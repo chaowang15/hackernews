@@ -5,9 +5,22 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 28 Dec 2026 16:05:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:07:14 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080837</guid>
+      <dc:creator>stefan_</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;An Anthropic engineer is reported to have confirmed putting a trojan in Claude Desktop.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据称，一名 Anthropic 工程师确认曾在 Claude Desktop 中植入木马。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2924 · 💬 765 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51080837&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51080837&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>“I can't give you that tokenizer”</title>
       <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
@@ -20,19 +33,6 @@
 &lt;p&gt;&lt;em&gt;一段通过 Claude 分享的对话围绕 AI 助手拒绝提供某个分词器展开。相关助手是 Anthropic 的 Claude。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2895 · 💬 801 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999227&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-50999227&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
-      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080837</guid>
-      <dc:creator>stefan_</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 02:32:15 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;An Anthropic engineer is reported to have confirmed putting a trojan in Claude Desktop.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据称，一名 Anthropic 工程师确认曾在 Claude Desktop 中植入木马。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 2116 · 💬 591 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51080837&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51080837&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Open-source AI backers are organizing for a Washington fight</title>
@@ -48,6 +48,32 @@
 &lt;p&gt;&lt;em&gt;一个由开源 AI 支持者组成的松散联盟，正准备在华盛顿应对一场可能旷日持久的 AI 政治争论。研究人员、非营利组织和科技公司正在讨论如何向新一届国会普及开源 AI 知识、反对他们认为不当的立法，并提出替代方案。他们还希望抗衡 Anthropic 和 OpenAI 等资金雄厚的前沿实验室。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 2004 · 💬 736 · Programming · AI · Open Source · Politics&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51027595&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51027595&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>I'm Exhausted</title>
+      <link>https://news.ycombinator.com/item?id=51083345</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083345</guid>
+      <dc:creator>eayurt</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 07:38:47 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;A software worker with 15 years of experience describes work and daily life changing rapidly as people increasingly turn to AI for coding, advice, recipes, and personal problems. They say the transition is happening without clear rules or order, and that remote-work loneliness has been compounded by replacing conversations and collaborative problem-solving with instant AI answers. The writer finds this efficient but unnatural and says it is exhausting.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一位拥有 15 年经验的软件从业者描述了工作和日常生活如何随着人们越来越多地用 AI 编程、寻求建议、查菜谱和处理个人问题而迅速变化。作者认为，这种转变在缺乏明确规则和秩序的情况下发生，远程工作的孤独感又因用即时的 AI 答案取代交流和协作解决问题而加重。作者认为这种方式虽然高效，却不自然，并令人疲惫不堪。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 2003 · 💬 835 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51083345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51083345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Anthropic is stealing researchers' work and banning their accounts?</title>
+      <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51086611</guid>
+      <dc:creator>helsinkiandrew</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 12:36:17 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The post alleges that Anthropic is stealing researchers’ work and banning their accounts. No further details are available about the people involved, the alleged work, or the account actions.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该帖指称 Anthropic 窃取研究人员的成果并封禁其账户。现有信息没有说明涉及哪些人、具体成果是什么，或账户采取了何种措施。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1832 · 💬 535 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51086611&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51086611&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Everyone is building something and no one is using anything</title>
@@ -76,19 +102,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002442&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51002442&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>I'm Exhausted</title>
-      <link>https://news.ycombinator.com/item?id=51083345</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083345</guid>
-      <dc:creator>eayurt</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 07:38:47 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A software worker with 15 years of experience describes work and daily life changing rapidly as people increasingly turn to AI for coding, advice, recipes, and personal problems. They say the transition is happening without clear rules or order, and that remote-work loneliness has been compounded by replacing conversations and collaborative problem-solving with instant AI answers. The writer finds this efficient but unnatural and says it is exhausting.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一位拥有 15 年经验的软件从业者描述了工作和日常生活如何随着人们越来越多地用 AI 编程、寻求建议、查菜谱和处理个人问题而迅速变化。作者认为，这种转变在缺乏明确规则和秩序的情况下发生，远程工作的孤独感又因用即时的 AI 答案取代交流和协作解决问题而加重。作者认为这种方式虽然高效，却不自然，并令人疲惫不堪。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1711 · 💬 686 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51083345&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51083345&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Starship Caught</title>
       <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51012156</guid>
@@ -102,6 +115,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51012156&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51012156&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Pulling up the ladder, locking down the future</title>
+      <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51074546</guid>
+      <dc:creator>joshstrange</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 15:02:38 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The author reflects on technology as a former equalizer that let individuals learn from existing systems and build competing software. They recall creating a small Facebook clone in high school and argue that shared access to similar core technologies once made competition seem possible. The essay begins examining how AI and large language models may change that path to competition.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;作者回顾了技术曾经作为一种平等器的作用：个人可以研究现有系统并构建具有竞争力的软件。作者还提到自己高中时制作 Facebook 小型克隆版，并认为人们过去能够接触相近的基础技术，因此看到了竞争的可能。文章随后开始探讨 AI 和大型语言模型可能如何改变这条竞争之路。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1639 · 💬 693 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51074546&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51074546&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Tell HN: Merry Christmas</title>
       <link>https://news.ycombinator.com/item?id=51039205</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51039205</guid>
@@ -113,19 +139,6 @@
 &lt;p&gt;&lt;em&gt;一篇 Hacker News 帖子分享了 UM66T 这款播放圣诞曲目的小芯片的旋律 ROM 重构结果。该转储用 6 位表示每个音符：4 位表示音高，2 位表示时值。列出的序列包括《铃儿响叮当》和《圣诞老人进城来》的部分旋律。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1625 · 💬 468 · Programming · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51039205&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51039205&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Pulling up the ladder, locking down the future</title>
-      <link>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51074546</guid>
-      <dc:creator>joshstrange</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 15:02:38 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;The author reflects on technology as a former equalizer that let individuals learn from existing systems and build competing software. They recall creating a small Facebook clone in high school and argue that shared access to similar core technologies once made competition seem possible. The essay begins examining how AI and large language models may change that path to competition.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;作者回顾了技术曾经作为一种平等器的作用：个人可以研究现有系统并构建具有竞争力的软件。作者还提到自己高中时制作 Facebook 小型克隆版，并认为人们过去能够接触相近的基础技术，因此看到了竞争的可能。文章随后开始探讨 AI 和大型语言模型可能如何改变这条竞争之路。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1590 · 💬 662 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51074546&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51074546&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Tell HN: Claude is stopping my everything</title>
@@ -273,6 +286,19 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51002983&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51002983&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Time to DeClaude</title>
+      <link>https://de-claude.net/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093837</guid>
+      <dc:creator>hdjY28</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 20:36:07 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;The site focuses on why people are leaving Claude, including research limits, bans, and appeals, and offers information on alternatives, data export, and cancellation. Separately, Anthropic announced that Claude Pro, Max, and Ultra users can try messaging between projects. The first request requires one-time or continuing permission, and the feature can be disabled in project settings.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该网站关注用户离开 Claude 的原因，包括研究限制、封禁和申诉，并提供替代方案、数据导出和取消服务的信息。另据 Anthropic 公告，Claude Pro、Max 和 Ultra 用户可以尝试在项目之间发送消息。首次请求需要授予一次性或持续权限，也可以在项目设置中关闭该功能。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1234 · 💬 266 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093837&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51093837&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Judge bans Meta glasses in the Netherlands</title>
       <link>https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51036197</guid>
@@ -391,6 +417,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50993391&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50993391&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>US launches airstrikes on Cuba</title>
+      <link>https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51083354</guid>
+      <dc:creator>flexie</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 07:39:31 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The title reports that the United States launched airstrikes on Cuba. No reliable further details are available about the targets, timing, casualties, or broader outcome.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;报道称美国对古巴发动了空袭。现有可靠信息没有说明目标、时间、伤亡或更广泛的结果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 894 · 💬 2005 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51083354&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51083354&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Kimi K3.2 Flash</title>
       <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51000756</guid>
@@ -453,6 +491,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51016411&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51016411&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Writing Leads to Thinking</title>
+      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51081074</guid>
+      <dc:creator>pavel_lishin</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Writing leads to thinking.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;写作能够促成思考。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 809 · 💬 190 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51081074&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51081074&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Linux on Apple Silicon M1-M6</title>
       <link>https://aurorasilicon.org/</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51006486</guid>
@@ -463,6 +513,20 @@
 &lt;p&gt;&lt;em&gt;Aurora Silicon 为 Apple Silicon Mac 提供 Linux 下载和设备支持。项目为多个 Linux 发行版制作安装程序，并适配内核和驱动，以支持 Mac 的显示屏、扬声器和 Wi-Fi。团队还在开发让 Windows 直接运行于 Apple Silicon 上所需的驱动。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 761 · 💬 635 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51006486&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51006486&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>M4 Max on Linux: up to 2.8× the battery life</title>
+      <link>https://axxzywastaken.github.io/aurora-feed/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080048</guid>
+      <dc:creator>cwaffles</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
+      <category>Programming</category>
+      <category>Hardware</category>
+      <category>Energy</category>
+      <description>&lt;p&gt;A 16-inch M4 Max MacBook Pro running Linux used 32% to 64% less power after changes to its display-handling stack. The display hardware can now handle still images and video independently, allowing the GPU to remain asleep. The work spans the public Linux, Mesa, and Omarchy projects and substantially improves battery life.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;运行 Linux 的 16 英寸 M4 Max MacBook Pro 在相关改动后功耗降低了 32% 至 64%。显示硬件现在可以独立处理静态图像和视频，让 GPU 保持休眠。相关工作涉及公开的 Linux、Mesa 和 Omarchy 项目，并显著提升了电池续航。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 741 · 💬 372 · Programming · Hardware · Energy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51080048&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51080048&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>The Grug Brained Developer (2022)</title>
@@ -526,18 +590,43 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=50999499&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-50999499&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>M4 Max on Linux: up to 2.8× the battery life</title>
-      <link>https://axxzywastaken.github.io/aurora-feed/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51080048</guid>
-      <dc:creator>cwaffles</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 00:56:44 +0000</pubDate>
+      <title>Check if Claude Desktop's hidden device check ran on your computer</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51093851</guid>
+      <dc:creator>prototo3</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 20:36:56 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <description>&lt;p&gt;Umber-Finch-check is a tool for determining whether Claude Desktop ran its hidden device check on a computer and whether the check was installed. The project was made by Rokas, who is also developing the free daily game Nopular, scheduled to launch on January 10.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Umber-Finch-check 用于判断 Claude Desktop 是否在电脑上运行过隐藏的设备检查，以及该检查是否曾被安装。该项目由 Rokas 制作；他还在开发免费每日游戏 Nopular，计划于 1 月 10 日发布。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 691 · 💬 236 · Programming · AI&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51093851&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51093851&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
+      <link>http://chunkofcoal.com/posts/gpu-json/</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51075712</guid>
+      <dc:creator>matthewmatthew</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
       <category>Programming</category>
       <category>Hardware</category>
       <category>Energy</category>
-      <description>&lt;p&gt;A 16-inch M4 Max MacBook Pro running Linux used 32% to 64% less power after changes to its display-handling stack. The display hardware can now handle still images and video independently, allowing the GPU to remain asleep. The work spans the public Linux, Mesa, and Omarchy projects and substantially improves battery life.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;运行 Linux 的 16 英寸 M4 Max MacBook Pro 在相关改动后功耗降低了 32% 至 64%。显示硬件现在可以独立处理静态图像和视频，让 GPU 保持休眠。相关工作涉及公开的 Linux、Mesa 和 Omarchy 项目，并显著提升了电池续航。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 661 · 💬 330 · Programming · Hardware · Energy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51080048&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51080048&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <description>&lt;p&gt;This post presents an algorithmic overview of parsing JSON on a general-purpose GPU. The author is optimizing the parser to outperform simdjson in both throughput and energy efficiency, using graph profiling to measure the GPU time consumed by each stage. It is the first part of a series focused on the underlying GPU parsing algorithm rather than benchmark results alone.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;这篇文章概述了一种在通用 GPU 上解析 JSON 的算法。作者正通过图分析工具测量计算图各阶段的 GPU 耗时，尝试让解析器在吞吐量和能效上都超过 simdjson。这是系列文章的第一篇，重点是 GPU 解析算法本身，而不只是基准测试结果。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 652 · 💬 111 · Programming · Hardware · Energy&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51075712&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51075712&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New Collision Attacks on SHA-512</title>
+      <link>https://eprint.iacr.org/2026/3595</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51072633</guid>
+      <dc:creator>quantumauditlab</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Researchers report the first practical standard-IV collision attacks against 37- and 38-step reduced SHA-512. They combine new message-difference structures with SAT-based characteristic searches and specialized message-modification and table-matching algorithms. The reported search complexities are 2^52.39 compressions for 37 steps and 2^53.58 compressions for 38 steps, while a theoretical attack on 39 steps is also improved.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;研究人员报告了首批针对 37 步和 38 步缩减版 SHA-512 的实用标准 IV 碰撞攻击。他们将新的消息差分结构与基于 SAT 的特征搜索，以及专用的消息修改和表匹配算法结合起来。据报告，37 步和 38 步的搜索复杂度分别降至 2^52.39 次和 2^53.58 次压缩，同时还改进了针对 39 步版本的理论攻击。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 649 · 💬 200 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51072633&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51072633&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
@@ -552,30 +641,6 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51030873&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/24/top_stories_12242026#story-51030873&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Writing Leads to Thinking</title>
-      <link>https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51081074</guid>
-      <dc:creator>pavel_lishin</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 02:59:06 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Writing leads to thinking.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;写作能够促成思考。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 640 · 💬 147 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51081074&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51081074&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>New Collision Attacks on SHA-512</title>
-      <link>https://eprint.iacr.org/2026/3595</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51072633</guid>
-      <dc:creator>quantumauditlab</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 11:10:56 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Researchers report the first practical standard-IV collision attacks against 37- and 38-step reduced SHA-512. They combine new message-difference structures with SAT-based characteristic searches and specialized message-modification and table-matching algorithms. The reported search complexities are 2^52.39 compressions for 37 steps and 2^53.58 compressions for 38 steps, while a theoretical attack on 39 steps is also improved.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;研究人员报告了首批针对 37 步和 38 步缩减版 SHA-512 的实用标准 IV 碰撞攻击。他们将新的消息差分结构与基于 SAT 的特征搜索，以及专用的消息修改和表匹配算法结合起来。据报告，37 步和 38 步的搜索复杂度分别降至 2^52.39 次和 2^53.58 次压缩，同时还改进了针对 39 步版本的理论攻击。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 640 · 💬 197 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51072633&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51072633&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Ask HN: What fiction books have you been reading in 2026?</title>
       <link>https://news.ycombinator.com/item?id=51053147</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51053147</guid>
@@ -586,69 +651,6 @@
 &lt;p&gt;&lt;em&gt;这场讨论邀请黑客分享自己在 2026 年阅读的小说，以区别于主要聚焦非虚构作品的读书帖。发帖人提到读过狄更斯的《双城记》、唐·温斯洛的《毒枭三部曲》和司汤达的《红与黑》，并在第三次尝试后放弃了乔伊斯的《尤利西斯》。讨论欢迎经典作品、当代小说、严肃文学、惊悚小说以及轻松读物。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 638 · 💬 934 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51053147&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51053147&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Found a backdoor on my NixOS laptop</title>
-      <link>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050196</guid>
-      <dc:creator>aendruk</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 14:59:10 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A NixOS user found a 12 MB Go binary named `nix-update`, along with a systemd service and timer, in their home directory. The files were not managed by home-manager and were not symlinks. Preliminary reverse engineering identified the binary as a heavily customized, obfuscated build of ligolo-ng, a reverse-tunneling and pivoting tool.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 NixOS 用户在主目录中发现了一个名为 `nix-update` 的 12 MB Go 二进制文件，以及对应的 systemd 服务和定时器。这些文件并非由 home-manager 管理，也不是符号链接。初步逆向分析显示，该二进制文件是经过深度定制和混淆的 ligolo-ng 构建版本；ligolo-ng 是一种反向隧道和内网跳转工具。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 627 · 💬 510 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51050196&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51050196&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude Opus 5.6 requires data retention by default</title>
-      <link>https://claude.com/changelog/claude-opus-5-6-data-retention</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51009951</guid>
-      <dc:creator>borisjabes</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 17:21:32 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;Anthropic says there are no data-retention changes for Claude Free, Pro, Max, or Ultra plans, including Claude Code. Opus 5.6 is available with Zero Data Retention for enterprise customers using the Claude Platform or connected cloud platforms. The update therefore concerns business use rather than consumer plans.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anthropic 表示，Claude Free、Pro、Max 和 Ultra 方案（包括 Claude Code）没有数据留存方面的变化。企业客户通过 Claude Platform 或有合作关系的云平台使用 Opus 5.6 时，可获得零数据留存选项。因此，这项更新针对的是企业使用，而非消费者方案。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 625 · 💬 267 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51009951&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/22/top_stories_12222026#story-51009951&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
-      <link>http://chunkofcoal.com/posts/gpu-json/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51075712</guid>
-      <dc:creator>matthewmatthew</dc:creator>
-      <pubDate>Sun, 27 Dec 2026 16:51:00 +0000</pubDate>
-      <category>Programming</category>
-      <category>Hardware</category>
-      <category>Energy</category>
-      <description>&lt;p&gt;This post presents an algorithmic overview of parsing JSON on a general-purpose GPU. The author is optimizing the parser to outperform simdjson in both throughput and energy efficiency, using graph profiling to measure the GPU time consumed by each stage. It is the first part of a series focused on the underlying GPU parsing algorithm rather than benchmark results alone.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;这篇文章概述了一种在通用 GPU 上解析 JSON 的算法。作者正通过图分析工具测量计算图各阶段的 GPU 耗时，尝试让解析器在吞吐量和能效上都超过 simdjson。这是系列文章的第一篇，重点是 GPU 解析算法本身，而不只是基准测试结果。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 623 · 💬 106 · Programming · Hardware · Energy&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51075712&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/28/top_stories_12282026#story-51075712&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Blood programming language</title>
-      <link>https://github.com/anomalyco/blood</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51013015</guid>
-      <dc:creator>closetheloopdev</dc:creator>
-      <pubDate>Tue, 22 Dec 2026 20:37:35 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;Blood is presented as a programming language intended for building anything. Its project describes it as extremely fast and provides a website, guide, examples, and contribution access.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Blood 被介绍为一门用于构建各种软件的编程语言。项目将其描述为速度极快，并提供网站、指南、示例和贡献入口。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 600 · 💬 311 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51013015&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/23/top_stories_12232026#story-51013015&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
-      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51065904</guid>
-      <dc:creator>ndr</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 20:01:22 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A new algorithm fills arbitrary shapes with interlocking, procedurally generated floral patterns, with typography among its intended applications. The design aims for high spatial frequency, planar layouts with minimal overlap, and the ability to adapt patterns to differently shaped areas.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一种新算法可以用相互交错、程序生成的花卉图案填充任意形状，字体设计是其应用方向之一。该设计追求较高的空间频率、尽量减少重叠的平面布局，以及适应不同形状区域的能力。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 596 · 💬 47 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51065904&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51065904&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
