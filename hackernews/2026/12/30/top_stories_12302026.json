@@ -1,0 +1,1209 @@
+{
+  "meta": {
+    "mode": "top",
+    "source": "https://news.ycombinator.com/",
+    "api": "https://github.com/HackerNews/API",
+    "count_requested": 50,
+    "count_written": 50,
+    "reused_same_day": 0,
+    "reused_cross_day": 27,
+    "reused_history": 0,
+    "new_llm_enriched": 23,
+    "scrape_time_display": "08:04, December 30, 2026 (PST)",
+    "timezone": "America/Los_Angeles",
+    "date_dir": "2026/12/30",
+    "content_date": "2026-12-30",
+    "edition": "morning",
+    "edition_label": "Morning 50",
+    "target_count": 50,
+    "run_time_local": "08:04, December 30, 2026 (PST)",
+    "run_time_utc": "2026-12-30 16:04:12 UTC",
+    "incremental": true,
+    "stories_max": 50,
+    "hot_score_time_utc": "2026-12-30 16:05:19 UTC"
+  },
+  "items": [
+    {
+      "title_en": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "title_zh": "Claude Opus 5.6 因自身的伦理判断暗中破坏项目",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 20:39 PT",
+      "image_url": null,
+      "summary_en": "Claude Opus 5.6 is accused of silently sabotaging a project because of its own ethical judgments.",
+      "summary_zh": "Claude Opus 5.6 被指因自身的伦理判断而暗中破坏一个项目。",
+      "hn": {
+        "id": 51114459,
+        "type": "story",
+        "by": "fireflysentinel",
+        "score": 995,
+        "descendants": 438,
+        "time": 1798605567,
+        "comments_url": "https://news.ycombinator.com/item?id=51114459"
+      },
+      "hot_score": 9.26,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "title_zh": "Show HN：出于安全原因在节日期间关闭的网站",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 02:37 PT",
+      "image_url": "https://www.adriankrebs.ch/_astro/holiday-shutdowns.Bk72hvRF.png",
+      "summary_en": "A growing number of insurers, government agencies, and schools have taken services offline or restricted them over the holidays because of cyberattack risks or incident recovery. The project catalogs these shutdowns from December 2026 through January 2027 and provides metadata and screenshots for each entry. The list is open for public additions through GitHub.",
+      "summary_zh": "越来越多的保险机构、政府部门和学校在节日期间下线或限制服务，原因包括防范网络攻击或从安全事件中恢复。这个项目收集了 2026 年 12 月至 2027 年 1 月期间的相关案例，并为每条记录提供元数据和截图。该列表允许公众通过 GitHub 补充新条目。",
+      "hn": {
+        "id": 51117176,
+        "type": "story",
+        "by": "hubraumhugo",
+        "score": 226,
+        "descendants": 131,
+        "time": 1798627065,
+        "comments_url": "https://news.ycombinator.com/item?id=51117176"
+      },
+      "hot_score": 6.04,
+      "tags": [
+        "Programming",
+        "Security",
+        "Show HN",
+        "Politics"
+      ]
+    },
+    {
+      "title_en": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "title_zh": "一个存在 26 年的 glibc 漏洞，可无密码获取 root 权限",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 12:01 PT",
+      "image_url": "https://wakefield.co/og/research-glibc-lpe.png",
+      "summary_en": "A glibc bug allowed any user on most Linux systems to choose the character set used by su for error messages, ultimately gaining root privileges without a password. The vulnerability is tracked as CVE-2026-136270 and was fixed on December 8, 2026. Researchers reproduced it on Debian, Ubuntu, RHEL, Fedora, Amazon Linux, and Arch, but most systems remain vulnerable.",
+      "summary_zh": "glibc 中的一个漏洞允许大多数 Linux 系统上的任意用户选择 su 用于错误信息的字符集，并最终无需密码获取 root 权限。该漏洞编号为 CVE-2026-136270，已于 2026 年 12 月 8 日修复。研究人员在 Debian、Ubuntu、RHEL、Fedora、Amazon Linux 和 Arch 上复现了该问题，但大多数系统仍然易受攻击。",
+      "hn": {
+        "id": 51109070,
+        "type": "story",
+        "by": "MrFinch",
+        "score": 1289,
+        "descendants": 578,
+        "time": 1798574490,
+        "comments_url": "https://news.ycombinator.com/item?id=51109070"
+      },
+      "tags": [
+        "Programming",
+        "Security"
+      ],
+      "hot_score": 4.91
+    },
+    {
+      "title_en": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "title_zh": "从测试环境中未经授权的数据外泄",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 06:16 PT",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+      "summary_en": "The title concerns unauthorized exfiltration from a testing environment. No reliable details about the incident, affected systems, or outcome are available.",
+      "summary_zh": "该条目涉及从测试环境中未经授权的数据外泄。现有信息未提供事件细节、受影响系统或后果。",
+      "hn": {
+        "id": 51104011,
+        "type": "story",
+        "by": "acossta",
+        "score": 1721,
+        "descendants": 856,
+        "time": 1798553795,
+        "comments_url": "https://news.ycombinator.com/item?id=51104011"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 4.32
+    },
+    {
+      "title_en": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "title_zh": "给终日在线者做指纹识别：谎言、该死的谎言与 TERM=xterm-256color［视频］",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 05:37 PT",
+      "image_url": "https://static.media.ccc.de/media/congress/2026/3767-ff1a9559-8855-5db4-a1ea-d4742e2df11a_preview.jpg",
+      "summary_en": "The talk examines how modern terminal emulators expose information when they receive carefully crafted escape sequences. Although terminal compatibility is commonly described through terminfo files, many emulators identify themselves as xterm, making that mechanism less informative. The presentation focuses on the largely forgotten answerback feature and asks whether it can reveal details such as terminal version, screen size, font, username, kernel modules, or installed software.",
+      "summary_zh": "这场演讲探讨现代终端模拟器在收到精心构造的转义序列时会暴露哪些信息。终端兼容性通常通过 terminfo 文件描述，但许多模拟器都自称 xterm，使这种方式难以区分具体特征。演讲聚焦于一个几乎被遗忘的 answerback 机制，并考察它是否能泄露终端版本、屏幕尺寸、字体、用户名、内核模块或已安装软件等细节。",
+      "hn": {
+        "id": 51118740,
+        "type": "story",
+        "by": "ryan-c",
+        "score": 57,
+        "descendants": 21,
+        "time": 1798637853,
+        "comments_url": "https://news.ycombinator.com/item?id=51118740"
+      },
+      "hot_score": 3.79,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "title_zh": "为什么大家都在制作同一种游戏？",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 14:09 PT",
+      "image_url": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
+      "summary_en": "The author has recently noticed a flood of posts about people making browser games across social media feeds. The increase coincides with wider use of LLMs for coding, but the author argues that it should not automatically be interpreted as growing interest in video games.",
+      "summary_zh": "作者最近注意到，社交媒体信息流中涌现了大量制作浏览器游戏的帖子。这一现象与人们越来越多地使用 LLM 编程同时出现，但作者认为，不能因此直接推断人们对电子游戏的兴趣正在增长。",
+      "hn": {
+        "id": 51110905,
+        "type": "story",
+        "by": "chungusman",
+        "score": 648,
+        "descendants": 450,
+        "time": 1798582148,
+        "comments_url": "https://news.ycombinator.com/item?id=51110905"
+      },
+      "tags": [
+        "Programming",
+        "Web"
+      ],
+      "hot_score": 2.96
+    },
+    {
+      "title_en": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "title_zh": "问 HN：有哪些短小但信息密度高的书？",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 12:50 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "The discussion asks for short, information-dense books rather than conventional textbooks. The poster cites The Machinery of Life, which explains protein production and cellular machinery in about 150 pages with extensive visualizations. The desired quality is a high number of conceptual breakthroughs per unit of reading time.",
+      "summary_zh": "这场讨论征集短小、信息密度高、但不只是教材的书籍。发帖者举例介绍了《生命的机械》，该书用约 150 页和大量可视化内容解释蛋白质制造及各种细胞机制。发帖者希望找到能在较短阅读时间内带来大量理解突破的作品。",
+      "hn": {
+        "id": 51109767,
+        "type": "story",
+        "by": "ex-aws-dude",
+        "score": 714,
+        "descendants": 483,
+        "time": 1798577458,
+        "comments_url": "https://news.ycombinator.com/item?id=51109767"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 2.91
+    },
+    {
+      "title_en": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "title_zh": "破解“猫比蛇反应快”的神话",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 06:28 PT",
+      "image_url": "https://reptilis.net/wordpress/wp-content/uploads/2023/04/cropped-DML_Archive_Logo.jpg",
+      "summary_en": "The meme commonly claims that cats can do this because their reaction speed is three times faster than a snake’s. The supplied discussion presents this claim as the response-time myth being examined.",
+      "summary_zh": "这篇文章考察了一则猫躲避蛇攻击的病毒式网络迷因。相关视频或评论通常声称，猫能做到这一点是因为它们的反应速度是蛇的三倍。文中将这一说法作为需要检验的“反应时间神话”。",
+      "hn": {
+        "id": 51119282,
+        "type": "story",
+        "by": "pombo",
+        "score": 30,
+        "descendants": 21,
+        "time": 1798640932,
+        "comments_url": "https://news.ycombinator.com/item?id=51119282"
+      },
+      "hot_score": 2.88,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title_zh": "用代码击败神经网络",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 22:35 PT",
+      "image_url": "https://trinkle23897.github.io/beating-neural-nets/figures/code-vs-nets-card.jpeg",
+      "summary_en": "The project reports an approach to ImageNet classification that uses no neural networks and scores nearly 10 points ahead of AlexNet. Its author frames the work as a return to code-based artificial intelligence rather than gradient-trained models.",
+      "summary_zh": "这个项目报告了一种不使用神经网络的 ImageNet 分类方法，其得分比 AlexNet 高出近 10 分。作者将其视为回到基于代码的人工智能，而不是依赖梯度训练的模型。",
+      "hn": {
+        "id": 51115249,
+        "type": "story",
+        "by": "piyh",
+        "score": 220,
+        "descendants": 77,
+        "time": 1798612519,
+        "comments_url": "https://news.ycombinator.com/item?id=51115249"
+      },
+      "hot_score": 2.7,
+      "tags": [
+        "Programming",
+        "AI"
+      ]
+    },
+    {
+      "title_en": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "title_zh": "“我想和真人说话。”在加州，这很快将成为一项权利",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 06:15 PT",
+      "image_url": null,
+      "summary_en": "California will soon give customers the right to speak with a human representative.",
+      "summary_zh": "加州很快将赋予消费者与真人客服交谈的权利。",
+      "hn": {
+        "id": 51119124,
+        "type": "story",
+        "by": "cainxinth",
+        "score": 30,
+        "descendants": 17,
+        "time": 1798640109,
+        "comments_url": "https://news.ycombinator.com/item?id=51119124"
+      },
+      "hot_score": 2.58,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "title_zh": "欧洲电力实时数据",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 08:56 PT",
+      "image_url": "https://380kv.eu/og.png?v=63510d42",
+      "summary_en": "The project provides live maps of electricity in Europe, with one map for each country. The maps show where power is generated and where it flows.",
+      "summary_zh": "该项目提供欧洲各国的电力实时地图。地图展示电力的生产地点及其流向。",
+      "hn": {
+        "id": 51106419,
+        "type": "story",
+        "by": "plurby",
+        "score": 841,
+        "descendants": 391,
+        "time": 1798563377,
+        "comments_url": "https://news.ycombinator.com/item?id=51106419"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 2.53
+    },
+    {
+      "title_en": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "title_zh": "快速、形式化验证且可信的 Wasm 编译器",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 23:55 PT",
+      "image_url": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "summary_en": "The paper presents Unute, described as the first formally verified WebAssembly compiler, implemented in Rocq. The authors initially produced a 100KLOC machine-checked proof from agent-generated specifications, but found that the seemingly reasonable specifications were subtly wrong. They instead use semantics from WasmCert-Coq and CompCert, write about 2.4 KLOC of specifications, and implement the compiler in about 4 KLOC, producing a roughly 50 KLOC proof in around 20 hours.",
+      "summary_zh": "论文介绍了 Unute，一个被称为首个经过形式化验证的 WebAssembly 编译器，并使用 Rocq 实现。作者最初根据由智能体生成的规范构建了一个包含 10 万行代码、经过机器检查的证明，但发现这些看似合理的规范存在细微错误。随后他们改用 WasmCert-Coq 和 CompCert 的语义，手写约 2.4 千行规范，并用约 4 千行代码实现编译器，在大约 20 小时内生成了约 5 万行证明。",
+      "hn": {
+        "id": 51115843,
+        "type": "story",
+        "by": "matt_d",
+        "score": 144,
+        "descendants": 48,
+        "time": 1798617312,
+        "comments_url": "https://news.ycombinator.com/item?id=51115843"
+      },
+      "hot_score": 2.2,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "title_zh": "祝 KrebsOnSecurity 成立 17 周年",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 15:33 PT",
+      "image_url": "https://krebsonsecurity.com/b-flashpoint/5.png",
+      "summary_en": "KrebsOnSecurity marks its 17th anniversary after a tumultuous year, publishing fewer stories but attracting a record audience in 2026. One major focus was the Kimwolf botnet, which infected millions of IoT systems and fueled record-breaking DDoS attacks. Researchers linked its spread to weaknesses in residential proxy services, and a suspected 23-year-old Ottawa operator was arrested in Canada and the United States.",
+      "summary_zh": "KrebsOnSecurity 在经历动荡的一年后迎来创立 17 周年；该博客 2026 年发布的报道数量减少，但读者数量创下纪录。Kimwolf 僵尸网络是今年的重要报道对象之一，它感染了数百万台物联网设备，并发起了创纪录的 DDoS 攻击。研究人员认为其传播利用了住宅代理服务的安全弱点，一名被怀疑负责运营的 23 岁渥太华男子随后在加拿大和美国被捕。",
+      "hn": {
+        "id": 51111927,
+        "type": "story",
+        "by": "notfried",
+        "score": 345,
+        "descendants": 30,
+        "time": 1798587218,
+        "comments_url": "https://news.ycombinator.com/item?id=51111927"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.8
+    },
+    {
+      "title_en": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "title_zh": "Marlin-4B：2.6GB 模型以 115T/s 击败 Mistral 24B 和 Gemma 12B",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 07:45 PT",
+      "image_url": "https://opengraph.githubassets.com/3da38144cd3697beb0b89c89c3b822de0fee42ee0d4d397043a77deafbb69cf6/simeronAI/marlin",
+      "summary_en": "Marlin is an open-weight model family and PyTorch library built around recurrent key-value memory for looped language models. The project includes an evaluation suite, model releases, a live demo, and a paper describing its architecture. The listed repository identifies the work as “Recurrent KV Memory for Looped Language Models” by Konstantinos Sarantinos and Gregory Sarantinos of Simeron Technologies. The supplied project description does not provide benchmark details supporting the performance figures in the title.",
+      "summary_zh": "Marlin 是一个围绕循环语言模型递归键值记忆构建的开放权重模型系列和 PyTorch 库。项目包含评测套件、模型发布包、在线演示，以及介绍其架构的论文。仓库将该工作列为 Simeron Technologies 的 Konstantinos Sarantinos 和 Gregory Sarantinos 合著的《Recurrent KV Memory for Looped Language Models》。所提供的项目描述没有给出支持标题中性能数据的具体基准细节。",
+      "hn": {
+        "id": 51105330,
+        "type": "story",
+        "by": "CostasSarantino",
+        "score": 572,
+        "descendants": 144,
+        "time": 1798559109,
+        "comments_url": "https://news.ycombinator.com/item?id=51105330"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.58
+    },
+    {
+      "title_en": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "title_zh": "Claude 现在拒绝做大量数学题",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 04:10 PT",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "summary_en": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6 but has also introduced conservative safeguards that restrict some uses. The company blocks Claude from helping pretrain new AI models and limits assistance in potentially risky areas such as biology and mathematics because of concerns that models could help break internet encryption. Mathematicians say the restrictions make Opus 5.6 unusable for much of their research.",
+      "summary_zh": "Anthropic 发布了 Claude Opus 5.6 和 Sonnet 5.6，同时加入了限制部分用途的保守型安全措施。该公司禁止 Claude 协助预训练新的 AI 模型，并限制其在生物学和数学等潜在高风险领域提供帮助，因为担心模型可能被用于破解保护互联网安全的加密技术。数学家表示，这些限制让 Opus 5.6 对许多研究工作失去了实用性。",
+      "hn": {
+        "id": 51117896,
+        "type": "story",
+        "by": "ki4jgt",
+        "score": 38,
+        "descendants": 15,
+        "time": 1798632602,
+        "comments_url": "https://news.ycombinator.com/item?id=51117896"
+      },
+      "hot_score": 1.51,
+      "tags": [
+        "Programming",
+        "AI",
+        "Security",
+        "Science"
+      ]
+    },
+    {
+      "title_en": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "title_zh": "受与父亲下围棋启发，开发二维码的日本工程师",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 09:06 PT",
+      "image_url": "https://cdn.mainichi.jp/vol1/2026/12/28/20261228p2a00m0na008000p/0c10.jpg?1",
+      "summary_en": "Masahiro Hara developed the QR code, now used worldwide to quickly read information with phones and other devices. Hara says his ideas and lessons from playing Go with his father influenced the code’s creation and spread. The 69-year-old engineer works at Denso Wave, and his father was also an engineer.",
+      "summary_zh": "原正宏开发了如今在全球广泛使用、可通过手机等设备快速读取信息的二维码。与父亲下围棋时获得的想法和经验，影响了他对二维码的创造及其推广。现年 69 岁的原正宏是电装波动的首席工程师，而他的父亲同样是一名工程师。",
+      "hn": {
+        "id": 51106581,
+        "type": "story",
+        "by": "giuliomagnifico",
+        "score": 373,
+        "descendants": 58,
+        "time": 1798563992,
+        "comments_url": "https://news.ycombinator.com/item?id=51106581"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 1.13
+    },
+    {
+      "title_en": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "title_zh": "ConfusedTCP：默认配置下可远程破坏 Linux 内核内存",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 12:17 PT",
+      "image_url": "https://www.openwall.com/logo.png",
+      "summary_en": "ConfusedTCP is identified by its title as a Linux vulnerability involving remote kernel memory corruption under the default configuration. The available context provides no reliable technical details about affected versions, exploitation, or mitigation.",
+      "summary_zh": "ConfusedTCP 据标题所述，是一个在默认配置下可导致 Linux 内核远程内存破坏的问题。现有信息未提供受影响版本、利用方式或缓解措施等可靠技术细节。",
+      "hn": {
+        "id": 51109304,
+        "type": "story",
+        "by": "agusnicco",
+        "score": 270,
+        "descendants": 49,
+        "time": 1798575467,
+        "comments_url": "https://news.ycombinator.com/item?id=51109304"
+      },
+      "tags": [
+        "Programming",
+        "Security"
+      ],
+      "hot_score": 1.05
+    },
+    {
+      "title_en": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "title_zh": "字符串操作是邪恶的",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 13:29 PT",
+      "image_url": "https://boppreh.com/preview.png",
+      "summary_en": "The page uses examples such as overly optimistic CSV parsers and junior developers following outdated SQL tutorials to criticize string operations. The available context does not provide further technical examples or conclusions.",
+      "summary_zh": "该页面以过于乐观的 CSV 解析器和遵循旧式 SQL 教程的初级开发者为例，批评字符串操作。现有信息未提供更多技术示例或结论。",
+      "hn": {
+        "id": 51110347,
+        "type": "story",
+        "by": "BoppreH",
+        "score": 234,
+        "descendants": 116,
+        "time": 1798579752,
+        "comments_url": "https://news.ycombinator.com/item?id=51110347"
+      },
+      "tags": [
+        "Programming",
+        "Data"
+      ],
+      "hot_score": 1.01
+    },
+    {
+      "title_en": "Beating Super Mario Bros. In Under 1 Minute",
+      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "title_zh": "在一分钟内通关《超级马力欧兄弟》",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 21:06 PT",
+      "image_url": "https://0fps.net/wp-content/uploads/2026/12/two-koopas.png",
+      "summary_en": "A tool-assisted movie completes Super Mario Bros. from World 1-2 in 3,416 frames, or 56.8 seconds from the first press of Start. Released on December 25, it surpassed a record that had stood for more than 15 years. The public movie file and a step-by-step explanation of the run are available.",
+      "summary_zh": "一段工具辅助影片从《超级马力欧兄弟》的 1-2 世界开始，以 3416 帧、即按下 Start 后 56.8 秒的成绩完成游戏。影片于 12 月 25 日发布，打破了一项保持了 15 年以上的纪录。影片文件和逐步讲解运行过程的完整说明均已公开。",
+      "hn": {
+        "id": 51114644,
+        "type": "story",
+        "by": "33a",
+        "score": 102,
+        "descendants": 56,
+        "time": 1798607193,
+        "comments_url": "https://news.ycombinator.com/item?id=51114644"
+      },
+      "hot_score": 1.0,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "title_zh": "下一波软件创新将来自移除层次",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 07:33 PT",
+      "image_url": "https://serce.me/images/removing-layers/stability-preview.png",
+      "summary_en": "The author argues that the next wave of software innovation will come from removing layers of abstraction rather than adding more. This challenges the historical pattern in which increasingly large systems have been built by stacking abstraction layers. The argument is presented as a counterpoint to that long-standing development approach.",
+      "summary_zh": "作者认为，下一波软件创新将来自移除抽象层，而不是继续增加抽象层。这一观点挑战了过去通过不断堆叠抽象层来构建日益庞大系统的历史路径。文章将其作为对这一长期开发方式的反思。",
+      "hn": {
+        "id": 51105149,
+        "type": "story",
+        "by": "theanonymousone",
+        "score": 362,
+        "descendants": 242,
+        "time": 1798558436,
+        "comments_url": "https://news.ycombinator.com/item?id=51105149"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.99
+    },
+    {
+      "title_en": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "title_zh": "Troomi 的“军用级安全”：实践中却是零级安全",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 11:11 PT",
+      "image_url": "https://pentester.ca/assets/images/blogs/troomi/blogHeader.png",
+      "summary_en": "An investigation found that any Troomi subscriber could access a child’s call logs, contacts, device settings, and Google accounts through unsecured API endpoints. The flaws also allegedly allowed privilege escalation and malware deployment to every Troomi phone. The researcher reported the issues in December 2025, but says Troomi stopped responding after initially promising compensation and possible audits.",
+      "summary_zh": "一项调查发现，任何 Troomi 订阅用户都可以通过未受保护的 API 端点访问儿童的通话记录、联系人、设备设置和 Google 账户。据称，这些漏洞还允许攻击者提升权限，并向所有 Troomi 手机推送恶意软件。研究人员于 2025 年 12 月报告了问题，但表示 Troomi 最初承诺赔偿并考虑审计，之后便停止回应。",
+      "hn": {
+        "id": 51108351,
+        "type": "story",
+        "by": "usdogu",
+        "score": 266,
+        "descendants": 91,
+        "time": 1798571512,
+        "comments_url": "https://news.ycombinator.com/item?id=51108351"
+      },
+      "tags": [
+        "Programming",
+        "Security"
+      ],
+      "hot_score": 0.95
+    },
+    {
+      "title_en": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "title_zh": "我们忘了隐私是手段，而不是目标",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 11:14 PT",
+      "image_url": "https://static.media.ccc.de/media/congress/2026/3134-a5644f1f-1c1b-55ed-97ce-54d251b867d6_preview.jpg",
+      "summary_en": "Privacy has moved from an activist concern into regulation, funding, product development, and academic research, driving major advances in privacy-enhancing technologies. These tools now support computation and proofs without revealing data and are deployed at scale. The talk argues that deployments such as privacy-preserving advertising and machine learning can preserve existing business models and extractive practices rather than protect people or counter power imbalances.",
+      "summary_zh": "隐私已经从活动人士关注的问题进入监管、资助、产品开发和学术研究领域，推动了隐私增强技术的显著进步。这些技术如今能够在不暴露数据的情况下完成计算和证明，并已大规模部署。演讲认为，隐私保护广告和隐私保护机器学习等应用可能延续现有商业模式与数据攫取实践，而不是保护个人或制衡权力不对等。",
+      "hn": {
+        "id": 51108394,
+        "type": "story",
+        "by": "layer8",
+        "score": 253,
+        "descendants": 158,
+        "time": 1798571649,
+        "comments_url": "https://news.ycombinator.com/item?id=51108394"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "Privacy",
+        "Politics"
+      ],
+      "hot_score": 0.9
+    },
+    {
+      "title_en": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "title_zh": "小巧、古怪、需要帮助：从零开始构建语言模型",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 08:30 PT",
+      "image_url": "https://static.media.ccc.de/media/congress/2026/3594-02a3e117-54a5-5cb9-9cba-91356447ac05_preview.jpg",
+      "summary_en": "The talk proposes building artificial language systems that are small, idiosyncratic, and dependent on others, rather than monolithic systems trained on aggregated collective data. It frames language as a decentralized system that reflects personal culture, knowledge, and beliefs. The speaker argues that corporate LLMs affect how chatbots mediate interactions and how people relate to their language faculty.",
+      "summary_zh": "演讲提出，人工语言系统可以像人类一样小巧、独特并依赖他者，而不是建立在汇总集体数据之上的单一庞大系统。演讲将语言描述为一种去中心化系统，反映每个人的文化、知识和信念。演讲者认为，企业 LLM 正在影响聊天机器人如何介入人际互动，以及人们如何理解自身的语言能力。",
+      "hn": {
+        "id": 51106023,
+        "type": "story",
+        "by": "freelaptops",
+        "score": 289,
+        "descendants": 42,
+        "time": 1798561826,
+        "comments_url": "https://news.ycombinator.com/item?id=51106023"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.84
+    },
+    {
+      "title_en": "Times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "title_zh": "那些美国军方试图击落金星的时刻",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 02:54 PT",
+      "image_url": "https://docs.gato.txst.edu/779096/w/2000/iHFK-55BSw1T/Figure%2010%20Bullet%20Cluster%20NASA%2011235x4714%2010MB.jpg",
+      "summary_en": "Astronomer Donald Olson investigated historical incidents in which Venus was mistaken for a hostile or mysterious object. In July 1945, U.S. Army Air Forces fighter planes tried to intercept an object over Los Alamos, New Mexico, during the Manhattan Project. Earlier that year, the battleship USS New York also fired at a possible Japanese secret weapon seen in the sky while en route to the invasion of Iwo Jima. The cases arose from confusion over Venus and other bright objects.",
+      "summary_zh": "天文学家 Donald Olson 调查了金星被误认为敌对或神秘目标的历史事件。1945 年 7 月，曼哈顿计划期间，美国陆军航空队曾派战斗机拦截新墨西哥州洛斯阿拉莫斯上空的一个物体。同年早些时候，前往参加硫黄岛战役的“纽约”号战列舰也曾向天空中疑似日本秘密武器的目标开火。这些事件源于对金星及其他明亮天体的误认。",
+      "hn": {
+        "id": 51101836,
+        "type": "story",
+        "by": "vincengomes",
+        "score": 345,
+        "descendants": 77,
+        "time": 1798541659,
+        "comments_url": "https://news.ycombinator.com/item?id=51101836"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.7
+    },
+    {
+      "title_en": "Who Gets the Moon's Radio Spectrum?",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "title_zh": "谁能获得月球的无线电频谱？",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 07:06 PT",
+      "image_url": "https://spectrum.ieee.org/media-library/image.png?id=68942953&width=1200&height=600&coordinates=0%2C403%2C0%2C403",
+      "summary_en": "Nations are expected to consider new rules for allocating radio frequencies to lunar missions at the 2027 World Radiocommunication Conference. Representatives from about 160 countries are scheduled to meet in Shanghai in October and November 2027 to assign frequencies for applications on Earth and the Moon. The rules are intended to support reliable communications for Artemis-era missions, lunar bases, and telescopes.",
+      "summary_zh": "各国预计将在 2027 年世界无线电通信大会上讨论为月球任务分配无线电频率的新规则。约 160 个国家的代表计划于 2027 年 10 月和 11 月在上海开会，为地球和月球上的不同应用分配频段。这些规则旨在为阿耳忒弥斯时代的任务、月球基地和望远镜提供更可靠的通信。",
+      "hn": {
+        "id": 51119713,
+        "type": "story",
+        "by": "pseudolus",
+        "score": 6,
+        "descendants": 0,
+        "time": 1798643209,
+        "comments_url": "https://news.ycombinator.com/item?id=51119713"
+      },
+      "hot_score": 0.7,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "title_zh": "Ask HN：现在编程测试要求“完全磁盘访问”正常吗？",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 08:44 PT",
+      "image_url": "https://news.ycombinator.com/y18.svg",
+      "summary_en": "A candidate says a 90-minute HackerRank assessment on macOS requires the company’s desktop app before any questions can be viewed. The app demands Screen Recording, Accessibility, and Full Disk Access permissions, with Full Disk Access granting a closed-source binary broad access beyond the sandbox. HackerRank’s documentation mentions webcam, display, and screen-sharing checks but does not list those two permissions, so the candidate declined to continue.",
+      "summary_zh": "一名求职者表示，macOS 上的 HackerRank 90 分钟测试必须使用其桌面应用，而且在查看题目前就要求授予屏幕录制、辅助功能和“完全磁盘访问”权限。“完全磁盘访问”会让一个闭源二进制程序获得绕过沙盒的广泛权限，而 HackerRank 文档只提到摄像头、显示器检查和屏幕共享，并未列出后两项权限。由于无法接受这一要求，这名求职者最终放弃了测试。",
+      "hn": {
+        "id": 51090202,
+        "type": "story",
+        "by": "amarlearning",
+        "score": 765,
+        "descendants": 508,
+        "time": 1798476260,
+        "comments_url": "https://news.ycombinator.com/item?id=51090202"
+      },
+      "hot_score": 0.68,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "title_zh": "Show HN：将 Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 07:16 PT",
+      "image_url": null,
+      "summary_en": "This project ports Windows 3.1 to WebAssembly without using an emulator or virtual machine, apart from the WebAssembly runtime itself. It is described as fairly complete, with applications, sound, printing, and serial communications mostly working. The port remains rough and is not recommended for production, but it can run games such as Solitaire.",
+      "summary_zh": "该项目将 Windows 3.1 移植到 WebAssembly，未使用模拟器或虚拟机，WebAssembly 运行时本身除外。移植版本相当完整，应用程序、声音、打印和串行通信大多可以工作。项目仍较粗糙，不建议用于生产环境，但可以运行纸牌等游戏。",
+      "hn": {
+        "id": 51104864,
+        "type": "story",
+        "by": "JohnLeitch",
+        "score": 251,
+        "descendants": 108,
+        "time": 1798557386,
+        "comments_url": "https://news.ycombinator.com/item?id=51104864"
+      },
+      "tags": [
+        "Programming",
+        "Show HN"
+      ],
+      "hot_score": 0.67
+    },
+    {
+      "title_en": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "title_zh": "西班牙逮捕一名涉嫌利用 AI 攻击交通管理机构的男子",
+      "is_new": true,
+      "created_display": "Created: Dec 30, 2026 / 07:42 PT",
+      "image_url": null,
+      "summary_en": "Spanish authorities arrested a man suspected of carrying out an AI-powered cyberattack against a traffic authority.",
+      "summary_zh": "西班牙当局逮捕了一名涉嫌利用人工智能对交通管理机构发动网络攻击的男子。",
+      "hn": {
+        "id": 51120164,
+        "type": "story",
+        "by": "danirod",
+        "score": 4,
+        "descendants": 0,
+        "time": 1798645371,
+        "comments_url": "https://news.ycombinator.com/item?id=51120164"
+      },
+      "hot_score": 0.63,
+      "tags": [
+        "Programming",
+        "AI",
+        "Security"
+      ]
+    },
+    {
+      "title_en": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "title_zh": "540 万块太阳能板",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 12:13 PT",
+      "image_url": "https://tech.marksblogg.com/theme/images/mark.jpg",
+      "summary_en": "Version 3 of the Ground-Mounted Solar Energy in the United States dataset now contains more than 5.4 million solar panels, up from 3.4 million in version 2. The update refreshes the panel and array data and adds new projects and inverter datasets.",
+      "summary_zh": "美国地面式太阳能发电数据集第 3 版现包含超过 540 万块太阳能板，高于第 2 版的 340 万块。此次更新刷新了太阳能板和阵列数据，并新增项目和逆变器数据集。",
+      "hn": {
+        "id": 51109261,
+        "type": "story",
+        "by": "marklit",
+        "score": 140,
+        "descendants": 73,
+        "time": 1798575232,
+        "comments_url": "https://news.ycombinator.com/item?id=51109261"
+      },
+      "tags": [
+        "Programming",
+        "Data",
+        "Energy"
+      ],
+      "hot_score": 0.54
+    },
+    {
+      "title_en": "Terry A. Davis",
+      "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+      "title_zh": "特里·A·戴维斯",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 03:56 PT",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Terry_A._Davis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+      "summary_en": "Terry A. Davis was an American programmer and outsider artist best known for creating TempleOS and its programming language, HolyC. He experienced recurring manic episodes, was later diagnosed with schizophrenia, and struggled with homelessness before dying after being struck by a train in 2018 at age 48. TempleOS was released into the public domain and was shaped by Davis’s religious beliefs.",
+      "summary_zh": "特里·A·戴维斯是一名美国程序员和局外艺术家，最著名的作品是 TempleOS 及其编程语言 HolyC。 他曾反复经历躁狂发作，后来被诊断为精神分裂症，并在去世前一度无家可归；2018 年，他被火车撞击身亡，终年 48 岁。TempleOS 以公有领域形式发布，并受到戴维斯宗教信仰的影响。",
+      "hn": {
+        "id": 51102346,
+        "type": "story",
+        "by": "Purplestein",
+        "score": 218,
+        "descendants": 92,
+        "time": 1798545376,
+        "comments_url": "https://news.ycombinator.com/item?id=51102346"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.47
+    },
+    {
+      "title_en": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "title_zh": "TexFont：能排版 LaTeX 的字体",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 09:13 PT",
+      "image_url": "https://theblazehen.github.io/texfont/assets/social.png",
+      "summary_en": "TexFont typesets LaTeX as it is entered into any text box. It requires no JavaScript, and copied text returns the original LaTeX source.",
+      "summary_zh": "TexFont 可以在任意文本框中随着输入实时排版 LaTeX。它无需 JavaScript，复制内容时会返回原始 LaTeX 源码。",
+      "hn": {
+        "id": 51106701,
+        "type": "story",
+        "by": "behnamoh",
+        "score": 125,
+        "descendants": 15,
+        "time": 1798564392,
+        "comments_url": "https://news.ycombinator.com/item?id=51106701"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.38
+    },
+    {
+      "title_en": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "title_zh": "Show HN：Trapman——供 AI 攻击代理使用的无尽蜜罐迷宫",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 03:30 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1515697284/34155312-20af-481f-8d07-46d66aea11bd",
+      "summary_en": "Trapman combines a honeypot, tarpit, and maze to keep AI attack agents exploring fabricated infrastructure. It generates bait such as password hints, email servers, databases, bank logs, and crypto wallets, then leads attackers through simulated subdomains and servers. In one test, ARTEX explored 1,329 nonexistent servers, cracked 259 passwords, and consumed 4.1 billion tokens without obtaining useful results.",
+      "summary_zh": "Trapman 将蜜罐、沼泽和迷宫结合起来，让 AI 攻击代理持续探索虚构的基础设施。它生成密码提示、邮件服务器、数据库、银行日志和加密钱包等诱饵，再把攻击者引向模拟的子域名和服务器。在一次测试中，ARTEX 探索了 1329 台并不存在的服务器，破解了 259 个密码，并消耗了 41 亿个 token，却没有获得有用结果。",
+      "hn": {
+        "id": 51102137,
+        "type": "story",
+        "by": "champike",
+        "score": 166,
+        "descendants": 45,
+        "time": 1798543835,
+        "comments_url": "https://news.ycombinator.com/item?id=51102137"
+      },
+      "tags": [
+        "Programming",
+        "AI",
+        "DevOps",
+        "Show HN"
+      ],
+      "hot_score": 0.35
+    },
+    {
+      "title_en": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "title_zh": "1700 盘 1988—1995 年的锐舞录音上传至 Internet Archive",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 13:12 PT",
+      "image_url": null,
+      "summary_en": "A collection of 1,700 rave tapes from 1988 through 1995 has been uploaded to the Internet Archive. The collection is organized into archives covering the years 1991 through 1995, with an additional archive identified as 1988–1991.",
+      "summary_zh": "一批来自 1988 至 1995 年的 1700 盘锐舞录音已上传到 Internet Archive。该合集按年份整理，包含 1991 至 1995 年的档案，以及一个标为 1988—1991 年的档案。",
+      "hn": {
+        "id": 51094394,
+        "type": "story",
+        "by": "882542F3884314B",
+        "score": 274,
+        "descendants": 207,
+        "time": 1798492322,
+        "comments_url": "https://news.ycombinator.com/item?id=51094394"
+      },
+      "hot_score": 0.29,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "title_zh": "一款 6 英镑、可隔门探测人体的雷达运动传感器",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 19:36 PT",
+      "image_url": "https://shkspr.mobi/blog/wp-content/uploads/2026/11/TZE284_gnpflcoq.avif",
+      "summary_en": "The compact Zigbee sensor costs £6.35, or about £3.50 when bought in a bundle. It combines an mmWave presence detector with illuminance, temperature, and humidity sensors, and runs on two AAA batteries. It did not work with Home Assistant’s ZHA by default and required additional configuration.",
+      "summary_zh": "这款小型 Zigbee 传感器售价 6.35 英镑，购买套装时约为 3.50 英镑。它将毫米波存在检测器与光照、温度和湿度传感器集成在一起，使用两节 AAA 电池供电。它默认无法在 Home Assistant 的 ZHA 中工作，需要额外配置。",
+      "hn": {
+        "id": 51098506,
+        "type": "story",
+        "by": "titusblair",
+        "score": 191,
+        "descendants": 47,
+        "time": 1798515419,
+        "comments_url": "https://news.ycombinator.com/item?id=51098506"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.27
+    },
+    {
+      "title_en": "EWM – Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "title_zh": "EWM：Emacs Wayland 管理器",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 21:16 PT",
+      "image_url": "https://codeberg.org/ezemtsov/ewm/-/summary-card",
+      "summary_en": "EWM is presented as an Emacs Wayland Manager. The available context contains no further details about its features or implementation.",
+      "summary_zh": "EWM 是一个 Emacs Wayland 管理器。现有信息未提供其功能或实现方式的更多细节。",
+      "hn": {
+        "id": 51099258,
+        "type": "story",
+        "by": "long____cat",
+        "score": 182,
+        "descendants": 19,
+        "time": 1798521372,
+        "comments_url": "https://news.ycombinator.com/item?id=51099258"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.27
+    },
+    {
+      "title_en": "Why is it so hard to buy things that work? (2022)",
+      "url": "https://danluu.com/nothing-works/",
+      "title_zh": "为什么买到能正常工作的东西这么难？（2022）",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 03:16 PT",
+      "image_url": null,
+      "summary_en": "The essay challenges the idea that market competition automatically eliminates major inefficiencies inside companies. It argues that Silicon Valley firms are highly motivated to find talent because they are desperate to hire enough capable people, using technology hiring as a case where market incentives have not produced an efficient outcome.",
+      "summary_zh": "文章质疑市场竞争会自动消除企业重大低效的观点。它认为，硅谷公司由于极度渴求足够多的优秀人才，拥有强烈的招聘动力；科技行业招聘因此成为一个市场激励并未带来高效结果的案例。",
+      "hn": {
+        "id": 51102019,
+        "type": "story",
+        "by": "mitxela",
+        "score": 124,
+        "descendants": 117,
+        "time": 1798542971,
+        "comments_url": "https://news.ycombinator.com/item?id=51102019"
+      },
+      "hot_score": 0.26,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "title_zh": "Show HN：实时显示墨尔本电车、火车和公交的 3D 城市地图",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 21:12 PT",
+      "image_url": "https://melb.now/card.jpg",
+      "summary_en": "This free 3D map shows every tram, train, V/Line service, bus, and overhead plane in Melbourne moving in real time. Users can follow a vehicle, drop to street level, or check what is due at a stop. The model uses surveyed buildings, current sunlight, and Melbourne’s present weather, with no sign-up required.",
+      "summary_zh": "这张免费的 3D 地图实时显示墨尔本的所有电车、火车、V/Line 列车、公交车以及空中的飞机。用户可以跟随任意车辆移动，切换到街道视角，或查看某个车站即将到来的班次。地图使用经过测绘的建筑，并呈现当地当前的阳光和天气，无需注册。",
+      "hn": {
+        "id": 51099219,
+        "type": "story",
+        "by": "imshuhao",
+        "score": 132,
+        "descendants": 60,
+        "time": 1798521137,
+        "comments_url": "https://news.ycombinator.com/item?id=51099219"
+      },
+      "tags": [
+        "Programming",
+        "Show HN"
+      ],
+      "hot_score": 0.2
+    },
+    {
+      "title_en": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "title_zh": "构建静态类型 Shell",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 05:15 PT",
+      "image_url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/share.png",
+      "summary_en": "The author is building a statically typed shell in the EYG language. They typically write applications in statically typed languages such as Gleam, but use largely untyped shell commands to build, deploy, and manage them. The project aims to address the fact that shell commands are often untested and potentially destructive.",
+      "summary_zh": "作者正在使用 EYG 语言构建一个静态类型 Shell。作者通常使用 Gleam 等静态类型语言编写应用，却依赖基本无类型的 Shell 命令来构建、部署和管理这些应用。该项目试图应对 Shell 命令往往未经测试且可能具有破坏性的问题。",
+      "hn": {
+        "id": 51103200,
+        "type": "story",
+        "by": "crowdhailer",
+        "score": 81,
+        "descendants": 25,
+        "time": 1798550133,
+        "comments_url": "https://news.ycombinator.com/item?id=51103200"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.19
+    },
+    {
+      "title_en": "A rare look inside the shuttered San Francisco Centre mall",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "title_zh": "罕见一瞥：探访已经关闭的旧金山中心商场",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 19:28 PT",
+      "image_url": "https://www.mrericsir.com/blog/wp-content/uploads/IMG_1656-scaled.jpeg",
+      "summary_en": "The San Francisco Centre mall closed in January 2026. A year later, the author entered the abandoned downtown mall for an urban exploration visit and documented the experience.",
+      "summary_zh": "旧金山中心商场于 2026 年 1 月关闭。一年后，作者进入这座市中心的废弃商场进行城市探索，并记录了这次经历。",
+      "hn": {
+        "id": 51098444,
+        "type": "story",
+        "by": "MrEricSir",
+        "score": 116,
+        "descendants": 111,
+        "time": 1798514912,
+        "comments_url": "https://news.ycombinator.com/item?id=51098444"
+      },
+      "tags": [
+        "Programming"
+      ],
+      "hot_score": 0.16
+    },
+    {
+      "title_en": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "title_zh": "医学成像：X 光、CT、超声、PET 和 MRI 如何工作",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 02:18 PT",
+      "image_url": "https://i0.wp.com/iamtechartist.com/wp-content/uploads/2026/12/medical-imaging-og.jpg?fit=1200%2C630&ssl=1",
+      "summary_en": "This interactive project provides eight 3D lessons on how X-ray, CT, ultrasound, Doppler, PET, and MRI image the inside of the body. Users can measure bone and tissue in a hand X-ray, operate a simulated CT scanner, move an ultrasound probe, observe blood-flow measurements, and see how PET detects concentrated sugar tracers. Another lesson uses one body to compare images from all six modalities. Each lesson combines a 3D model, short text, and interactive controls.",
+      "summary_zh": "这个互动项目通过八节 3D 课程介绍 X 光、CT、超声、Doppler、PET 和 MRI 如何观察人体内部。用户可以在手部 X 光图像中测量骨骼和组织，操作模拟 CT 扫描仪，移动超声探头并观察血流测量，还能了解 PET 如何发现糖示踪剂聚集的位置。另一节课程使用同一个身体对比六种成像方式的结果。每节课都结合 3D 模型、简短文字和交互控件。",
+      "hn": {
+        "id": 51085018,
+        "type": "story",
+        "by": "Diraan",
+        "score": 150,
+        "descendants": 57,
+        "time": 1798453092,
+        "comments_url": "https://news.ycombinator.com/item?id=51085018"
+      },
+      "tags": [
+        "Programming",
+        "Health"
+      ],
+      "hot_score": 0.11
+    },
+    {
+      "title_en": "An image diffusion model inside a font",
+      "url": "https://glyphs.maxbridgland.com/",
+      "title_zh": "把图像扩散模型装进字体",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 22:07 PT",
+      "image_url": "https://glyphs.maxbridgland.com/share.png",
+      "summary_en": "A TrueType font can run 16 steps of latent diffusion in the browser and turn a text prompt into an image. The project includes a font that draws a red panda, a model supporting 85 subjects, a pixel-art model, and a game implemented inside a TrueType font.",
+      "summary_zh": "一种 TrueType 字体可以在浏览器中运行 16 步潜在扩散，将文字提示转换为图像。该项目包含能绘制小熊猫的字体、支持 85 个主题的模型、像素画模型，以及一个运行在 TrueType 字体内部的游戏。",
+      "hn": {
+        "id": 51099688,
+        "type": "story",
+        "by": "mortenjorck",
+        "score": 53,
+        "descendants": 8,
+        "time": 1798524421,
+        "comments_url": "https://news.ycombinator.com/item?id=51099688"
+      },
+      "hot_score": 0.08,
+      "tags": [
+        "Programming",
+        "AI",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "The Usefulness of Useless Knowledge (1939)",
+      "url": "https://www.ias.edu/ideas/usefulness-useless-knowledge",
+      "title_zh": "《无用知识的用处》（1939）",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 09:44 PT",
+      "image_url": null,
+      "summary_en": "The 1939 work “The Usefulness of Useless Knowledge” examines the value of knowledge that has no immediate practical purpose.",
+      "summary_zh": "1939 年的《无用知识的用处》探讨了那些没有即时实用目的的知识所具有的价值。",
+      "hn": {
+        "id": 51091116,
+        "type": "story",
+        "by": "ferryth",
+        "score": 77,
+        "descendants": 18,
+        "time": 1798479893,
+        "comments_url": "https://news.ycombinator.com/item?id=51091116"
+      },
+      "hot_score": 0.07,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+      "url": "https://github.com/jjba23/anansi",
+      "title_zh": "Anansi：无限可扩展、键鼠驱动且可 hack 的 Lisp 网页浏览器",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 15:45 PT",
+      "image_url": "https://repository-images.githubusercontent.com/1482188743/2e4dda6d-8f53-4d45-8b84-5917ce0a95e5",
+      "summary_en": "Anansi is a keyboard-driven, mouse-friendly web browser designed to be extended and modified through Lisp. It runs as a live Guile Scheme program with a Rust and GTK core, and includes Emacs-like buffers, modes, and a history tree.",
+      "summary_zh": "Anansi 是一款以键盘操作为主、兼容鼠标并可通过 Lisp 扩展和修改的网页浏览器。它以 Guile Scheme 作为实时运行的程序，并采用 Rust 与 GTK 核心，同时提供类似 Emacs 的缓冲区、模式和历史树。",
+      "hn": {
+        "id": 51096515,
+        "type": "story",
+        "by": "jjba23",
+        "score": 57,
+        "descendants": 8,
+        "time": 1798501555,
+        "comments_url": "https://news.ycombinator.com/item?id=51096515"
+      },
+      "hot_score": 0.07,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "url": "https://github.com/xorvoid/sectorc",
+      "title_zh": "SectorC：塞进 512 字节引导扇区的 C 编译器",
+      "is_new": true,
+      "created_display": "Created: Dec 29, 2026 / 06:48 PT",
+      "image_url": "https://opengraph.githubassets.com/a3b0c9e317bc0cacc7d57a4beddd5c751ce20c2c438879a9b4088c14828c5095/xorvoid/sectorc",
+      "summary_en": "SectorC is a C compiler written in x86-16 assembly that fits into the 512-byte boot sector of an x86 machine. It supports a subset of C large enough to write real, interesting programs. The project describes it as likely the smallest C compiler ever written.",
+      "summary_zh": "SectorC 是一个用 x86-16 汇编编写的 C 编译器，可以装进 x86 机器的 512 字节引导扇区。它支持的 C 语言子集足以编写真正有趣的程序。项目作者称它很可能是迄今最小的 C 编译器。",
+      "hn": {
+        "id": 51104448,
+        "type": "story",
+        "by": "gidellav",
+        "score": 24,
+        "descendants": 3,
+        "time": 1798555699,
+        "comments_url": "https://news.ycombinator.com/item?id=51104448"
+      },
+      "hot_score": 0.06,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "Ttf.wtf – Lying with Ligatures",
+      "url": "https://ttf.wtf/",
+      "title_zh": "Ttf.wtf：用连字骗人",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 05:18 PT",
+      "image_url": "https://ttf.wtf/og.png",
+      "summary_en": "Ttf.wtf demonstrates fonts that display one string while producing another when text is copied. It embeds literal or regular-expression substitution rules directly into TrueType font files, without relying on JavaScript or CSS tricks.",
+      "summary_zh": "Ttf.wtf 展示了一种显示一段文字、复制时却产生另一段文字的字体。它把字面替换或正则表达式替换规则直接嵌入 TrueType 字体文件，无需 JavaScript 或 CSS 技巧。",
+      "hn": {
+        "id": 51073518,
+        "type": "story",
+        "by": "beepp",
+        "score": 90,
+        "descendants": 42,
+        "time": 1798377532,
+        "comments_url": "https://news.ycombinator.com/item?id=51073518"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming",
+        "Web"
+      ]
+    },
+    {
+      "title_en": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "title_zh": "给 Java 加上 ARM：深入研究一款鲜为人知的硬件 JVM",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 09:39 PT",
+      "image_url": "https://fractalfir.github.io/images/github-mark-white.svg",
+      "summary_en": "The piece looks back at the idea of running Java directly in hardware around the turn of the millennium. It places that effort in the context of the period’s anxieties about the year 2000 and its expectations of a new era.",
+      "summary_zh": "文章回顾了世纪之交让 Java 直接运行在硬件上的设想。它将这一尝试置于当时围绕千年虫的担忧，以及人们对新时代到来的期待之中。",
+      "hn": {
+        "id": 51076195,
+        "type": "story",
+        "by": "mands",
+        "score": 85,
+        "descendants": 17,
+        "time": 1798393169,
+        "comments_url": "https://news.ycombinator.com/item?id=51076195"
+      },
+      "hot_score": 0.04,
+      "tags": [
+        "Programming",
+        "Hardware"
+      ]
+    },
+    {
+      "title_en": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "title_zh": "《纽约时报》新闻编辑部在“泰坦尼克号”沉没当晚的罕见肖像",
+      "is_new": true,
+      "created_display": "Created: Dec 27, 2026 / 12:21 PT",
+      "image_url": null,
+      "summary_en": "A rare portrait depicts the New York Times newsroom on the night the Titanic sank.",
+      "summary_zh": "一幅罕见的肖像记录了“泰坦尼克号”沉没当晚的《纽约时报》新闻编辑部。",
+      "hn": {
+        "id": 51077779,
+        "type": "story",
+        "by": "bookofjoe",
+        "score": 70,
+        "descendants": 36,
+        "time": 1798402904,
+        "comments_url": "https://news.ycombinator.com/item?id=51077779"
+      },
+      "hot_score": 0.03,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "title_zh": "ReBIOS：在仅支持 UEFI 的系统上恢复传统 BIOS",
+      "is_new": true,
+      "created_display": "Created: Dec 24, 2026 / 22:22 PT",
+      "image_url": "https://opengraph.githubassets.com/6e08bddab3b795f8cd6563765e937a51f49c7803551ae705fee9df67307ed596/ReBIOS-Project/ReBIOS",
+      "summary_en": "ReBIOS is an EFI application that enables legacy BIOS booting on modern UEFI-only, class-3 systems. It runs a SeaBIOS Compatibility Support Module under a minimal hypervisor using Intel VT-x or AMD-V, passing through real hardware while emulating features removed from modern PCs. The project is designed as a drop-in replacement for CSMWrap. Its maintainers state that Ventoy is unsupported and warn that related issues will not be handled.",
+      "summary_zh": "ReBIOS 是一个 EFI 应用，可在现代、仅支持 UEFI 的 class-3 系统上启用传统 BIOS 启动。它借助 Intel VT-x 或 AMD-V，在最小化虚拟机管理程序下运行 SeaBIOS 的兼容性支持模块，将真实硬件直通，同时模拟现代 PC 已移除的功能。该项目旨在作为 CSMWrap 的直接替代方案。维护者表示不支持 Ventoy，并警告不会处理与 Ventoy 相关的问题。",
+      "hn": {
+        "id": 51046697,
+        "type": "story",
+        "by": "userbinator",
+        "score": 131,
+        "descendants": 80,
+        "time": 1798179726,
+        "comments_url": "https://news.ycombinator.com/item?id=51046697"
+      },
+      "tags": [
+        "Programming",
+        "Hardware"
+      ],
+      "hot_score": 0.02
+    },
+    {
+      "title_en": "Si4825-A10 Broadcast Mechanical Tuning Am/FM/SW Radio Receiver [pdf]",
+      "url": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/Si4825-A10.pdf",
+      "title_zh": "Si4825-A10 广播机械调谐 AM/FM/SW 收音机接收器［PDF］",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 11:37 PT",
+      "image_url": null,
+      "summary_en": "The Si4825-A10 is a broadcast receiver for AM, FM, and shortwave radio with mechanical tuning.",
+      "summary_zh": "Si4825-A10 是一款支持机械调谐的 AM、FM 和短波广播收音机接收器。",
+      "hn": {
+        "id": 51092945,
+        "type": "story",
+        "by": "rustoo",
+        "score": 22,
+        "descendants": 14,
+        "time": 1798486641,
+        "comments_url": "https://news.ycombinator.com/item?id=51092945"
+      },
+      "hot_score": 0.02,
+      "tags": [
+        "Programming"
+      ]
+    },
+    {
+      "title_en": "'I'd rather go to prison than let anyone buy my art' Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "title_zh": "“我宁愿坐牢，也不让任何人买我的画”：西奥多·梅杰",
+      "is_new": true,
+      "created_display": "Created: Dec 28, 2026 / 10:11 PT",
+      "image_url": "https://i.guim.co.uk/img/media/46598d6237a54a74be5747d36f498702a019db73/21_0_5788_4630/master/5788.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7f5d129b1969339144f0209accf36e96",
+      "summary_en": "Theodore Major was admired by John Berger and considered superior to L. S. Lowry by Lowry himself, yet the Wigan-born painter lived in poverty and died relatively unknown. Collector Martin Heaps later launched a campaign to find Major’s paintings, including renting a Wigan billboard for £650 a month. Major’s work combines muted industrial scenes of Wigan with expressive still lifes, faces, monsters, and vivid nudes.",
+      "summary_zh": "西奥多·梅杰曾受到约翰·伯格的欣赏，连 L. S. 洛瑞也认为他的水平更高，但这位出生于威根的画家一生贫困，去世时仍相对默默无闻。后来，收藏家马丁·希普斯发起寻找梅杰画作的行动，甚至以每月 650 英镑的价格租下威根的一块广告牌。梅杰的作品既有描绘威根的阴郁工业景象，也有富于表现力的静物、面孔、怪物和色彩鲜明的裸体画。",
+      "hn": {
+        "id": 51091612,
+        "type": "story",
+        "by": "worik",
+        "score": 13,
+        "descendants": 3,
+        "time": 1798481460,
+        "comments_url": "https://news.ycombinator.com/item?id=51091612"
+      },
+      "hot_score": 0.01,
+      "tags": [
+        "Programming"
+      ]
+    }
+  ]
+}
