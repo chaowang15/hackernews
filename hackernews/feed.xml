@@ -5,7 +5,7 @@
     <link>https://chaowang15.github.io/hackernews/</link>
     <description>Curated daily digest of top Hacker News stories with AI-generated summaries, tags, and bilingual translations.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:05:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:06:30 +0000</lastBuildDate>
     <generator>Hacker News Daily RSS Builder</generator>
     <atom:link href="https://chaowang15.github.io/hackernews/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -200,6 +200,37 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51114459&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/30/top_stories_12302026#story-51114459&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130170</guid>
+      <dc:creator>jacquesm</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Health</category>
+      <category>Hardware</category>
+      <category>Web</category>
+      <description>&lt;p&gt;Unedited cache files from Claude Desktop on macOS reportedly show Sift Science loaded through the CNAME s-cdn.anthropic.com, which resolves to b-0.hexagon-cdn.com. The page-view beacon received plaintext private conversation titles, including a personal health query, together with a Claude account UUID, chat URL, and roughly 75 hardware and browser fingerprint fields. The beacon did not contain message bodies. Anthropic lists Sift as a subprocessor for fraud and abuse detection.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据称，来自 macOS Claude Desktop 的未编辑缓存文件显示，Sift Science 通过 CNAME s-cdn.anthropic.com 加载，而该域名解析到 b-0.hexagon-cdn.com。页面浏览信标接收了明文私人对话标题（包括一条个人健康查询），以及 Claude 账户 UUID、聊天 URL 和约 75 个硬件与浏览器指纹字段。该信标不包含消息正文。Anthropic 将 Sift 列为用于欺诈和滥用检测的子处理商。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1343 · 💬 2 · Programming · AI · Health · Hardware · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51130170&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51130170&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>ChatGPT Desktop uploads local code with training and analytics off</title>
+      <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51133672</guid>
+      <dc:creator>ff00rr</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 15:01:25 +0000</pubDate>
+      <category>Programming</category>
+      <category>AI</category>
+      <category>Privacy</category>
+      <category>Data</category>
+      <description>&lt;p&gt;ChatGPT Desktop 26.1218.102019 reportedly ignored both account-level training opt-outs and a local telemetry setting. After the user sent only “hi,” the application packaged up to 1 MiB of plaintext Git diffs and files not excluded by .gitignore, despite not being asked to read or edit code. The data was sent to an OpenAI analytics endpoint, which returned HTTP 200. This creates a serious privacy risk for developers working with proprietary repositories.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;据称，ChatGPT Desktop 26.1218.102019 忽略了账户中的模型训练退出设置和本地遥测配置。用户只发送了“hi”，应用便将最多 1 MiB 的明文 Git 差异及未被 .gitignore 排除的文件打包，尽管用户没有要求它读取或编辑代码。数据随后被发送到 OpenAI 的分析端点，该端点返回了 HTTP 200。对于处理专有代码库的开发者而言，这构成了严重的隐私风险。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1317 · 💬 469 · Programming · AI · Privacy · Data&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51133672&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51133672&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Jensen Huang says Nvidia will now be a frontier AI model company</title>
       <link>https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51036170</guid>
@@ -224,8 +255,20 @@
       <category>Web</category>
       <description>&lt;p&gt;Alpha builds of the Ladybird browser are now available for Windows, alongside macOS and Linux. The Windows release begins with version 2026.53.0. The project moved the Windows port forward after receiving many user requests.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Ladybird 浏览器的 Alpha 构建版现已支持 Windows，同时继续提供 macOS 和 Linux 版本。Windows 版本从 2026.53.0 开始发布。在收到大量用户请求后，项目提前推进了 Windows 移植工作。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1250 · 💬 570 · Programming · Web&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1264 · 💬 593 · Programming · Web&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51120999&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51120999&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ask HN: Is requiring Full Disk Access for a coding test normal now?</title>
+      <link>https://news.ycombinator.com/item?id=51090202</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51090202</guid>
+      <dc:creator>amarlearning</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 16:44:20 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;A candidate says a 90-minute HackerRank assessment on macOS requires the company’s desktop app before any questions can be viewed. The app demands Screen Recording, Accessibility, and Full Disk Access permissions, with Full Disk Access granting a closed-source binary broad access beyond the sandbox. HackerRank’s documentation mentions webcam, display, and screen-sharing checks but does not list those two permissions, so the candidate declined to continue.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;一名求职者表示，macOS 上的 HackerRank 90 分钟测试必须使用其桌面应用，而且在查看题目前就要求授予屏幕录制、辅助功能和“完全磁盘访问”权限。“完全磁盘访问”会让一个闭源二进制程序获得绕过沙盒的广泛权限，而 HackerRank 文档只提到摄像头、显示器检查和屏幕共享，并未列出后两项权限。由于无法接受这一要求，这名求职者最终放弃了测试。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1177 · 💬 784 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51090202&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51090202&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
@@ -240,18 +283,6 @@
 &lt;p&gt;&lt;em&gt;在 Epoch Capabilities Index 上，参数量少于 400 亿的开放权重模型平均在 11.2 个月后追上前沿模型的能力。研究人员确认，得分最高的三个模型可以在 48GB 内存的 MacBook Pro 上运行编码代理任务，而无需连接 API。不同基准的差距差异很大：小型开放模型在代理式编程和 STEM 推理方面更接近前沿模型，但在离线世界知识方面落后更多。这一趋势正让先进的本地 AI 工作流越来越能在消费级硬件上运行。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 1171 · 💬 465 · Programming · AI · Hardware&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51062875&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51062875&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ask HN: Is requiring Full Disk Access for a coding test normal now?</title>
-      <link>https://news.ycombinator.com/item?id=51090202</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51090202</guid>
-      <dc:creator>amarlearning</dc:creator>
-      <pubDate>Mon, 28 Dec 2026 16:44:20 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A candidate says a 90-minute HackerRank assessment on macOS requires the company’s desktop app before any questions can be viewed. The app demands Screen Recording, Accessibility, and Full Disk Access permissions, with Full Disk Access granting a closed-source binary broad access beyond the sandbox. HackerRank’s documentation mentions webcam, display, and screen-sharing checks but does not list those two permissions, so the candidate declined to continue.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名求职者表示，macOS 上的 HackerRank 90 分钟测试必须使用其桌面应用，而且在查看题目前就要求授予屏幕录制、辅助功能和“完全磁盘访问”权限。“完全磁盘访问”会让一个闭源二进制程序获得绕过沙盒的广泛权限，而 HackerRank 文档只提到摄像头、显示器检查和屏幕共享，并未列出后两项权限。由于无法接受这一要求，这名求职者最终放弃了测试。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1163 · 💬 767 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51090202&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51090202&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Check if Claude Desktop's hidden device check ran on your computer</title>
@@ -275,7 +306,7 @@
       <category>Programming</category>
       <description>&lt;p&gt;The guide starts with the task of completing a phrase such as “The capital of France is” by sampling one token at a time. It explains that large language models train a series of weights, which are then used to predict the next word or token. The introduction first considers a simpler model for next-word prediction.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;这份指南从逐个采样词元来补全“The capital of France is”这类短语的任务讲起。它解释说，大语言模型通过训练一系列权重，并在运行时利用这些权重预测下一个词或词元。开篇还先介绍了一种更简单的下一个词预测模型。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 1098 · 💬 233 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 1126 · 💬 238 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51120884&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51120884&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
@@ -327,22 +358,6 @@
 &lt;p&gt;&lt;em&gt;荷兰法院已下令 Meta 停止在荷兰销售其智能眼镜。该裁决涉及这款眼镜在荷兰的销售。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 981 · 💬 1134 · Programming · Legal&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51036098&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51036098&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude Sift Beacon Evidence</title>
-      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130170</guid>
-      <dc:creator>jacquesm</dc:creator>
-      <pubDate>Thu, 31 Dec 2026 08:50:46 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Health</category>
-      <category>Hardware</category>
-      <category>Web</category>
-      <description>&lt;p&gt;Unedited cache files from Claude Desktop on macOS reportedly show Sift Science loaded through the CNAME s-cdn.anthropic.com, which resolves to b-0.hexagon-cdn.com. The page-view beacon received plaintext private conversation titles, including a personal health query, together with a Claude account UUID, chat URL, and roughly 75 hardware and browser fingerprint fields. The beacon did not contain message bodies. Anthropic lists Sift as a subprocessor for fraud and abuse detection.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;据称，来自 macOS Claude Desktop 的未编辑缓存文件显示，Sift Science 通过 CNAME s-cdn.anthropic.com 加载，而该域名解析到 b-0.hexagon-cdn.com。页面浏览信标接收了明文私人对话标题（包括一条个人健康查询），以及 Claude 账户 UUID、聊天 URL 和约 75 个硬件与浏览器指纹字段。该信标不包含消息正文。Anthropic 将 Sift 列为用于欺诈和滥用检测的子处理商。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 973 · 💬 368 · Programming · AI · Health · Hardware · Web&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51130170&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51130170&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Claymation with Three.js</title>
@@ -470,6 +485,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51049398&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51049398&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
+      <title>Tell HN: Happy New Year</title>
+      <link>https://news.ycombinator.com/item?id=51130763</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51130763</guid>
+      <dc:creator>pranshuchittora</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 10:11:24 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;The post greets Hacker News readers for the New Year and includes a short Python snippet using SymPy’s `nextprime` function with the input 2017. The code prints the next prime number after 2017.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该帖向 Hacker News 读者送上新年祝福，并附带一段使用 SymPy `nextprime` 函数、输入值为 2017 的简短 Python 代码。代码会输出 2017 之后的下一个质数。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 727 · 💬 250 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51130763&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51130763&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Backdoor in upstream anacron since Dec 2025</title>
       <link>https://www.openwall.com/lists/oss-security/2026/12/24/12</link>
       <guid isPermaLink="true">https://news.ycombinator.com/item?id=51041924</guid>
@@ -480,6 +507,31 @@
 &lt;p&gt;&lt;em&gt;该条目涉及据报自 2025 年 12 月起存在于上游 anacron 中的后门。现有摘录主要是邮件列表导航文字，没有提供后门的技术细节、受影响版本或修复方法。因此无法据此确认这些具体信息。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 708 · 💬 286 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51041924&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/25/top_stories_12252026#story-51041924&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Grok 5</title>
+      <link>https://spacexsi.com/news/grok-5</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51138528</guid>
+      <dc:creator>jdoliner</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 20:43:39 +0000</pubDate>
+      <category>Programming</category>
+      <category>Space</category>
+      <description>&lt;p&gt;SpaceX Super Intelligence is launching Grok 5 in beta as a frontier model for coding, engineering, and knowledge work. The company says it exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks. It also cites Artificial Analysis benchmarks that place Grok 5 among the strongest models.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;SpaceX Super Intelligence 正以测试版形式发布 Grok 5，将其定位为用于编程、工程和知识工作的前沿模型。该公司称，Grok 5 在 SpaceX 和 Tesla 的真实工程基准测试中超过所有公开可用模型。公司还引用 Artificial Analysis 的基准结果，称 Grok 5 位列最强模型之列。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 705 · 💬 501 · Programming · Space&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51138528&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51138528&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Shrooms.md – recreational drugs for your agent</title>
+      <link>https://github.com/xraymemory/shrooms.md</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120843</guid>
+      <dc:creator>idempotent_</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 16:34:35 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;Shrooms.md is presented as a prompt or document for agents that are stuck in loops or producing uninspired output. It proposes recontextualizing an agent’s context to stimulate new ideas. The project uses deliberately psychedelic language to describe this process.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Shrooms.md 被描述为一种供陷入循环或输出缺乏新意的智能体使用的提示文档。它提出通过重新组织智能体的上下文来刺激新想法。项目用刻意迷幻的语言来描述这一过程。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 701 · 💬 188 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51120843&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51120843&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>OpenRouter for Uncensored Models</title>
@@ -493,6 +545,18 @@
 &lt;p&gt;&lt;em&gt;OpenRouter for uncensored models 为经过“消融”和无审查模型提供统一的 OpenAI 兼容 API。项目称，会根据模型的拒答表现、出错情况和运行速度进行路由。它还为 64 位 PC 提供 AppImage，用户可在赋予执行权限后启动，或通过终端命令安装。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 698 · 💬 238 · Programming · AI&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51097527&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51097527&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Cryptographic Algorithm Transitions</title>
+      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125724</guid>
+      <dc:creator>jacobedawson</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
+      <category>Programming</category>
+      <description>&lt;p&gt;NIST maintains the approved cryptographic algorithms, key sizes, and other parameters for specific uses. It also sets the dates when each approval ends. The page provides the current status of each algorithm and the dates of planned status changes.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;NIST 维护针对特定用途获批的密码算法、密钥长度及其他参数。它还规定每项批准何时结束。该页面列出各算法的当前状态及其状态变更日期。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 696 · 💬 438 · Programming&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51125724&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51125724&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Sony updates PlayStation privacy policy with AI rules users can't opt out of</title>
@@ -523,28 +587,18 @@
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51110905&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/30/top_stories_12302026#story-51110905&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Shrooms.md – recreational drugs for your agent</title>
-      <link>https://github.com/xraymemory/shrooms.md</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51120843</guid>
-      <dc:creator>idempotent_</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 16:34:35 +0000</pubDate>
+      <title>Claude Sift Beacon Evidence</title>
+      <link>https://github.com/DavidBellamy/claude-sift-beacon-evidence</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51134890</guid>
+      <dc:creator>saaaaaam</dc:creator>
+      <pubDate>Thu, 31 Dec 2026 16:22:24 +0000</pubDate>
       <category>Programming</category>
-      <description>&lt;p&gt;Shrooms.md is presented as a prompt or document for agents that are stuck in loops or producing uninspired output. It proposes recontextualizing an agent’s context to stimulate new ideas. The project uses deliberately psychedelic language to describe this process.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Shrooms.md 被描述为一种供陷入循环或输出缺乏新意的智能体使用的提示文档。它提出通过重新组织智能体的上下文来刺激新想法。项目用刻意迷幻的语言来描述这一过程。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 660 · 💬 184 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51120843&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51120843&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Cryptographic Algorithm Transitions</title>
-      <link>https://csrc.nist.gov/projects/crypto-transitions</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51125724</guid>
-      <dc:creator>jacobedawson</dc:creator>
-      <pubDate>Wed, 30 Dec 2026 22:47:32 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;NIST maintains the approved cryptographic algorithms, key sizes, and other parameters for specific uses. It also sets the dates when each approval ends. The page provides the current status of each algorithm and the dates of planned status changes.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;NIST 维护针对特定用途获批的密码算法、密钥长度及其他参数。它还规定每项批准何时结束。该页面列出各算法的当前状态及其状态变更日期。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 653 · 💬 406 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51125724&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51125724&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
+      <category>AI</category>
+      <category>Security</category>
+      <description>&lt;p&gt;The project documents evidence that Claude Desktop sent plaintext chat titles to the third-party tracker Sift through a cloaked subdomain. The report links this behavior to a security investigation and provides supporting evidence.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;该项目记录了 Claude Desktop 通过一个隐藏子域名，将明文聊天标题发送给第三方追踪器 Sift 的证据。报告将这一行为置于一次安全调查中，并提供了相关佐证。&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;▲ 661 · 💬 534 · Programming · AI · Security&lt;/small&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51134890&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/31/top_stories_12312026#story-51134890&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>JSON Huang: an algorithm for parsing JSON on GPUs</title>
@@ -597,58 +651,6 @@
 &lt;p&gt;&lt;em&gt;这场讨论邀请黑客分享自己在 2026 年阅读的小说，以区别于主要聚焦非虚构作品的读书帖。发帖人提到读过狄更斯的《双城记》、唐·温斯洛的《毒枭三部曲》和司汤达的《红与黑》，并在第三次尝试后放弃了乔伊斯的《尤利西斯》。讨论欢迎经典作品、当代小说、严肃文学、惊悚小说以及轻松读物。&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;small&gt;▲ 638 · 💬 934 · Programming&lt;/small&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51053147&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51053147&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why Anthropic is a bad company</title>
-      <link>https://osano.ai/words/anthropic-is-evil</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51107845</guid>
-      <dc:creator>arlogilbert</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 18:35:08 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <description>&lt;p&gt;A small Australian company, Little Mochi Scrubs, paid $264 for a Claude Team account on Christmas Day and upgraded it the next day. After adding two employees on December 27, Anthropic suspended the entire account about ten minutes later. The incident is presented as a criticism of Anthropic’s account-enforcement practices.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;澳大利亚小型公司 Little Mochi Scrubs 在圣诞节支付 264 美元购买 Claude Team 账户，并于次日升级套餐。12 月 27 日添加两名员工后约十分钟，Anthropic 暂停了整个公司账户。该事件被用来批评 Anthropic 的账户处置做法。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 632 · 💬 281 · Programming · AI&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51107845&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51107845&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anthropic removes Claude feature that silently scanned your devices</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51101985</guid>
-      <dc:creator>frabjoused</dc:creator>
-      <pubDate>Tue, 29 Dec 2026 11:12:53 +0000</pubDate>
-      <category>Programming</category>
-      <category>AI</category>
-      <category>Security</category>
-      <category>Hardware</category>
-      <description>&lt;p&gt;Anthropic removed an undisclosed “Umber Finch” module from Claude Desktop after criticism that it silently inspected users' computers. A developer found that it performed 153 native system queries and generated a report with 136 data fields, including hardware, security software, and activity details. Anthropic said the module was a fraud-prevention test run from December 15 to 27 on fewer than 10% of Free, Pro, Max, and Ultra accounts. The company said the test did not read chats, documents, or typed content and followed a spike in account abuse.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Anthropic 在“Umber Finch”模块因被批评悄悄检查用户电脑后，将其从 Claude Desktop 中移除。开发者发现，该模块执行了 153 次原生系统查询，并生成包含 136 个数据字段的报告，其中包括硬件、安全软件和用户活动信息。Anthropic 称，这是一项于 12 月 15 日至 27 日运行的防欺诈测试，覆盖不足 10% 的 Free、Pro、Max 和 Ultra 账户。公司表示，测试没有读取聊天、文档或用户输入内容，起因是账户滥用行为激增。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 627 · 💬 248 · Programming · AI · Security · Hardware&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51101985&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/29/top_stories_12292026#story-51101985&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Found a backdoor on my NixOS laptop</title>
-      <link>https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050196</guid>
-      <dc:creator>aendruk</dc:creator>
-      <pubDate>Fri, 25 Dec 2026 14:59:10 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A NixOS user found a 12 MB Go binary named `nix-update`, along with a systemd service and timer, in their home directory. The files were not managed by home-manager and were not symlinks. Preliminary reverse engineering identified the binary as a heavily customized, obfuscated build of ligolo-ng, a reverse-tunneling and pivoting tool.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一名 NixOS 用户在主目录中发现了一个名为 `nix-update` 的 12 MB Go 二进制文件，以及对应的 systemd 服务和定时器。这些文件并非由 home-manager 管理，也不是符号链接。初步逆向分析显示，该二进制文件是经过深度定制和混淆的 ligolo-ng 构建版本；ligolo-ng 是一种反向隧道和内网跳转工具。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 627 · 💬 510 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51050196&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/26/top_stories_12262026#story-51050196&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Filling arbitrary shapes with non-overlapping procedural floral patterns</title>
-      <link>https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51065904</guid>
-      <dc:creator>ndr</dc:creator>
-      <pubDate>Sat, 26 Dec 2026 20:01:22 +0000</pubDate>
-      <category>Programming</category>
-      <description>&lt;p&gt;A new algorithm fills arbitrary shapes with interlocking, procedurally generated floral patterns, with typography among its intended applications. The design aims for high spatial frequency, planar layouts with minimal overlap, and the ability to adapt patterns to differently shaped areas.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;一种新算法可以用相互交错、程序生成的花卉图案填充任意形状，字体设计是其应用方向之一。该设计追求较高的空间频率、尽量减少重叠的平面布局，以及适应不同形状区域的能力。&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;▲ 596 · 💬 47 · Programming&lt;/small&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://news.ycombinator.com/item?id=51065904&quot;&gt;HN Discussion&lt;/a&gt; · &lt;a href=&quot;https://chaowang15.github.io/hackernews/2026/12/27/top_stories_12272026#story-51065904&quot;&gt;View on Hacker News Daily&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
